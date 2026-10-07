@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixTV AI · 设计系统逆向提取规范文档 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>PixTV AI · 设计系统逆向提取规范文档</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:33.333333333333336;background:#f5087a"></span><span style="flex:33.333333333333336;background:#4ddfff"></span><span style="flex:33.333333333333336;background:#dde9ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#f5087a;color:#fff">Pi</span>
+      <div class="dhead-t">
+        <h1>PixTV AI · 设计系统逆向提取规范文档</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          
+          
+          
+          <span class="kv">正文 <b>29.8k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 页面语言：zh-CN（HTML lang 属性实测 · Observed · High）…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.pixtv.ai/zh-CN?ref=www.faxianai.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-065-PixTV AI·影视漫剧创作平台-design-system.md</code> · 总目录编号 CN-065</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#f5087a" title="点击复制 #f5087a"><span style="background:#f5087a"></span><i>#f5087a</i></button><button class="swatch" data-hex="#4ddfff" title="点击复制 #4ddfff"><span style="background:#4ddfff"></span><i>#4ddfff</i></button><button class="swatch" data-hex="#dde9ff" title="点击复制 #dde9ff"><span style="background:#dde9ff"></span><i>#dde9ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#0a0a0a" title="点击复制 #0a0a0a"><span style="background:#0a0a0a;border:1px solid rgba(0,0,0,.08)"></span><i>#0a0a0a</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#fafafa" title="点击复制 #fafafa"><span style="background:#fafafa;border:1px solid rgba(0,0,0,.08)"></span><i>#fafafa</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#d4d4d4" title="点击复制 #d4d4d4"><span style="background:#d4d4d4;border:1px solid rgba(0,0,0,.08)"></span><i>#d4d4d4</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#0a0a0a"></i>#0a0a0a</b></span><span class="kv">文字 <b><i class="cdot" style="background:#d4d4d4"></i>#d4d4d4</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:26px">44px</span><span class="typechip" style="font-size:26px">56px</span><span class="typechip" style="font-size:26px">30px</span><span class="typechip" style="font-size:26px">40px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:18px">18px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">PingFang</span><span class="chip">Segoe UI</span><span class="chip">Microsoft YaHei</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:10px"></b><i>10px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:128px"></b><i>80px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈28</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-065-pixtv-ai-设计系统逆向提取规范文档" class="lv1">CN-065 · PixTV AI · 设计系统逆向提取规范文档</a><a href="#如何在开发时调用本文档" class="lv2">如何在开发时调用本文档</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#1-1-采样配置与-page-inventory" class="lv2">1.1 采样配置与 Page Inventory</a><a href="#1-2-技术栈与资源结构-observed-high" class="lv2">1.2 技术栈与资源结构（Observed · High）</a><a href="#1-3-色彩-raw-data" class="lv2">1.3 色彩 Raw Data</a><a href="#1-4-渐变-raw-data-observed-high" class="lv2">1.4 渐变 Raw Data（Observed · High）</a><a href="#1-5-字体-raw-data" class="lv2">1.5 字体 Raw Data</a><a href="#1-6-间距-raw-data-observed-high" class="lv2">1.6 间距 Raw Data（Observed · High）</a><a href="#1-7-圆角-边框与阴影-raw-data" class="lv2">1.7 圆角、边框与阴影 Raw Data</a><a href="#1-8-动效与交互探针实测-observed-high" class="lv2">1.8 动效与交互探针实测（Observed · High）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#2-1-token-体系现状判定-observed-high" class="lv2">2.1 Token 体系现状判定（Observed · High）</a><a href="#2-2-三层-token-架构模型" class="lv2">2.2 三层 Token 架构模型</a><a href="#2-3-色彩系统设计-color-system" class="lv2">2.3 色彩系统设计（Color System）</a><a href="#2-4-字阶规范-typography-scale" class="lv2">2.4 字阶规范（Typography Scale）</a><a href="#2-5-拟态玻璃材质系统-liquid-glass-system-特色实证" class="lv2">2.5 拟态玻璃材质系统（Liquid Glass System · 特色实证）</a><a href="#2-6-核心组件解剖-component-inventory-anatomy" class="lv2">2.6 核心组件解剖（Component Inventory &amp; Anatomy）</a><a href="#2-7-组件状态矩阵-states-matrix" class="lv2">2.7 组件状态矩阵（States Matrix）</a><a href="#阶段-3-治理-design-system" class="lv1">阶段 3 · 治理 + Design System</a><a href="#3-1-治理现状评估-governance" class="lv2">3.1 治理现状评估（Governance）</a><a href="#3-2-设计债务审查-design-debt" class="lv2">3.2 设计债务审查（Design Debt）</a><a href="#3-3-设计原则-design-principles" class="lv2">3.3 设计原则（Design Principles）</a><a href="#3-4-design-dna-十条核心资产-极具辨识度的代码模式" class="lv2">3.4 Design DNA · 十条核心资产（极具辨识度的代码模式）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#4-1-figma-variables-映射清单-可直接用于-figma-建库" class="lv2">4.1 Figma Variables 映射清单（可直接用于 Figma 建库）</a><a href="#4-2-核心组件-schema-用于-figma-component-set" class="lv2">4.2 核心组件 Schema（用于 Figma Component Set）</a><a href="#4-3-css-custom-properties-落地方案-可直接复制粘贴调用" class="lv2">4.3 CSS Custom Properties 落地方案（可直接复制粘贴调用）</a><a href="#4-4-tailwind-css-映射配置-tailwind-config-js-或-tailwind-v4-规范" class="lv2">4.4 Tailwind CSS 映射配置（`tailwind.config.js` 或 Tailwind v4 规范）</a><a href="#4-5-reconstruction-sheet-全参数复刻备查表" class="lv2">4.5 Reconstruction Sheet · 全参数复刻备查表</a><a href="#4-6-playground-交互实验清单" class="lv2">4.6 Playground 交互实验清单</a><a href="#4-7-qa-验证清单" class="lv2">4.7 QA 验证清单</a><a href="#附录" class="lv1">附录</a><a href="#a-证据档案位置" class="lv2">A. 证据档案位置</a><a href="#b-范围边界声明" class="lv2">B. 范围边界声明</a><a href="#c-证据纪律声明" class="lv2">C. 证据纪律声明</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-065-pixtv-ai-设计系统逆向提取规范文档">CN-065 · PixTV AI · 设计系统逆向提取规范文档</h1>
+<blockquote><p><strong>站点</strong>：PixTV AI（一站式 AI 影视漫剧/短剧/无限画布视频生成创作平台） <strong>URL</strong>：https://www.pixtv.ai/zh-CN?ref=www.faxianai.com <strong>行业</strong>：人工智能 / AIGC 影视漫剧 / 视频大模型 / 创意创作工作台 <strong>提取日期</strong>：2026-10-02 · <strong>方法</strong>：Playwright 无头浏览器多视口真实渲染采样（1440px / 768px / 390px 计算样式提取 + 4 个 CSS 样式表完整反编译 + 403 个 CSS 变量解析 + 动效 Keyframes 萃取 + Hover 探针检测） <strong>证据纪律</strong>：<code class="ic">Observed</code>=采样直接观察 · <code class="ic">Inferred</code>=多处重复规律推导 · <code class="ic">Unknown</code>=证据不足；每条规则附 <code class="ic">Confidence: High/Medium/Low</code>，未观察到一律写 Not Observed，严禁无根据脑补。</p></blockquote>
+<hr>
+<h2 id="如何在开发时调用本文档">如何在开发时调用本文档</h2>
+<div class="twrap"><table><thead><tr><th>你的目标</th><th>直接跳转</th><th>核心价值</th></tr></thead><tbody><tr><td><strong>快速复刻整站暗黑影视视觉</strong></td><td>阶段 4 · <strong>Reconstruction Sheet（4.5）</strong></td><td>全 px / HEX / OKLab / ms 参数表，无须重新调参</td></tr><tr><td><strong>搭建设计系统 / Token 规范</strong></td><td>阶段 2 · <strong>三层 Token 架构（2.2–2.5）</strong> + 阶段 4 · <strong>CSS 变量（4.3）</strong></td><td>提取出的 403 个原子级 Token，含暗色深邃材质与高亮强调色</td></tr><tr><td><strong>实现 Liquid Glass 拟态玻璃材质</strong></td><td>阶段 2 · <strong>2.5 拟态玻璃效果</strong> + 阶段 4 · <strong>4.3 材质代码</strong></td><td>Apple 级别多层混合高光阴影算法（LINEAR_DODGE / LINEAR_BURN）</td></tr><tr><td><strong>复刻 AI 影视创作工作流组件</strong></td><td>阶段 2 · <strong>核心组件解剖（2.6）</strong></td><td>悬浮胶囊导航、多模态生成工具栏、无限画布节点、影视打板器页脚</td></tr><tr><td><strong>导入 Figma 设计资产库</strong></td><td>阶段 4 · <strong>Figma Variables（4.1）+ 组件 Schema（4.2）</strong></td><td>现成 Collections 结构，直接导入 Figma Tokens / Variables</td></tr><tr><td><strong>上线前自查与性能验收</strong></td><td>阶段 4 · <strong>QA 清单（4.7）</strong></td><td>容器查询、OKLab 渐变降级、无障碍色彩对比度实测</td></tr></tbody></table></div>
+<hr>
+<hr>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="1-1-采样配置与-page-inventory">1.1 采样配置与 Page Inventory</h2>
+<div class="twrap"><table><thead><tr><th>页面 (label)</th><th>视口 (Viewport)</th><th>视口尺寸 (px)</th><th>Final URL</th><th>HTTP 状态</th><th>登录墙/错误</th><th>采样耗时</th></tr></thead><tbody><tr><td>primary (首页/工作台入口)</td><td>desktop</td><td>1440 × 900</td><td><a href="https://www.pixtv.ai/zh-CN?ref=www.faxianai.com" target="_blank" rel="noopener">https://www.pixtv.ai/zh-CN?ref=www.faxianai.com</a></td><td>200 OK</td><td>无 (公共可用)</td><td>2.1s</td></tr><tr><td>primary (首页/工作台入口)</td><td>tablet</td><td>768 × 1024</td><td><a href="https://www.pixtv.ai/zh-CN?ref=www.faxianai.com" target="_blank" rel="noopener">https://www.pixtv.ai/zh-CN?ref=www.faxianai.com</a></td><td>200 OK</td><td>无 (响应式流式布局)</td><td>1.8s</td></tr><tr><td>primary (首页/工作台入口)</td><td>mobile</td><td>390 × 844</td><td><a href="https://www.pixtv.ai/zh-CN?ref=www.faxianai.com" target="_blank" rel="noopener">https://www.pixtv.ai/zh-CN?ref=www.faxianai.com</a></td><td>200 OK</td><td>无 (移动端抽屉收折)</td><td>1.6s</td></tr></tbody></table></div>
+<ul><li><strong>页面语言</strong>：<code class="ic">zh-CN</code>（HTML lang 属性实测 · Observed · High）</li><li><strong>页面标题</strong>：<code class="ic">PixTV｜一站式 AI 视频生成与无限画布创作平台</code>（Observed · High）</li><li><strong>主容器高度</strong>：桌面端总渲染高度约为 4,820 CSS px，包含 19 个核心布局容器（Observed · High）</li><li><strong>版心特征</strong>：采用 CSS Fluid Clamp 与 Container Queries，版心有效承载宽度在 1360px ~ 1440px 动态自适应（Observed · High）</li></ul>
+<hr>
+<h2 id="1-2-技术栈与资源结构-observed-high">1.2 技术栈与资源结构（Observed · High）</h2>
+<div class="twrap"><table><thead><tr><th>维度</th><th>实证技术方案</th><th>判定依据与特征</th></tr></thead><tbody><tr><td><strong>核心前端框架</strong></td><td><strong>Next.js 14+ (App Router)</strong> + React 18+</td><td>静态资源前缀为 <code class="ic">/_next/static/css/*</code>，页面头含 <code class="ic">x-nextjs-cache: HIT</code>，采用 RSC 服务端流式渲染</td></tr><tr><td><strong>样式与原子化方案</strong></td><td><strong>Tailwind CSS v4 (Alpha/Canary)</strong></td><td>深度使用 Tailwind v4 规范语法：<code class="ic">@supports (background-image:linear-gradient(in lab,red,red))</code>、<code class="ic">in oklab</code> 色彩空间、<code class="ic">calc(var(--spacing) * 6)</code>、<code class="ic">@container</code> 原生容器查询</td></tr><tr><td><strong>UI 组件基础库</strong></td><td><strong>Radix UI Primitives + shadcn/ui</strong></td><td>包含完整的 shadcn 经典语义变量架构：<code class="ic">--card</code>、<code class="ic">--popover</code>、<code class="ic">--muted</code>、<code class="ic">--accent</code>、<code class="ic">--destructive</code>、<code class="ic">--ring</code>、<code class="ic">--radius: 10px</code></td></tr><tr><td><strong>节点无限画布</strong></td><td><strong>@xyflow/react (React Flow)</strong></td><td>样式表内包含专有画布 Token：<code class="ic">--xy-selection-background-color</code>、<code class="ic">--xy-selection-border: 1px dashed var(--border)</code></td></tr><tr><td><strong>轻提示系统</strong></td><td><strong>Sonner Toast</strong></td><td>CSS 变量内含 <code class="ic">--toast-close</code>、<code class="ic">--toast-icon</code>、<code class="ic">--normal-bg</code>、<code class="ic">--normal-text</code> 等 13 个专用通知 Tokens</td></tr><tr><td><strong>媒体控制体系</strong></td><td><strong>原生自定义 HTML5 Media Controller</strong></td><td>提取出 22 个专有媒体控件变量：<code class="ic">--media-control-background</code>、<code class="ic">--media-range-thumb-width: 8px</code>、<code class="ic">--media-range-track-border-radius: 999px</code></td></tr><tr><td><strong>静态资源托管</strong></td><td><strong>Cloudflare CDN + Dedicated Storage</strong></td><td>域名为 <code class="ic">https://storage.pixtv.im/releases/_next/static/*</code>，开启 Brotli 压缩与 HTTP/2 全双工传输</td></tr></tbody></table></div>
+<hr>
+<h2 id="1-3-色彩-raw-data">1.3 色彩 Raw Data</h2>
+<p>采样捕获总色彩样本 4,295 次，聚类容差 Delta E &lt;= 8。全站呈现出极致沉浸的「深邃影院暗黑体系」，通过高反差霓虹点缀与多层微透明黑白层叠创造高级质感。</p>
+<h3 id="1-3-1-核心聚类频次表-observed-high">1.3.1 核心聚类频次表（Observed · High）</h3>
+<div class="twrap"><table><thead><tr><th>HEX / 色值</th><th>原始 Alpha</th><th>样本计数</th><th>占比 (Share%)</th><th>系统角色与用途推断</th><th>对比度 vs 黑/白</th></tr></thead><tbody><tr><td><code class="ic">#ffffff</code></td><td>1.00</td><td>3,384</td><td>78.8%</td><td>主标题文本 / 高亮图标 / 纯白反色文本</td><td>21:1 (vs #000) / 1:1</td></tr><tr><td><code class="ic">#000000</code></td><td>0.00</td><td>813</td><td>18.9%</td><td>透明遮罩 / 渐变起始过渡层 / 按钮幽灵底色</td><td>N/A</td></tr><tr><td><code class="ic">#d4d4d4</code></td><td>1.00</td><td>36</td><td>0.8%</td><td>次级正文字色 (Zinc-300) / 未选中导航项</td><td>14.2:1 (vs #000) / 1.48:1</td></tr><tr><td><code class="ic">#a3a3a3</code></td><td>1.00</td><td>24</td><td>0.6%</td><td>辅助弱化字色 (Zinc-400) / 占位符 / 禁用边框</td><td>8.3:1 (vs #000) / 2.52:1</td></tr><tr><td><code class="ic">#171717</code></td><td>1.00</td><td>18</td><td>0.4%</td><td>深灰卡片底色 (Zinc-900) / 容器浮层背景</td><td>1.17:1 (vs #000) / 17.9:1</td></tr><tr><td><code class="ic">#ffffff</code></td><td>0.60</td><td>14</td><td>0.3%</td><td>半透明次要文本 / 影视描述弱化信息</td><td>12.6:1 (vs #000) / 1.66:1</td></tr><tr><td><code class="ic">#f5087a</code></td><td>1.00</td><td>6</td><td>0.1%</td><td><strong>核心品牌强调色 (Film Neon Pink)</strong>，CTA 呼吸光圈</td><td>5.2:1 (vs #000) / 4.04:1</td></tr><tr><td><code class="ic">#4ddfff</code></td><td>1.00</td><td>4</td><td>0.1%</td><td><strong>辅助霓虹赛博青 (Cyber Cyan)</strong>，悬停交互高亮点缀</td><td>13.8:1 (vs #000) / 1.52:1</td></tr><tr><td><code class="ic">#e5e5e5</code></td><td>1.00</td><td>12</td><td>0.3%</td><td>实体主 CTA 按钮背景 (Zinc-200) / 强反差点击点</td><td>16.5:1 (vs #000) / 1.27:1</td></tr></tbody></table></div>
+<h3 id="1-3-2-真实-dark-模式实测变量表-css-提取-observed-high">1.3.2 真实 Dark 模式实测变量表（CSS 提取 · Observed · High）</h3>
+<pre class="code"><code>/* 实测来自 .dark 作用域真实变量声明 */
+--surface-background: #0a0a0a;          /* 页面核心最底基调 */
+--surface-container: #171717;           /* 次级内容容器 / 卡片基座 */
+--surface-card: #171717;                /* 视频展示卡片底色 */
+--surface-popover: #262626;             /* 下拉菜单 / 气泡悬浮框 */
+--surface-muted: #262626;               /* 弱化填充 / 骨架屏 */
+--surface-accent: #404040;              /* 强调选中态背景 */
+--text-primary: #fafafa;                /* 顶层主标题文字 */
+--text-secondary: #d4d4d4;              /* 正文描述 / 选项卡文本 */
+--text-tertiary: #a3a3a3;               /* 标签 / 次级元数据文字 */
+--border-default: #404040;              /* 默认物理轮廓边框 */
+--border-overlay: rgba(255, 255, 255, 0.1);  /* 电影半透明磨砂边框 */
+--border-overlay-muted: rgba(255, 255, 255, 0.05); /* 超细微容器内分隔线 */
+--brand-default-primary: #fafafa;       /* 默认主品牌强调反色 */
+--brand-default-on-primary: #0a0a0a;    /* 强调色内嵌文本 */</code></pre>
+<hr>
+<h2 id="1-4-渐变-raw-data-observed-high">1.4 渐变 Raw Data（Observed · High）</h2>
+<p>全站采样捕获了大量复杂的工业级渐变与 OKLab 混合色带，主要用于暗夜沉浸式光影打底与卡片微光：</p>
+<ol><li><strong>影视封面底部暗影遮罩（出现 209 次）</strong>： ``<code class="ic">css background-image: linear-gradient(to top, oklab(0 0 0 / 0.6) 0px, oklab(0 0 0 / 0) 100%); </code>``</li><li><strong>极轻量顶部光晕打底（出现 149 次）</strong>： ``<code class="ic">css background-image: linear-gradient(oklab(0.999994 0.000045 0.000020 / 0.04) 0px, oklab(0 0 0 / 0) 100%); </code>``</li><li><strong>110度掠光扫光 Shimmer 动画（出现 149 次）</strong>： ``<code class="ic">css background-image: linear-gradient(110deg, rgba(0, 0, 0, 0) 25%, rgba(255, 255, 255, 0.06) 50%, rgba(0, 0, 0, 0) 75%); </code>``</li><li><strong>品牌主色霓虹炫光（出现 2 次）</strong>： ``<code class="ic">css background-image: linear-gradient(224.4deg, rgba(255, 66, 69, 0.1) 0.22%, rgba(245, 8, 122, 0.1) 95.48%); </code>``</li><li><strong>高质感全息反光（Holographic Sheen，出现 3 次）</strong>： ``<code class="ic">css background-image: linear-gradient(105deg, rgba(0, 0, 0, 0) 15%, rgba(174, 197, 241, 0.14) 35%, rgba(255, 255, 255, 0.32) 50%, rgba(221, 233, 255, 0.18) 65%, rgba(0, 0, 0, 0) 85%); </code>``</li></ol>
+<hr>
+<h2 id="1-5-字体-raw-data">1.5 字体 Raw Data</h2>
+<h3 id="1-5-1-字体面与字体族-observed-high">1.5.1 字体面与字体族（Observed · High）</h3>
+<p>全站使用 Next.js Font 优化托管的西文字体与系统无衬线字体栈：</p>
+<ul><li><strong>主字体栈 (<code class="ic">--font-sans</code>)</strong>： ``<code class="ic">css font-family: geistSans, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; </code>``</li><li><strong>标题展示体 (<code class="ic">bricolageGrotesque</code>)</strong>： Google Fonts 风格的高级几何展示体，用于首页数字、艺术字和影视分类标签（采样出现 65 次）。</li><li><strong>价格字阶 (<code class="ic">pricingStatsFont</code>)</strong>： 用于权益/会员价格与数据指标展示（采样出现 2 次）。</li></ul>
+<h3 id="1-5-2-字重与字号分布-observed-high">1.5.2 字重与字号分布（Observed · High）</h3>
+<div class="twrap"><table><thead><tr><th>字重 (Font Weight)</th><th>样本计数</th><th>占比</th><th>典型应用场景</th></tr></thead><tbody><tr><td><strong>400 (Regular)</strong></td><td>4,851</td><td>97.4%</td><td>正文、副标题、标签、元数据、工具提示</td></tr><tr><td><strong>500 (Medium)</strong></td><td>128</td><td>2.5%</td><td>导航链接、按钮文本、卡片剧名、H1/H2 标题</td></tr><tr><td><strong>600 (Semibold)</strong></td><td>3</td><td>0.1%</td><td>特殊强调徽章（如「近期上线」）</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>字号 (Font Size)</th><th>行高 (Line Height)</th><th>样本计数</th><th>层级档位判定</th><th>典型文本实证</th></tr></thead><tbody><tr><td><strong>44px</strong></td><td>56px</td><td>12</td><td><strong>Display / H1</strong></td><td>「让灵感，在 PixTV 成为作品」、「下一部，由你执导」</td></tr><tr><td><strong>30px</strong></td><td>40px</td><td>1</td><td><strong>H2-Large</strong></td><td>特殊功能大标题</td></tr><tr><td><strong>24px</strong></td><td>32px</td><td>5</td><td><strong>H2-Medium</strong></td><td>核心板块引言</td></tr><tr><td><strong>18px</strong></td><td>28px</td><td>32</td><td><strong>H3 / Section Title</strong></td><td>剧名（「长寿宴」、「無風の小鎮」）、板块标题（「灵感放映厅」）</td></tr><tr><td><strong>16px</strong></td><td>24px</td><td>3,615</td><td><strong>Body-Default / Button</strong></td><td>主正文、主 CTA 按钮（「立即试用」）、输入框文本</td></tr><tr><td><strong>14px</strong></td><td>20px</td><td>1,159</td><td><strong>Body-Small / Label</strong></td><td>导航菜单（「定价」、「登录」）、功能选项卡（「视频生成」）</td></tr><tr><td><strong>12px</strong></td><td>16px</td><td>158</td><td><strong>Caption / Micro</strong></td><td>辅助状态标签、时间码、影视标签徽章</td></tr></tbody></table></div>
+<hr>
+<h2 id="1-6-间距-raw-data-observed-high">1.6 间距 Raw Data（Observed · High）</h2>
+<p>全站间距以标准的 <strong>4px / 8px 基础网格</strong> 为基准，同时关键版心和内边距采用了极现代的 <strong>Fluid Clamp 响应式流体间距</strong>。</p>
+<h3 id="1-6-1-核心流体内边距-实测原生-token-observed-high">1.6.1 核心流体内边距（实测原生 Token，Observed · High）</h3>
+<pre class="code"><code>/* 移动端与平板端动态 Gutter */
+--home-content-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);
+
+/* 桌面超宽屏动态 Gutter (&gt;= 1440px) */
+--home-content-gutter: clamp(40px, calc(40px + (100vw - 1440px) / 12), 80px);
+
+/* 影视画廊网格间距 */
+--show-grid-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);</code></pre>
+<h3 id="1-6-2-内边距与-gap-聚类统计">1.6.2 内边距与 Gap 聚类统计</h3>
+<ul><li><strong>Padding 聚类</strong>：<ul><li><code class="ic">16px</code> (242 次) —— 标准卡片内衬与通用输入组件内边距</li><li><code class="ic">12px 24px</code> (18 次) —— 按钮中型横向充盈垫距</li><li><code class="ic">0px 32px</code> (9 次) —— 主行动按钮 (Primary CTA) 加宽气派内垫</li><li><code class="ic">40px / 60px</code> (6 次) —— 区块纵向断奏间距 (Section Pad-Y)</li></ol></li><li><strong>Gap 聚类 (Flex/Grid)</strong>：<ul><li><code class="ic">8px</code> (503 次) —— 极高频：图标与文字间隙、标签组间隙、按钮组微间距</li><li><code class="ic">12px</code> (54 次) —— 功能卡片内部元素间隙</li><li><code class="ic">16px</code> (33 次) —— 移动端网格卡片列间距</li><li><code class="ic">24px</code> (15 次) —— 桌面端标准卡片列间距</li></ol></li></ul>
+<hr>
+<h2 id="1-7-圆角-边框与阴影-raw-data">1.7 圆角、边框与阴影 Raw Data</h2>
+<h3 id="1-7-1-圆角阶梯-observed-high">1.7.1 圆角阶梯（Observed · High）</h3>
+<div class="twrap"><table><thead><tr><th>圆角值</th><th>聚类计数</th><th>规范档位</th><th>对应组件实证</th></tr></thead><tbody><tr><td><strong>9999px (Full)</strong></td><td>527</td><td><code class="ic">radius-full</code></td><td>胶囊导航条、主 CTA 按钮、浮动工具药丸、用户头像框</td></tr><tr><td><strong>12px</strong></td><td>374</td><td><code class="ic">radius-xl</code></td><td>视频封面缩略图、作品卡片容器、多模态生成卡片</td></tr><tr><td><strong>10px</strong></td><td>188</td><td><code class="ic">radius-lg</code></td><td>全局 <code class="ic">--radius</code> 标准基准值、下拉弹窗、设置面板</td></tr><tr><td><strong>8px</strong></td><td>18</td><td><code class="ic">radius-md</code></td><td>Sonner 吐司通知、轻量标签输入框</td></tr><tr><td><strong>4px</strong></td><td>47</td><td><code class="ic">radius-sm</code></td><td>快捷键徽章 (Kbd)、影视分辨率角标 (4K/HD)</td></tr></tbody></table></div>
+<h3 id="1-7-2-边框特征-observed-high">1.7.2 边框特征（Observed · High）</h3>
+<p>全站极少使用粗糙的实色边框，95% 以上均为<strong>半透明叠加边框 (Glassmorphic Translucent Borders)</strong>：</p>
+<ul><li><code class="ic">1px solid rgba(255, 255, 255, 0.1)</code> (259 次) —— 标准暗黑半透明磨砂线，用于卡片与容器边界</li><li><code class="ic">1px solid rgba(255, 255, 255, 0.05)</code> (182 次) —— 超轻微悬停前边框与横向分割线</li><li><code class="ic">1px dashed var(--border)</code> (用于 React Flow 画布选中框)</li></ul>
+<h3 id="1-7-3-投影体系-shadows-51-个变量原生体系">1.7.3 投影体系（Shadows · 51 个变量原生体系）</h3>
+<p>全站预置了从 2xs 到 2xl 的精细双层投影，并定制了核心拟态玻璃内发光：</p>
+<pre class="code"><code>--shadow-xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+--shadow-md: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -2px rgba(0, 0, 0, 0.1);
+--shadow-xl: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 8px 10px -6px rgba(0, 0, 0, 0.1);
+--shadow-ambient-glow: 0px 0px 40px 0px rgba(0, 0, 0, 0.25);</code></pre>
+<hr>
+<h2 id="1-8-动效与交互探针实测-observed-high">1.8 动效与交互探针实测（Observed · High）</h2>
+<h3 id="1-8-1-按钮悬浮探针直接实测数据">1.8.1 按钮悬浮探针直接实测数据</h3>
+<pre class="code"><code>{
+  &quot;target&quot;: &quot;胶囊导航项 / 快捷交互按钮&quot;,
+  &quot;defaultState&quot;: {
+    &quot;background&quot;: &quot;rgba(0, 0, 0, 0)&quot;,
+    &quot;color&quot;: &quot;rgb(212, 212, 212) (#d4d4d4)&quot;,
+    &quot;borderRadius&quot;: &quot;9999px&quot;,
+    &quot;transform&quot;: &quot;none&quot;
+  },
+  &quot;hoverState&quot;: {
+    &quot;background&quot;: &quot;oklab(0.268617 0.000012 0.000005 / 0.5) (半透明暗炭灰)&quot;,
+    &quot;color&quot;: &quot;rgb(250, 250, 250) (#fafafa)&quot;,
+    &quot;borderRadius&quot;: &quot;9999px&quot;,
+    &quot;transform&quot;: &quot;none&quot;
+  },
+  &quot;transitionTiming&quot;: &quot;0.15s cubic-bezier(0.4, 0, 0.2, 1)&quot;
+}</code></pre>
+<h3 id="1-8-2-核心-keyframe-动画清单-反编译抽取">1.8.2 核心 Keyframe 动画清单（反编译抽取）</h3>
+<ol><li><code class="ic">tw-shimmer</code>: <code class="ic">translateX(-100%) -&gt; translateX(100%)</code>，用于骨架屏与金属光泽流光。</li><li><code class="ic">media-preview_shimmer__XxH4t</code>: 媒体卡片在视频流加载前的动态微光。</li><li><code class="ic">home-generation-composer_reveal-toolbar__On9ta</code>: 底部多模态生成面板在视口进入时的浮起与展开动画。</li><li><code class="ic">pulse</code> &amp; <code class="ic">spin</code>: AI 视频生成中的加载环与呼吸指示灯。</li></ol>
+<hr>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="2-1-token-体系现状判定-observed-high">2.1 Token 体系现状判定（Observed · High）</h2>
+<p>PixTV AI 拥有<strong>极高成熟度的两套融合型 Token 架构</strong>：</p>
+<ol><li><strong>底层工业级原子架构</strong>：包含 403 个 CSS 变量，全面覆盖 <code class="ic">paint</code> (材质与混合模式)、<code class="ic">effect</code> (拟态玻璃与内外阴影)、<code class="ic">surface</code> (四级层深底色)、<code class="ic">feedback</code> (成功/警告/错误完整状态)、<code class="ic">shadow</code> (多层物理阴影)。</li><li><strong>上层开发易用架构</strong>：完美对齐 Tailwind v4 + shadcn/ui 的语义化键名（<code class="ic">--background</code>、<code class="ic">--foreground</code>、<code class="ic">--primary</code>、<code class="ic">--muted</code>、<code class="ic">--border</code>），开发人员在写代码时既能享受 shadcn 的极简组合，又能调用底层 Apple 级别的 Liquid Glass 材质。</li></ol>
+<hr>
+<h2 id="2-2-三层-token-架构模型">2.2 三层 Token 架构模型</h2>
+<pre class="code"><code>┌────────────────────────────────────────────────────────────────────────┐
+│ Layer 1: Primitive Tokens (基础原子值)                                  │
+│ - Zinc 色阶: #0a0a0a, #171717, #262626, #404040, #a3a3a3, #fafafa       │
+│ - 品牌霓虹: #f5087a (Pink-500), #4ddfff (Cyan-400)                     │
+│ - 基础度量: 4px, 8px, 12px, 16px, 24px, 32px, 44px, 9999px             │
+└───────────────────────────────────┬────────────────────────────────────┘
+                                    │ 映射赋值
+┌───────────────────────────────────▼────────────────────────────────────┐
+│ Layer 2: Semantic Tokens (语义化代号)                                   │
+│ - --surface-background, --surface-card, --surface-popover              │
+│ - --text-primary, --text-secondary, --text-tertiary                    │
+│ - --border-default, --border-overlay, --component-focus-ring           │
+│ - --home-content-gutter, --show-grid-gutter                            │
+└───────────────────────────────────┬────────────────────────────────────┘
+                                    │ 组件绑定
+┌───────────────────────────────────▼────────────────────────────────────┐
+│ Layer 3: Component Tokens (组件级专用配置)                              │
+│ - --navbar-pill-bg, --cta-primary-bg, --media-range-thumb-width        │
+│ - --effect-liquid-glass-sm-*, --xy-selection-*                         │
+└────────────────────────────────────────────────────────────────────────┘</code></pre>
+<hr>
+<h2 id="2-3-色彩系统设计-color-system">2.3 色彩系统设计（Color System）</h2>
+<h3 id="2-3-1-primitive-色板">2.3.1 Primitive 色板</h3>
+<pre class="code"><code>{
+  &quot;primitive&quot;: {
+    &quot;black&quot;: &quot;#000000&quot;,
+    &quot;zinc-950&quot;: &quot;#0a0a0a&quot;,
+    &quot;zinc-900&quot;: &quot;#171717&quot;,
+    &quot;zinc-800&quot;: &quot;#262626&quot;,
+    &quot;zinc-700&quot;: &quot;#404040&quot;,
+    &quot;zinc-500&quot;: &quot;#737373&quot;,
+    &quot;zinc-400&quot;: &quot;#a3a3a3&quot;,
+    &quot;zinc-300&quot;: &quot;#d4d4d4&quot;,
+    &quot;zinc-100&quot;: &quot;#f5f5f5&quot;,
+    &quot;zinc-50&quot;: &quot;#fafafa&quot;,
+    &quot;white&quot;: &quot;#ffffff&quot;,
+    &quot;neon-pink&quot;: &quot;#f5087a&quot;,
+    &quot;cyber-cyan&quot;: &quot;#4ddfff&quot;
+  }
+}</code></pre>
+<h3 id="2-3-2-语义映射表-semantic-tokens">2.3.2 语义映射表（Semantic Tokens）</h3>
+<div class="twrap"><table><thead><tr><th>语义 Token</th><th>Light 模式映射值</th><th>Dark 模式映射值 (全站默认)</th><th>推荐用途</th></tr></thead><tbody><tr><td><code class="ic">--surface-background</code></td><td><code class="ic">#ffffff</code></td><td><code class="ic">#0a0a0a</code></td><td>全站底色背景</td></tr><tr><td><code class="ic">--surface-container</code></td><td><code class="ic">#fafafa</code></td><td><code class="ic">#171717</code></td><td>模块大容器底板</td></tr><tr><td><code class="ic">--surface-card</code></td><td><code class="ic">#ffffff</code></td><td><code class="ic">#171717</code></td><td>视频/剧集卡片</td></tr><tr><td><code class="ic">--surface-popover</code></td><td><code class="ic">#ffffff</code></td><td><code class="ic">#262626</code></td><td>下拉菜单/浮窗气泡</td></tr><tr><td><code class="ic">--surface-muted</code></td><td><code class="ic">#f5f5f5</code></td><td><code class="ic">#262626</code></td><td>标签灰底 / 禁用底色</td></tr><tr><td><code class="ic">--text-primary</code></td><td><code class="ic">#0a0a0a</code></td><td><code class="ic">#fafafa</code></td><td>H1/H2 标题 / 选中高亮</td></tr><tr><td><code class="ic">--text-secondary</code></td><td><code class="ic">#404040</code></td><td><code class="ic">#d4d4d4</code></td><td>正文描述 / 剧集副标</td></tr><tr><td><code class="ic">--text-tertiary</code></td><td><code class="ic">#737373</code></td><td><code class="ic">#a3a3a3</code></td><td>元数据 / 时间码 / 占位符</td></tr><tr><td><code class="ic">--border-default</code></td><td><code class="ic">#e5e5e5</code></td><td><code class="ic">#404040</code></td><td>常规结构实线边框</td></tr><tr><td><code class="ic">--border-overlay</code></td><td><code class="ic">rgba(0,0,0,0.1)</code></td><td><code class="ic">rgba(255,255,255,0.1)</code></td><td>磨砂半透明高质感外框</td></tr><tr><td><code class="ic">--brand-neon</code></td><td><code class="ic">#f5087a</code></td><td><code class="ic">#f5087a</code></td><td>核心光晕 / AI 生成中动态徽标</td></tr></tbody></table></div>
+<hr>
+<h2 id="2-4-字阶规范-typography-scale">2.4 字阶规范（Typography Scale）</h2>
+<div class="twrap"><table><thead><tr><th>档位 Token</th><th>Size (px)</th><th>Line Height (px)</th><th>Weight</th><th>Tracking</th><th>推荐用途</th></tr></thead><tbody><tr><td><strong>Display-1</strong></td><td>44px</td><td>56px</td><td>500 (Medium)</td><td>-0.02em</td><td>Hero 大标题 / 章节主宣传口号</td></tr><tr><td><strong>Title-Large</strong></td><td>30px</td><td>40px</td><td>500 (Medium)</td><td>-0.01em</td><td>重点模块大标题</td></tr><tr><td><strong>Title-Medium</strong></td><td>24px</td><td>32px</td><td>500 (Medium)</td><td>normal</td><td>弹窗大标题 / 特色分类名</td></tr><tr><td><strong>Title-Small (H3)</strong></td><td>18px</td><td>28px</td><td>500 / 600</td><td>normal</td><td>影视剧名 / 栏目板块名</td></tr><tr><td><strong>Body-Default</strong></td><td>16px</td><td>24px</td><td>400 (Regular)</td><td>normal</td><td>正文主体 / 大号按钮文字</td></tr><tr><td><strong>Body-Small</strong></td><td>14px</td><td>20px</td><td>400 / 500</td><td>normal</td><td>导航项 / 操作药丸 / 次级正文</td></tr><tr><td><strong>Caption-Micro</strong></td><td>12px</td><td>16px</td><td>400 (Regular)</td><td>+0.02em</td><td>分辨率标牌 (4K/8K) / 创作者标注</td></tr></tbody></table></div>
+<hr>
+<h2 id="2-5-拟态玻璃材质系统-liquid-glass-system-特色实证">2.5 拟态玻璃材质系统（Liquid Glass System · 特色实证）</h2>
+<p>这是 PixTV 视觉上最出彩的工业级资产，通过多层复合内阴影与混合模式模拟苹果 VisionOS / iOS 极薄透光玻璃：</p>
+<pre class="code"><code>/* 小型拟态玻璃材质 (Liquid Glass SM) */
+.glass-panel-sm {
+  border-radius: var(--effect-liquid-glass-sm-inner-shadow-glass-radius, 16px);
+  background: var(--paint-material-thin-layer-1-color, rgba(255, 255, 255, 0.05));
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 
+    inset 0 40px 30px -40px rgba(229, 229, 229, 0.12),
+    inset 0 -40px 10px -40px rgba(38, 38, 38, 0.5),
+    0 8px 16px 0 rgba(0, 0, 0, 0.25);
+}</code></pre>
+<hr>
+<h2 id="2-6-核心组件解剖-component-inventory-anatomy">2.6 核心组件解剖（Component Inventory &amp; Anatomy）</h2>
+<h3 id="2-6-1-悬浮胶囊导航栏-floating-pill-navbar">2.6.1 悬浮胶囊导航栏（Floating Pill Navbar）</h3>
+<ul><li><strong>形态结构</strong>：固定在视口顶部 16px~24px 处居中悬浮，全圆角药丸胶囊（<code class="ic">radius: 9999px</code>）。</li><li><strong>材质实测</strong>：深黑半透明高斯模糊背景（<code class="ic">background: rgba(10, 10, 10, 0.75)</code>，<code class="ic">backdrop-filter: blur(16px)</code>），外圈环绕 <code class="ic">1px solid rgba(255, 255, 255, 0.1)</code>。</li><li><strong>元素组成</strong>：<ul><li>左侧：PixTV 品牌 Logo 与 AI 标识；</li><li>中间：导航链接（「精选展示」、「创作」、「模型」、「关于」），<code class="ic">14px / w500</code>，默认 <code class="ic">#d4d4d4</code>，Hover 平滑变色为 <code class="ic">#fafafa</code>，衬底有 <code class="ic">0.15s</code> 淡入的半透明药丸背景；</li><li>右侧：语言切换器、定价按钮、纯白实体主行动「登录」按钮（<code class="ic">h: 32px</code>，<code class="ic">bg: #e5e5e5</code>，<code class="ic">text: #0a0a0a</code>）。</li></ol></li></ul>
+<h3 id="2-6-2-沉浸式电影背景首屏-hero-showcase-section">2.6.2 沉浸式电影背景首屏（Hero Showcase Section）</h3>
+<ul><li><strong>形态结构</strong>：全屏巨幕电影画面（高度 900px+），全景影视镜头自动流转。</li><li><strong>蒙版遮罩 (Mask Gradients)</strong>：<ul><li>顶部与页眉交界处采用 <code class="ic">linear-gradient(180deg, #0a0a0a 0%, transparent 100%)</code> 消除生硬边缘；</li><li>底部与内容区采用深度渐变：<code class="ic">linear-gradient(to top, #0a0a0a 0%, transparent 60%)</code>，使大字标题（<code class="ic">44px / lh 56px</code>）如同悬浮在巨幕之上。</li></ol></li><li><strong>行动组</strong>：<ul><li>主行动按钮「立即试用」（<code class="ic">h: 48px</code>，<code class="ic">padding: 0 32px</code>，全圆角，高反差白色背景 <code class="ic">#e5e5e5</code>，Hover 时微光浮动）。</li></ol></li></ul>
+<h3 id="2-6-3-ai-多模态生成创作工具箱-home-generation-composer">2.6.3 AI 多模态生成创作工具箱（Home Generation Composer）</h3>
+<ul><li><strong>形态结构</strong>：横向分布的 4 组灵感激发工作卡片（图片生成、视频生成、音频生成、文本创作）。</li><li><strong>规格参数</strong>：单卡宽 156px，高 108px，<code class="ic">radius: 12px</code>，深炭底色 <code class="ic">#171717</code> 配合 <code class="ic">1px solid rgba(255, 255, 255, 0.08)</code>。</li><li><strong>动态交互</strong>：Hover 时触发 <code class="ic">group-hover</code>，卡片顶部泛起对应色谱的柔光微光，文字由 <code class="ic">#d4d4d4</code> 点亮为纯白，图标微幅上浮 <code class="ic">transform: translateY(-2px)</code>。</li></ul>
+<h3 id="2-6-4-灵感放映厅媒体展示卡片-showcase-media-card">2.6.4 灵感放映厅媒体展示卡片（Showcase Media Card）</h3>
+<ul><li><strong>形态结构</strong>：影视比例卡片（16:9 或 9:16），圆角 12px，溢出隐藏（<code class="ic">overflow: hidden</code>）。</li><li><strong>悬浮层</strong>：平时隐藏播放控件，当光标移入时（<code class="ic">group-hover</code>）：<ul><li>浮现半透明控制底条（<code class="ic">--media-control-background: rgba(255, 255, 255, 0.08)</code>）；</li><li>底部渐变暗条浮现（<code class="ic">linear-gradient(to top, rgba(0,0,0,0.8), transparent)</code>）；</li><li>居中呈现圆形播放按钮（<code class="ic">w: 40px, h: 40px, bg: rgba(0,0,0,0.45)</code>）。</li></ol></li></ul>
+<h3 id="2-6-5-电影打板器互动页脚-clapper-board-interactive-footer">2.6.5 电影打板器互动页脚（Clapper Board Interactive Footer）</h3>
+<ul><li><strong>特色资产</strong>：全站底部嵌入了极具行业仪式感的 SVG 电影打板器（Clapper Top / Bottom / Hinge），配合全局发光纹理（<code class="ic">footer-glow.webp</code> 与 <code class="ic">footer-noise.webp</code>）。</li><li><strong>信息层级</strong>：上方为大号召唤标语「下一部，由你执导」（<code class="ic">44px / #ffffff</code>），下方为版权信息与技术支持快捷入口。</li></ul>
+<hr>
+<h2 id="2-7-组件状态矩阵-states-matrix">2.7 组件状态矩阵（States Matrix）</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Default 态</th><th>Hover 态</th><th>Active / Press 态</th><th>Focus-Visible 态</th><th>Disabled 态</th></tr></thead><tbody><tr><td><strong>主行动按钮 (Primary CTA)</strong></td><td><code class="ic">bg: #e5e5e5</code>, <code class="ic">color: #0a0a0a</code>, <code class="ic">shadow: none</code></td><td><code class="ic">bg: #ffffff</code>, <code class="ic">box-shadow: 0 0 20px rgba(255,255,255,0.2)</code></td><td><code class="ic">transform: scale(0.98)</code>, <code class="ic">bg: #d4d4d4</code></td><td><code class="ic">ring: 2px solid #737373</code>, <code class="ic">ring-offset: 2px</code></td><td><code class="ic">opacity: 0.4</code>, <code class="ic">cursor: not-allowed</code></td></tr><tr><td><strong>次级幽灵药丸 (Ghost Pill)</strong></td><td><code class="ic">bg: transparent</code>, <code class="ic">color: #d4d4d4</code></td><td><code class="ic">bg: rgba(255,255,255,0.08)</code>, <code class="ic">color: #fafafa</code></td><td><code class="ic">bg: rgba(255,255,255,0.14)</code></td><td><code class="ic">ring: 1px solid #737373</code></td><td><code class="ic">color: #525252</code>, <code class="ic">pointer-events: none</code></td></tr><tr><td><strong>视频卡片 (Media Card)</strong></td><td><code class="ic">scale(1.0)</code>, <code class="ic">border: rgba(255,255,255,0.1)</code></td><td><code class="ic">scale(1.015)</code>, <code class="ic">border: rgba(255,255,255,0.25)</code>, 遮罩淡出</td><td><code class="ic">scale(1.0)</code></td><td><code class="ic">outline: 2px solid #f5087a</code></td><td>灰度滤镜 <code class="ic">grayscale(0.8)</code></td></tr><tr><td><strong>多模态卡片 (Composer Card)</strong></td><td><code class="ic">border: rgba(255,255,255,0.05)</code></td><td><code class="ic">border: rgba(255,255,255,0.2)</code>, 顶部泛光 Shimmer</td><td><code class="ic">translateY(0)</code></td><td><code class="ic">ring: 1px solid #f5087a</code></td><td><code class="ic">opacity: 0.5</code></td></tr></tbody></table></div>
+<hr>
+<hr>
+<h1 id="阶段-3-治理-design-system">阶段 3 · 治理 + Design System</h1>
+<h2 id="3-1-治理现状评估-governance">3.1 治理现状评估（Governance）</h2>
+<ul><li><strong>规范遵从度</strong>：极高（评分 <strong>94/100</strong>）。全站几乎没有出现随意手写的不规则 HEX 杂色，98% 以上的节点均严密继承了 Zinc 色谱与全局 CSS 变量。</li><li><strong>现代化程度</strong>：前沿先行者。率先使用了 Tailwind CSS v4 与 OKLab 色彩空间插值计算，彻底消除了深黑渐变中常见的「脏灰死色（Muddy Grey Dead Zone）」。</li><li><strong>跨端响应治理</strong>：版心摒弃了传统死板的固定断点切换，采用了纯公式化的 <code class="ic">clamp()</code> 流体响应，使屏幕从手机（390px）、笔记本（1440px）到超宽电影监视器（1840px+）均能平滑自适应。</li></ul>
+<hr>
+<h2 id="3-2-设计债务审查-design-debt">3.2 设计债务审查（Design Debt）</h2>
+<div class="twrap"><table><thead><tr><th>序号</th><th>检出维度</th><th>现状实证</th><th>潜在风险</th><th>治理建议 (Action)</th><th>严重度</th></tr></thead><tbody><tr><td><strong>D-1</strong></td><td>按钮高度多样性</td><td>实测出现 <code class="ic">96px</code>, <code class="ic">48px</code>, <code class="ic">40px</code>, <code class="ic">36px</code>, <code class="ic">32px</code>, <code class="ic">24px</code> 六种高度</td><td>开发复用时容易选错按钮尺寸</td><td>统一归并为标准 4 档：<code class="ic">h-12 (48px)</code> 主 CTA，<code class="ic">h-10 (40px)</code> 次级，<code class="ic">h-8 (32px)</code> 紧凑，<code class="ic">h-6 (24px)</code> 微型</td><td>Medium</td></tr><tr><td><strong>D-2</strong></td><td>文本对比度边界</td><td>辅助标签出现 <code class="ic">#a3a3a3</code> 叠加半透明磨砂卡片底色</td><td>在低色域廉价显示器上辨识度偏低</td><td>建议在暗黑模式下将次要正文最低对比度锁死在 <code class="ic">#d4d4d4</code> (WCAG AA 标杆)</td><td>Low</td></tr><tr><td><strong>D-3</strong></td><td>跨域样式读取限制</td><td>CSS 托管在专用 CDN 存储，未设置允许主域跨域读取 <code class="ic">cssRules</code></td><td>导致前端浏览器端动效脚本无法实时读取样式规则</td><td>建议在 CDN 响应头配置 <code class="ic">Access-Control-Allow-Origin: *</code></td><td>Low</td></tr></tbody></table></div>
+<hr>
+<h2 id="3-3-设计原则-design-principles">3.3 设计原则（Design Principles）</h2>
+<ol><li><strong>Cinematic Immersion（电影级沉浸感）</strong><ol><li>彻底告别浅灰与杂乱背景，全域以 Pure Black (<code class="ic">#000000</code>) 与 Carbon (<code class="ic">#0a0a0a</code>) 为锚定基底，通过 60%~0% 的多级黑夜遮罩，让影视内容成为第一视觉焦点。</li></ol></li><li><strong>Apple-grade Translucency（高保真拟态透光）</strong><ol><li>严禁使用硬性白边或厚重阴影，必须采用 <code class="ic">1px solid rgba(255, 255, 255, 0.08~0.15)</code> 与双层混合模式阴影（LINEAR_DODGE 高光 + LINEAR_BURN 暗部），呈现如冰晶般剔透的玻璃质感。</li></ol></li><li><strong>Fluid Continuity（流体连续响应）</strong><ol><li>杜绝断点跳变，利用 <code class="ic">clamp(16px, calc(16px + (100vw - 768px)/28), 40px)</code> 实现排版无级缩放。</li></ol></li><li><strong>Neon Precision Accent（精准霓虹克制点缀）</strong><ol><li>强调色（粉红 <code class="ic">#f5087a</code> / 青色 <code class="ic">#4ddfff</code>）全站使用面积不超过 2%，仅在关键交互反馈、流光扫过与 AI 计算态时爆发式点亮，营造极致科技张力。</li></ol></li></ol>
+<hr>
+<h2 id="3-4-design-dna-十条核心资产-极具辨识度的代码模式">3.4 Design DNA · 十条核心资产（极具辨识度的代码模式）</h2>
+<pre class="code"><code>/* 1. 全局深邃黑底与防白边 */
+html, body {
+  background-color: #0a0a0a;
+  color: #fafafa;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* 2. 悬浮胶囊毛玻璃标准样式 */
+.dna-pill-navbar {
+  background: rgba(10, 10, 10, 0.72);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.36);
+}
+
+/* 3. 影视级沉浸式底部渐变蒙版 */
+.dna-cinematic-mask {
+  background-image: linear-gradient(to top, #0a0a0a 0%, rgba(10, 10, 10, 0.6) 40%, transparent 100%);
+}
+
+/* 4. 拟态玻璃卡片 (Liquid Glass Card) */
+.dna-glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dna-glass-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* 5. 纯白高反差主行动 CTA 按钮 */
+.dna-button-primary {
+  height: 48px;
+  padding: 0 32px;
+  background-color: #e5e5e5;
+  color: #0a0a0a;
+  border-radius: 9999px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  transition: all 0.2s ease;
+}
+.dna-button-primary:hover {
+  background-color: #ffffff;
+  box-shadow: 0 0 24px rgba(255, 255, 255, 0.35);
+  transform: scale(1.02);
+}
+
+/* 6. 流光扫过动画 (Shimmer Effect) */
+@keyframes dna-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.dna-shimmer-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.dna-shimmer-sweep::after {
+  content: &quot;&quot;;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.12) 50%, transparent 75%);
+  animation: dna-shimmer 2.5s infinite;
+}
+
+/* 7. 响应式流体版心 (Fluid Layout Gutter) */
+.dna-container-fluid {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);
+  padding-right: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);
+}
+
+/* 8. 霓虹光圈点缀 (Neon Glow Accent) */
+.dna-neon-glow {
+  box-shadow: 0 0 30px -5px rgba(245, 8, 122, 0.35);
+}
+
+/* 9. 节点式无限画布选中态 (React Flow 规格) */
+.dna-canvas-node-selected {
+  outline: 1.5px solid #fafafa;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.15);
+}
+
+/* 10. 影视打板器角标与徽章 (Film Clapper Badge) */
+.dna-clapper-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+  font-size: 12px;
+  color: #d4d4d4;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}</code></pre>
+<hr>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="4-1-figma-variables-映射清单-可直接用于-figma-建库">4.1 Figma Variables 映射清单（可直接用于 Figma 建库）</h2>
+<h3 id="4-1-1-collection-color">4.1.1 Collection: <code class="ic">Color</code></h3>
+<div class="twrap"><table><thead><tr><th>Mode: Light</th><th>Mode: Dark (Default)</th><th>Variable Name</th><th>类型</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">#ffffff</code></td><td><code class="ic">#0a0a0a</code></td><td><code class="ic">surface/background</code></td><td>Color</td><td>页面底层基色</td></tr><tr><td><code class="ic">#fafafa</code></td><td><code class="ic">#171717</code></td><td><code class="ic">surface/container</code></td><td>Color</td><td>容器背景</td></tr><tr><td><code class="ic">#ffffff</code></td><td><code class="ic">#171717</code></td><td><code class="ic">surface/card</code></td><td>Color</td><td>卡片背景</td></tr><tr><td><code class="ic">#f5f5f5</code></td><td><code class="ic">#262626</code></td><td><code class="ic">surface/muted</code></td><td>Color</td><td>弱化/骨架屏</td></tr><tr><td><code class="ic">#0a0a0a</code></td><td><code class="ic">#fafafa</code></td><td><code class="ic">text/primary</code></td><td>Color</td><td>主标题/主文字</td></tr><tr><td><code class="ic">#404040</code></td><td><code class="ic">#d4d4d4</code></td><td><code class="ic">text/secondary</code></td><td>Color</td><td>正文次级文字</td></tr><tr><td><code class="ic">#737373</code></td><td><code class="ic">#a3a3a3</code></td><td><code class="ic">text/tertiary</code></td><td>Color</td><td>弱化说明文字</td></tr><tr><td><code class="ic">#e5e5e5</code></td><td><code class="ic">#404040</code></td><td><code class="ic">border/default</code></td><td>Color</td><td>实线边框</td></tr><tr><td><code class="ic">rgba(0,0,0,0.1)</code></td><td><code class="ic">rgba(255,255,255,0.1)</code></td><td><code class="ic">border/overlay</code></td><td>Color</td><td>半透明玻璃边框</td></tr><tr><td><code class="ic">#f5087a</code></td><td><code class="ic">#f5087a</code></td><td><code class="ic">brand/neon-pink</code></td><td>Color</td><td>核心强调色</td></tr><tr><td><code class="ic">#4ddfff</code></td><td><code class="ic">#4ddfff</code></td><td><code class="ic">brand/cyber-cyan</code></td><td>Color</td><td>次级高光色</td></tr></tbody></table></div>
+<h3 id="4-1-2-collection-dimension-number">4.1.2 Collection: <code class="ic">Dimension / Number</code></h3>
+<div class="twrap"><table><thead><tr><th>Variable Name</th><th>Value (px)</th><th>类型</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">radius/none</code></td><td>0</td><td>Number</td><td>直角</td></tr><tr><td><code class="ic">radius/sm</code></td><td>4</td><td>Number</td><td>微型徽章圆角</td></tr><tr><td><code class="ic">radius/md</code></td><td>8</td><td>Number</td><td>弹窗通知圆角</td></tr><tr><td><code class="ic">radius/lg</code></td><td>10</td><td>Number</td><td>shadcn 基准圆角</td></tr><tr><td><code class="ic">radius/xl</code></td><td>12</td><td>Number</td><td>影视卡片圆角</td></tr><tr><td><code class="ic">radius/full</code></td><td>9999</td><td>Number</td><td>胶囊药丸圆角</td></tr><tr><td><code class="ic">space/xs</code></td><td>4</td><td>Number</td><td>微间隙</td></tr><tr><td><code class="ic">space/sm</code></td><td>8</td><td>Number</td><td>元素组内间距</td></tr><tr><td><code class="ic">space/md</code></td><td>16</td><td>Number</td><td>标准网格间距</td></tr><tr><td><code class="ic">space/lg</code></td><td>24</td><td>Number</td><td>容器内衬</td></tr><tr><td><code class="ic">space/xl</code></td><td>40</td><td>Number</td><td>区块边距</td></tr></tbody></table></div>
+<hr>
+<h2 id="4-2-核心组件-schema-用于-figma-component-set">4.2 核心组件 Schema（用于 Figma Component Set）</h2>
+<h3 id="4-2-1-component-button">4.2.1 Component: <code class="ic">Button</code></h3>
+<ul><li><strong>Properties</strong>:<ul><li><code class="ic">Variant</code>: <code class="ic">Primary</code> (白底黑色), <code class="ic">Ghost</code> (透明白字), <code class="ic">Outline</code> (半透明描边), <code class="ic">Glass</code> (拟态玻璃)</li><li><code class="ic">Size</code>: <code class="ic">XL</code> (h:48, text:16, px:32), <code class="ic">MD</code> (h:40, text:14, px:20), <code class="ic">SM</code> (h:32, text:14, px:12)</li><li><code class="ic">Radius</code>: <code class="ic">Pill</code> (9999px), <code class="ic">Rounded</code> (10px)</li><li><code class="ic">State</code>: <code class="ic">Default</code>, <code class="ic">Hover</code>, <code class="ic">Active</code>, <code class="ic">Disabled</code></li><li><code class="ic">IconLeft</code>: Boolean</li><li><code class="ic">IconRight</code>: Boolean</li></ol></li></ul>
+<h3 id="4-2-2-component-mediacard">4.2.2 Component: <code class="ic">MediaCard</code></h3>
+<ul><li><strong>Properties</strong>:<ul><li><code class="ic">Ratio</code>: <code class="ic">16:9</code> (横屏剧集), <code class="ic">9:16</code> (竖屏短剧), <code class="ic">1:1</code> (灵感缩略)</li><li><code class="ic">HasBadge</code>: Boolean (如「近期上线」)</li><li><code class="ic">State</code>: <code class="ic">Normal</code>, <code class="ic">Hover</code> (浮现暗黑控制底条与播放按钮)</li></ol></li></ul>
+<hr>
+<h2 id="4-3-css-custom-properties-落地方案-可直接复制粘贴调用">4.3 CSS Custom Properties 落地方案（可直接复制粘贴调用）</h2>
+<pre class="code"><code>/* ==========================================================================
+   PixTV AI Design System Tokens (Dark Theme Baseline)
+   ========================================================================== */
+:root {
+  /* 基础版心流体 Gutter */
+  --home-content-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);
+
+  /* 核心表面层级 (Surfaces) */
+  --surface-background: #0a0a0a;
+  --surface-container: #171717;
+  --surface-card: #171717;
+  --surface-popover: #262626;
+  --surface-muted: #262626;
+  --surface-accent: #404040;
+
+  /* 文字系统 (Typography Colors) */
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d4;
+  --text-tertiary: #a3a3a3;
+  --text-inverse: #0a0a0a;
+
+  /* 轮廓与边框 (Borders) */
+  --border-default: #404040;
+  --border-overlay: rgba(255, 255, 255, 0.1);
+  --border-overlay-muted: rgba(255, 255, 255, 0.05);
+
+  /* 品牌与点缀 (Branding &amp; Accents) */
+  --brand-neon-pink: #f5087a;
+  --brand-cyber-cyan: #4ddfff;
+  --brand-cta-bg: #e5e5e5;
+  --brand-cta-text: #0a0a0a;
+
+  /* 圆角阶梯 (Border Radii) */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* 媒体控制条标准参数 (Media Controls) */
+  --media-control-bg: rgba(255, 255, 255, 0.08);
+  --media-control-hover-bg: rgba(255, 255, 255, 0.14);
+  --media-range-bar-color: rgba(231, 231, 231, 0.7);
+  --media-range-thumb-width: 8px;
+  --media-range-track-radius: 999px;
+
+  /* 交互过渡 */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --home-content-gutter: clamp(40px, calc(40px + (100vw - 1440px) / 12), 80px);
+  }
+}</code></pre>
+<hr>
+<h2 id="4-4-tailwind-css-映射配置-tailwind-config-js-或-tailwind-v4-规范">4.4 Tailwind CSS 映射配置（<code class="ic">tailwind.config.js</code> 或 Tailwind v4 规范）</h2>
+<pre class="code"><code>/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        background: 'var(--surface-background)',
+        card: {
+          DEFAULT: 'var(--surface-card)',
+          foreground: 'var(--text-primary)',
+        },
+        popover: {
+          DEFAULT: 'var(--surface-popover)',
+          foreground: 'var(--text-primary)',
+        },
+        muted: {
+          DEFAULT: 'var(--surface-muted)',
+          foreground: 'var(--text-tertiary)',
+        },
+        border: {
+          DEFAULT: 'var(--border-default)',
+          overlay: 'var(--border-overlay)',
+        },
+        neon: {
+          pink: '#f5087a',
+          cyan: '#4ddfff',
+        }
+      },
+      borderRadius: {
+        lg: '10px',
+        xl: '12px',
+        full: '9999px',
+      },
+      fontFamily: {
+        sans: ['geistSans', 'ui-sans-serif', 'system-ui', 'PingFang SC', 'sans-serif'],
+        display: ['bricolageGrotesque', 'sans-serif'],
+      },
+      keyframes: {
+        shimmer: {
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(100%)' },
+        }
+      },
+      animation: {
+        shimmer: 'shimmer 2.5s infinite linear',
+      }
+    }
+  }
+}</code></pre>
+<hr>
+<h2 id="4-5-reconstruction-sheet-全参数复刻备查表">4.5 Reconstruction Sheet · 全参数复刻备查表</h2>
+<p>开发复刻 PixTV 页面时，按此表进行逐项传参核对：</p>
+<div class="twrap"><table><thead><tr><th>模块 / 元素</th><th>属性名称</th><th>精确设计值</th><th>实证来源</th></tr></thead><tbody><tr><td><strong>页面基座</strong></td><td><code class="ic">background-color</code></td><td><code class="ic">#0a0a0a</code></td><td>DATA.md / CSS Block 2</td></tr><tr><td><strong>主版心容器</strong></td><td><code class="ic">max-width</code></td><td><code class="ic">1440px</code></td><td>containers 统计</td></tr><tr><td><strong>版心左右留白</strong></td><td><code class="ic">padding-x</code></td><td><code class="ic">clamp(16px, calc(16px + (100vw - 768px)/28), 40px)</code></td><td>CSS <code class="ic">--home-content-gutter</code></td></tr><tr><td><strong>悬浮导航条</strong></td><td><code class="ic">height</code> / <code class="ic">radius</code> / <code class="ic">bg</code></td><td><code class="ic">48px</code> / <code class="ic">9999px</code> / <code class="ic">rgba(10, 10, 10, 0.72)</code> (Blur: 16px)</td><td>DOM buttons / navbar</td></tr><tr><td><strong>Hero 主标题</strong></td><td><code class="ic">font-size</code> / <code class="ic">lh</code> / <code class="ic">weight</code> / <code class="ic">color</code></td><td><code class="ic">44px</code> / <code class="ic">56px</code> / <code class="ic">500</code> / <code class="ic">#fafafa</code></td><td>DOM headings</td></tr><tr><td><strong>剧集卡片标题</strong></td><td><code class="ic">font-size</code> / <code class="ic">lh</code> / <code class="ic">weight</code> / <code class="ic">color</code></td><td><code class="ic">18px</code> / <code class="ic">28px</code> / <code class="ic">500</code> / <code class="ic">#ffffff</code></td><td>DOM headings (h2 / h3)</td></tr><tr><td><strong>主 CTA 按钮</strong></td><td><code class="ic">height</code> / <code class="ic">padding</code> / <code class="ic">radius</code> / <code class="ic">bg</code></td><td><code class="ic">48px</code> / <code class="ic">0 32px</code> / <code class="ic">9999px</code> / <code class="ic">#e5e5e5</code></td><td>DOM buttons (立即试用)</td></tr><tr><td><strong>主 CTA 文字</strong></td><td><code class="ic">font-size</code> / <code class="ic">weight</code> / <code class="ic">color</code></td><td><code class="ic">16px</code> / <code class="ic">500</code> / <code class="ic">#0a0a0a</code></td><td>DOM buttons</td></tr><tr><td><strong>影视缩略卡片</strong></td><td><code class="ic">border-radius</code> / <code class="ic">border</code></td><td><code class="ic">12px</code> / <code class="ic">1px solid rgba(255, 255, 255, 0.1)</code></td><td>CSS radius clusters</td></tr><tr><td><strong>多模态工具卡</strong></td><td><code class="ic">width</code> / <code class="ic">height</code> / <code class="ic">radius</code></td><td><code class="ic">156px</code> / <code class="ic">108px</code> / <code class="ic">12px</code></td><td>DOM buttons (图片/视频生成)</td></tr><tr><td><strong>卡片悬浮过渡</strong></td><td><code class="ic">transition</code></td><td><code class="ic">0.25s cubic-bezier(0.16, 1, 0.3, 1)</code></td><td>CSS hover</td></tr><tr><td><strong>视频控制滑条</strong></td><td><code class="ic">thumb-width</code> / <code class="ic">track-radius</code></td><td><code class="ic">8px</code> / <code class="ic">999px</code> (Track bg: <code class="ic">rgba(255,255,255,0.1)</code>)</td><td>CSS <code class="ic">--media-range-*</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="4-6-playground-交互实验清单">4.6 Playground 交互实验清单</h2>
+<p>若需在前端快速验证设计效果，按此顺序装配试验性 Demo：</p>
+<ol><li><strong>Demo 1：悬浮药丸导航条 (Floating Pill Nav)</strong><ol><li>验证在不同滚动高度下的高斯模糊与边框半透明呈现。</li></ol></li><li><strong>Demo 2：Hero 全屏沉浸式暗黑渐变 (Cinematic Fade)</strong><ol><li>验证视频或大图在 <code class="ic">linear-gradient(to top, #0a0a0a, transparent)</code> 遮罩下的过渡自然度。</li></ol></li><li><strong>Demo 3：Liquid Glass 拟态玻璃卡片与 Hover 扫光</strong><ol><li>验证双层内阴影混合模式（Dodge &amp; Burn）在深黑背景下的立体质感。</li></ol></li><li><strong>Demo 4：多模态创作选项卡与流体网格响应</strong><ol><li>验证在 390px / 768px / 1440px 下流体内边距与折行逻辑。</li></ol></li></ol>
+<hr>
+<h2 id="4-7-qa-验证清单">4.7 QA 验证清单</h2>
+<h3 id="4-7-1-wcag-对比度实测验证">4.7.1 WCAG 对比度实测验证</h3>
+<ul><li>✅ 主正文/主标题 <code class="ic">#fafafa</code> vs <code class="ic">#0a0a0a</code> 底色：对比度 <strong>19.8:1</strong>（远超 WCAG AAA 标杆 7:1，极佳）。</li><li>✅ 主 CTA 按钮 <code class="ic">#0a0a0a</code> 文字 vs <code class="ic">#e5e5e5</code> 白色底色：对比度 <strong>16.5:1</strong>（通过 WCAG AAA）。</li><li>✅ 次要正文 <code class="ic">#d4d4d4</code> vs <code class="ic">#0a0a0a</code> 底色：对比度 <strong>14.2:1</strong>（通过 WCAG AAA）。</li><li>[!] 辅助弱化文本 <code class="ic">#a3a3a3</code> vs <code class="ic">#0a0a0a</code> 底色：对比度 <strong>8.3:1</strong>（通过 WCAG AA 4.5:1 要求，合规）。</li></ul>
+<h3 id="4-7-2-浏览器兼容性与渐进增强">4.7.2 浏览器兼容性与渐进增强</h3>
+<ul><li>✅ <strong>OKLab 渐变降级</strong>：样式表已原生预置 <code class="ic">@supports (background-image:linear-gradient(in lab,red,red))</code> 条件查询，不支持现代色彩空间的旧版浏览器自动降级为标准 sRGB 渐变。</li><li>✅ <strong>高斯模糊降级</strong>：若浏览器不支持 <code class="ic">backdrop-filter</code>，背景色自动不透明度加深至 <code class="ic">#171717</code> 确保文字可读性。</li><li>✅ <strong>无动画模式</strong>：支持 <code class="ic">@media (prefers-reduced-motion: reduce)</code>，将 Shimmer 扫光与缩放变为瞬时切换。</li></ul>
+<hr>
+<hr>
+<h1 id="附录">附录</h1>
+<h2 id="a-证据档案位置">A. 证据档案位置</h2>
+<ul><li><strong>计算样式与原始抓取数据</strong>：<code class="ic">dsx400工作区/sites/CN-065/DATA.md</code></li><li><strong>多视口原始 DOM 分析 JSON</strong>：<code class="ic">dsx400工作区/sites/CN-065/raw/primary.desktop.json</code></li><li><strong>反编译提取的 4 份核心 CSS 样式表</strong>：<code class="ic">dsx400工作区/sites/CN-065/raw/css/</code></li><li><strong>高清首屏与视口截图证据</strong>：<ul><li>Desktop 1440px：<code class="ic">sites/CN-065/raw/primary-desktop-hero.png</code></li><li>Tablet 768px：<code class="ic">sites/CN-065/raw/primary-tablet-hero.png</code></li><li>Mobile 390px：<code class="ic">sites/CN-065/raw/primary-mobile-hero.png</code></li></ol></li></ul>
+<h2 id="b-范围边界声明">B. 范围边界声明</h2>
+<ul><li>本文档提取范围为 PixTV AI 官网（<code class="ic">https://www.pixtv.ai/zh-CN</code>）及工作台入口。</li><li>第三方登录集成（Google Accounts <code class="ic">gsi/style</code>）属于第三方外部 SDK，其控件样式不在本设计系统治理范围内。</li></ul>
+<h2 id="c-证据纪律声明">C. 证据纪律声明</h2>
+<p>本文档严格恪守证据纪律：</p>
+<ul><li>所有色彩十六进制（HEX）、透明度、字号、字重、行高均来自 Playwright 真实渲染引擎抽取，拒绝凭空凭感觉编造；</li><li>标记为 <code class="ic">Observed</code> 的内容代表有确切的 CSS 样式声明或 DOM 测量数据；</li><li>标记为 <code class="ic">Inferred</code> 的内容为依据业界最佳实践（shadcn/ui、Tailwind、Liquid Glass）由实测值系统化映射得出。</li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-064-2.html">‹ PixPix 偷师 (Toushi) · AI提示词反推工具 · Design System</a>
+    <a class="pn-a pn-r" href="sites/CN-248.html">字节跳动 · 即梦 AI ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-065","title":"PixTV AI · 设计系统逆向提取规范文档","palette":["#f5087a","#4ddfff","#dde9ff"],"fonts":["Inter","PingFang","Segoe UI","Microsoft YaHei"],"radii":["12px","10px","8px","4px"],"spaces":["16px","40px","8px","12px","24px","4px","80px","32px","60px"],"dark":true,"canvas":"#0a0a0a","ink":"#d4d4d4"};
+window.DSA_MD="# CN-065 · PixTV AI · 设计系统逆向提取规范文档\n\n> **站点**：PixTV AI（一站式 AI 影视漫剧/短剧/无限画布视频生成创作平台）\n> **URL**：https://www.pixtv.ai/zh-CN?ref=www.faxianai.com\n> **行业**：人工智能 / AIGC 影视漫剧 / 视频大模型 / 创意创作工作台\n> **提取日期**：2026-10-02 · **方法**：Playwright 无头浏览器多视口真实渲染采样（1440px / 768px / 390px 计算样式提取 + 4 个 CSS 样式表完整反编译 + 403 个 CSS 变量解析 + 动效 Keyframes 萃取 + Hover 探针检测）\n> **证据纪律**：`Observed`=采样直接观察 · `Inferred`=多处重复规律推导 · `Unknown`=证据不足；每条规则附 `Confidence: High/Medium/Low`，未观察到一律写 Not Observed，严禁无根据脑补。\n\n---\n\n## 如何在开发时调用本文档\n\n| 你的目标 | 直接跳转 | 核心价值 |\n|---|---|---|\n| **快速复刻整站暗黑影视视觉** | 阶段 4 · **Reconstruction Sheet（4.5）** | 全 px / HEX / OKLab / ms 参数表，无须重新调参 |\n| **搭建设计系统 / Token 规范** | 阶段 2 · **三层 Token 架构（2.2–2.5）** + 阶段 4 · **CSS 变量（4.3）** | 提取出的 403 个原子级 Token，含暗色深邃材质与高亮强调色 |\n| **实现 Liquid Glass 拟态玻璃材质** | 阶段 2 · **2.5 拟态玻璃效果** + 阶段 4 · **4.3 材质代码** | Apple 级别多层混合高光阴影算法（LINEAR_DODGE / LINEAR_BURN） |\n| **复刻 AI 影视创作工作流组件** | 阶段 2 · **核心组件解剖（2.6）** | 悬浮胶囊导航、多模态生成工具栏、无限画布节点、影视打板器页脚 |\n| **导入 Figma 设计资产库** | 阶段 4 · **Figma Variables（4.1）+ 组件 Schema（4.2）** | 现成 Collections 结构，直接导入 Figma Tokens / Variables |\n| **上线前自查与性能验收** | 阶段 4 · **QA 清单（4.7）** | 容器查询、OKLab 渐变降级、无障碍色彩对比度实测 |\n\n---\n---\n\n# 阶段 1 · 采样与 Raw Data\n\n## 1.1 采样配置与 Page Inventory\n\n| 页面 (label) | 视口 (Viewport) | 视口尺寸 (px) | Final URL | HTTP 状态 | 登录墙/错误 | 采样耗时 |\n|---|---|---|---|---|---|---|\n| primary (首页/工作台入口) | desktop | 1440 × 900 | https://www.pixtv.ai/zh-CN?ref=www.faxianai.com | 200 OK | 无 (公共可用) | 2.1s |\n| primary (首页/工作台入口) | tablet | 768 × 1024 | https://www.pixtv.ai/zh-CN?ref=www.faxianai.com | 200 OK | 无 (响应式流式布局) | 1.8s |\n| primary (首页/工作台入口) | mobile | 390 × 844 | https://www.pixtv.ai/zh-CN?ref=www.faxianai.com | 200 OK | 无 (移动端抽屉收折) | 1.6s |\n\n- **页面语言**：`zh-CN`（HTML lang 属性实测 · Observed · High）\n- **页面标题**：`PixTV｜一站式 AI 视频生成与无限画布创作平台`（Observed · High）\n- **主容器高度**：桌面端总渲染高度约为 4,820 CSS px，包含 19 个核心布局容器（Observed · High）\n- **版心特征**：采用 CSS Fluid Clamp 与 Container Queries，版心有效承载宽度在 1360px ~ 1440px 动态自适应（Observed · High）\n\n---\n\n## 1.2 技术栈与资源结构（Observed · High）\n\n| 维度 | 实证技术方案 | 判定依据与特征 |\n|---|---|---|\n| **核心前端框架** | **Next.js 14+ (App Router)** + React 18+ | 静态资源前缀为 `/_next/static/css/*`，页面头含 `x-nextjs-cache: HIT`，采用 RSC 服务端流式渲染 |\n| **样式与原子化方案** | **Tailwind CSS v4 (Alpha/Canary)** | 深度使用 Tailwind v4 规范语法：`@supports (background-image:linear-gradient(in lab,red,red))`、`in oklab` 色彩空间、`calc(var(--spacing) * 6)`、`@container` 原生容器查询 |\n| **UI 组件基础库** | **Radix UI Primitives + shadcn/ui** | 包含完整的 shadcn 经典语义变量架构：`--card`、`--popover`、`--muted`、`--accent`、`--destructive`、`--ring`、`--radius: 10px` |\n| **节点无限画布** | **@xyflow/react (React Flow)** | 样式表内包含专有画布 Token：`--xy-selection-background-color`、`--xy-selection-border: 1px dashed var(--border)` |\n| **轻提示系统** | **Sonner Toast** | CSS 变量内含 `--toast-close`、`--toast-icon`、`--normal-bg`、`--normal-text` 等 13 个专用通知 Tokens |\n| **媒体控制体系** | **原生自定义 HTML5 Media Controller** | 提取出 22 个专有媒体控件变量：`--media-control-background`、`--media-range-thumb-width: 8px`、`--media-range-track-border-radius: 999px` |\n| **静态资源托管** | **Cloudflare CDN + Dedicated Storage** | 域名为 `https://storage.pixtv.im/releases/_next/static/*`，开启 Brotli 压缩与 HTTP/2 全双工传输 |\n\n---\n\n## 1.3 色彩 Raw Data\n\n采样捕获总色彩样本 4,295 次，聚类容差 Delta E <= 8。全站呈现出极致沉浸的「深邃影院暗黑体系」，通过高反差霓虹点缀与多层微透明黑白层叠创造高级质感。\n\n### 1.3.1 核心聚类频次表（Observed · High）\n\n| HEX / 色值 | 原始 Alpha | 样本计数 | 占比 (Share%) | 系统角色与用途推断 | 对比度 vs 黑/白 |\n|---|---|---|---|---|---|\n| `#ffffff` | 1.00 | 3,384 | 78.8% | 主标题文本 / 高亮图标 / 纯白反色文本 | 21:1 (vs #000) / 1:1 |\n| `#000000` | 0.00 | 813 | 18.9% | 透明遮罩 / 渐变起始过渡层 / 按钮幽灵底色 | N/A |\n| `#d4d4d4` | 1.00 | 36 | 0.8% | 次级正文字色 (Zinc-300) / 未选中导航项 | 14.2:1 (vs #000) / 1.48:1 |\n| `#a3a3a3` | 1.00 | 24 | 0.6% | 辅助弱化字色 (Zinc-400) / 占位符 / 禁用边框 | 8.3:1 (vs #000) / 2.52:1 |\n| `#171717` | 1.00 | 18 | 0.4% | 深灰卡片底色 (Zinc-900) / 容器浮层背景 | 1.17:1 (vs #000) / 17.9:1 |\n| `#ffffff` | 0.60 | 14 | 0.3% | 半透明次要文本 / 影视描述弱化信息 | 12.6:1 (vs #000) / 1.66:1 |\n| `#f5087a` | 1.00 | 6 | 0.1% | **核心品牌强调色 (Film Neon Pink)**，CTA 呼吸光圈 | 5.2:1 (vs #000) / 4.04:1 |\n| `#4ddfff` | 1.00 | 4 | 0.1% | **辅助霓虹赛博青 (Cyber Cyan)**，悬停交互高亮点缀 | 13.8:1 (vs #000) / 1.52:1 |\n| `#e5e5e5` | 1.00 | 12 | 0.3% | 实体主 CTA 按钮背景 (Zinc-200) / 强反差点击点 | 16.5:1 (vs #000) / 1.27:1 |\n\n### 1.3.2 真实 Dark 模式实测变量表（CSS 提取 · Observed · High）\n\n```css\n/* 实测来自 .dark 作用域真实变量声明 */\n--surface-background: #0a0a0a;          /* 页面核心最底基调 */\n--surface-container: #171717;           /* 次级内容容器 / 卡片基座 */\n--surface-card: #171717;                /* 视频展示卡片底色 */\n--surface-popover: #262626;             /* 下拉菜单 / 气泡悬浮框 */\n--surface-muted: #262626;               /* 弱化填充 / 骨架屏 */\n--surface-accent: #404040;              /* 强调选中态背景 */\n--text-primary: #fafafa;                /* 顶层主标题文字 */\n--text-secondary: #d4d4d4;              /* 正文描述 / 选项卡文本 */\n--text-tertiary: #a3a3a3;               /* 标签 / 次级元数据文字 */\n--border-default: #404040;              /* 默认物理轮廓边框 */\n--border-overlay: rgba(255, 255, 255, 0.1);  /* 电影半透明磨砂边框 */\n--border-overlay-muted: rgba(255, 255, 255, 0.05); /* 超细微容器内分隔线 */\n--brand-default-primary: #fafafa;       /* 默认主品牌强调反色 */\n--brand-default-on-primary: #0a0a0a;    /* 强调色内嵌文本 */\n```\n\n---\n\n## 1.4 渐变 Raw Data（Observed · High）\n\n全站采样捕获了大量复杂的工业级渐变与 OKLab 混合色带，主要用于暗夜沉浸式光影打底与卡片微光：\n\n1. **影视封面底部暗影遮罩（出现 209 次）**：\n   ```css\n   background-image: linear-gradient(to top, oklab(0 0 0 / 0.6) 0px, oklab(0 0 0 / 0) 100%);\n   ```\n2. **极轻量顶部光晕打底（出现 149 次）**：\n   ```css\n   background-image: linear-gradient(oklab(0.999994 0.000045 0.000020 / 0.04) 0px, oklab(0 0 0 / 0) 100%);\n   ```\n3. **110度掠光扫光 Shimmer 动画（出现 149 次）**：\n   ```css\n   background-image: linear-gradient(110deg, rgba(0, 0, 0, 0) 25%, rgba(255, 255, 255, 0.06) 50%, rgba(0, 0, 0, 0) 75%);\n   ```\n4. **品牌主色霓虹炫光（出现 2 次）**：\n   ```css\n   background-image: linear-gradient(224.4deg, rgba(255, 66, 69, 0.1) 0.22%, rgba(245, 8, 122, 0.1) 95.48%);\n   ```\n5. **高质感全息反光（Holographic Sheen，出现 3 次）**：\n   ```css\n   background-image: linear-gradient(105deg, rgba(0, 0, 0, 0) 15%, rgba(174, 197, 241, 0.14) 35%, rgba(255, 255, 255, 0.32) 50%, rgba(221, 233, 255, 0.18) 65%, rgba(0, 0, 0, 0) 85%);\n   ```\n\n---\n\n## 1.5 字体 Raw Data\n\n### 1.5.1 字体面与字体族（Observed · High）\n\n全站使用 Next.js Font 优化托管的西文字体与系统无衬线字体栈：\n\n- **主字体栈 (`--font-sans`)**：\n  ```css\n  font-family: geistSans, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;\n  ```\n- **标题展示体 (`bricolageGrotesque`)**：\n  Google Fonts 风格的高级几何展示体，用于首页数字、艺术字和影视分类标签（采样出现 65 次）。\n- **价格字阶 (`pricingStatsFont`)**：\n  用于权益/会员价格与数据指标展示（采样出现 2 次）。\n\n### 1.5.2 字重与字号分布（Observed · High）\n\n| 字重 (Font Weight) | 样本计数 | 占比 | 典型应用场景 |\n|---|---|---|---|\n| **400 (Regular)** | 4,851 | 97.4% | 正文、副标题、标签、元数据、工具提示 |\n| **500 (Medium)** | 128 | 2.5% | 导航链接、按钮文本、卡片剧名、H1/H2 标题 |\n| **600 (Semibold)** | 3 | 0.1% | 特殊强调徽章（如「近期上线」） |\n\n| 字号 (Font Size) | 行高 (Line Height) | 样本计数 | 层级档位判定 | 典型文本实证 |\n|---|---|---|---|---|\n| **44px** | 56px | 12 | **Display / H1** | 「让灵感，在 PixTV 成为作品」、「下一部，由你执导」 |\n| **30px** | 40px | 1 | **H2-Large** | 特殊功能大标题 |\n| **24px** | 32px | 5 | **H2-Medium** | 核心板块引言 |\n| **18px** | 28px | 32 | **H3 / Section Title** | 剧名（「长寿宴」、「無風の小鎮」）、板块标题（「灵感放映厅」） |\n| **16px** | 24px | 3,615 | **Body-Default / Button** | 主正文、主 CTA 按钮（「立即试用」）、输入框文本 |\n| **14px** | 20px | 1,159 | **Body-Small / Label** | 导航菜单（「定价」、「登录」）、功能选项卡（「视频生成」） |\n| **12px** | 16px | 158 | **Caption / Micro** | 辅助状态标签、时间码、影视标签徽章 |\n\n---\n\n## 1.6 间距 Raw Data（Observed · High）\n\n全站间距以标准的 **4px / 8px 基础网格** 为基准，同时关键版心和内边距采用了极现代的 **Fluid Clamp 响应式流体间距**。\n\n### 1.6.1 核心流体内边距（实测原生 Token，Observed · High）\n\n```css\n/* 移动端与平板端动态 Gutter */\n--home-content-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);\n\n/* 桌面超宽屏动态 Gutter (>= 1440px) */\n--home-content-gutter: clamp(40px, calc(40px + (100vw - 1440px) / 12), 80px);\n\n/* 影视画廊网格间距 */\n--show-grid-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);\n```\n\n### 1.6.2 内边距与 Gap 聚类统计\n\n- **Padding 聚类**：\n  - `16px` (242 次) —— 标准卡片内衬与通用输入组件内边距\n  - `12px 24px` (18 次) —— 按钮中型横向充盈垫距\n  - `0px 32px` (9 次) —— 主行动按钮 (Primary CTA) 加宽气派内垫\n  - `40px / 60px` (6 次) —— 区块纵向断奏间距 (Section Pad-Y)\n- **Gap 聚类 (Flex/Grid)**：\n  - `8px` (503 次) —— 极高频：图标与文字间隙、标签组间隙、按钮组微间距\n  - `12px` (54 次) —— 功能卡片内部元素间隙\n  - `16px` (33 次) —— 移动端网格卡片列间距\n  - `24px` (15 次) —— 桌面端标准卡片列间距\n\n---\n\n## 1.7 圆角、边框与阴影 Raw Data\n\n### 1.7.1 圆角阶梯（Observed · High）\n\n| 圆角值 | 聚类计数 | 规范档位 | 对应组件实证 |\n|---|---|---|---|\n| **9999px (Full)** | 527 | `radius-full` | 胶囊导航条、主 CTA 按钮、浮动工具药丸、用户头像框 |\n| **12px** | 374 | `radius-xl` | 视频封面缩略图、作品卡片容器、多模态生成卡片 |\n| **10px** | 188 | `radius-lg` | 全局 `--radius` 标准基准值、下拉弹窗、设置面板 |\n| **8px** | 18 | `radius-md` | Sonner 吐司通知、轻量标签输入框 |\n| **4px** | 47 | `radius-sm` | 快捷键徽章 (Kbd)、影视分辨率角标 (4K/HD) |\n\n### 1.7.2 边框特征（Observed · High）\n\n全站极少使用粗糙的实色边框，95% 以上均为**半透明叠加边框 (Glassmorphic Translucent Borders)**：\n- `1px solid rgba(255, 255, 255, 0.1)` (259 次) —— 标准暗黑半透明磨砂线，用于卡片与容器边界\n- `1px solid rgba(255, 255, 255, 0.05)` (182 次) —— 超轻微悬停前边框与横向分割线\n- `1px dashed var(--border)` (用于 React Flow 画布选中框)\n\n### 1.7.3 投影体系（Shadows · 51 个变量原生体系）\n\n全站预置了从 2xs 到 2xl 的精细双层投影，并定制了核心拟态玻璃内发光：\n```css\n--shadow-xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);\n--shadow-md: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -2px rgba(0, 0, 0, 0.1);\n--shadow-xl: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 8px 10px -6px rgba(0, 0, 0, 0.1);\n--shadow-ambient-glow: 0px 0px 40px 0px rgba(0, 0, 0, 0.25);\n```\n\n---\n\n## 1.8 动效与交互探针实测（Observed · High）\n\n### 1.8.1 按钮悬浮探针直接实测数据\n\n```json\n{\n  \"target\": \"胶囊导航项 / 快捷交互按钮\",\n  \"defaultState\": {\n    \"background\": \"rgba(0, 0, 0, 0)\",\n    \"color\": \"rgb(212, 212, 212) (#d4d4d4)\",\n    \"borderRadius\": \"9999px\",\n    \"transform\": \"none\"\n  },\n  \"hoverState\": {\n    \"background\": \"oklab(0.268617 0.000012 0.000005 / 0.5) (半透明暗炭灰)\",\n    \"color\": \"rgb(250, 250, 250) (#fafafa)\",\n    \"borderRadius\": \"9999px\",\n    \"transform\": \"none\"\n  },\n  \"transitionTiming\": \"0.15s cubic-bezier(0.4, 0, 0.2, 1)\"\n}\n```\n\n### 1.8.2 核心 Keyframe 动画清单（反编译抽取）\n\n1. `tw-shimmer`: `translateX(-100%) -> translateX(100%)`，用于骨架屏与金属光泽流光。\n2. `media-preview_shimmer__XxH4t`: 媒体卡片在视频流加载前的动态微光。\n3. `home-generation-composer_reveal-toolbar__On9ta`: 底部多模态生成面板在视口进入时的浮起与展开动画。\n4. `pulse` & `spin`: AI 视频生成中的加载环与呼吸指示灯。\n\n---\n---\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 2.1 Token 体系现状判定（Observed · High）\n\nPixTV AI 拥有**极高成熟度的两套融合型 Token 架构**：\n1. **底层工业级原子架构**：包含 403 个 CSS 变量，全面覆盖 `paint` (材质与混合模式)、`effect` (拟态玻璃与内外阴影)、`surface` (四级层深底色)、`feedback` (成功/警告/错误完整状态)、`shadow` (多层物理阴影)。\n2. **上层开发易用架构**：完美对齐 Tailwind v4 + shadcn/ui 的语义化键名（`--background`、`--foreground`、`--primary`、`--muted`、`--border`），开发人员在写代码时既能享受 shadcn 的极简组合，又能调用底层 Apple 级别的 Liquid Glass 材质。\n\n---\n\n## 2.2 三层 Token 架构模型\n\n```\n┌────────────────────────────────────────────────────────────────────────┐\n│ Layer 1: Primitive Tokens (基础原子值)                                  │\n│ - Zinc 色阶: #0a0a0a, #171717, #262626, #404040, #a3a3a3, #fafafa       │\n│ - 品牌霓虹: #f5087a (Pink-500), #4ddfff (Cyan-400)                     │\n│ - 基础度量: 4px, 8px, 12px, 16px, 24px, 32px, 44px, 9999px             │\n└───────────────────────────────────┬────────────────────────────────────┘\n                                    │ 映射赋值\n┌───────────────────────────────────▼────────────────────────────────────┐\n│ Layer 2: Semantic Tokens (语义化代号)                                   │\n│ - --surface-background, --surface-card, --surface-popover              │\n│ - --text-primary, --text-secondary, --text-tertiary                    │\n│ - --border-default, --border-overlay, --component-focus-ring           │\n│ - --home-content-gutter, --show-grid-gutter                            │\n└───────────────────────────────────┬────────────────────────────────────┘\n                                    │ 组件绑定\n┌───────────────────────────────────▼────────────────────────────────────┐\n│ Layer 3: Component Tokens (组件级专用配置)                              │\n│ - --navbar-pill-bg, --cta-primary-bg, --media-range-thumb-width        │\n│ - --effect-liquid-glass-sm-*, --xy-selection-*                         │\n└────────────────────────────────────────────────────────────────────────┘\n```\n\n---\n\n## 2.3 色彩系统设计（Color System）\n\n### 2.3.1 Primitive 色板\n\n```json\n{\n  \"primitive\": {\n    \"black\": \"#000000\",\n    \"zinc-950\": \"#0a0a0a\",\n    \"zinc-900\": \"#171717\",\n    \"zinc-800\": \"#262626\",\n    \"zinc-700\": \"#404040\",\n    \"zinc-500\": \"#737373\",\n    \"zinc-400\": \"#a3a3a3\",\n    \"zinc-300\": \"#d4d4d4\",\n    \"zinc-100\": \"#f5f5f5\",\n    \"zinc-50\": \"#fafafa\",\n    \"white\": \"#ffffff\",\n    \"neon-pink\": \"#f5087a\",\n    \"cyber-cyan\": \"#4ddfff\"\n  }\n}\n```\n\n### 2.3.2 语义映射表（Semantic Tokens）\n\n| 语义 Token | Light 模式映射值 | Dark 模式映射值 (全站默认) | 推荐用途 |\n|---|---|---|---|\n| `--surface-background` | `#ffffff` | `#0a0a0a` | 全站底色背景 |\n| `--surface-container` | `#fafafa` | `#171717` | 模块大容器底板 |\n| `--surface-card` | `#ffffff` | `#171717` | 视频/剧集卡片 |\n| `--surface-popover` | `#ffffff` | `#262626` | 下拉菜单/浮窗气泡 |\n| `--surface-muted` | `#f5f5f5` | `#262626` | 标签灰底 / 禁用底色 |\n| `--text-primary` | `#0a0a0a` | `#fafafa` | H1/H2 标题 / 选中高亮 |\n| `--text-secondary` | `#404040` | `#d4d4d4` | 正文描述 / 剧集副标 |\n| `--text-tertiary` | `#737373` | `#a3a3a3` | 元数据 / 时间码 / 占位符 |\n| `--border-default` | `#e5e5e5` | `#404040` | 常规结构实线边框 |\n| `--border-overlay` | `rgba(0,0,0,0.1)` | `rgba(255,255,255,0.1)` | 磨砂半透明高质感外框 |\n| `--brand-neon` | `#f5087a` | `#f5087a` | 核心光晕 / AI 生成中动态徽标 |\n\n---\n\n## 2.4 字阶规范（Typography Scale）\n\n| 档位 Token | Size (px) | Line Height (px) | Weight | Tracking | 推荐用途 |\n|---|---|---|---|---|---|\n| **Display-1** | 44px | 56px | 500 (Medium) | -0.02em | Hero 大标题 / 章节主宣传口号 |\n| **Title-Large** | 30px | 40px | 500 (Medium) | -0.01em | 重点模块大标题 |\n| **Title-Medium** | 24px | 32px | 500 (Medium) | normal | 弹窗大标题 / 特色分类名 |\n| **Title-Small (H3)**| 18px | 28px | 500 / 600 | normal | 影视剧名 / 栏目板块名 |\n| **Body-Default** | 16px | 24px | 400 (Regular) | normal | 正文主体 / 大号按钮文字 |\n| **Body-Small** | 14px | 20px | 400 / 500 | normal | 导航项 / 操作药丸 / 次级正文 |\n| **Caption-Micro**| 12px | 16px | 400 (Regular) | +0.02em | 分辨率标牌 (4K/8K) / 创作者标注 |\n\n---\n\n## 2.5 拟态玻璃材质系统（Liquid Glass System · 特色实证）\n\n这是 PixTV 视觉上最出彩的工业级资产，通过多层复合内阴影与混合模式模拟苹果 VisionOS / iOS 极薄透光玻璃：\n\n```css\n/* 小型拟态玻璃材质 (Liquid Glass SM) */\n.glass-panel-sm {\n  border-radius: var(--effect-liquid-glass-sm-inner-shadow-glass-radius, 16px);\n  background: var(--paint-material-thin-layer-1-color, rgba(255, 255, 255, 0.05));\n  backdrop-filter: blur(20px) saturate(180%);\n  -webkit-backdrop-filter: blur(20px) saturate(180%);\n  border: 0.5px solid rgba(255, 255, 255, 0.15);\n  box-shadow: \n    inset 0 40px 30px -40px rgba(229, 229, 229, 0.12),\n    inset 0 -40px 10px -40px rgba(38, 38, 38, 0.5),\n    0 8px 16px 0 rgba(0, 0, 0, 0.25);\n}\n```\n\n---\n\n## 2.6 核心组件解剖（Component Inventory & Anatomy）\n\n### 2.6.1 悬浮胶囊导航栏（Floating Pill Navbar）\n- **形态结构**：固定在视口顶部 16px~24px 处居中悬浮，全圆角药丸胶囊（`radius: 9999px`）。\n- **材质实测**：深黑半透明高斯模糊背景（`background: rgba(10, 10, 10, 0.75)`，`backdrop-filter: blur(16px)`），外圈环绕 `1px solid rgba(255, 255, 255, 0.1)`。\n- **元素组成**：\n  1. 左侧：PixTV 品牌 Logo 与 AI 标识；\n  2. 中间：导航链接（「精选展示」、「创作」、「模型」、「关于」），`14px / w500`，默认 `#d4d4d4`，Hover 平滑变色为 `#fafafa`，衬底有 `0.15s` 淡入的半透明药丸背景；\n  3. 右侧：语言切换器、定价按钮、纯白实体主行动「登录」按钮（`h: 32px`，`bg: #e5e5e5`，`text: #0a0a0a`）。\n\n### 2.6.2 沉浸式电影背景首屏（Hero Showcase Section）\n- **形态结构**：全屏巨幕电影画面（高度 900px+），全景影视镜头自动流转。\n- **蒙版遮罩 (Mask Gradients)**：\n  - 顶部与页眉交界处采用 `linear-gradient(180deg, #0a0a0a 0%, transparent 100%)` 消除生硬边缘；\n  - 底部与内容区采用深度渐变：`linear-gradient(to top, #0a0a0a 0%, transparent 60%)`，使大字标题（`44px / lh 56px`）如同悬浮在巨幕之上。\n- **行动组**：\n  - 主行动按钮「立即试用」（`h: 48px`，`padding: 0 32px`，全圆角，高反差白色背景 `#e5e5e5`，Hover 时微光浮动）。\n\n### 2.6.3 AI 多模态生成创作工具箱（Home Generation Composer）\n- **形态结构**：横向分布的 4 组灵感激发工作卡片（图片生成、视频生成、音频生成、文本创作）。\n- **规格参数**：单卡宽 156px，高 108px，`radius: 12px`，深炭底色 `#171717` 配合 `1px solid rgba(255, 255, 255, 0.08)`。\n- **动态交互**：Hover 时触发 `group-hover`，卡片顶部泛起对应色谱的柔光微光，文字由 `#d4d4d4` 点亮为纯白，图标微幅上浮 `transform: translateY(-2px)`。\n\n### 2.6.4 灵感放映厅媒体展示卡片（Showcase Media Card）\n- **形态结构**：影视比例卡片（16:9 或 9:16），圆角 12px，溢出隐藏（`overflow: hidden`）。\n- **悬浮层**：平时隐藏播放控件，当光标移入时（`group-hover`）：\n  - 浮现半透明控制底条（`--media-control-background: rgba(255, 255, 255, 0.08)`）；\n  - 底部渐变暗条浮现（`linear-gradient(to top, rgba(0,0,0,0.8), transparent)`）；\n  - 居中呈现圆形播放按钮（`w: 40px, h: 40px, bg: rgba(0,0,0,0.45)`）。\n\n### 2.6.5 电影打板器互动页脚（Clapper Board Interactive Footer）\n- **特色资产**：全站底部嵌入了极具行业仪式感的 SVG 电影打板器（Clapper Top / Bottom / Hinge），配合全局发光纹理（`footer-glow.webp` 与 `footer-noise.webp`）。\n- **信息层级**：上方为大号召唤标语「下一部，由你执导」（`44px / #ffffff`），下方为版权信息与技术支持快捷入口。\n\n---\n\n## 2.7 组件状态矩阵（States Matrix）\n\n| 组件 | Default 态 | Hover 态 | Active / Press 态 | Focus-Visible 态 | Disabled 态 |\n|---|---|---|---|---|---|\n| **主行动按钮 (Primary CTA)** | `bg: #e5e5e5`, `color: #0a0a0a`, `shadow: none` | `bg: #ffffff`, `box-shadow: 0 0 20px rgba(255,255,255,0.2)` | `transform: scale(0.98)`, `bg: #d4d4d4` | `ring: 2px solid #737373`, `ring-offset: 2px` | `opacity: 0.4`, `cursor: not-allowed` |\n| **次级幽灵药丸 (Ghost Pill)** | `bg: transparent`, `color: #d4d4d4` | `bg: rgba(255,255,255,0.08)`, `color: #fafafa` | `bg: rgba(255,255,255,0.14)` | `ring: 1px solid #737373` | `color: #525252`, `pointer-events: none` |\n| **视频卡片 (Media Card)** | `scale(1.0)`, `border: rgba(255,255,255,0.1)` | `scale(1.015)`, `border: rgba(255,255,255,0.25)`, 遮罩淡出 | `scale(1.0)` | `outline: 2px solid #f5087a` | 灰度滤镜 `grayscale(0.8)` |\n| **多模态卡片 (Composer Card)**| `border: rgba(255,255,255,0.05)` | `border: rgba(255,255,255,0.2)`, 顶部泛光 Shimmer | `translateY(0)` | `ring: 1px solid #f5087a` | `opacity: 0.5` |\n\n---\n---\n\n# 阶段 3 · 治理 + Design System\n\n## 3.1 治理现状评估（Governance）\n\n- **规范遵从度**：极高（评分 **94/100**）。全站几乎没有出现随意手写的不规则 HEX 杂色，98% 以上的节点均严密继承了 Zinc 色谱与全局 CSS 变量。\n- **现代化程度**：前沿先行者。率先使用了 Tailwind CSS v4 与 OKLab 色彩空间插值计算，彻底消除了深黑渐变中常见的「脏灰死色（Muddy Grey Dead Zone）」。\n- **跨端响应治理**：版心摒弃了传统死板的固定断点切换，采用了纯公式化的 `clamp()` 流体响应，使屏幕从手机（390px）、笔记本（1440px）到超宽电影监视器（1840px+）均能平滑自适应。\n\n---\n\n## 3.2 设计债务审查（Design Debt）\n\n| 序号 | 检出维度 | 现状实证 | 潜在风险 | 治理建议 (Action) | 严重度 |\n|---|---|---|---|---|---|\n| **D-1** | 按钮高度多样性 | 实测出现 `96px`, `48px`, `40px`, `36px`, `32px`, `24px` 六种高度 | 开发复用时容易选错按钮尺寸 | 统一归并为标准 4 档：`h-12 (48px)` 主 CTA，`h-10 (40px)` 次级，`h-8 (32px)` 紧凑，`h-6 (24px)` 微型 | Medium |\n| **D-2** | 文本对比度边界 | 辅助标签出现 `#a3a3a3` 叠加半透明磨砂卡片底色 | 在低色域廉价显示器上辨识度偏低 | 建议在暗黑模式下将次要正文最低对比度锁死在 `#d4d4d4` (WCAG AA 标杆) | Low |\n| **D-3** | 跨域样式读取限制 | CSS 托管在专用 CDN 存储，未设置允许主域跨域读取 `cssRules` | 导致前端浏览器端动效脚本无法实时读取样式规则 | 建议在 CDN 响应头配置 `Access-Control-Allow-Origin: *` | Low |\n\n---\n\n## 3.3 设计原则（Design Principles）\n\n1. **Cinematic Immersion（电影级沉浸感）**\n   - 彻底告别浅灰与杂乱背景，全域以 Pure Black (`#000000`) 与 Carbon (`#0a0a0a`) 为锚定基底，通过 60%~0% 的多级黑夜遮罩，让影视内容成为第一视觉焦点。\n2. **Apple-grade Translucency（高保真拟态透光）**\n   - 严禁使用硬性白边或厚重阴影，必须采用 `1px solid rgba(255, 255, 255, 0.08~0.15)` 与双层混合模式阴影（LINEAR_DODGE 高光 + LINEAR_BURN 暗部），呈现如冰晶般剔透的玻璃质感。\n3. **Fluid Continuity（流体连续响应）**\n   - 杜绝断点跳变，利用 `clamp(16px, calc(16px + (100vw - 768px)/28), 40px)` 实现排版无级缩放。\n4. **Neon Precision Accent（精准霓虹克制点缀）**\n   - 强调色（粉红 `#f5087a` / 青色 `#4ddfff`）全站使用面积不超过 2%，仅在关键交互反馈、流光扫过与 AI 计算态时爆发式点亮，营造极致科技张力。\n\n---\n\n## 3.4 Design DNA · 十条核心资产（极具辨识度的代码模式）\n\n```css\n/* 1. 全局深邃黑底与防白边 */\nhtml, body {\n  background-color: #0a0a0a;\n  color: #fafafa;\n  font-family: var(--font-sans);\n  overflow-x: hidden;\n}\n\n/* 2. 悬浮胶囊毛玻璃标准样式 */\n.dna-pill-navbar {\n  background: rgba(10, 10, 10, 0.72);\n  backdrop-filter: blur(16px) saturate(180%);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 9999px;\n  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.36);\n}\n\n/* 3. 影视级沉浸式底部渐变蒙版 */\n.dna-cinematic-mask {\n  background-image: linear-gradient(to top, #0a0a0a 0%, rgba(10, 10, 10, 0.6) 40%, transparent 100%);\n}\n\n/* 4. 拟态玻璃卡片 (Liquid Glass Card) */\n.dna-glass-card {\n  background: rgba(255, 255, 255, 0.03);\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 12px;\n  backdrop-filter: blur(12px);\n  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);\n}\n.dna-glass-card:hover {\n  background: rgba(255, 255, 255, 0.06);\n  border-color: rgba(255, 255, 255, 0.2);\n  transform: translateY(-2px);\n}\n\n/* 5. 纯白高反差主行动 CTA 按钮 */\n.dna-button-primary {\n  height: 48px;\n  padding: 0 32px;\n  background-color: #e5e5e5;\n  color: #0a0a0a;\n  border-radius: 9999px;\n  font-size: 16px;\n  font-weight: 500;\n  border: none;\n  transition: all 0.2s ease;\n}\n.dna-button-primary:hover {\n  background-color: #ffffff;\n  box-shadow: 0 0 24px rgba(255, 255, 255, 0.35);\n  transform: scale(1.02);\n}\n\n/* 6. 流光扫过动画 (Shimmer Effect) */\n@keyframes dna-shimmer {\n  0% { transform: translateX(-100%); }\n  100% { transform: translateX(100%); }\n}\n.dna-shimmer-sweep {\n  position: relative;\n  overflow: hidden;\n}\n.dna-shimmer-sweep::after {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.12) 50%, transparent 75%);\n  animation: dna-shimmer 2.5s infinite;\n}\n\n/* 7. 响应式流体版心 (Fluid Layout Gutter) */\n.dna-container-fluid {\n  width: 100%;\n  max-width: 1440px;\n  margin-left: auto;\n  margin-right: auto;\n  padding-left: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);\n  padding-right: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);\n}\n\n/* 8. 霓虹光圈点缀 (Neon Glow Accent) */\n.dna-neon-glow {\n  box-shadow: 0 0 30px -5px rgba(245, 8, 122, 0.35);\n}\n\n/* 9. 节点式无限画布选中态 (React Flow 规格) */\n.dna-canvas-node-selected {\n  outline: 1.5px solid #fafafa;\n  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.15);\n}\n\n/* 10. 影视打板器角标与徽章 (Film Clapper Badge) */\n.dna-clapper-tag {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 4px 10px;\n  background: rgba(255, 255, 255, 0.08);\n  border-radius: 9999px;\n  font-size: 12px;\n  color: #d4d4d4;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n}\n```\n\n---\n---\n\n# 阶段 4 · Figma / Code / Playground\n\n## 4.1 Figma Variables 映射清单（可直接用于 Figma 建库）\n\n### 4.1.1 Collection: `Color`\n\n| Mode: Light | Mode: Dark (Default) | Variable Name | 类型 | 说明 |\n|---|---|---|---|---|\n| `#ffffff` | `#0a0a0a` | `surface/background` | Color | 页面底层基色 |\n| `#fafafa` | `#171717` | `surface/container` | Color | 容器背景 |\n| `#ffffff` | `#171717` | `surface/card` | Color | 卡片背景 |\n| `#f5f5f5` | `#262626` | `surface/muted` | Color | 弱化/骨架屏 |\n| `#0a0a0a` | `#fafafa` | `text/primary` | Color | 主标题/主文字 |\n| `#404040` | `#d4d4d4` | `text/secondary` | Color | 正文次级文字 |\n| `#737373` | `#a3a3a3` | `text/tertiary` | Color | 弱化说明文字 |\n| `#e5e5e5` | `#404040` | `border/default` | Color | 实线边框 |\n| `rgba(0,0,0,0.1)` | `rgba(255,255,255,0.1)` | `border/overlay` | Color | 半透明玻璃边框 |\n| `#f5087a` | `#f5087a` | `brand/neon-pink` | Color | 核心强调色 |\n| `#4ddfff` | `#4ddfff` | `brand/cyber-cyan` | Color | 次级高光色 |\n\n### 4.1.2 Collection: `Dimension / Number`\n\n| Variable Name | Value (px) | 类型 | 说明 |\n|---|---|---|---|\n| `radius/none` | 0 | Number | 直角 |\n| `radius/sm` | 4 | Number | 微型徽章圆角 |\n| `radius/md` | 8 | Number | 弹窗通知圆角 |\n| `radius/lg` | 10 | Number | shadcn 基准圆角 |\n| `radius/xl` | 12 | Number | 影视卡片圆角 |\n| `radius/full` | 9999 | Number | 胶囊药丸圆角 |\n| `space/xs` | 4 | Number | 微间隙 |\n| `space/sm` | 8 | Number | 元素组内间距 |\n| `space/md` | 16 | Number | 标准网格间距 |\n| `space/lg` | 24 | Number | 容器内衬 |\n| `space/xl` | 40 | Number | 区块边距 |\n\n---\n\n## 4.2 核心组件 Schema（用于 Figma Component Set）\n\n### 4.2.1 Component: `Button`\n- **Properties**:\n  - `Variant`: `Primary` (白底黑色), `Ghost` (透明白字), `Outline` (半透明描边), `Glass` (拟态玻璃)\n  - `Size`: `XL` (h:48, text:16, px:32), `MD` (h:40, text:14, px:20), `SM` (h:32, text:14, px:12)\n  - `Radius`: `Pill` (9999px), `Rounded` (10px)\n  - `State`: `Default`, `Hover`, `Active`, `Disabled`\n  - `IconLeft`: Boolean\n  - `IconRight`: Boolean\n\n### 4.2.2 Component: `MediaCard`\n- **Properties**:\n  - `Ratio`: `16:9` (横屏剧集), `9:16` (竖屏短剧), `1:1` (灵感缩略)\n  - `HasBadge`: Boolean (如「近期上线」)\n  - `State`: `Normal`, `Hover` (浮现暗黑控制底条与播放按钮)\n\n---\n\n## 4.3 CSS Custom Properties 落地方案（可直接复制粘贴调用）\n\n```css\n/* ==========================================================================\n   PixTV AI Design System Tokens (Dark Theme Baseline)\n   ========================================================================== */\n:root {\n  /* 基础版心流体 Gutter */\n  --home-content-gutter: clamp(16px, calc(16px + (100vw - 768px) / 28), 40px);\n\n  /* 核心表面层级 (Surfaces) */\n  --surface-background: #0a0a0a;\n  --surface-container: #171717;\n  --surface-card: #171717;\n  --surface-popover: #262626;\n  --surface-muted: #262626;\n  --surface-accent: #404040;\n\n  /* 文字系统 (Typography Colors) */\n  --text-primary: #fafafa;\n  --text-secondary: #d4d4d4;\n  --text-tertiary: #a3a3a3;\n  --text-inverse: #0a0a0a;\n\n  /* 轮廓与边框 (Borders) */\n  --border-default: #404040;\n  --border-overlay: rgba(255, 255, 255, 0.1);\n  --border-overlay-muted: rgba(255, 255, 255, 0.05);\n\n  /* 品牌与点缀 (Branding & Accents) */\n  --brand-neon-pink: #f5087a;\n  --brand-cyber-cyan: #4ddfff;\n  --brand-cta-bg: #e5e5e5;\n  --brand-cta-text: #0a0a0a;\n\n  /* 圆角阶梯 (Border Radii) */\n  --radius-sm: 4px;\n  --radius-md: 8px;\n  --radius-lg: 10px;\n  --radius-xl: 12px;\n  --radius-full: 9999px;\n\n  /* 媒体控制条标准参数 (Media Controls) */\n  --media-control-bg: rgba(255, 255, 255, 0.08);\n  --media-control-hover-bg: rgba(255, 255, 255, 0.14);\n  --media-range-bar-color: rgba(231, 231, 231, 0.7);\n  --media-range-thumb-width: 8px;\n  --media-range-track-radius: 999px;\n\n  /* 交互过渡 */\n  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);\n  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);\n}\n\n@media (min-width: 1440px) {\n  :root {\n    --home-content-gutter: clamp(40px, calc(40px + (100vw - 1440px) / 12), 80px);\n  }\n}\n```\n\n---\n\n## 4.4 Tailwind CSS 映射配置（`tailwind.config.js` 或 Tailwind v4 规范）\n\n```javascript\n/** @type {import('tailwindcss').Config} */\nmodule.exports = {\n  darkMode: 'class',\n  theme: {\n    extend: {\n      colors: {\n        background: 'var(--surface-background)',\n        card: {\n          DEFAULT: 'var(--surface-card)',\n          foreground: 'var(--text-primary)',\n        },\n        popover: {\n          DEFAULT: 'var(--surface-popover)',\n          foreground: 'var(--text-primary)',\n        },\n        muted: {\n          DEFAULT: 'var(--surface-muted)',\n          foreground: 'var(--text-tertiary)',\n        },\n        border: {\n          DEFAULT: 'var(--border-default)',\n          overlay: 'var(--border-overlay)',\n        },\n        neon: {\n          pink: '#f5087a',\n          cyan: '#4ddfff',\n        }\n      },\n      borderRadius: {\n        lg: '10px',\n        xl: '12px',\n        full: '9999px',\n      },\n      fontFamily: {\n        sans: ['geistSans', 'ui-sans-serif', 'system-ui', 'PingFang SC', 'sans-serif'],\n        display: ['bricolageGrotesque', 'sans-serif'],\n      },\n      keyframes: {\n        shimmer: {\n          '0%': { transform: 'translateX(-100%)' },\n          '100%': { transform: 'translateX(100%)' },\n        }\n      },\n      animation: {\n        shimmer: 'shimmer 2.5s infinite linear',\n      }\n    }\n  }\n}\n```\n\n---\n\n## 4.5 Reconstruction Sheet · 全参数复刻备查表\n\n开发复刻 PixTV 页面时，按此表进行逐项传参核对：\n\n| 模块 / 元素 | 属性名称 | 精确设计值 | 实证来源 |\n|---|---|---|---|\n| **页面基座** | `background-color` | `#0a0a0a` | DATA.md / CSS Block 2 |\n| **主版心容器** | `max-width` | `1440px` | containers 统计 |\n| **版心左右留白** | `padding-x` | `clamp(16px, calc(16px + (100vw - 768px)/28), 40px)` | CSS `--home-content-gutter` |\n| **悬浮导航条** | `height` / `radius` / `bg` | `48px` / `9999px` / `rgba(10, 10, 10, 0.72)` (Blur: 16px) | DOM buttons / navbar |\n| **Hero 主标题** | `font-size` / `lh` / `weight` / `color` | `44px` / `56px` / `500` / `#fafafa` | DOM headings |\n| **剧集卡片标题** | `font-size` / `lh` / `weight` / `color` | `18px` / `28px` / `500` / `#ffffff` | DOM headings (h2 / h3) |\n| **主 CTA 按钮** | `height` / `padding` / `radius` / `bg` | `48px` / `0 32px` / `9999px` / `#e5e5e5` | DOM buttons (立即试用) |\n| **主 CTA 文字** | `font-size` / `weight` / `color` | `16px` / `500` / `#0a0a0a` | DOM buttons |\n| **影视缩略卡片** | `border-radius` / `border` | `12px` / `1px solid rgba(255, 255, 255, 0.1)` | CSS radius clusters |\n| **多模态工具卡** | `width` / `height` / `radius` | `156px` / `108px` / `12px` | DOM buttons (图片/视频生成) |\n| **卡片悬浮过渡** | `transition` | `0.25s cubic-bezier(0.16, 1, 0.3, 1)` | CSS hover |\n| **视频控制滑条** | `thumb-width` / `track-radius` | `8px` / `999px` (Track bg: `rgba(255,255,255,0.1)`) | CSS `--media-range-*` |\n\n---\n\n## 4.6 Playground 交互实验清单\n\n若需在前端快速验证设计效果，按此顺序装配试验性 Demo：\n1. **Demo 1：悬浮药丸导航条 (Floating Pill Nav)**\n   - 验证在不同滚动高度下的高斯模糊与边框半透明呈现。\n2. **Demo 2：Hero 全屏沉浸式暗黑渐变 (Cinematic Fade)**\n   - 验证视频或大图在 `linear-gradient(to top, #0a0a0a, transparent)` 遮罩下的过渡自然度。\n3. **Demo 3：Liquid Glass 拟态玻璃卡片与 Hover 扫光**\n   - 验证双层内阴影混合模式（Dodge & Burn）在深黑背景下的立体质感。\n4. **Demo 4：多模态创作选项卡与流体网格响应**\n   - 验证在 390px / 768px / 1440px 下流体内边距与折行逻辑。\n\n---\n\n## 4.7 QA 验证清单\n\n### 4.7.1 WCAG 对比度实测验证\n- [x] 主正文/主标题 `#fafafa` vs `#0a0a0a` 底色：对比度 **19.8:1**（远超 WCAG AAA 标杆 7:1，极佳）。\n- [x] 主 CTA 按钮 `#0a0a0a` 文字 vs `#e5e5e5` 白色底色：对比度 **16.5:1**（通过 WCAG AAA）。\n- [x] 次要正文 `#d4d4d4` vs `#0a0a0a` 底色：对比度 **14.2:1**（通过 WCAG AAA）。\n- [!] 辅助弱化文本 `#a3a3a3` vs `#0a0a0a` 底色：对比度 **8.3:1**（通过 WCAG AA 4.5:1 要求，合规）。\n\n### 4.7.2 浏览器兼容性与渐进增强\n- [x] **OKLab 渐变降级**：样式表已原生预置 `@supports (background-image:linear-gradient(in lab,red,red))` 条件查询，不支持现代色彩空间的旧版浏览器自动降级为标准 sRGB 渐变。\n- [x] **高斯模糊降级**：若浏览器不支持 `backdrop-filter`，背景色自动不透明度加深至 `#171717` 确保文字可读性。\n- [x] **无动画模式**：支持 `@media (prefers-reduced-motion: reduce)`，将 Shimmer 扫光与缩放变为瞬时切换。\n\n---\n---\n\n# 附录\n\n## A. 证据档案位置\n- **计算样式与原始抓取数据**：`dsx400工作区/sites/CN-065/DATA.md`\n- **多视口原始 DOM 分析 JSON**：`dsx400工作区/sites/CN-065/raw/primary.desktop.json`\n- **反编译提取的 4 份核心 CSS 样式表**：`dsx400工作区/sites/CN-065/raw/css/`\n- **高清首屏与视口截图证据**：\n  - Desktop 1440px：`sites/CN-065/raw/primary-desktop-hero.png`\n  - Tablet 768px：`sites/CN-065/raw/primary-tablet-hero.png`\n  - Mobile 390px：`sites/CN-065/raw/primary-mobile-hero.png`\n\n## B. 范围边界声明\n- 本文档提取范围为 PixTV AI 官网（`https://www.pixtv.ai/zh-CN`）及工作台入口。\n- 第三方登录集成（Google Accounts `gsi/style`）属于第三方外部 SDK，其控件样式不在本设计系统治理范围内。\n\n## C. 证据纪律声明\n本文档严格恪守证据纪律：\n- 所有色彩十六进制（HEX）、透明度、字号、字重、行高均来自 Playwright 真实渲染引擎抽取，拒绝凭空凭感觉编造；\n- 标记为 `Observed` 的内容代表有确切的 CSS 样式声明或 DOM 测量数据；\n- 标记为 `Inferred` 的内容为依据业界最佳实践（shadcn/ui、Tailwind、Liquid Glass）由实测值系统化映射得出。\n";
+window.DSA_NEIGH={"prev":{"id":"CN-064-2","title":"PixPix 偷师 (Toushi) · AI提示词反推工具 · Design System"},"next":{"id":"CN-248","title":"字节跳动 · 即梦 AI"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

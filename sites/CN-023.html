@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fusion Design · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Fusion Design</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:20;background:#e6e6e6"></span><span style="flex:20;background:#222222"></span><span style="flex:20;background:#999999"></span><span style="flex:20;background:#dcdfe6"></span><span style="flex:20;background:#8d9299"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#e6e6e6;color:#1a1a1a">Fu</span>
+      <div class="dhead-t">
+        <h1>Fusion Design</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 90.25</span>
+          <span class="org">阿里巴巴/蚂蚁集团</span>
+          <span class="chip">电商/金融/企业软件/数据可视化</span>
+          <span class="kv">正文 <b>13.3k 字</b></span>
+        </div>
+        <p class="dhead-sum">- Families：Roboto×256 · NextIcon×20（阿里图标字体）· Arial×6 · Times×2…</p>
+        <div class="topics"><span class="chip chip-t">Fusion Design<i>90.25</i></span><span class="chip chip-t">Fusion Design 物料体系<i>89.6</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://fusion.design/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-023-阿里巴巴·Fusion Design-design-system.md</code> · 总目录编号 CN-023</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#e6e6e6" title="点击复制 #e6e6e6"><span style="background:#e6e6e6"></span><i>#e6e6e6</i></button><button class="swatch" data-hex="#222222" title="点击复制 #222222"><span style="background:#222222"></span><i>#222222</i></button><button class="swatch" data-hex="#999999" title="点击复制 #999999"><span style="background:#999999"></span><i>#999999</i></button><button class="swatch" data-hex="#dcdfe6" title="点击复制 #dcdfe6"><span style="background:#dcdfe6"></span><i>#dcdfe6</i></button><button class="swatch" data-hex="#8d9299" title="点击复制 #8d9299"><span style="background:#8d9299"></span><i>#8d9299</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#e6e6e6" title="点击复制 #e6e6e6"><span style="background:#e6e6e6;border:1px solid rgba(0,0,0,.08)"></span><i>#e6e6e6</i></button><button class="swatch sw-sm" data-hex="#222222" title="点击复制 #222222"><span style="background:#222222;border:1px solid rgba(0,0,0,.08)"></span><i>#222222</i></button><button class="swatch sw-sm" data-hex="#999999" title="点击复制 #999999"><span style="background:#999999;border:1px solid rgba(0,0,0,.08)"></span><i>#999999</i></button><button class="swatch sw-sm" data-hex="#dcdfe6" title="点击复制 #dcdfe6"><span style="background:#dcdfe6;border:1px solid rgba(0,0,0,.08)"></span><i>#dcdfe6</i></button><button class="swatch sw-sm" data-hex="#8d9299" title="点击复制 #8d9299"><span style="background:#8d9299;border:1px solid rgba(0,0,0,.08)"></span><i>#8d9299</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#222222"></i>#222222</b></span><span class="kv">文字 <b><i class="cdot" style="background:#33b4eb"></i>#33b4eb</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:11px">11px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:26px">28px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Roboto</span><span class="chip">Inter</span><span class="chip">PingFang</span><span class="chip">Microsoft YaHei</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:22.400000000000002px"></b><i>14px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:128px"></b><i>80px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:89.60000000000001px"></b><i>56px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈48</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-023-阿里巴巴-fusion-design-设计系统逆向提取" class="lv1">CN-023 阿里巴巴·Fusion Design · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-聚类容差-8-top-7" class="lv2">01 Raw Color（聚类容差 8，Top 7）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing-padding-频次-top-12" class="lv2">03 Raw Spacing（padding 频次 Top 12）</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量" class="lv2">05 站方 Token（:root 变量）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-主按钮-门户-cta" class="lv2">17 Component Schema（主按钮 · 门户 CTA）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-023-阿里巴巴-fusion-design-设计系统逆向提取">CN-023 阿里巴巴·Fusion Design · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://fusion.design/pc/?themeid=2 · 阿里巴巴/蚂蚁集团 · 电商/金融/企业软件/数据可视化 · 学习分值 90.25 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/CN-023/raw/ 体系识别：<strong>Fusion Design 官网门户（@alifd/theme-2 &quot;Blue&quot; 主题 2.0.0/1.27.x）</strong>· Confidence: High（顶栏主题选择器直显 &quot;Blue 1.27.x · 2.0.0 | @alifd/theme-2&quot;；Roboto + NextIcon 字族为 Fusion/Alibaba Design 特征） <strong>受限模式说明</strong>：站方 CSS 变量 = 0 条（未捕获 :root Token 层），按 brief 降级为受限报告——本文只呈现采样实证（阶段 1/2 原始数据完整），Token 语义层与品牌动效层相应标 Unknown；不作数值编造。 另注：mobile 采样 URL 与 desktop 相同（/pc/?themeid=2），移动端截图为 PC 布局截断，无独立响应式布局证据。</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://fusion.design/pc/?themeid=2" target="_blank" rel="noopener">https://fusion.design/pc/?themeid=2</a></td><td>200</td><td>门户首页：左侧栏 + Hero + 引导气泡</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://fusion.design/pc/?themeid=2" target="_blank" rel="noopener">https://fusion.design/pc/?themeid=2</a></td><td>200</td><td>同 PC 页（未响应式切换）</td></tr></tbody></table></div>
+<h2 id="01-raw-color-聚类容差-8-top-7">01 Raw Color（聚类容差 8，Top 7）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#222222</td><td>228</td><td>80.3</td><td>ink（标题/正文主色）</td><td>15.91/1.32</td></tr><tr><td>#ffffff</td><td>18</td><td>6.3</td><td>surface-light</td><td>1/21</td></tr><tr><td>#8d9299</td><td>12</td><td>4.2</td><td>次级灰（图标/辅助）</td><td>3.13/6.70</td></tr><tr><td>#999999</td><td>10</td><td>3.5</td><td>弱化灰（占位/禁用）</td><td>2.85/7.37</td></tr><tr><td>#cccccc</td><td>10</td><td>3.5</td><td>tint（分隔/浅底）</td><td>1.61/13.08</td></tr><tr><td>#000000</td><td>4</td><td>1.4</td><td>纯黑</td><td>21/1</td></tr><tr><td>#33b4eb</td><td>2</td><td>0.7</td><td>brand/interactive（Fusion 青/引导气泡、CTA）</td><td>2.37/8.87</td></tr></tbody></table></div>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>Families：Roboto×256 · NextIcon×20（阿里图标字体）· Arial×6 · Times×2</li><li>Weights：400×204 · 500×60 · 700×14 · 300×6</li></ul>
+<div class="twrap"><table><thead><tr><th>Size</th><th>Count</th><th>Grade</th></tr></thead><tbody><tr><td>14px</td><td>136</td><td>Common</td></tr><tr><td>16px</td><td>80</td><td>Common</td></tr><tr><td>0px</td><td>32</td><td>Occasional（继承/未定值）</td></tr><tr><td>8px</td><td>20</td><td>Occasional（图标字号档）</td></tr><tr><td>11px</td><td>6</td><td>Rare</td></tr><tr><td>12px</td><td>6</td><td>Rare</td></tr><tr><td>28px</td><td>2</td><td>Rare</td></tr><tr><td>20px</td><td>2</td><td>Rare</td></tr></tbody></table></div>
+<ul><li>LineHeights：48px×94 · 18px×62 · 42px×20 · 30px×18 · 16px×16 · 36px×10 · 56px×4 · 60px×2</li><li>Headings 实测：h1 &quot;站点切换✨🤘&quot;（引导气泡）20px/w500/lh36px/#ffffff；截图 Hero &quot;Alibaba Fusion Design&quot; 为深色特大标（截图目测 ≈72px/700，Inferred，未进 headings 探针）</li></ul>
+<h2 id="03-raw-spacing-padding-频次-top-12">03 Raw Spacing（padding 频次 Top 12）</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>239</td></tr><tr><td>0 16px</td><td>14</td></tr><tr><td>0 14px</td><td>5</td></tr><tr><td>0 8px</td><td>4</td></tr><tr><td>20px 30px</td><td>2</td></tr><tr><td>0 20px</td><td>2</td></tr><tr><td>0 12px</td><td>2</td></tr><tr><td>80px 0 0</td><td>2</td></tr><tr><td>20px 56px</td><td>2</td></tr><tr><td>0 4px</td><td>2</td></tr></tbody></table></div>
+<ul><li>Padding clusters(±2px)：0px(n=33) · 20px(n=6) · 8px(n=2) · 16px(n=2) · 80px(n=2) · Gap clusters：无</li><li>判断：<strong>4pt 系</strong>（4/8/12/14/16/20/56/80；14px 为 Fusion 历史非标档）。Confidence: Medium</li></ul>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th><th>备注</th></tr></thead><tbody><tr><td>0</td><td>234</td><td>直角为主（门户页）</td></tr><tr><td>4px</td><td>18</td><td>主圆角档（hover 探针目标亦 4px）</td></tr><tr><td>8px</td><td>14</td><td>大圆角档</td></tr><tr><td>50%</td><td>6</td><td>圆形（logo 徽标/头像）</td></tr><tr><td>0 4px 4px 0</td><td>4</td><td>右侧单向圆角（侧栏挂件）</td></tr><tr><td>500px</td><td>4</td><td>胶囊（&quot;创建站点&quot;按钮、&quot;下一步&quot;）</td></tr><tr><td>2px</td><td>2</td><td>微圆角</td></tr><tr><td>56px</td><td>2</td><td>特大圆（气泡）</td></tr></tbody></table></div>
+<ul><li>Borders：1px solid #dcdfe6×2 · #e6e6e6×2 · #c4c7cc×2 · #f2f2f2×2 · rgba(220,223,230,.6)×2 · rgba(0,0,0,0)×2（Fusion 经典灰阶边线族）</li><li>Shadows：rgba(0,0,0,.12) 0 4px 12px ×2 · rgba(0,0,0,.12) 0 2px 16px ×2（同一透明度两种 blur 的浮层双档）</li></ul>
+<h2 id="05-站方-token-root-变量">05 站方 Token（:root 变量）</h2>
+<p><strong>总变量数 0 —— Not Observed</strong>（受限触发条件）。站点样式经构建压缩（Fusion 组件库运行时按 SCSS 注入），未暴露 :root 语义变量。后续 Token 层均从 Observed 值反推，标 Inferred。</p>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-text</td><td>#222222（share 80.3%）</td><td>#222222</td><td>High</td></tr><tr><td>color-text-sub</td><td>#8d9299 / #999999</td><td>#8d9299（图标级）/ #999999（占位级）</td><td>Medium</td></tr><tr><td>color-brand</td><td>#33b4eb（CTA/引导气泡）</td><td>#33b4eb</td><td>High（Observed，但仅 2 处样本，Low 泛化）</td></tr><tr><td>color-border</td><td>#dcdfe6 · #e6e6e6 · #c4c7cc · #f2f2f2 四档</td><td>#dcdfe6 默认</td><td>High</td></tr><tr><td>color-fill-hover</td><td>rgb(230,230,230)=#e6e6e6（hover 探针 bg）</td><td>#e6e6e6</td><td>High</td></tr><tr><td>radius-s/m/l</td><td>2px · 4px · 8px</td><td>4px 主档</td><td>High</td></tr><tr><td>radius-pill</td><td>500px / 50%</td><td>500px</td><td>High</td></tr><tr><td>shadow-float</td><td>rgba(0,0,0,.12) 0 4px 12px / 0 2px 16px</td><td>二选一按层级</td><td>High</td></tr><tr><td>space-inline</td><td>4/8/12/14/16px</td><td>8/16px 主档</td><td>Medium</td></tr><tr><td>fs-body</td><td>14px（n=136）</td><td>14px</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>值</th><th>来源</th></tr></thead><tbody><tr><td>Primitive</td><td>#222222 · #000000 · #ffffff · #8d9299 · #999999 · #cccccc · #33b4eb</td><td>Observed</td></tr><tr><td>Semantic</td><td>bg: #ffffff · text: #222222 · text-sub: #8d9299/#999999 · border: #dcdfe6 族 · fill-hover: #e6e6e6 · action: #33b4eb</td><td>Observed→Semantic 映射 Inferred</td></tr><tr><td>Component</td><td>引导气泡（青底白字）、CTA 主按钮（青底白字）、次按钮（白底 #ccc 边黑字）、版本徽标（rgba 黑 8% 底 4px 圆角）</td><td>Observed（截图+按钮表）</td></tr><tr><td>Success/Warning/Error</td><td>Not Observed</td><td>Unknown</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Size</th><th>Weight</th><th>LH</th><th>用途</th><th>来源</th></tr></thead><tbody><tr><td>Display</td><td>≈72px</td><td>700</td><td>-</td><td>Hero &quot;Alibaba Fusion Design&quot;</td><td>Inferred（截图目测，探针未录）</td></tr><tr><td>H1</td><td>20px</td><td>500</td><td>36px</td><td>气泡标题&quot;站点切换&quot;</td><td>Observed</td></tr><tr><td>H2</td><td>28px</td><td>400/500</td><td>-</td><td>区块标题（Rare 档）</td><td>Observed（低样本）</td></tr><tr><td>Body-L</td><td>16px</td><td>400</td><td>18px</td><td>导航/强调正文（n=80）</td><td>Observed</td></tr><tr><td>Body</td><td>14px</td><td>400</td><td>18px</td><td>正文主力（n=136）</td><td>Observed</td></tr><tr><td>Caption</td><td>12px</td><td>400</td><td>-</td><td>徽标/辅助（n=6）</td><td>Observed</td></tr><tr><td>Micro</td><td>11px</td><td>300-400</td><td>-</td><td>极小标签（n=6）</td><td>Observed</td></tr><tr><td>Icon</td><td>8px 档</td><td>-</td><td>-</td><td>NextIcon 图标字号</td><td>Observed</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<ul><li>判断：<strong>4pt 系 + 14px 历史档</strong>（Fusion 1.x 遗产）。Confidence: Medium</li></ul>
+<div class="twrap"><table><thead><tr><th>档位</th><th>值</th><th>证据</th></tr></thead><tbody><tr><td>space-1</td><td>4px</td><td>padding 0 4px</td></tr><tr><td>space-2</td><td>8px</td><td>0 8px / 8px 0</td></tr><tr><td>space-3</td><td>12px</td><td>0 12px</td></tr><tr><td>space-3.5</td><td>14px</td><td>0 14px（Fusion 非标档）</td></tr><tr><td>space-4</td><td>16px</td><td>0 16px（n=14，最常见非零档）</td></tr><tr><td>space-5</td><td>20px</td><td>20px 30px / 0 20px</td></tr><tr><td>space-lg</td><td>56px</td><td>20px 56px</td></tr><tr><td>space-xl</td><td>80px</td><td>80px 0 0（区块距）</td></tr></tbody></table></div>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>类别</th><th>Observed 数量/形态</th><th>证据</th></tr></thead><tbody><tr><td>侧边导航</td><td>白底 368px 级左栏：Fusion logo（Powered by Alibaba Design）+ pc 徽标 + 七项菜单（首页[选中态灰底]/设计/组件/业务组件/区块/页面/Design Tokens，三项带右箭头）+ 底部&quot;创建站点&quot;胶囊描边按钮</td><td>截图</td></tr><tr><td>顶栏</td><td>左：主题选择器（色块+Blue+版本徽标 1.27.x/2.0.0+@alifd/theme-2 下拉）；中：搜索输入框（&quot;输入关键词搜索站点、物料&quot;）；右：物料市场/帮助中心/相关工具 + 头像</td><td>截图</td></tr><tr><td>按钮</td><td>探针 4 类 8 例：主 CTA（青 #33b4eb 底白字 h24 radius500 pad 0 8px &quot;下一步&quot;）、胶囊描边（透明底 1px 边 h32 14px/700 &quot;创建站点&quot;）、次级描边（白底黑字 &quot;设计模式&quot;）、文字链（&quot;观看视频&quot;/&quot;Star&quot;）</td><td>DATA.md §07+截图</td></tr><tr><td>输入框</td><td>3 档高度 20/30/38px，透明底无边框（顶栏搜索为无边框浅底样式，radius 0）</td><td>DATA.md §08</td></tr><tr><td>引导气泡/Tooltip</td><td>青底白字圆角气泡（radius≈8px）+ 指向箭头 + &quot;下一步&quot;链</td><td>截图（h1 20px/500 Observed）</td></tr><tr><td>徽标</td><td>&quot;1.27.x&quot; rgba(0,0,0,.08) 底 4px 圆角灰字、&quot;pc&quot; 灰底徽标</td><td>截图+按钮表</td></tr><tr><td>浮层</td><td>rgba(0,0,0,.12) 阴影下拉/面板（主题选择器下拉箭头存在）</td><td>阴影表+截图</td></tr><tr><td>表格/卡片/反馈</td><td>Not Observed（首屏未含）</td><td>Unknown</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>证据</th><th>结论</th></tr></thead><tbody><tr><td>hover</td><td>探针 changed=false：before/after 均 bg #e6e6e6 · color #999999 · radius 4px（被探元素静态，未捕获真实 hover 变化）</td><td>仅 Observed 静态填充色；hover 位移/变色 Not Observed</td></tr><tr><td>selected</td><td>侧栏&quot;首页&quot;灰底 #f2f2f2 系选中态（截图）</td><td>Observed</td></tr><tr><td>disabled/pressed/focus</td><td>Not Observed</td><td>Unknown</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li>Normalize：灰阶五族并存（#8d9299/#999999/#cccccc/#dcdfe6/#e6e6e6/#f2f2f2），建议并成 text-sub/icon-placeholder/border/fill-hover 四语义档。Evidence: §01+§04 · Confidence: High</li><li>Normalize：圆角八种 raw 值（0/2/4/8/16/50%/56/500px）收敛为 2/4/8/pill 四档。Evidence: §04 · Confidence: High</li><li>Keep：1px 灰线 + rgba(0,0,0,.12) 双 blur 阴影是 Fusion 中后台经典层级语言，值得保留。Evidence: §04 · Confidence: High</li><li>风险：站方 :root 0 变量，全部值经构建注入——复刻须以本表 Observed 值为准，不能假设与 Fusion 组件库默认 Token 一致。Confidence: High</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>品牌青 #33b4eb 仅 2 处样本，与 Fusion 库主蓝（截图 3D 场景蓝系）不同源</td><td>§01</td><td>Medium</td><td>补采组件 demo 页确认品牌主色</td></tr><tr><td>14px 非标间距档 + 11px/8px 极小字号档</td><td>§03（0 14px n=5）/ §02 Rare</td><td>Low</td><td>并入 12/16px；可读性下限审视</td></tr><tr><td>移动端未做响应式（/pc/ 页直出）</td><td>PAGE 清单+mobile 截图</td><td>Low</td><td>门户可接受，复刻时不仿效</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>白底黑字灰线的中性画布</strong>：#222 占 80.3%，彩色只留一枚品牌青做行动引导。Evidence: §01+截图 · Confidence: High</li><li><strong>主题化是产品能力</strong>：顶栏直接暴露主题选择器（Blue/@alifd/theme-2），&quot;主题即物料&quot;。Evidence: 截图 · Confidence: High</li><li><strong>胶囊+描边的双按钮语言</strong>：主行为青底胶囊，次行为白底描边。Evidence: §10 按钮 · Confidence: High</li><li><strong>企业级低密度导航</strong>：368px 级宽侧栏、大行距、箭头示意层级。Evidence: 截图（Inferred 行距） · Confidence: Medium</li><li><strong>浮层靠阴影而非边框</strong>：双档 rgba(0,0,0,.12) 阴影区分层级。Evidence: §04 · Confidence: Medium</li><li>动效体系：Unknown（未采样 transition/animation）</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:    ink #222222(80%) · bg #fff · sub #8d9299/#999999 · border #dcdfe6 族 · hover-fill #e6e6e6 · brand #33b4eb
+Typography: Roboto + NextIcon · w300/400/500/700 · Scale: 8(icon)/11/12/14(body 主)/16/20/28/(72 Hero Inferred)
+Spacing:  4pt 系 + 14px 遗传档: 4/8/12/14/16/20/56/80
+Radius:   2/4(主)/8px · pill 500px · 圆 50% · 气泡 56px · 右单向 0 4 4 0
+Layout:   左 368px 级固定侧栏 + 右内容区(Hero 浅蓝 3D 插画横幅) · 顶栏主题选择器+搜索+三链接
+Component: 侧栏菜单(选中灰底) · 青底 CTA/描边次钮/文字链 · 无边框搜索 input(h20/30/38) · 引导气泡 · 版本徽标
+Interaction: hover-fill #e6e6e6 · selected #f2f2f2 系灰底 · 其余 Unknown
+Motion:   Unknown
+Content:  中英混排(&quot;Fusion 的能力&quot;) · emoji 引导文案(&quot;站点切换✨🤘&quot;) · 阿里物料域词汇(站点/物料/区块/页面)
+Brand:    Fusion 黑色 logo · 浅蓝 3D 玻璃质感插画 · Powered by Alibaba Design</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<div class="twrap"><table><thead><tr><th>Collection</th><th>变量（可直接抄）</th></tr></thead><tbody><tr><td>Color</td><td>text=#222222, text-sub=#8d9299, text-placeholder=#999999, border=#dcdfe6, border-strong=#c4c7cc, border-light=#f2f2f2, fill-hover=#e6e6e6, fill-selected=#f2f2f2, brand=#33b4eb, bg=#ffffff</td></tr><tr><td>Number</td><td>radius-2=2, radius-4=4, radius-8=8, radius-pill=500, space-1..5=4/8/12/14/16, space-6=20, space-lg=56, space-xl=80, input-h-s/m/l=20/30/38, btn-h-s/m/l=20/24/32</td></tr><tr><td>Typography</td><td>fs-caption=12, fs-micro=11, fs-body=14/400, fs-body-l=16, fs-h1=20/500, fs-h2=28</td></tr><tr><td>String</td><td>theme=Blue/@alifd/theme-2, version=2.0.0</td></tr></tbody></table></div>
+<h2 id="17-component-schema-主按钮-门户-cta">17 Component Schema（主按钮 · 门户 CTA）</h2>
+<ul><li>ComponentSet：<code class="ic">Button</code>（Property: <code class="ic">type</code>=primary/secondary/ghost, <code class="ic">size</code>=s(20)/m(24)/l(32), <code class="ic">state</code>=default/hover/selected[部分 Unknown]）</li><li>primary：fill brand #33b4eb · 白字 12px/400（m 档实测）· radius 500px · pad 0 8px</li><li>secondary：白底 · 1px #ccc 系边 · 黑字 14px/400-500 · radius 4px（&quot;设计模式&quot;截图）</li><li>ghost/pill：透明底 1px 边 · 14px/700 · radius 500px · h32（&quot;创建站点&quot;）</li><li>状态：hover-fill #e6e6e6（探针静态值）；pressed/focus Unknown，Figma 中建占位 Variant 并标注</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{ /* 反推 Token（受限：站方 0 vars，以下全部 Inferred 自 Observed 值） */
+  --text:#222222; --text-sub:#8d9299; --placeholder:#999999;
+  --border:#dcdfe6; --border-strong:#c4c7cc; --border-light:#f2f2f2;
+  --fill-hover:#e6e6e6; --fill-selected:#f2f2f2; --brand:#33b4eb;
+  --r-s:2px; --r-m:4px; --r-l:8px; --r-pill:500px;
+  --shadow-1:0 2px 16px rgba(0,0,0,.12); --shadow-2:0 4px 12px rgba(0,0,0,.12);
+  --font: Roboto,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;
+}</code></pre>
+<ul><li>Tailwind 要点：<code class="ic">colors.ink=#222</code> <code class="ic">colors.brand=#33b4eb</code> <code class="ic">borderColor.DEFAULT=#dcdfe6</code> <code class="ic">rounded.pill='500px'</code> <code class="ic">fontSize.body=['14px','18px']</code>；Fusion 官方消费侧建议直接引 @alifd/next 主题包而非手写。</li></ul>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>具体值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390（仅 PC 布局）</td></tr><tr><td>断点</td><td>max-width 480px(n=12) · 360px(n=2) · min-width 360px(n=2)</td></tr><tr><td>布局</td><td>左侧栏 ≈368px（截图目测）+ 右内容；Hero 浅蓝插画横幅 h≈864px 级</td></tr><tr><td>色彩</td><td>text #222 · bg #fff · sub #8d9299/#999 · border #dcdfe6 族 · brand #33b4eb</td></tr><tr><td>字体</td><td>Roboto + NextIcon；w400 主/500 强调/700 大</td></tr><tr><td>字号</td><td>8/11/12/14/16/20/28px（Hero ≈72px Inferred）</td></tr><tr><td>间距</td><td>4/8/12/14/16/20/56/80px</td></tr><tr><td>圆角</td><td>2/4/8px · 500px 胶囊 · 50% 圆</td></tr><tr><td>阴影</td><td>0 2px 16px 与 0 4px 12px rgba(0,0,0,.12)</td></tr><tr><td>按钮</td><td>l: h32 pill 14/700 描边 · m: h24 青底 12/400 pad 0 8px · s: h20 4px 灰底徽标式</td></tr><tr><td>Input</td><td>h20/30/38 · 透明底 · 0 边框 · radius 0</td></tr><tr><td>导航</td><td>侧栏七项（首页选中灰底）+ 底部创建站点胶囊；顶栏主题选择器/搜索/三链接</td></tr><tr><td>动效</td><td>Unknown</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：Medium（频次表完整但无站方 :root，全部语义映射为 Inferred）</li><li>组件层：Medium（按钮 4 类/输入 3 档直采；hover 未捕获真实变化）</li><li>断点层：Medium（仅 480/360 两簇，采样页未响应）</li><li>风险：①品牌色仅 2 样本，#33b4eb 可能只是引导气泡色而非全站主色；②Hero 大标、侧栏宽度、横幅高度均为目测值；③表格/卡片/弹窗等中后台核心组件未入样。</li><li>补采建议：进入 /components 与 /design 路由采样组件 demo；对主题选择器下拉、搜索框做 hover/focus 探针；抓 @alifd/theme-2 的变量文件补齐语义 Token 层。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-023/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-023-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>透明底（有效白）</td><td>html <code class="ic">backgroundColor: rgba(0,0,0,0)</code>、body <code class="ic">backgroundColor: rgba(0,0,0,0)</code>，均无 backgroundImage → 有效底色为浏览器默认画布白</td><td><code class="ic">initial.html</code> / <code class="ic">initial.body</code></td></tr><tr><td>线性/径向/锥形渐变</td><td>不存在</td><td>html/body <code class="ic">backgroundImage: &quot;&quot;</code></td></tr><tr><td>网格线 / 点阵</td><td>不存在</td><td><code class="ic">initial.layers: []</code>（未捕获任何带背景图案的图层）</td></tr><tr><td>光晕 glow</td><td>不存在</td><td>—</td></tr><tr><td>玻璃拟态 backdrop-filter</td><td>不存在</td><td><code class="ic">initial.body.backdropFilter: &quot;&quot;</code></td></tr><tr><td>噪点纹理</td><td>不存在</td><td>—</td></tr><tr><td>图片底 / 视频底</td><td>不存在（背景层口径）</td><td><code class="ic">initial.videos: []</code>；<code class="ic">layers: []</code> 无图片背景层</td></tr><tr><td>Canvas 动画</td><td>不存在</td><td><code class="ic">initial.canvases: []</code></td></tr><tr><td>伪元素背景层</td><td>不存在</td><td><code class="ic">initial.pseudo: []</code></td></tr><tr><td>滚动视差 / 鼠标跟随 / 悬停浮起（背景层）</td><td>不存在</td><td><code class="ic">reactivity.mouseLayers: []</code>、<code class="ic">scrollLayers: []</code></td></tr><tr><td>固定底 attachment:fixed</td><td>不存在</td><td><code class="ic">initial.body.backgroundAttachment: &quot;scroll&quot;</code></td></tr><tr><td>@keyframes（背景/变换/滤镜）</td><td>不存在</td><td><code class="ic">keyframes: []</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>Inferred：hero 截图中的浅灰横幅（约 #EDEDED±）与其中的细点纹、右侧 3D 立体插画<strong>未出现在 bg.json 任何字段中</strong>，推断为内容图片（<code class="ic">&lt;img&gt;</code>/<code class="ic">&lt;picture&gt;</code>）或探针未枚举到的元素实现，非 CSS 背景层；其点阵密度/色值均未实测，<strong>不得按背景效果复用</strong>。</li><li>Unknown：浅灰横幅的实际 DOM 归属与色值；最终落点 <code class="ic">https://fusion.design/pc/?themeid=2</code> 的主题参数（themeid=2）对底色的影响。</li><li>补采建议：对 hero 横幅节点单独做 DOM 归属探针（elementFromPoint / DOM 树遍历）确认其实现方式。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>从底到顶：</p>
+<ol><li><strong>画布底</strong>：html/body 全透明，露出浏览器默认白（站点无显式页面底色）。</li><li><strong>内容层</strong>：左侧白色边栏 + 右侧 hero 区。hero 的浅灰横幅与 3D 插画按现有证据应视为内容资源而非背景效果层。</li><li>其上无背景类浮层/插件层被捕获。 注：与「纯色底站」的区别在于本站是&quot;零赋值&quot;（transparent），复刻时应保留透明语义或显式声明等效白。</li></ol>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（<code class="ic">mouseLayers: []</code>，<code class="ic">mouseSpringback: &quot;returned&quot;</code> 无对象）。</li><li>滚动响应：无（<code class="ic">scrollLayers: []</code>）。</li><li>Canvas 动态绘制：无（无 canvas，<code class="ic">canvasMouseChanged/canvasScrollChanged</code> 均 false）。</li><li>结论：背景零特效、全静态。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>bg.json 仅 1440×900 一档；无背景相关 @media 可采样（无背景图层、无 keyframes）。</li><li>demo 已实现：≤768px 收缩留白与字号；底色保持等效白。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">#ffffff</code></td><td>等效底色（实测为透明 rgba(0,0,0,0) 的默认画布白；如需完全一致可改用 <code class="ic">transparent</code>）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——demo 白底与原站页面非横幅区域的底色一致（原站 hero 浅灰横幅属内容资源，不在复刻范围）；移动 390×844 demo 截图——白底与卡片布局正常。</li><li>未验证：hero 浅灰横幅的实现方式与点阵纹理参数（探针未捕获，标注为推断/未知）；主题切换（themeid）后的底色变化。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-023-demo-*.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-022.html">‹ MIUI 系统设计案例</a>
+    <a class="pn-a pn-r" href="sites/CN-024.html">飞书消息卡片规范 ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-023","title":"Fusion Design","palette":["#e6e6e6","#222222","#999999","#dcdfe6","#8d9299"],"fonts":["Roboto","Inter","PingFang","Microsoft YaHei"],"radii":["4px","2px","8px","12px","16px"],"spaces":["20px","14px","8px","16px","80px","12px","56px","4px","30px","2px"],"dark":true,"canvas":"#222222","ink":"#33b4eb"};
+window.DSA_MD="# CN-023 阿里巴巴·Fusion Design · 设计系统逆向提取\n\n> 目标：https://fusion.design/pc/?themeid=2 · 阿里巴巴/蚂蚁集团 · 电商/金融/企业软件/数据可视化 · 学习分值 90.25\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/CN-023/raw/\n> 体系识别：**Fusion Design 官网门户（@alifd/theme-2 \"Blue\" 主题 2.0.0/1.27.x）**· Confidence: High（顶栏主题选择器直显 \"Blue 1.27.x · 2.0.0 | @alifd/theme-2\"；Roboto + NextIcon 字族为 Fusion/Alibaba Design 特征）\n> **受限模式说明**：站方 CSS 变量 = 0 条（未捕获 :root Token 层），按 brief 降级为受限报告——本文只呈现采样实证（阶段 1/2 原始数据完整），Token 语义层与品牌动效层相应标 Unknown；不作数值编造。\n> 另注：mobile 采样 URL 与 desktop 相同（/pc/?themeid=2），移动端截图为 PC 布局截断，无独立响应式布局证据。\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://fusion.design/pc/?themeid=2 | 200 | 门户首页：左侧栏 + Hero + 引导气泡 |\n| primary | mobile 390 | https://fusion.design/pc/?themeid=2 | 200 | 同 PC 页（未响应式切换） |\n\n## 01 Raw Color（聚类容差 8，Top 7）\n\n| HEX | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|\n| #222222 | 228 | 80.3 | ink（标题/正文主色） | 15.91/1.32 |\n| #ffffff | 18 | 6.3 | surface-light | 1/21 |\n| #8d9299 | 12 | 4.2 | 次级灰（图标/辅助） | 3.13/6.70 |\n| #999999 | 10 | 3.5 | 弱化灰（占位/禁用） | 2.85/7.37 |\n| #cccccc | 10 | 3.5 | tint（分隔/浅底） | 1.61/13.08 |\n| #000000 | 4 | 1.4 | 纯黑 | 21/1 |\n| #33b4eb | 2 | 0.7 | brand/interactive（Fusion 青/引导气泡、CTA） | 2.37/8.87 |\n\n## 02 Raw Typography\n\n- Families：Roboto×256 · NextIcon×20（阿里图标字体）· Arial×6 · Times×2\n- Weights：400×204 · 500×60 · 700×14 · 300×6\n\n| Size | Count | Grade |\n|---|---|---|\n| 14px | 136 | Common |\n| 16px | 80 | Common |\n| 0px | 32 | Occasional（继承/未定值） |\n| 8px | 20 | Occasional（图标字号档） |\n| 11px | 6 | Rare |\n| 12px | 6 | Rare |\n| 28px | 2 | Rare |\n| 20px | 2 | Rare |\n\n- LineHeights：48px×94 · 18px×62 · 42px×20 · 30px×18 · 16px×16 · 36px×10 · 56px×4 · 60px×2\n- Headings 实测：h1 \"站点切换✨🤘\"（引导气泡）20px/w500/lh36px/#ffffff；截图 Hero \"Alibaba Fusion Design\" 为深色特大标（截图目测 ≈72px/700，Inferred，未进 headings 探针）\n\n## 03 Raw Spacing（padding 频次 Top 12）\n\n| Padding raw | Count |\n|---|---|\n| 0 | 239 |\n| 0 16px | 14 |\n| 0 14px | 5 |\n| 0 8px | 4 |\n| 20px 30px | 2 |\n| 0 20px | 2 |\n| 0 12px | 2 |\n| 80px 0 0 | 2 |\n| 20px 56px | 2 |\n| 0 4px | 2 |\n\n- Padding clusters(±2px)：0px(n=33) · 20px(n=6) · 8px(n=2) · 16px(n=2) · 80px(n=2) · Gap clusters：无\n- 判断：**4pt 系**（4/8/12/14/16/20/56/80；14px 为 Fusion 历史非标档）。Confidence: Medium\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count | 备注 |\n|---|---|---|\n| 0 | 234 | 直角为主（门户页） |\n| 4px | 18 | 主圆角档（hover 探针目标亦 4px） |\n| 8px | 14 | 大圆角档 |\n| 50% | 6 | 圆形（logo 徽标/头像） |\n| 0 4px 4px 0 | 4 | 右侧单向圆角（侧栏挂件） |\n| 500px | 4 | 胶囊（\"创建站点\"按钮、\"下一步\"） |\n| 2px | 2 | 微圆角 |\n| 56px | 2 | 特大圆（气泡） |\n\n- Borders：1px solid #dcdfe6×2 · #e6e6e6×2 · #c4c7cc×2 · #f2f2f2×2 · rgba(220,223,230,.6)×2 · rgba(0,0,0,0)×2（Fusion 经典灰阶边线族）\n- Shadows：rgba(0,0,0,.12) 0 4px 12px ×2 · rgba(0,0,0,.12) 0 2px 16px ×2（同一透明度两种 blur 的浮层双档）\n\n## 05 站方 Token（:root 变量）\n\n**总变量数 0 —— Not Observed**（受限触发条件）。站点样式经构建压缩（Fusion 组件库运行时按 SCSS 注入），未暴露 :root 语义变量。后续 Token 层均从 Observed 值反推，标 Inferred。\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-text | #222222（share 80.3%） | #222222 | High |\n| color-text-sub | #8d9299 / #999999 | #8d9299（图标级）/ #999999（占位级） | Medium |\n| color-brand | #33b4eb（CTA/引导气泡） | #33b4eb | High（Observed，但仅 2 处样本，Low 泛化） |\n| color-border | #dcdfe6 · #e6e6e6 · #c4c7cc · #f2f2f2 四档 | #dcdfe6 默认 | High |\n| color-fill-hover | rgb(230,230,230)=#e6e6e6（hover 探针 bg） | #e6e6e6 | High |\n| radius-s/m/l | 2px · 4px · 8px | 4px 主档 | High |\n| radius-pill | 500px / 50% | 500px | High |\n| shadow-float | rgba(0,0,0,.12) 0 4px 12px / 0 2px 16px | 二选一按层级 | High |\n| space-inline | 4/8/12/14/16px | 8/16px 主档 | Medium |\n| fs-body | 14px（n=136） | 14px | High |\n\n## 07 Color System\n\n| 层 | 值 | 来源 |\n|---|---|---|\n| Primitive | #222222 · #000000 · #ffffff · #8d9299 · #999999 · #cccccc · #33b4eb | Observed |\n| Semantic | bg: #ffffff · text: #222222 · text-sub: #8d9299/#999999 · border: #dcdfe6 族 · fill-hover: #e6e6e6 · action: #33b4eb | Observed→Semantic 映射 Inferred |\n| Component | 引导气泡（青底白字）、CTA 主按钮（青底白字）、次按钮（白底 #ccc 边黑字）、版本徽标（rgba 黑 8% 底 4px 圆角） | Observed（截图+按钮表） |\n| Success/Warning/Error | Not Observed | Unknown |\n\n## 08 Typography Scale\n\n| 档位 | Size | Weight | LH | 用途 | 来源 |\n|---|---|---|---|---|---|\n| Display | ≈72px | 700 | - | Hero \"Alibaba Fusion Design\" | Inferred（截图目测，探针未录） |\n| H1 | 20px | 500 | 36px | 气泡标题\"站点切换\" | Observed |\n| H2 | 28px | 400/500 | - | 区块标题（Rare 档） | Observed（低样本） |\n| Body-L | 16px | 400 | 18px | 导航/强调正文（n=80） | Observed |\n| Body | 14px | 400 | 18px | 正文主力（n=136） | Observed |\n| Caption | 12px | 400 | - | 徽标/辅助（n=6） | Observed |\n| Micro | 11px | 300-400 | - | 极小标签（n=6） | Observed |\n| Icon | 8px 档 | - | - | NextIcon 图标字号 | Observed |\n\n## 09 Spacing System\n\n- 判断：**4pt 系 + 14px 历史档**（Fusion 1.x 遗产）。Confidence: Medium\n\n| 档位 | 值 | 证据 |\n|---|---|---|\n| space-1 | 4px | padding 0 4px |\n| space-2 | 8px | 0 8px / 8px 0 |\n| space-3 | 12px | 0 12px |\n| space-3.5 | 14px | 0 14px（Fusion 非标档） |\n| space-4 | 16px | 0 16px（n=14，最常见非零档） |\n| space-5 | 20px | 20px 30px / 0 20px |\n| space-lg | 56px | 20px 56px |\n| space-xl | 80px | 80px 0 0（区块距） |\n\n## 10 Component Inventory\n\n| 类别 | Observed 数量/形态 | 证据 |\n|---|---|---|\n| 侧边导航 | 白底 368px 级左栏：Fusion logo（Powered by Alibaba Design）+ pc 徽标 + 七项菜单（首页[选中态灰底]/设计/组件/业务组件/区块/页面/Design Tokens，三项带右箭头）+ 底部\"创建站点\"胶囊描边按钮 | 截图 |\n| 顶栏 | 左：主题选择器（色块+Blue+版本徽标 1.27.x/2.0.0+@alifd/theme-2 下拉）；中：搜索输入框（\"输入关键词搜索站点、物料\"）；右：物料市场/帮助中心/相关工具 + 头像 | 截图 |\n| 按钮 | 探针 4 类 8 例：主 CTA（青 #33b4eb 底白字 h24 radius500 pad 0 8px \"下一步\"）、胶囊描边（透明底 1px 边 h32 14px/700 \"创建站点\"）、次级描边（白底黑字 \"设计模式\"）、文字链（\"观看视频\"/\"Star\"） | DATA.md §07+截图 |\n| 输入框 | 3 档高度 20/30/38px，透明底无边框（顶栏搜索为无边框浅底样式，radius 0） | DATA.md §08 |\n| 引导气泡/Tooltip | 青底白字圆角气泡（radius≈8px）+ 指向箭头 + \"下一步\"链 | 截图（h1 20px/500 Observed） |\n| 徽标 | \"1.27.x\" rgba(0,0,0,.08) 底 4px 圆角灰字、\"pc\" 灰底徽标 | 截图+按钮表 |\n| 浮层 | rgba(0,0,0,.12) 阴影下拉/面板（主题选择器下拉箭头存在） | 阴影表+截图 |\n| 表格/卡片/反馈 | Not Observed（首屏未含） | Unknown |\n\n## 11 状态矩阵\n\n| 状态 | 证据 | 结论 |\n|---|---|---|\n| hover | 探针 changed=false：before/after 均 bg #e6e6e6 · color #999999 · radius 4px（被探元素静态，未捕获真实 hover 变化） | 仅 Observed 静态填充色；hover 位移/变色 Not Observed |\n| selected | 侧栏\"首页\"灰底 #f2f2f2 系选中态（截图） | Observed |\n| disabled/pressed/focus | Not Observed | Unknown |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- Normalize：灰阶五族并存（#8d9299/#999999/#cccccc/#dcdfe6/#e6e6e6/#f2f2f2），建议并成 text-sub/icon-placeholder/border/fill-hover 四语义档。Evidence: §01+§04 · Confidence: High\n- Normalize：圆角八种 raw 值（0/2/4/8/16/50%/56/500px）收敛为 2/4/8/pill 四档。Evidence: §04 · Confidence: High\n- Keep：1px 灰线 + rgba(0,0,0,.12) 双 blur 阴影是 Fusion 中后台经典层级语言，值得保留。Evidence: §04 · Confidence: High\n- 风险：站方 :root 0 变量，全部值经构建注入——复刻须以本表 Observed 值为准，不能假设与 Fusion 组件库默认 Token 一致。Confidence: High\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 品牌青 #33b4eb 仅 2 处样本，与 Fusion 库主蓝（截图 3D 场景蓝系）不同源 | §01 | Medium | 补采组件 demo 页确认品牌主色 |\n| 14px 非标间距档 + 11px/8px 极小字号档 | §03（0 14px n=5）/ §02 Rare | Low | 并入 12/16px；可读性下限审视 |\n| 移动端未做响应式（/pc/ 页直出） | PAGE 清单+mobile 截图 | Low | 门户可接受，复刻时不仿效 |\n\n## 14 Design Principles\n\n1. **白底黑字灰线的中性画布**：#222 占 80.3%，彩色只留一枚品牌青做行动引导。Evidence: §01+截图 · Confidence: High\n2. **主题化是产品能力**：顶栏直接暴露主题选择器（Blue/@alifd/theme-2），\"主题即物料\"。Evidence: 截图 · Confidence: High\n3. **胶囊+描边的双按钮语言**：主行为青底胶囊，次行为白底描边。Evidence: §10 按钮 · Confidence: High\n4. **企业级低密度导航**：368px 级宽侧栏、大行距、箭头示意层级。Evidence: 截图（Inferred 行距） · Confidence: Medium\n5. **浮层靠阴影而非边框**：双档 rgba(0,0,0,.12) 阴影区分层级。Evidence: §04 · Confidence: Medium\n6. 动效体系：Unknown（未采样 transition/animation）\n\n## 15 Design DNA\n\n```\nColor:    ink #222222(80%) · bg #fff · sub #8d9299/#999999 · border #dcdfe6 族 · hover-fill #e6e6e6 · brand #33b4eb\nTypography: Roboto + NextIcon · w300/400/500/700 · Scale: 8(icon)/11/12/14(body 主)/16/20/28/(72 Hero Inferred)\nSpacing:  4pt 系 + 14px 遗传档: 4/8/12/14/16/20/56/80\nRadius:   2/4(主)/8px · pill 500px · 圆 50% · 气泡 56px · 右单向 0 4 4 0\nLayout:   左 368px 级固定侧栏 + 右内容区(Hero 浅蓝 3D 插画横幅) · 顶栏主题选择器+搜索+三链接\nComponent: 侧栏菜单(选中灰底) · 青底 CTA/描边次钮/文字链 · 无边框搜索 input(h20/30/38) · 引导气泡 · 版本徽标\nInteraction: hover-fill #e6e6e6 · selected #f2f2f2 系灰底 · 其余 Unknown\nMotion:   Unknown\nContent:  中英混排(\"Fusion 的能力\") · emoji 引导文案(\"站点切换✨🤘\") · 阿里物料域词汇(站点/物料/区块/页面)\nBrand:    Fusion 黑色 logo · 浅蓝 3D 玻璃质感插画 · Powered by Alibaba Design\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n| Collection | 变量（可直接抄） |\n|---|---|\n| Color | text=#222222, text-sub=#8d9299, text-placeholder=#999999, border=#dcdfe6, border-strong=#c4c7cc, border-light=#f2f2f2, fill-hover=#e6e6e6, fill-selected=#f2f2f2, brand=#33b4eb, bg=#ffffff |\n| Number | radius-2=2, radius-4=4, radius-8=8, radius-pill=500, space-1..5=4/8/12/14/16, space-6=20, space-lg=56, space-xl=80, input-h-s/m/l=20/30/38, btn-h-s/m/l=20/24/32 |\n| Typography | fs-caption=12, fs-micro=11, fs-body=14/400, fs-body-l=16, fs-h1=20/500, fs-h2=28 |\n| String | theme=Blue/@alifd/theme-2, version=2.0.0 |\n\n## 17 Component Schema（主按钮 · 门户 CTA）\n\n- ComponentSet：`Button`（Property: `type`=primary/secondary/ghost, `size`=s(20)/m(24)/l(32), `state`=default/hover/selected[部分 Unknown]）\n- primary：fill brand #33b4eb · 白字 12px/400（m 档实测）· radius 500px · pad 0 8px\n- secondary：白底 · 1px #ccc 系边 · 黑字 14px/400-500 · radius 4px（\"设计模式\"截图）\n- ghost/pill：透明底 1px 边 · 14px/700 · radius 500px · h32（\"创建站点\"）\n- 状态：hover-fill #e6e6e6（探针静态值）；pressed/focus Unknown，Figma 中建占位 Variant 并标注\n\n## 18 Code Mapping\n\n```css\n:root{ /* 反推 Token（受限：站方 0 vars，以下全部 Inferred 自 Observed 值） */\n  --text:#222222; --text-sub:#8d9299; --placeholder:#999999;\n  --border:#dcdfe6; --border-strong:#c4c7cc; --border-light:#f2f2f2;\n  --fill-hover:#e6e6e6; --fill-selected:#f2f2f2; --brand:#33b4eb;\n  --r-s:2px; --r-m:4px; --r-l:8px; --r-pill:500px;\n  --shadow-1:0 2px 16px rgba(0,0,0,.12); --shadow-2:0 4px 12px rgba(0,0,0,.12);\n  --font: Roboto,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n}\n```\n- Tailwind 要点：`colors.ink=#222` `colors.brand=#33b4eb` `borderColor.DEFAULT=#dcdfe6` `rounded.pill='500px'` `fontSize.body=['14px','18px']`；Fusion 官方消费侧建议直接引 @alifd/next 主题包而非手写。\n\n## 19 Reconstruction Sheet\n\n| 项 | 具体值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390（仅 PC 布局） |\n| 断点 | max-width 480px(n=12) · 360px(n=2) · min-width 360px(n=2) |\n| 布局 | 左侧栏 ≈368px（截图目测）+ 右内容；Hero 浅蓝插画横幅 h≈864px 级 |\n| 色彩 | text #222 · bg #fff · sub #8d9299/#999 · border #dcdfe6 族 · brand #33b4eb |\n| 字体 | Roboto + NextIcon；w400 主/500 强调/700 大 |\n| 字号 | 8/11/12/14/16/20/28px（Hero ≈72px Inferred） |\n| 间距 | 4/8/12/14/16/20/56/80px |\n| 圆角 | 2/4/8px · 500px 胶囊 · 50% 圆 |\n| 阴影 | 0 2px 16px 与 0 4px 12px rgba(0,0,0,.12) |\n| 按钮 | l: h32 pill 14/700 描边 · m: h24 青底 12/400 pad 0 8px · s: h20 4px 灰底徽标式 |\n| Input | h20/30/38 · 透明底 · 0 边框 · radius 0 |\n| 导航 | 侧栏七项（首页选中灰底）+ 底部创建站点胶囊；顶栏主题选择器/搜索/三链接 |\n| 动效 | Unknown |\n\n## 20 QA / 复刻可行性\n\n- Token 层：Medium（频次表完整但无站方 :root，全部语义映射为 Inferred）\n- 组件层：Medium（按钮 4 类/输入 3 档直采；hover 未捕获真实变化）\n- 断点层：Medium（仅 480/360 两簇，采样页未响应）\n- 风险：①品牌色仅 2 样本，#33b4eb 可能只是引导气泡色而非全站主色；②Hero 大标、侧栏宽度、横幅高度均为目测值；③表格/卡片/弹窗等中后台核心组件未入样。\n- 补采建议：进入 /components 与 /design 路由采样组件 demo；对主题选择器下拉、搜索框做 hover/focus 探针；抓 @alifd/theme-2 的变量文件补齐语义 Token 层。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-023/raw/bg.json` · 演示代码：`背景代码/CN-023-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n|---|---|---|\n| 透明底（有效白） | html `backgroundColor: rgba(0,0,0,0)`、body `backgroundColor: rgba(0,0,0,0)`，均无 backgroundImage → 有效底色为浏览器默认画布白 | `initial.html` / `initial.body` |\n| 线性/径向/锥形渐变 | 不存在 | html/body `backgroundImage: \"\"` |\n| 网格线 / 点阵 | 不存在 | `initial.layers: []`（未捕获任何带背景图案的图层） |\n| 光晕 glow | 不存在 | — |\n| 玻璃拟态 backdrop-filter | 不存在 | `initial.body.backdropFilter: \"\"` |\n| 噪点纹理 | 不存在 | — |\n| 图片底 / 视频底 | 不存在（背景层口径） | `initial.videos: []`；`layers: []` 无图片背景层 |\n| Canvas 动画 | 不存在 | `initial.canvases: []` |\n| 伪元素背景层 | 不存在 | `initial.pseudo: []` |\n| 滚动视差 / 鼠标跟随 / 悬停浮起（背景层） | 不存在 | `reactivity.mouseLayers: []`、`scrollLayers: []` |\n| 固定底 attachment:fixed | 不存在 | `initial.body.backgroundAttachment: \"scroll\"` |\n| @keyframes（背景/变换/滤镜） | 不存在 | `keyframes: []` |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- Inferred：hero 截图中的浅灰横幅（约 #EDEDED±）与其中的细点纹、右侧 3D 立体插画**未出现在 bg.json 任何字段中**，推断为内容图片（`<img>`/`<picture>`）或探针未枚举到的元素实现，非 CSS 背景层；其点阵密度/色值均未实测，**不得按背景效果复用**。\n- Unknown：浅灰横幅的实际 DOM 归属与色值；最终落点 `https://fusion.design/pc/?themeid=2` 的主题参数（themeid=2）对底色的影响。\n- 补采建议：对 hero 横幅节点单独做 DOM 归属探针（elementFromPoint / DOM 树遍历）确认其实现方式。\n\n## 5.3 图层结构\n从底到顶：\n1. **画布底**：html/body 全透明，露出浏览器默认白（站点无显式页面底色）。\n2. **内容层**：左侧白色边栏 + 右侧 hero 区。hero 的浅灰横幅与 3D 插画按现有证据应视为内容资源而非背景效果层。\n3. 其上无背景类浮层/插件层被捕获。\n注：与「纯色底站」的区别在于本站是\"零赋值\"（transparent），复刻时应保留透明语义或显式声明等效白。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无（`mouseLayers: []`，`mouseSpringback: \"returned\"` 无对象）。\n- 滚动响应：无（`scrollLayers: []`）。\n- Canvas 动态绘制：无（无 canvas，`canvasMouseChanged/canvasScrollChanged` 均 false）。\n- 结论：背景零特效、全静态。\n\n## 5.5 响应式行为\n- bg.json 仅 1440×900 一档；无背景相关 @media 可采样（无背景图层、无 keyframes）。\n- demo 已实现：≤768px 收缩留白与字号；底色保持等效白。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n|---|---|---|\n| `--bg-base` | `#ffffff` | 等效底色（实测为透明 rgba(0,0,0,0) 的默认画布白；如需完全一致可改用 `transparent`） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照——demo 白底与原站页面非横幅区域的底色一致（原站 hero 浅灰横幅属内容资源，不在复刻范围）；移动 390×844 demo 截图——白底与卡片布局正常。\n- 未验证：hero 浅灰横幅的实现方式与点阵纹理参数（探针未捕获，标注为推断/未知）；主题切换（themeid）后的底色变化。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/CN-023-demo-*.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-022","title":"MIUI 系统设计案例"},"next":{"id":"CN-024","title":"飞书消息卡片规范"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

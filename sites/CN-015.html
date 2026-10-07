@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>抖音开放平台小程序规范 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>抖音开放平台小程序规范</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#1c5cfb"></span><span style="flex:16.666666666666668;background:#0047f9"></span><span style="flex:16.666666666666668;background:#f64f4f"></span><span style="flex:16.666666666666668;background:#497ffc"></span><span style="flex:16.666666666666668;background:#064cfa"></span><span style="flex:16.666666666666668;background:#001868"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#1c5cfb;color:#fff">抖音</span>
+      <div class="dhead-t">
+        <h1>抖音开放平台小程序规范</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 91.5</span>
+          <span class="org">字节跳动/飞书</span>
+          <span class="chip">内容/企业协作/中后台</span>
+          <span class="kv">正文 <b>17.1k 字</b></span>
+        </div>
+        <p class="dhead-sum">Gradients（关键 6 条）：主按钮渐变 linear-gradient(90deg, rgb(28,92,251), rgb(0,71,249)) ×6；浅蓝底纹 linear-gradient(270deg, …</p>
+        <div class="topics"><span class="chip chip-t">抖音开放平台小程序规范<i>91.5</i></span><span class="chip chip-t">抖音开放平台组件<i>90.85</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://developer.open-douyin.com/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-015-字节跳动·抖音开放平台小程序规范-design-system.md</code> · 总目录编号 CN-015</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#1c5cfb" title="点击复制 #1c5cfb"><span style="background:#1c5cfb"></span><i>#1c5cfb</i></button><button class="swatch" data-hex="#0047f9" title="点击复制 #0047f9"><span style="background:#0047f9"></span><i>#0047f9</i></button><button class="swatch" data-hex="#f64f4f" title="点击复制 #f64f4f"><span style="background:#f64f4f"></span><i>#f64f4f</i></button><button class="swatch" data-hex="#497ffc" title="点击复制 #497ffc"><span style="background:#497ffc"></span><i>#497ffc</i></button><button class="swatch" data-hex="#064cfa" title="点击复制 #064cfa"><span style="background:#064cfa"></span><i>#064cfa</i></button><button class="swatch" data-hex="#001868" title="点击复制 #001868"><span style="background:#001868"></span><i>#001868</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#1c1f23" title="点击复制 #1c1f23"><span style="background:#1c1f23;border:1px solid rgba(0,0,0,.08)"></span><i>#1c1f23</i></button><button class="swatch sw-sm" data-hex="#555b61" title="点击复制 #555b61"><span style="background:#555b61;border:1px solid rgba(0,0,0,.08)"></span><i>#555b61</i></button><button class="swatch sw-sm" data-hex="#161823" title="点击复制 #161823"><span style="background:#161823;border:1px solid rgba(0,0,0,.08)"></span><i>#161823</i></button><button class="swatch sw-sm" data-hex="#f9f9f9" title="点击复制 #f9f9f9"><span style="background:#f9f9f9;border:1px solid rgba(0,0,0,.08)"></span><i>#f9f9f9</i></button><button class="swatch sw-sm" data-hex="#16161a" title="点击复制 #16161a"><span style="background:#16161a;border:1px solid rgba(0,0,0,.08)"></span><i>#16161a</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#f9f9f9"></i>#f9f9f9</b></span><span class="kv">文字 <b><i class="cdot" style="background:#555b61"></i>#555b61</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:22px">22px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:21px">21px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">PingFang</span><span class="chip">MiSans</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>32px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:20px"></b><i>20px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>30px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:112px"></b><i>70px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:153.60000000000002px"></b><i>126px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px / 520px / 380px</b></span><span class="kv">组件条目 <b>≈38</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-015-字节跳动-抖音开放平台小程序规范-设计系统逆向提取" class="lv1">CN-015 字节跳动·抖音开放平台小程序规范 · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-18-共-18-聚类-813-采样" class="lv2">01 Raw Color（Top 18，共 18 聚类 / 813 采样）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录-总量-1046-16-分组-md-box-201-semi-color-10" class="lv2">05 站方 Token（:root 变量摘录，总量 1046，16 分组，md-box 201 / semi-color 104）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system-三层映射" class="lv2">07 Color System（三层映射）</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-button" class="lv2">17 Component Schema（Button）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-015-字节跳动-抖音开放平台小程序规范-设计系统逆向提取">CN-015 字节跳动·抖音开放平台小程序规范 · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://developer.open-douyin.com/ · <a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-app/develop/component/introduction" target="_blank" rel="noopener">https://developer.open-douyin.com/docs/resource/zh-CN/mini-app/develop/component/introduction</a> · 字节跳动/飞书 · 内容/企业协作/中后台 · 中国 · 学习分值 91.5 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（desktop-hero / mobile-hero）· 证据档案 dsx400工作区/sites/CN-015/raw/ 体系识别：<strong>Semi Design（字节跳动）深度定制品牌主题</strong>。证据：1046 条 CSS 变量中 <code class="ic">--semi-*</code> 命名占绝对主体（semi-color 104 条 + semi-blue/red/cyan/grey/lime/pink/teal 各 10 条 + DKBrand 暗色反转阶），语义层 <code class="ic">--semi-color-primary/success/warning/danger/info/link</code> 及 hover/active/disabled/light 全套状态变量为 Semi Design 标准结构；品牌阶 <code class="ic">--semi-brand-4 = rgb(28,92,251) = #1c5cfb</code>（抖音蓝）替换 Semi 默认蓝。Confidence: High</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://developer.open-douyin.com/" target="_blank" rel="noopener">https://developer.open-douyin.com/</a></td><td>200</td><td>开放平台门户首页</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://developer.open-douyin.com/m/" target="_blank" rel="noopener">https://developer.open-douyin.com/m/</a></td><td>200</td><td>移动门户（独立 /m/ 路由）</td></tr><tr><td>secondary</td><td>desktop</td><td><a href="https://developer.open-douyin.com/docs/resource/404" target="_blank" rel="noopener">https://developer.open-douyin.com/docs/resource/404</a></td><td>200</td><td>文档路由（采样落点 404 兜底页）</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-18-共-18-聚类-813-采样">01 Raw Color（Top 18，共 18 聚类 / 813 采样）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role guess</th></tr></thead><tbody><tr><td>#262d34</td><td>1</td><td>325</td><td>40</td><td>深灰蓝 ink/dark 面板</td></tr><tr><td>#1c1f23</td><td>1</td><td>216</td><td>26.6</td><td>近黑文本（Semi grey-9 系）</td></tr><tr><td>#000000</td><td>1</td><td>117</td><td>14.4</td><td>ink/logo</td></tr><tr><td>#ffffff</td><td>0.34</td><td>33</td><td>4.1</td><td>overlay/scrim</td></tr><tr><td>#1c5cfb</td><td>1</td><td>29</td><td>3.6</td><td><strong>品牌蓝</strong>（=--semi-brand-4）</td></tr><tr><td>#ffffff</td><td>1</td><td>24</td><td>3</td><td>surface-light</td></tr><tr><td>#161823</td><td>0.6</td><td>13</td><td>1.6</td><td>抖音黑 scrim</td></tr><tr><td>#1a7c47</td><td>1</td><td>12</td><td>1.5</td><td>绿（success 域）</td></tr><tr><td>#7626f9</td><td>1</td><td>10</td><td>1.2</td><td>紫（数据可视化/点缀）</td></tr><tr><td>#555b61</td><td>1</td><td>6</td><td>0.7</td><td>次级文本</td></tr><tr><td>#6b7075</td><td>1</td><td>4</td><td>0.5</td><td>次级文本</td></tr><tr><td>#f64f4f</td><td>1</td><td>2</td><td>0.2</td><td>红（danger/「重要」标签）</td></tr><tr><td>#064cfa</td><td>1</td><td>1</td><td>0.1</td><td>渐变终点深蓝</td></tr></tbody></table></div>
+<p>Gradients（关键 6 条）：主按钮渐变 <code class="ic">linear-gradient(90deg, rgb(28,92,251), rgb(0,71,249))</code> ×6；浅蓝底纹 <code class="ic">linear-gradient(270deg, rgba(17,70,253,.08), rgba(47,93,255,.08))</code> ×12；白色蒙版渐变 ×12；绿蓝品牌渐变 <code class="ic">linear-gradient(265deg, rgb(32,251,120), rgb(17,70,253))</code> ×1（营销点缀）；蓝紫插画渐变 ×2。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>字族频次：<code class="ic">Inter</code>×724（绝对主导）· <code class="ic">-apple-system-font</code>×71 · <code class="ic">PingFang SC</code>×5 · <strong><code class="ic">DouyinNumber</code>×4</strong>（定制数字字体）· <code class="ic">ui-sans-serif</code>×2 · <code class="ic">MiSans</code>×1</li><li>字重频次：400×660 · 600×83 · 500×58 · 700×6 · 900×5 → <strong>400 主文 + 600 强调</strong>双档制</li><li>字号频次：16px×436（主导）· 12px×141 · 14px×107 · 21px×31 · 18px×29 · 20px×11 · 10px×11 · 15px×10 · 24px×6 · 50px×5 · 36px×4 · 22px×4</li><li>行高频次：24px×424 · 16px×83 · 20px×81 · 21px×58 · 28px×39 · 33px×34 · 22px×18 · 70px×5 · 54px×4</li><li>标题实例（Observed）：案例卡片 h6 12 个全部 16px/w600/lh22/#1c1f23（神州租车/吉利汽车/王者荣耀…）</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th></th><th>聚类(±2px)</th><th>n</th></tr></thead><tbody><tr><td>0</td><td>634</td><td></td><td>3px</td><td>113</td></tr><tr><td>0px 8px</td><td>30</td><td></td><td>24px</td><td>28</td></tr><tr><td>4px 6px</td><td>24</td><td></td><td>12px</td><td>9</td></tr><tr><td>24px</td><td>23</td><td></td><td>32px</td><td>9</td></tr><tr><td>6px 24px</td><td>13</td><td></td><td>70px</td><td>5</td></tr><tr><td>12px 24px</td><td>8</td><td></td><td>126px</td><td>5</td></tr><tr><td>8px 16px</td><td>6</td><td></td><td>16px</td><td>4</td></tr><tr><td>32px 24px</td><td>6</td><td></td><td>Gap：32px(n=2)·24px(n=1)</td><td></td></tr><tr><td>6px 12px</td><td>6</td><td></td><td></td><td></td></tr><tr><td>126px 0px 178px</td><td>5</td><td></td><td></td><td></td></tr><tr><td>70px 0px</td><td>4</td><td></td><td></td><td></td></tr><tr><td>16px 60px</td><td>3</td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>判读：<strong>标准 8pt 网格</strong>（8/16/24/32/60/70/126/178 全落在 8 系）；组件内紧凑 4/6px，容器 24px，区块 70px，hero 纵向 126/178px。Confidence: High。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<p>Radius：0×661 · 2px×49 · 12px×43 · 4px×22 · 20px×18 · 50%×5 · 32px×4 · 3px×4；聚类 3px(n=77) · 12px(n=44) · 20px(n=18) · 32px(n=6) · 50px(n=5) → <strong>双圆角制：控件 2-4px / 卡片与胶囊 12-32px</strong>。</p>
+<p>Border（Top）：<code class="ic">1px solid rgba(0,0,0,.12)</code>×30（默认描边）· <code class="ic">1px solid #e5e7eb</code>×6 · <code class="ic">1px solid #1c5cfb</code>×6（品牌聚焦/主按钮）· <code class="ic">1px solid rgba(28,92,251,0)</code>×6（聚焦前透明品牌边）· <code class="ic">1px solid #cbcbcb</code>×1</p>
+<p>Shadow（Top）：</p>
+<ul><li><code class="ic">rgba(0,0,0,.05) 0 4px 30px 0</code> ×5（大柔光卡片阴影，标志性强弥散）</li><li><code class="ic">rgba(0,0,0,.03) 0 4px 30px 0</code> ×1</li><li><code class="ic">rgba(0,0,0,.15) 0 6px 14px 0</code> ×1（小投影）</li></ul>
+<h2 id="05-站方-token-root-变量摘录-总量-1046-16-分组-md-box-201-semi-color-10">05 站方 Token（:root 变量摘录，总量 1046，16 分组，md-box 201 / semi-color 104）</h2>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value</th></tr></thead><tbody><tr><td>--semi-brand-0 → 9</td><td>0,24,108 → 3,36,144 → 9,52,180 → 18,71,215 → <strong>28,92,251</strong> → 73,127,252 → 118,161,253 → 163,194,253 → 209,225,254 → 237,243,255（10 阶 RGB 三元组）</td></tr><tr><td>--semi-DKBrand-0 → 9</td><td>同阶反转（暗色主题用）</td></tr><tr><td>--semi-color-primary</td><td>rgba(var(--semi-brand-5), 1)</td></tr><tr><td>--semi-color-primary-hover / active</td><td>brand-6 / brand-7</td></tr><tr><td>--semi-color-primary-disabled</td><td>brand-2</td></tr><tr><td>--semi-color-primary-light-default/hover/active</td><td>brand-5 @ 0.2/0.3/0.4</td></tr><tr><td>--semi-color-info / link</td><td>rgba(var(--semi-blue-5), 1)</td></tr><tr><td>--semi-color-success / warning / danger</td><td>green-5 / orange-5 / red-5</td></tr><tr><td>--semi-color-danger-hover / active</td><td>red-6 / red-7</td></tr><tr><td>--semi-color-text-0/1/2/3</td><td>grey-9 @ 1/0.8/0.6/0.35</td></tr><tr><td>--semi-color-fill-0/1/2</td><td>white @ 0.05/0.09/0.13（暗色填充系）</td></tr><tr><td>--semi-color-bg-0/1/2</td><td>rgba(22,22,26)/rgba(35,36,41)/rgba(53,54,60)（暗色背景阶）</td></tr><tr><td>--semi-color-border</td><td>rgba(white, 0.08)（暗色）</td></tr><tr><td>--semi-color-overlay-bg</td><td>rgba(22,22,26, 0.6)</td></tr><tr><td>--semi-color-focus-border</td><td>brand-5</td></tr><tr><td>--semi-color-disabled-text</td><td>grey-9 @ 0.35</td></tr><tr><td>--semi-color-data-0→19</td><td>20 色数据可视化色板（蓝/青/橙/绿/紫/黄/粉…明暗成对）</td></tr><tr><td>--semi-color-brand-opacity-8/12</td><td>blue-5 @ 0.08/0.12（浅蓝底纹 token）</td></tr><tr><td>--semi-color-white-opacity-10/20/50/80</td><td>白色多阶透明</td></tr></tbody></table></div>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-primary</td><td>#1c5cfb（rgb 28,92,251 = brand-4；语义层指向 brand-5 73,127,252）</td><td>渐变起点为实测按钮色</td><td>High</td></tr><tr><td>color-primary-end</td><td>#064cfa 附近（rgb 0,71,249 渐变终点）</td><td>主按钮渐变终点</td><td>High</td></tr><tr><td>text-1</td><td>#1c1f23</td><td>grey-9 系主文本</td><td>High</td></tr><tr><td>text-2</td><td>#555b61 / #6b7075</td><td>次级文本</td><td>High</td></tr><tr><td>border</td><td>rgba(0,0,0,.12)</td><td>默认控件描边</td><td>High</td></tr><tr><td>radius-control</td><td>2-4px</td><td>按钮/输入</td><td>High</td></tr><tr><td>radius-card</td><td>12px / 20px / 32px</td><td>卡片/胶囊/大容器</td><td>High</td></tr><tr><td>space-unit</td><td>8pt（8/16/24/32）</td><td>全站栅格</td><td>High</td></tr><tr><td>shadow-card</td><td><code class="ic">0 4px 30px rgba(0,0,0,.05)</code></td><td>弥散卡片阴影</td><td>High</td></tr><tr><td>font-brand</td><td>Inter + DouyinNumber</td><td>西文/数字</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system-三层映射">07 Color System（三层映射）</h2>
+<ul><li><strong>Primitive</strong>：brand 10 阶（0 深夜蓝 #001868 → 4 #1c5cfb → 5 #497ffc → 9 浅雾蓝 #edf3ff）+ grey 10 阶 + data 20 色 + 各色相 10 阶（blue/red/cyan/grey/lime/pink/teal）；<strong>暗色主题全套 DKBrand/bg/fill/border 变量在库</strong></li><li><strong>Semantic</strong>：primary=brand-5、info/link=blue-5、success=green-5、warning=orange-5、danger=red-5；每语义色带 hover(+1 阶)/active(+2 阶)/disabled(-3 阶)/light(0.2/0.3/0.4 透明度) 完整状态族——Semi 标准语义网络，Observed</li><li><strong>Component</strong>：主按钮=brand 渐变白字；导航/文字 hover=brand-4 蓝字 + grey fill 0.05；「重要」标签=#f64f4f 红底白字（截图 Observed）；公告栏浅蓝底 brand-opacity-8；scrim 用 #161823@0.6</li></ul>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Size</th><th>Weight</th><th>LH</th><th>用途（证据）</th></tr></thead><tbody><tr><td>Hero Display</td><td>50px</td><td>700/900</td><td>70px</td><td>首屏大标「新手必看！个人开发者专属指引」</td></tr><tr><td>H1 区块标题</td><td>36px</td><td>600</td><td>54px</td><td>「多种开放形态 助力合作伙伴高效变现」</td></tr><tr><td>H2</td><td>24px</td><td>600</td><td>33px</td><td>子区块标题</td></tr><tr><td>H3</td><td>21/20px</td><td>600</td><td>28px</td><td>卡片组标题</td></tr><tr><td>H4/卡片题</td><td>18px</td><td>600</td><td>28px</td><td>方案标题/hero 按钮 f18</td></tr><tr><td>Body</td><td>16px</td><td>400</td><td>24px</td><td>正文绝对主导（n=436）</td></tr><tr><td>Small</td><td>14px</td><td>400</td><td>22px</td><td>辅助正文（n=107）</td></tr><tr><td>Caption</td><td>12px / 10px</td><td>400</td><td>16-20px</td><td>标注/角标（n=152）</td></tr><tr><td>数字</td><td>DouyinNumber</td><td>-</td><td>-</td><td>数据强调（Observed ×4）</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>判断：<strong>严格 8pt 系</strong>（+4pt 半档）。档位表：space-1=4 / space-1.5=6 / space-2=8 / space-3=12 / space-4=16 / space-6=24 / space-8=32 / space-lg=60 / section=70 / hero=126+178。按钮 padding 常量对：<code class="ic">6px 12px</code>（sm）、<code class="ic">16px 60px</code>（xl 营销按钮）。Confidence: High（n&gt;640 直接值）。</p>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed 形态（desktop+mobile 截图 + DATA.md）</th></tr></thead><tbody><tr><td>顶部导航</td><td>白底：抖音音符 logo + 黑色圆角 chip「开放平台」+ 5 个下拉菜单项 + 搜索 icon + 「控制台」文字钮 + 「登录｜注册」品牌蓝主按钮 h32 r3</td></tr><tr><td>Hero 轮播</td><td>浅蓝 3D 插画横幅（喇叭/铅笔），50px 黑色大标 + 副题 + 蓝按钮 h44「点击解锁」+ 底部 5 个指示 tab（激活项黑色加粗+蓝下划线）</td></tr><tr><td>公告条</td><td>「平台公告」+ 两条带日期公告 + 红色「重要」小标签 + 「查看更多&gt;」</td></tr><tr><td>图标导航组</td><td>5 个「图标+文字」tab（抖音开放能力SDK/小程序/小游戏/直播小玩法/SDK），激活黑色+短下划线，未激活灰</td></tr><tr><td>手机 mockup 容器</td><td>内容区嵌真机截图卡片</td></tr><tr><td>主按钮</td><td>品牌蓝渐变实心：h38 f16/600 p6/12（查看详情×5）、h44 f15/600（点击解锁）、h60-62 f18/600 p16/60（全部解决方案/全部案例/接入平台）</td></tr><tr><td>幽灵/深色按钮</td><td>h44 透明底 r4 f15/600（快速入驻等 ×5，置于插画上）</td></tr><tr><td>移动端胶囊按钮</td><td>「立即体验」大圆角胶囊（radius 32px 级）蓝渐变</td></tr><tr><td>移动端分段切换</td><td>横向滚动 pill tab，激活白底胶囊黑字</td></tr><tr><td>大圆角卡片</td><td>移动端内容卡 radius 20px+ 白底弥散阴影</td></tr><tr><td>案例卡片</td><td>h6 16px/600 标题 + 描述（12 个实例）</td></tr><tr><td>浮动助手</td><td>右下机器人「开发者助手」气泡 + 蓝色圆形客服按钮</td></tr><tr><td>表格/表单</td><td>Not Observed（门户页无实例）</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>证据</th><th>结果</th></tr></thead><tbody><tr><td>导航项 hover</td><td>探针：color rgb(28,31,35) → rgb(28,92,251)，bg → rgba(46,50,56,.05)，radius 3px</td><td>变品牌蓝 + 5% 灰底，无位移。Observed</td></tr><tr><td>按钮 hover/active</td><td>语义变量 primary-hover=brand-6 / active=brand-7</td><td>Inferred（结构 Observed，渲染未探针）</td></tr><tr><td>输入聚焦</td><td>--semi-color-focus-border=brand-5；边框 #1c5cfb 与 #1c5cfb@0 成对出现（聚焦前透明）</td><td>Inferred：聚焦显品牌描边</td></tr><tr><td>禁用</td><td>--semi-color-disabled-text=grey-9@0.35</td><td>Inferred（无页面实例）</td></tr><tr><td>遮罩</td><td>--semi-color-overlay-bg=rgba(22,22,26,.6)；#161823@0.6 渲染出现</td><td>Observed</td></tr><tr><td>暗色主题</td><td>DKBrand/bg-0..2/fill/border 变量全套</td><td>Inferred（变量库完整，页面亮色为主）</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：Semi 语义网络（每个语义色带 hover/active/disabled/light 四态族）是业界最完整的治理样本；品牌 10 阶用 RGB 三元组存储（<code class="ic">rgba(var(--semi-brand-4),1)</code> 可任意合成透明度）；8pt 间距纪律严格。</li><li><strong>Merge</strong>：radius 出现 12.48px/31.2px/83.2px 等小数漂移值（各×1），建议吸附 12/32/84 档；文本灰 #555b61/#6b7075 与 text-2/text-3 透明度制并存，建议归一到透明度体系。</li><li><strong>Normalize</strong>：暗色 token 与亮色渲染混在一套 :root（bg-0..2 为暗色值而页面亮色），需 theme class 切换纪律；<code class="ic">0px</code> 字号实例 ×16 为无效样式残留。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>主色双定义</td><td>语义层 primary=brand-5(73,127,252) 但按钮实渲染 brand-4 渐变起点 #1c5cfb</td><td>Medium</td><td>统一 primary 指向</td></tr><tr><td>小数圆角漂移</td><td>12.48/31.2/83.2px 各×1</td><td>Low</td><td>吸附整数档</td></tr><tr><td>0px 字号残留</td><td>字号表 0px×16、行高 0px×37</td><td>Low</td><td>清理无效样式</td></tr><tr><td>灰阶双制</td><td>直接灰值 vs grey-9 透明度体系并存</td><td>Low</td><td>收敛透明度制</td></tr><tr><td>双主题就绪未启用</td><td>DKBrand 全套变量 vs 页面亮色</td><td>Info</td><td>预留暗色切换</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>品牌渐变行动色</strong>——主按钮一律 <code class="ic">90deg #1c5cfb→#0047f9</code> 渐变白字，纯色仅小按钮（Evidence: §03 Gradients + 按钮表；High）。</li><li><strong>双圆角哲学</strong>——工具控件 2-4px 锐利、内容容器 12-32px 柔和，功能与内容视觉分离（Evidence: §04；High）。</li><li><strong>大弥散阴影</strong>——<code class="ic">0 4px 30px rgba(0,0,0,.05)</code> 代替实线分割，营造轻盈卡片（Evidence: §04 ×5；High）。</li><li><strong>8pt 网格 + 超大 hero 留白</strong>——组件 8-32、区块 70、hero 126/178（Evidence: §03；High）。</li><li><strong>字节系西文主导排版</strong>——Inter 为第一字族，中文 PingFang 回退，数字走定制 DouyinNumber（Evidence: §02；High）。</li><li><strong>黑强对比标题</strong>——50px/700-900 hero 标题 #1c1f23，信息层级靠字重跳变（400→600）而非色彩（Evidence: §02/§11；High）。</li><li><strong>状态即变量</strong>——hover/active/disabled/light 全部 token 化，交互态从不手写（Evidence: §05；High）。</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:     抖音蓝 #1c5cfb → #0047f9 渐变 / brand 10 阶 / 文本 #1c1f23·#555b61 / 描边 rgba(0,0,0,.12) / scrim #161823@.6 / 语义四态族
+Typography: Inter（+DouyinNumber 数字+PingFang 回退）；Hero 50/700/70 → H1 36/600/54 → H3 21/600/28 → Body 16/400/24 → Small 14 → Caption 12
+Spacing:   8pt：4/6/8/12/16/24/32/60；区块 70；hero 126×178；按钮 6×12（sm）/16×60（xl）
+Radius:    控件 2-4px / 卡片 12px / 大卡 20px / 胶囊 32px+ / 圆 50%
+Layout:    desktop 白色顶栏 + 浅蓝渐变 hero 全幅 + 白色内容区（容器断点 1204/1360/1536/1580/1800）；mobile 独立 /m/ 单列大圆角卡流
+Component: 渐变主按钮三尺寸（38/44/62）；透明幽灵按钮置于插画上；pill 分段切换；h6 卡片；公告条；浮动客服
+Interaction: hover=品牌蓝+5%灰底无位移；focus=品牌描边；overlay 60% 抖音黑
+Motion:    Unknown（未捕获 transition；轮播指示器暗示自动轮播，Inferred）
+Content:   「开放形态-能力-案例」三段式营销叙事；案例 h6 卡片阵列；公告/合规信息前置
+Brand:     抖音音符 logo+黑色 chip「开放平台」；蓝=平台行动、黑=字节系庄重、浅蓝渐变底纹=开发者科技感</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<ul><li>Collection <code class="ic">semi/Brand</code>：brand.0-9 十阶（#001868/#032490/#0934b4/#1247d7/#1c5cfb/#497ffc/#76a1fd/#a3c2fd/#d1e1fe/#edf3ff）+ DKBrand 反转阶</li><li>Collection <code class="ic">semi/Semantic</code>：primary/info/link/success/warning/danger ×（default/hover/active/disabled/light-default/light-hover/light-active）</li><li>Collection <code class="ic">semi/Data</code>：data.0-19 可视化 20 色</li><li>Collection <code class="ic">semi/Number</code>：radius.2=2 / radius.4=4 / radius.12=12 / radius.20=20 / radius.32=32；space.4=4 / space.8=8 / space.16=16 / space.24=24 / space.32=32 / space.70=70</li><li>Collection <code class="ic">semi/String</code>：font.sans=&quot;Inter, -apple-system-font, 'PingFang SC', sans-serif&quot;、font.number=&quot;DouyinNumber&quot;</li></ul>
+<h2 id="17-component-schema-button">17 Component Schema（Button）</h2>
+<ul><li>Component Set <code class="ic">Semi Button (Douyin Brand)</code>，Properties：<code class="ic">type</code> = primary(渐变) | ghost(透明+白字，置插画) | tertiary(文字) | danger；<code class="ic">size</code> = sm(h32,r3,f14) | md(h38,f16,p6/12) | lg(h44,f15/600) | xl(h60-62,f18/600,p16/60)</li><li>primary：fill=linear-gradient(90deg,#1c5cfb,#0047f9)、白字 600、radius 4、hover→brand-6、active→brand-7（Inferred 自语义 token）</li><li>States 全套从 --semi-color-primary-* 变量直填 Figma Variants</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --dy-brand:#1c5cfb; --dy-brand-deep:#0047f9;
+  --dy-gradient:linear-gradient(90deg,#1c5cfb,#0047f9);
+  --dy-text-1:#1c1f23; --dy-text-2:#555b61; --dy-border:rgba(0,0,0,.12);
+  --dy-scrim:rgba(22,22,26,.6);
+  --dy-shadow-card:0 4px 30px rgba(0,0,0,.05);
+  --dy-radius-card:12px; --dy-radius-pill:32px;
+}</code></pre>
+<p>Tailwind 要点：<code class="ic">colors:{brand:{DEFAULT:'#1c5cfb',deep:'#0047f9',50:'#edf3ff',600:'#497ffc'}}</code>；<code class="ic">backgroundImage:{brand:'linear-gradient(90deg,#1c5cfb,#0047f9)'}</code>；<code class="ic">borderRadius:{control:'4px',card:'12px',xl:'20px',pill:'32px'}</code>；<code class="ic">fontFamily:{sans:['Inter','-apple-system-font','PingFang SC','sans-serif']}</code>；引入 Inter 可变字重字体。</p>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390</td></tr><tr><td>MaxWidth</td><td>内容容器约 1204-1360px（断点提示 Inferred）；hero 全幅通栏</td></tr><tr><td>栅格</td><td>8pt；内容五列图标 tab 均分（截图 Observed）</td></tr><tr><td>色彩</td><td>bg #fff / hero 浅蓝渐变 rgba(17,70,253,.08) / 文本 #1c1f23·#555b61 / 主色渐变 #1c5cfb→#0047f9 / 红标签 #f64f4f / scrim #161823@.6</td></tr><tr><td>字体</td><td>Inter + PingFang SC；Hero 50/700/70、H1 36/600/54、卡片题 16/600/22、Body 16/400/24、Caption 12</td></tr><tr><td>间距</td><td>组件 6/8/12/16/24；区块 32/70；hero 126/178</td></tr><tr><td>圆角</td><td>控件 2-4px；卡片 12px；大卡 20px；移动胶囊 32px；chip 3px</td></tr><tr><td>阴影</td><td><code class="ic">0 4px 30px rgba(0,0,0,.05)</code>（卡片）；<code class="ic">0 6px 14px rgba(0,0,0,.15)</code>（小浮层）</td></tr><tr><td>按钮</td><td>primary 渐变 r4：md h38 f16 p6/12、lg h44 f15、xl h62 f18 p16/60；ghost 透明 r4；顶栏登录钮 h32 r3 f14/600</td></tr><tr><td>Input</td><td>Not Observed（门户无表单；聚焦描边 #1c5cfb Inferred 自 token）</td></tr><tr><td>导航</td><td>顶栏白底（高约 84px，截图比例 Inferred）：logo+黑 chip+下拉菜单+搜索+控制台+蓝色登录钮；移动 /m/ 独立版式</td></tr><tr><td>动效</td><td>Unknown（建议 0.2s ease 色彩过渡 + 轮播 5s 自动切换，标注 Inferred）</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：<strong>High</strong>——1046 条变量、brand 十阶全值、语义四态族完整可直接建库。</li><li>组件层：Medium-High——按钮 14 实例、导航/卡片/公告截图清晰；表单/表格/弹层需补采文档站。</li><li>断点层：Medium——576/768/992/1200/1600 标准五档 + 1204-1800 容器档并存，需按页面归组。</li><li>风险：primary 语义值（brand-5）与实渲染（brand-4 渐变）存在一阶偏差，复刻以渐变实测值为准；移动端为独立 /m/ 路由，与 desktop 非同一响应式体系。</li><li>补采建议：抓 docs 组件页（Button/Input/Table 实态）与暗色主题渲染页；对 xl 按钮 hover 态补探针。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-015/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-015-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底</td><td>html/body 均 <code class="ic">rgb(249, 249, 249)</code></td><td><code class="ic">initial.html/body.backgroundColor</code></td></tr><tr><td>图片底（hero 大图轮播）</td><td><code class="ic">.semi-dy-open-carousel</code> 1440×520 @ y=60；共 5 组 slide，每组含 <code class="ic">div.bg-center.bg-no-repeat</code>（absolute，<code class="ic">background-size: 1440px 600px</code>，<code class="ic">background-position: 50% 50%</code>，no-repeat，居中裁切）+ <code class="ic">img.absolute.h-full</code>（1440×520 整幅图）；当前 slide <code class="ic">opacity: 1</code>、其余 4 组 <code class="ic">opacity: 0</code>（opacity 交叉淡化，非位移切换）</td><td><code class="ic">initial.layers[1]</code>、<code class="ic">layers[3..32]</code></td></tr><tr><td>内容列</td><td><code class="ic">div.w-wrapper.h-full</code> 1200×520 @ x=120，<code class="ic">z-index: 1</code>（叠于轮播图层之上）</td><td><code class="ic">layers[8]</code></td></tr><tr><td>视频元素（卡内，非整幅背景）</td><td>2 个 <code class="ic">&lt;video&gt;</code>：250×543（竖屏手机比例），<code class="ic">muted: true</code>、<code class="ic">loop: true</code>、<code class="ic">autoplay: false</code>、absolute、opacity 1；src 为 bytednsdoc 静态资源 mp4</td><td><code class="ic">initial.videos[0..1]</code></td></tr><tr><td>次屏卡片底</td><td><code class="ic">div.relative.mx-auto</code> 1200×848 @ y=580，<code class="ic">rgb(248, 248, 248)</code></td><td><code class="ic">layers[33]</code></td></tr><tr><td>线性/径向/锥形渐变</td><td>不存在</td><td><code class="ic">layers[*].backgroundImage</code> 全空</td></tr><tr><td>网格线 / 点阵</td><td>不存在</td><td>无 backgroundImage / maskImage</td></tr><tr><td>光晕 glow / 玻璃拟态</td><td>不存在</td><td>filter/boxShadow/backdropFilter 全空</td></tr><tr><td>噪点纹理</td><td>不存在</td><td>无纹理来源</td></tr><tr><td>Canvas 动画</td><td>不存在</td><td><code class="ic">initial.canvases</code> 0 条</td></tr><tr><td>伪元素背景 / CSS 背景关键帧</td><td>不存在</td><td><code class="ic">initial.pseudo</code> 0 条、<code class="ic">keyframes</code> 0 条</td></tr><tr><td>鼠标跟随 / 滚动视差</td><td>不存在</td><td><code class="ic">mouseLayers</code>/<code class="ic">scrollLayers</code> 仅命中轮播层（见 5.4）</td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>Inferred（demo 占位值，非实测）：slide 淡入淡出过渡时长（demo 默认 500ms）与自动播放间隔（demo 默认 5000ms）——探针未捕获到任何 animation/keyframes，轮播由 JS 驱动，时长无法从计算样式读出。</li><li>Unknown：<code class="ic">reactivity.mouseLayers</code> 命中 <code class="ic">div.bg-center.bg-no-repeat</code> 时具体变化的属性名未记录（对照 hero 与 bgmove 截图画面相同，疑似轮播计时器导致的 opacity 翻转，而非鼠标特效）。</li><li>Unknown：slide 图片真实 URL（图片经 <code class="ic">&lt;img&gt;</code> 加载，bg.json 未记录 src）；<code class="ic">&lt;video&gt;</code> autoplay=false 的实际触发方式（hover / 进入视口 / 点击）。</li><li>次屏 <code class="ic">rgb(248,248,248)</code> 卡片容器与 hero 下沿的衔接层未深挖。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>自底向上：<code class="ic">html/body</code>（#f9f9f9）→ 60px 顶部导航区 → <code class="ic">.semi-dy-open-carousel</code>（1440×520，overflow hidden）→ 内部 5 组 slide 绝对定位堆叠（每组：<code class="ic">bg-center</code> 背景层 + <code class="ic">img.absolute.h-full</code> 整幅图 + 文案 span），非当前组 opacity 0 → <code class="ic">w-wrapper</code> 内容列（1200px，z-index 1，承载标题/CTA/底部 5 个文字 tab 指示器）→ hero 之下回到 #f9f9f9 底，次屏为 1200px 宽 <code class="ic">rgb(248,248,248)</code> 卡片容器，内含竖屏 <code class="ic">&lt;video&gt;</code>（250×543）能力卡。背景效果 = &quot;纯色底 + 大图轮播带&quot;；视频属于卡片内容层，不是整幅页面背景。</p>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：<code class="ic">mouseLayers: [&quot;div.bg-center.bg-no-repeat&quot;]</code>，且 <code class="ic">mouseSpringback: &quot;returned&quot;</code>（移开后复原）——命中的是轮播背景层，但对照截图无视角/位移变化，判定为<strong>非鼠标跟随</strong>，更像轮播自动播放引起的样式翻转。</li><li>滚动响应：<code class="ic">scrollLayers</code> 命中同一层，同理非视差。</li><li>Canvas：无（<code class="ic">canvasMouseChanged/canvasScrollChanged = false</code>）。</li><li>动效类型判定：opacity 交叉淡化轮播（触发型/定时型），springback 复原佐证其为时间驱动而非指针驱动。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<p>采样视口 1440×900（dpr 1.5）；≤768px 未在本次探针内采样。已知移动端为独立 <code class="ic">/m/</code> 路由（见本 MD 前文阶段记录），hero 变为整幅浅蓝紫底 + 卡片式内容。demo 已实现：≤768px hero 带降高（520px → 380px）、背景裁切收窄（1440×600 → 780×360）、tab 指示器换行，并保留 <code class="ic">prefers-reduced-motion</code> 停播轮播。</p>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">rgb(249, 249, 249)</code></td><td>页面底色</td></tr><tr><td><code class="ic">--hero-h</code></td><td><code class="ic">520px</code></td><td>hero 轮播带高度（实测 rect.h）</td></tr><tr><td><code class="ic">--slide-bg-w / --slide-bg-h</code></td><td><code class="ic">1440px / 600px</code></td><td>slide 背景裁切尺寸（实测 background-size）</td></tr><tr><td><code class="ic">--slide-bg-pos</code></td><td><code class="ic">50% 50%</code></td><td>slide 背景居中裁切位置（实测）</td></tr><tr><td><code class="ic">--slide-idle-opacity</code></td><td><code class="ic">0</code></td><td>非当前 slide 透明度（实测）</td></tr><tr><td><code class="ic">--nav-h</code></td><td><code class="ic">60px</code></td><td>hero 顶部导航高度偏移（实测 y 起点）</td></tr><tr><td><code class="ic">--content-max</code></td><td><code class="ic">1200px</code></td><td>内容列宽度（实测 w-wrapper）</td></tr><tr><td><code class="ic">--fade-duration</code></td><td><code class="ic">500ms</code>（推断）</td><td>slide 淡化过渡时长</td></tr><tr><td><code class="ic">--interval</code></td><td><code class="ic">5000ms</code>（推断）</td><td>自动播放间隔</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——demo 底色 rgb(249,249,249)、hero 带 520px 高、浅蓝主色调与 tab 指示器位置同原站 hero 一致；demo 中 slide 以同色调渐变占位（原站为 3D 插画照片图，图片资产未在 bg.json 记录，无法引用，结构/尺寸/切换方式为实测还原）；移动 390×844 demo 截图——降高 hero + 换行 tab 正常，无遮挡。</li><li>未验证：真实插画图片观感、fade/interval 实际手感（推断值）、<code class="ic">&lt;video&gt;</code> 触发播放行为、移动端 /m/ 路由背景。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-015-demo-*.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-014.html">‹ Zan Design System</a>
+    <a class="pn-a pn-r" href="sites/CN-016.html">凹凸实验室 AT UI ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-015","title":"抖音开放平台小程序规范","palette":["#1c5cfb","#0047f9","#f64f4f","#497ffc","#064cfa","#001868"],"fonts":["Inter","PingFang","MiSans"],"radii":["4px","32px","12px","20px","3px","30px","2px","6px"],"spaces":["24px","6px","12px","16px","32px","70px","8px","126px","60px","2px"],"dark":false,"canvas":"#f9f9f9","ink":"#555b61"};
+window.DSA_MD="# CN-015 字节跳动·抖音开放平台小程序规范 · 设计系统逆向提取\n\n> 目标：https://developer.open-douyin.com/ · https://developer.open-douyin.com/docs/resource/zh-CN/mini-app/develop/component/introduction · 字节跳动/飞书 · 内容/企业协作/中后台 · 中国 · 学习分值 91.5\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（desktop-hero / mobile-hero）· 证据档案 dsx400工作区/sites/CN-015/raw/\n> 体系识别：**Semi Design（字节跳动）深度定制品牌主题**。证据：1046 条 CSS 变量中 `--semi-*` 命名占绝对主体（semi-color 104 条 + semi-blue/red/cyan/grey/lime/pink/teal 各 10 条 + DKBrand 暗色反转阶），语义层 `--semi-color-primary/success/warning/danger/info/link` 及 hover/active/disabled/light 全套状态变量为 Semi Design 标准结构；品牌阶 `--semi-brand-4 = rgb(28,92,251) = #1c5cfb`（抖音蓝）替换 Semi 默认蓝。Confidence: High\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://developer.open-douyin.com/ | 200 | 开放平台门户首页 |\n| primary | mobile 390 | https://developer.open-douyin.com/m/ | 200 | 移动门户（独立 /m/ 路由） |\n| secondary | desktop | https://developer.open-douyin.com/docs/resource/404 | 200 | 文档路由（采样落点 404 兜底页） |\n\n## 01 Raw Color（Top 18，共 18 聚类 / 813 采样）\n\n| HEX | Alpha | Count | Share% | Role guess |\n|---|---|---|---|---|\n| #262d34 | 1 | 325 | 40 | 深灰蓝 ink/dark 面板 |\n| #1c1f23 | 1 | 216 | 26.6 | 近黑文本（Semi grey-9 系） |\n| #000000 | 1 | 117 | 14.4 | ink/logo |\n| #ffffff | 0.34 | 33 | 4.1 | overlay/scrim |\n| #1c5cfb | 1 | 29 | 3.6 | **品牌蓝**（=--semi-brand-4） |\n| #ffffff | 1 | 24 | 3 | surface-light |\n| #161823 | 0.6 | 13 | 1.6 | 抖音黑 scrim |\n| #1a7c47 | 1 | 12 | 1.5 | 绿（success 域） |\n| #7626f9 | 1 | 10 | 1.2 | 紫（数据可视化/点缀） |\n| #555b61 | 1 | 6 | 0.7 | 次级文本 |\n| #6b7075 | 1 | 4 | 0.5 | 次级文本 |\n| #f64f4f | 1 | 2 | 0.2 | 红（danger/「重要」标签） |\n| #064cfa | 1 | 1 | 0.1 | 渐变终点深蓝 |\n\nGradients（关键 6 条）：主按钮渐变 `linear-gradient(90deg, rgb(28,92,251), rgb(0,71,249))` ×6；浅蓝底纹 `linear-gradient(270deg, rgba(17,70,253,.08), rgba(47,93,255,.08))` ×12；白色蒙版渐变 ×12；绿蓝品牌渐变 `linear-gradient(265deg, rgb(32,251,120), rgb(17,70,253))` ×1（营销点缀）；蓝紫插画渐变 ×2。\n\n## 02 Raw Typography\n\n- 字族频次：`Inter`×724（绝对主导）· `-apple-system-font`×71 · `PingFang SC`×5 · **`DouyinNumber`×4**（定制数字字体）· `ui-sans-serif`×2 · `MiSans`×1\n- 字重频次：400×660 · 600×83 · 500×58 · 700×6 · 900×5 → **400 主文 + 600 强调**双档制\n- 字号频次：16px×436（主导）· 12px×141 · 14px×107 · 21px×31 · 18px×29 · 20px×11 · 10px×11 · 15px×10 · 24px×6 · 50px×5 · 36px×4 · 22px×4\n- 行高频次：24px×424 · 16px×83 · 20px×81 · 21px×58 · 28px×39 · 33px×34 · 22px×18 · 70px×5 · 54px×4\n- 标题实例（Observed）：案例卡片 h6 12 个全部 16px/w600/lh22/#1c1f23（神州租车/吉利汽车/王者荣耀…）\n\n## 03 Raw Spacing\n\n| Padding raw | Count | | 聚类(±2px) | n |\n|---|---|---|---|---|\n| 0 | 634 | | 3px | 113 |\n| 0px 8px | 30 | | 24px | 28 |\n| 4px 6px | 24 | | 12px | 9 |\n| 24px | 23 | | 32px | 9 |\n| 6px 24px | 13 | | 70px | 5 |\n| 12px 24px | 8 | | 126px | 5 |\n| 8px 16px | 6 | | 16px | 4 |\n| 32px 24px | 6 | | Gap：32px(n=2)·24px(n=1) | |\n| 6px 12px | 6 | | | |\n| 126px 0px 178px | 5 | | | |\n| 70px 0px | 4 | | | |\n| 16px 60px | 3 | | | |\n\n判读：**标准 8pt 网格**（8/16/24/32/60/70/126/178 全落在 8 系）；组件内紧凑 4/6px，容器 24px，区块 70px，hero 纵向 126/178px。Confidence: High。\n\n## 04 Raw Radius / Border / Shadow\n\nRadius：0×661 · 2px×49 · 12px×43 · 4px×22 · 20px×18 · 50%×5 · 32px×4 · 3px×4；聚类 3px(n=77) · 12px(n=44) · 20px(n=18) · 32px(n=6) · 50px(n=5) → **双圆角制：控件 2-4px / 卡片与胶囊 12-32px**。\n\nBorder（Top）：`1px solid rgba(0,0,0,.12)`×30（默认描边）· `1px solid #e5e7eb`×6 · `1px solid #1c5cfb`×6（品牌聚焦/主按钮）· `1px solid rgba(28,92,251,0)`×6（聚焦前透明品牌边）· `1px solid #cbcbcb`×1\n\nShadow（Top）：\n- `rgba(0,0,0,.05) 0 4px 30px 0` ×5（大柔光卡片阴影，标志性强弥散）\n- `rgba(0,0,0,.03) 0 4px 30px 0` ×1\n- `rgba(0,0,0,.15) 0 6px 14px 0` ×1（小投影）\n\n## 05 站方 Token（:root 变量摘录，总量 1046，16 分组，md-box 201 / semi-color 104）\n\n| Variable | Value |\n|---|---|\n| --semi-brand-0 → 9 | 0,24,108 → 3,36,144 → 9,52,180 → 18,71,215 → **28,92,251** → 73,127,252 → 118,161,253 → 163,194,253 → 209,225,254 → 237,243,255（10 阶 RGB 三元组） |\n| --semi-DKBrand-0 → 9 | 同阶反转（暗色主题用） |\n| --semi-color-primary | rgba(var(--semi-brand-5), 1) |\n| --semi-color-primary-hover / active | brand-6 / brand-7 |\n| --semi-color-primary-disabled | brand-2 |\n| --semi-color-primary-light-default/hover/active | brand-5 @ 0.2/0.3/0.4 |\n| --semi-color-info / link | rgba(var(--semi-blue-5), 1) |\n| --semi-color-success / warning / danger | green-5 / orange-5 / red-5 |\n| --semi-color-danger-hover / active | red-6 / red-7 |\n| --semi-color-text-0/1/2/3 | grey-9 @ 1/0.8/0.6/0.35 |\n| --semi-color-fill-0/1/2 | white @ 0.05/0.09/0.13（暗色填充系） |\n| --semi-color-bg-0/1/2 | rgba(22,22,26)/rgba(35,36,41)/rgba(53,54,60)（暗色背景阶） |\n| --semi-color-border | rgba(white, 0.08)（暗色） |\n| --semi-color-overlay-bg | rgba(22,22,26, 0.6) |\n| --semi-color-focus-border | brand-5 |\n| --semi-color-disabled-text | grey-9 @ 0.35 |\n| --semi-color-data-0→19 | 20 色数据可视化色板（蓝/青/橙/绿/紫/黄/粉…明暗成对） |\n| --semi-color-brand-opacity-8/12 | blue-5 @ 0.08/0.12（浅蓝底纹 token） |\n| --semi-color-white-opacity-10/20/50/80 | 白色多阶透明 |\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-primary | #1c5cfb（rgb 28,92,251 = brand-4；语义层指向 brand-5 73,127,252） | 渐变起点为实测按钮色 | High |\n| color-primary-end | #064cfa 附近（rgb 0,71,249 渐变终点） | 主按钮渐变终点 | High |\n| text-1 | #1c1f23 | grey-9 系主文本 | High |\n| text-2 | #555b61 / #6b7075 | 次级文本 | High |\n| border | rgba(0,0,0,.12) | 默认控件描边 | High |\n| radius-control | 2-4px | 按钮/输入 | High |\n| radius-card | 12px / 20px / 32px | 卡片/胶囊/大容器 | High |\n| space-unit | 8pt（8/16/24/32） | 全站栅格 | High |\n| shadow-card | `0 4px 30px rgba(0,0,0,.05)` | 弥散卡片阴影 | High |\n| font-brand | Inter + DouyinNumber | 西文/数字 | High |\n\n## 07 Color System（三层映射）\n\n- **Primitive**：brand 10 阶（0 深夜蓝 #001868 → 4 #1c5cfb → 5 #497ffc → 9 浅雾蓝 #edf3ff）+ grey 10 阶 + data 20 色 + 各色相 10 阶（blue/red/cyan/grey/lime/pink/teal）；**暗色主题全套 DKBrand/bg/fill/border 变量在库**\n- **Semantic**：primary=brand-5、info/link=blue-5、success=green-5、warning=orange-5、danger=red-5；每语义色带 hover(+1 阶)/active(+2 阶)/disabled(-3 阶)/light(0.2/0.3/0.4 透明度) 完整状态族——Semi 标准语义网络，Observed\n- **Component**：主按钮=brand 渐变白字；导航/文字 hover=brand-4 蓝字 + grey fill 0.05；「重要」标签=#f64f4f 红底白字（截图 Observed）；公告栏浅蓝底 brand-opacity-8；scrim 用 #161823@0.6\n\n## 08 Typography Scale\n\n| 档位 | Size | Weight | LH | 用途（证据） |\n|---|---|---|---|---|\n| Hero Display | 50px | 700/900 | 70px | 首屏大标「新手必看！个人开发者专属指引」 |\n| H1 区块标题 | 36px | 600 | 54px | 「多种开放形态 助力合作伙伴高效变现」 |\n| H2 | 24px | 600 | 33px | 子区块标题 |\n| H3 | 21/20px | 600 | 28px | 卡片组标题 |\n| H4/卡片题 | 18px | 600 | 28px | 方案标题/hero 按钮 f18 |\n| Body | 16px | 400 | 24px | 正文绝对主导（n=436） |\n| Small | 14px | 400 | 22px | 辅助正文（n=107） |\n| Caption | 12px / 10px | 400 | 16-20px | 标注/角标（n=152） |\n| 数字 | DouyinNumber | - | - | 数据强调（Observed ×4） |\n\n## 09 Spacing System\n\n判断：**严格 8pt 系**（+4pt 半档）。档位表：space-1=4 / space-1.5=6 / space-2=8 / space-3=12 / space-4=16 / space-6=24 / space-8=32 / space-lg=60 / section=70 / hero=126+178。按钮 padding 常量对：`6px 12px`（sm）、`16px 60px`（xl 营销按钮）。Confidence: High（n>640 直接值）。\n\n## 10 Component Inventory\n\n| 组件 | Observed 形态（desktop+mobile 截图 + DATA.md） |\n|---|---|\n| 顶部导航 | 白底：抖音音符 logo + 黑色圆角 chip「开放平台」+ 5 个下拉菜单项 + 搜索 icon + 「控制台」文字钮 + 「登录｜注册」品牌蓝主按钮 h32 r3 |\n| Hero 轮播 | 浅蓝 3D 插画横幅（喇叭/铅笔），50px 黑色大标 + 副题 + 蓝按钮 h44「点击解锁」+ 底部 5 个指示 tab（激活项黑色加粗+蓝下划线） |\n| 公告条 | 「平台公告」+ 两条带日期公告 + 红色「重要」小标签 + 「查看更多>」 |\n| 图标导航组 | 5 个「图标+文字」tab（抖音开放能力SDK/小程序/小游戏/直播小玩法/SDK），激活黑色+短下划线，未激活灰 |\n| 手机 mockup 容器 | 内容区嵌真机截图卡片 |\n| 主按钮 | 品牌蓝渐变实心：h38 f16/600 p6/12（查看详情×5）、h44 f15/600（点击解锁）、h60-62 f18/600 p16/60（全部解决方案/全部案例/接入平台） |\n| 幽灵/深色按钮 | h44 透明底 r4 f15/600（快速入驻等 ×5，置于插画上） |\n| 移动端胶囊按钮 | 「立即体验」大圆角胶囊（radius 32px 级）蓝渐变 |\n| 移动端分段切换 | 横向滚动 pill tab，激活白底胶囊黑字 |\n| 大圆角卡片 | 移动端内容卡 radius 20px+ 白底弥散阴影 |\n| 案例卡片 | h6 16px/600 标题 + 描述（12 个实例） |\n| 浮动助手 | 右下机器人「开发者助手」气泡 + 蓝色圆形客服按钮 |\n| 表格/表单 | Not Observed（门户页无实例） |\n\n## 11 状态矩阵\n\n| 状态 | 证据 | 结果 |\n|---|---|---|\n| 导航项 hover | 探针：color rgb(28,31,35) → rgb(28,92,251)，bg → rgba(46,50,56,.05)，radius 3px | 变品牌蓝 + 5% 灰底，无位移。Observed |\n| 按钮 hover/active | 语义变量 primary-hover=brand-6 / active=brand-7 | Inferred（结构 Observed，渲染未探针） |\n| 输入聚焦 | --semi-color-focus-border=brand-5；边框 #1c5cfb 与 #1c5cfb@0 成对出现（聚焦前透明） | Inferred：聚焦显品牌描边 |\n| 禁用 | --semi-color-disabled-text=grey-9@0.35 | Inferred（无页面实例） |\n| 遮罩 | --semi-color-overlay-bg=rgba(22,22,26,.6)；#161823@0.6 渲染出现 | Observed |\n| 暗色主题 | DKBrand/bg-0..2/fill/border 变量全套 | Inferred（变量库完整，页面亮色为主） |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：Semi 语义网络（每个语义色带 hover/active/disabled/light 四态族）是业界最完整的治理样本；品牌 10 阶用 RGB 三元组存储（`rgba(var(--semi-brand-4),1)` 可任意合成透明度）；8pt 间距纪律严格。\n- **Merge**：radius 出现 12.48px/31.2px/83.2px 等小数漂移值（各×1），建议吸附 12/32/84 档；文本灰 #555b61/#6b7075 与 text-2/text-3 透明度制并存，建议归一到透明度体系。\n- **Normalize**：暗色 token 与亮色渲染混在一套 :root（bg-0..2 为暗色值而页面亮色），需 theme class 切换纪律；`0px` 字号实例 ×16 为无效样式残留。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 主色双定义 | 语义层 primary=brand-5(73,127,252) 但按钮实渲染 brand-4 渐变起点 #1c5cfb | Medium | 统一 primary 指向 |\n| 小数圆角漂移 | 12.48/31.2/83.2px 各×1 | Low | 吸附整数档 |\n| 0px 字号残留 | 字号表 0px×16、行高 0px×37 | Low | 清理无效样式 |\n| 灰阶双制 | 直接灰值 vs grey-9 透明度体系并存 | Low | 收敛透明度制 |\n| 双主题就绪未启用 | DKBrand 全套变量 vs 页面亮色 | Info | 预留暗色切换 |\n\n## 14 Design Principles\n\n1. **品牌渐变行动色**——主按钮一律 `90deg #1c5cfb→#0047f9` 渐变白字，纯色仅小按钮（Evidence: §03 Gradients + 按钮表；High）。\n2. **双圆角哲学**——工具控件 2-4px 锐利、内容容器 12-32px 柔和，功能与内容视觉分离（Evidence: §04；High）。\n3. **大弥散阴影**——`0 4px 30px rgba(0,0,0,.05)` 代替实线分割，营造轻盈卡片（Evidence: §04 ×5；High）。\n4. **8pt 网格 + 超大 hero 留白**——组件 8-32、区块 70、hero 126/178（Evidence: §03；High）。\n5. **字节系西文主导排版**——Inter 为第一字族，中文 PingFang 回退，数字走定制 DouyinNumber（Evidence: §02；High）。\n6. **黑强对比标题**——50px/700-900 hero 标题 #1c1f23，信息层级靠字重跳变（400→600）而非色彩（Evidence: §02/§11；High）。\n7. **状态即变量**——hover/active/disabled/light 全部 token 化，交互态从不手写（Evidence: §05；High）。\n\n## 15 Design DNA\n\n```\nColor:     抖音蓝 #1c5cfb → #0047f9 渐变 / brand 10 阶 / 文本 #1c1f23·#555b61 / 描边 rgba(0,0,0,.12) / scrim #161823@.6 / 语义四态族\nTypography: Inter（+DouyinNumber 数字+PingFang 回退）；Hero 50/700/70 → H1 36/600/54 → H3 21/600/28 → Body 16/400/24 → Small 14 → Caption 12\nSpacing:   8pt：4/6/8/12/16/24/32/60；区块 70；hero 126×178；按钮 6×12（sm）/16×60（xl）\nRadius:    控件 2-4px / 卡片 12px / 大卡 20px / 胶囊 32px+ / 圆 50%\nLayout:    desktop 白色顶栏 + 浅蓝渐变 hero 全幅 + 白色内容区（容器断点 1204/1360/1536/1580/1800）；mobile 独立 /m/ 单列大圆角卡流\nComponent: 渐变主按钮三尺寸（38/44/62）；透明幽灵按钮置于插画上；pill 分段切换；h6 卡片；公告条；浮动客服\nInteraction: hover=品牌蓝+5%灰底无位移；focus=品牌描边；overlay 60% 抖音黑\nMotion:    Unknown（未捕获 transition；轮播指示器暗示自动轮播，Inferred）\nContent:   「开放形态-能力-案例」三段式营销叙事；案例 h6 卡片阵列；公告/合规信息前置\nBrand:     抖音音符 logo+黑色 chip「开放平台」；蓝=平台行动、黑=字节系庄重、浅蓝渐变底纹=开发者科技感\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n- Collection `semi/Brand`：brand.0-9 十阶（#001868/#032490/#0934b4/#1247d7/#1c5cfb/#497ffc/#76a1fd/#a3c2fd/#d1e1fe/#edf3ff）+ DKBrand 反转阶\n- Collection `semi/Semantic`：primary/info/link/success/warning/danger ×（default/hover/active/disabled/light-default/light-hover/light-active）\n- Collection `semi/Data`：data.0-19 可视化 20 色\n- Collection `semi/Number`：radius.2=2 / radius.4=4 / radius.12=12 / radius.20=20 / radius.32=32；space.4=4 / space.8=8 / space.16=16 / space.24=24 / space.32=32 / space.70=70\n- Collection `semi/String`：font.sans=\"Inter, -apple-system-font, 'PingFang SC', sans-serif\"、font.number=\"DouyinNumber\"\n\n## 17 Component Schema（Button）\n\n- Component Set `Semi Button (Douyin Brand)`，Properties：`type` = primary(渐变) | ghost(透明+白字，置插画) | tertiary(文字) | danger；`size` = sm(h32,r3,f14) | md(h38,f16,p6/12) | lg(h44,f15/600) | xl(h60-62,f18/600,p16/60)\n- primary：fill=linear-gradient(90deg,#1c5cfb,#0047f9)、白字 600、radius 4、hover→brand-6、active→brand-7（Inferred 自语义 token）\n- States 全套从 --semi-color-primary-* 变量直填 Figma Variants\n\n## 18 Code Mapping\n\n```css\n:root{\n  --dy-brand:#1c5cfb; --dy-brand-deep:#0047f9;\n  --dy-gradient:linear-gradient(90deg,#1c5cfb,#0047f9);\n  --dy-text-1:#1c1f23; --dy-text-2:#555b61; --dy-border:rgba(0,0,0,.12);\n  --dy-scrim:rgba(22,22,26,.6);\n  --dy-shadow-card:0 4px 30px rgba(0,0,0,.05);\n  --dy-radius-card:12px; --dy-radius-pill:32px;\n}\n```\nTailwind 要点：`colors:{brand:{DEFAULT:'#1c5cfb',deep:'#0047f9',50:'#edf3ff',600:'#497ffc'}}`；`backgroundImage:{brand:'linear-gradient(90deg,#1c5cfb,#0047f9)'}`；`borderRadius:{control:'4px',card:'12px',xl:'20px',pill:'32px'}`；`fontFamily:{sans:['Inter','-apple-system-font','PingFang SC','sans-serif']}`；引入 Inter 可变字重字体。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390 |\n| MaxWidth | 内容容器约 1204-1360px（断点提示 Inferred）；hero 全幅通栏 |\n| 栅格 | 8pt；内容五列图标 tab 均分（截图 Observed） |\n| 色彩 | bg #fff / hero 浅蓝渐变 rgba(17,70,253,.08) / 文本 #1c1f23·#555b61 / 主色渐变 #1c5cfb→#0047f9 / 红标签 #f64f4f / scrim #161823@.6 |\n| 字体 | Inter + PingFang SC；Hero 50/700/70、H1 36/600/54、卡片题 16/600/22、Body 16/400/24、Caption 12 |\n| 间距 | 组件 6/8/12/16/24；区块 32/70；hero 126/178 |\n| 圆角 | 控件 2-4px；卡片 12px；大卡 20px；移动胶囊 32px；chip 3px |\n| 阴影 | `0 4px 30px rgba(0,0,0,.05)`（卡片）；`0 6px 14px rgba(0,0,0,.15)`（小浮层） |\n| 按钮 | primary 渐变 r4：md h38 f16 p6/12、lg h44 f15、xl h62 f18 p16/60；ghost 透明 r4；顶栏登录钮 h32 r3 f14/600 |\n| Input | Not Observed（门户无表单；聚焦描边 #1c5cfb Inferred 自 token） |\n| 导航 | 顶栏白底（高约 84px，截图比例 Inferred）：logo+黑 chip+下拉菜单+搜索+控制台+蓝色登录钮；移动 /m/ 独立版式 |\n| 动效 | Unknown（建议 0.2s ease 色彩过渡 + 轮播 5s 自动切换，标注 Inferred） |\n\n## 20 QA / 复刻可行性\n\n- Token 层：**High**——1046 条变量、brand 十阶全值、语义四态族完整可直接建库。\n- 组件层：Medium-High——按钮 14 实例、导航/卡片/公告截图清晰；表单/表格/弹层需补采文档站。\n- 断点层：Medium——576/768/992/1200/1600 标准五档 + 1204-1800 容器档并存，需按页面归组。\n- 风险：primary 语义值（brand-5）与实渲染（brand-4 渐变）存在一阶偏差，复刻以渐变实测值为准；移动端为独立 /m/ 路由，与 desktop 非同一响应式体系。\n- 补采建议：抓 docs 组件页（Button/Input/Table 实态）与暗色主题渲染页；对 xl 按钮 hover 态补探针。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-015/raw/bg.json` · 演示代码：`背景代码/CN-015-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色底 | html/body 均 `rgb(249, 249, 249)` | `initial.html/body.backgroundColor` |\n| 图片底（hero 大图轮播） | `.semi-dy-open-carousel` 1440×520 @ y=60；共 5 组 slide，每组含 `div.bg-center.bg-no-repeat`（absolute，`background-size: 1440px 600px`，`background-position: 50% 50%`，no-repeat，居中裁切）+ `img.absolute.h-full`（1440×520 整幅图）；当前 slide `opacity: 1`、其余 4 组 `opacity: 0`（opacity 交叉淡化，非位移切换） | `initial.layers[1]`、`layers[3..32]` |\n| 内容列 | `div.w-wrapper.h-full` 1200×520 @ x=120，`z-index: 1`（叠于轮播图层之上） | `layers[8]` |\n| 视频元素（卡内，非整幅背景） | 2 个 `<video>`：250×543（竖屏手机比例），`muted: true`、`loop: true`、`autoplay: false`、absolute、opacity 1；src 为 bytednsdoc 静态资源 mp4 | `initial.videos[0..1]` |\n| 次屏卡片底 | `div.relative.mx-auto` 1200×848 @ y=580，`rgb(248, 248, 248)` | `layers[33]` |\n| 线性/径向/锥形渐变 | 不存在 | `layers[*].backgroundImage` 全空 |\n| 网格线 / 点阵 | 不存在 | 无 backgroundImage / maskImage |\n| 光晕 glow / 玻璃拟态 | 不存在 | filter/boxShadow/backdropFilter 全空 |\n| 噪点纹理 | 不存在 | 无纹理来源 |\n| Canvas 动画 | 不存在 | `initial.canvases` 0 条 |\n| 伪元素背景 / CSS 背景关键帧 | 不存在 | `initial.pseudo` 0 条、`keyframes` 0 条 |\n| 鼠标跟随 / 滚动视差 | 不存在 | `mouseLayers`/`scrollLayers` 仅命中轮播层（见 5.4） |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n\n- Inferred（demo 占位值，非实测）：slide 淡入淡出过渡时长（demo 默认 500ms）与自动播放间隔（demo 默认 5000ms）——探针未捕获到任何 animation/keyframes，轮播由 JS 驱动，时长无法从计算样式读出。\n- Unknown：`reactivity.mouseLayers` 命中 `div.bg-center.bg-no-repeat` 时具体变化的属性名未记录（对照 hero 与 bgmove 截图画面相同，疑似轮播计时器导致的 opacity 翻转，而非鼠标特效）。\n- Unknown：slide 图片真实 URL（图片经 `<img>` 加载，bg.json 未记录 src）；`<video>` autoplay=false 的实际触发方式（hover / 进入视口 / 点击）。\n- 次屏 `rgb(248,248,248)` 卡片容器与 hero 下沿的衔接层未深挖。\n\n## 5.3 图层结构\n\n自底向上：`html/body`（#f9f9f9）→ 60px 顶部导航区 → `.semi-dy-open-carousel`（1440×520，overflow hidden）→ 内部 5 组 slide 绝对定位堆叠（每组：`bg-center` 背景层 + `img.absolute.h-full` 整幅图 + 文案 span），非当前组 opacity 0 → `w-wrapper` 内容列（1200px，z-index 1，承载标题/CTA/底部 5 个文字 tab 指示器）→ hero 之下回到 #f9f9f9 底，次屏为 1200px 宽 `rgb(248,248,248)` 卡片容器，内含竖屏 `<video>`（250×543）能力卡。背景效果 = \"纯色底 + 大图轮播带\"；视频属于卡片内容层，不是整幅页面背景。\n\n## 5.4 交互与动效规则\n\n- 鼠标响应：`mouseLayers: [\"div.bg-center.bg-no-repeat\"]`，且 `mouseSpringback: \"returned\"`（移开后复原）——命中的是轮播背景层，但对照截图无视角/位移变化，判定为**非鼠标跟随**，更像轮播自动播放引起的样式翻转。\n- 滚动响应：`scrollLayers` 命中同一层，同理非视差。\n- Canvas：无（`canvasMouseChanged/canvasScrollChanged = false`）。\n- 动效类型判定：opacity 交叉淡化轮播（触发型/定时型），springback 复原佐证其为时间驱动而非指针驱动。\n\n## 5.5 响应式行为\n\n采样视口 1440×900（dpr 1.5）；≤768px 未在本次探针内采样。已知移动端为独立 `/m/` 路由（见本 MD 前文阶段记录），hero 变为整幅浅蓝紫底 + 卡片式内容。demo 已实现：≤768px hero 带降高（520px → 380px）、背景裁切收窄（1440×600 → 780×360）、tab 指示器换行，并保留 `prefers-reduced-motion` 停播轮播。\n\n## 5.6 可复用代码参数表\n\n| CSS 变量 | 默认值（实测） | 说明 |\n| --- | --- | --- |\n| `--bg-base` | `rgb(249, 249, 249)` | 页面底色 |\n| `--hero-h` | `520px` | hero 轮播带高度（实测 rect.h） |\n| `--slide-bg-w / --slide-bg-h` | `1440px / 600px` | slide 背景裁切尺寸（实测 background-size） |\n| `--slide-bg-pos` | `50% 50%` | slide 背景居中裁切位置（实测） |\n| `--slide-idle-opacity` | `0` | 非当前 slide 透明度（实测） |\n| `--nav-h` | `60px` | hero 顶部导航高度偏移（实测 y 起点） |\n| `--content-max` | `1200px` | 内容列宽度（实测 w-wrapper） |\n| `--fade-duration` | `500ms`（推断） | slide 淡化过渡时长 |\n| `--interval` | `5000ms`（推断） | 自动播放间隔 |\n\n## 5.7 验证记录\n\n- 已验证：桌面 1440×900 对照——demo 底色 rgb(249,249,249)、hero 带 520px 高、浅蓝主色调与 tab 指示器位置同原站 hero 一致；demo 中 slide 以同色调渐变占位（原站为 3D 插画照片图，图片资产未在 bg.json 记录，无法引用，结构/尺寸/切换方式为实测还原）；移动 390×844 demo 截图——降高 hero + 换行 tab 正常，无遮挡。\n- 未验证：真实插画图片观感、fade/interval 实际手感（推断值）、`<video>` 触发播放行为、移动端 /m/ 路由背景。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/CN-015-demo-*.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-014","title":"Zan Design System"},"next":{"id":"CN-016","title":"凹凸实验室 AT UI"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

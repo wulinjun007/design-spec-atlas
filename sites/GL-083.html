@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auro · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Auro</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:100;background:#ffffff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#ffffff;color:#1a1a1a">Au</span>
+      <div class="dhead-t">
+        <h1>Auro</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 81.9</span>
+          <span class="org">Alaska Airlines</span>
+          <span class="chip">出行/旅游</span>
+          <span class="kv">正文 <b>5.0k 字</b></span>
+        </div>
+        <p class="dhead-sum">Not Observed —— 色彩聚类 0 组（colors=0），无任何 HEX 采样。截图为纯白空图，无色彩信息。…</p>
+        <div class="topics"><span class="chip chip-t">Auro<i>81.9</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://auro.alaskaair.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-083-Auro-design-system.md</code> · 总目录编号 GL-083</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff"></span><i>#ffffff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#111111"></i>#111111</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span></div></div>
+    
+    
+    
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-083-auro-alaska-airlines-设计系统逆向提取-受限报告-渲染不可达" class="lv1">GL-083 Auro (Alaska Airlines) · 设计系统逆向提取（受限报告——渲染不可达）</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color" class="lv2">01 Raw Color</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token" class="lv2">05 站方 Token</a><a href="#阶段-2-组件与-token-聚类-全部受限" class="lv1">阶段 2 · 组件与 Token 聚类（全部受限）</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground-受限" class="lv1">阶段 4 · Figma / Code / Playground（受限）</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema" class="lv2">17 Component Schema</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol-受限说明" class="lv1">阶段 5 · 背景效果提取（BG Protocol）· 受限说明</a><a href="#5-0-受限状态" class="lv2">5.0 受限状态</a><a href="#5-1-本次-bg-json-实际捕获-有限实测-仅供复采参考" class="lv2">5.1 本次 bg.json 实际捕获（有限实测，仅供复采参考）</a><a href="#5-2-截图可见但未采样-推断-无字段证据" class="lv2">5.2 截图可见但未采样（推断，无字段证据）</a><a href="#5-3-未知清单与复采建议" class="lv2">5.3 未知清单与复采建议</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-083-auro-alaska-airlines-设计系统逆向提取-受限报告-渲染不可达">GL-083 Auro (Alaska Airlines) · 设计系统逆向提取（受限报告——渲染不可达）</h1>
+<blockquote><p>目标：https://auro.alaskaair.com · Alaska Airlines · 出行/旅游 · 全球 · 学习分值 81.9 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（均为空白白图）· 证据档案 dsx400工作区/sites/GL-083/raw/ ⚠️ <strong>访问状态：页面渲染层完全不可达</strong>——desktop 与 mobile 两次 <code class="ic">page.goto</code> 均 45s 超时（<code class="ic">waiting until &quot;domcontentloaded&quot;</code> 未达成），HTTP status=undefined，无 DOM 计算样式、无 CSS 资产落盘（raw/css/ 为空目录）。 ✅ 实际所得证据：2 张空白 hero 截图（11.3KB / 7.1KB，全白）+ 2 份含错误信息的采样 JSON（consoleErrors 为空）+ <code class="ic">_run.log</code>（<code class="ic">analysis ok: GL-083 colors=0 vars=0 buttons=0</code>）。 按纪律 V2.0 §3：<strong>以下除采样过程记录外，全部设计层章节 = Unknown，禁止编造。</strong> 体系识别：Unknown（无 classTokens/变量/组件名可考；&quot;Auro&quot; 名称与 org 信息仅来自任务元数据，非采样证据）</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>Blocked/Err</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://auro.alaskaair.com（未完成跳转，无" target="_blank" rel="noopener">https://auro.alaskaair.com（未完成跳转，无</a> final URL）</td><td>undefined</td><td>page.goto Timeout 45000ms exceeded</td></tr><tr><td>primary</td><td>mobile 390</td><td>同上</td><td>undefined</td><td>page.goto Timeout 45000ms exceeded</td></tr></tbody></table></div>
+<h2 id="01-raw-color">01 Raw Color</h2>
+<p>Not Observed —— 色彩聚类 0 组（colors=0），无任何 HEX 采样。截图为纯白空图，无色彩信息。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<p>Not Observed —— families/weights/sizes/lineHeights 全空（Timeout 导致 DOM 未就绪）。</p>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<p>Not Observed —— padding/margin/gap 采样 0 条。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<p>Not Observed —— radius 0 组、borders 0 条、shadows 无。</p>
+<h2 id="05-站方-token">05 站方 Token</h2>
+<p>总变量数 <strong>0</strong>，无分组。站方 CSS 变量系统：Not Observed。</p>
+<h1 id="阶段-2-组件与-token-聚类-全部受限">阶段 2 · 组件与 Token 聚类（全部受限）</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<p>Unknown —— 无 Raw 值可提名。（提示性线索：任务元数据显示该站学习分值 81.9，属设计系统域名 auro.alaskaair.com，但本次采样零渲染证据，不据此虚构 Token。）</p>
+<h2 id="07-color-system">07 Color System</h2>
+<p>Unknown —— Primitive/Semantic/Component 三层均无证据。</p>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<p>Unknown —— 无字号/字重/行高样本。</p>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>Unknown —— 无法判定 4pt/8pt 或其他基准。</p>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<p>Unknown —— 截图空白、无 DOM。按钮/输入/导航/卡片等全部 Not Observed（buttons=0, inputs 无）。</p>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<p>Not Observed —— hover 探针未执行（返回 null）。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="12-governance">12 Governance</h2>
+<p>Unknown —— 无漂移证据可评（无 Token、无重复值分布）。</p>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<p>未检出（并非&quot;没有&quot;，而是<strong>无证据</strong>；复评需补采）。</p>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<p>Unknown —— 仅可记录元数据级事实：该域名被列为设计系统站点（score 81.9，与 3 个可采样设计系统站同批）。无页面证据支撑任何设计原则。</p>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>01 Color:     Unknown
+02 Typography: Unknown
+03 Spacing:   Unknown
+04 Radius:    Unknown
+05 Layout:    Unknown（连 1 条断点数据都没有）
+06 Component: Unknown
+07 Interaction: Unknown
+08 Motion:    Unknown
+09 Content:   Unknown
+10 Brand:     Unknown（仅任务元数据：org=Alaska Airlines）</code></pre>
+<h1 id="阶段-4-figma-code-playground-受限">阶段 4 · Figma / Code / Playground（受限）</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<p>Unknown —— 无法规划 Collection（零颜色/数字/字符串变量证据）。</p>
+<h2 id="17-component-schema">17 Component Schema</h2>
+<p>Unknown —— 无核心组件可建模。</p>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<p>Unknown —— 无法给 CSS 变量建议或 Tailwind 映射（任何取值都会是编造）。</p>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas / MaxWidth</td><td>Unknown</td></tr><tr><td>栅格</td><td>Unknown</td></tr><tr><td>色彩</td><td>Unknown</td></tr><tr><td>字体</td><td>Unknown</td></tr><tr><td>间距</td><td>Unknown</td></tr><tr><td>圆角</td><td>Unknown</td></tr><tr><td>阴影</td><td>Unknown</td></tr><tr><td>按钮</td><td>Unknown</td></tr><tr><td>Input</td><td>Unknown</td></tr><tr><td>导航</td><td>Unknown</td></tr><tr><td>动效</td><td>Unknown</td></tr></tbody></table></div>
+<p><strong>结论：本站当前不可参数化复刻。</strong></p>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>状态</th></tr></thead><tbody><tr><td>Token 层</td><td>❌ 无证据</td></tr><tr><td>组件层</td><td>❌ 无证据</td></tr><tr><td>断点</td><td>❌ 无证据</td></tr><tr><td>采样层</td><td>✅ 过程记录完整（2 次超时 + 空白截图已存档）</td></tr></tbody></table></div>
+<p><strong>根因判读</strong>（采样层事实）：<code class="ic">domcontentloaded</code> 45s 未触发，属目标站可达性/反爬/网络出口问题（非页面渲染后问题；consoleErrors=0 说明无脚本错误记录）。风险：与 Grok 站（08 样例）不同，本次连静态 CSS 均未落盘，无替代证据链。</p>
+<p><strong>补采建议</strong>：</p>
+<ol><li>更换出口 IP/网络后重跑采样（当前 45s 超时疑似网络封锁或 WAF 拦截无头 UA）；</li><li>若直连仍失败，改抓 auro.alaskaair.com 的静态资源域（Auro 组件库文档站通常有独立 CDN 路径，可解析其样式表得 Token——参照 08-grok 的 CSS 替代证据链做法）；</li><li>或改采样其 GitHub 组织的组件仓库样式源码作为 CSS 级证据；</li><li>补采成功后按完整模板重写本文档，废弃本受限版。</li></ol>
+<hr>
+<p><em>证据：<code class="ic">raw/primary-desktop-hero.png</code> / <code class="ic">raw/primary-mobile-hero.png</code>（均空白）· <code class="ic">raw/primary.desktop.json</code> / <code class="ic">raw/primary.mobile.json</code>（error 记录）· <code class="ic">_run.log</code>（colors=0 vars=0 buttons=0）· <code class="ic">raw/css/</code>（空）</em></p>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol-受限说明">阶段 5 · 背景效果提取（BG Protocol）· 受限说明</h1>
+<blockquote><p>采样：背景专用探针 · 2026-10-02 证据：<code class="ic">sites/GL-083/raw/bg.json</code>（bg 探针本次 HTTP 200，但页面渲染不完整）· 演示代码：<strong>未产出（受限）</strong></p></blockquote>
+<h2 id="5-0-受限状态">5.0 受限状态</h2>
+<ul><li>阶段 1 主采样 <code class="ic">page.goto</code> 超时（45s，desktop/mobile 双双失败），<code class="ic">primary-desktop-hero.png</code> 为空白图（11KB），本文档其余章节仍为受限版。</li><li>背景专用探针晚于主采样重跑（bg.json sampledAt 2026-10-02T11:54:15Z，HTTP 200），拿到<strong>部分</strong>背景字段；但 <code class="ic">scrollHeight=900</code> 恰等于视口高度，页面在探针时点疑似未完成渲染，数据完整度存疑。</li><li>按协议：采样失败/不完整站不写 demo、不虚构参数，待整站复采后按完整模板重写本节。</li></ul>
+<h2 id="5-1-本次-bg-json-实际捕获-有限实测-仅供复采参考">5.1 本次 bg.json 实际捕获（有限实测，仅供复采参考）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底（页面）</td><td><code class="ic">rgb(255, 255, 255)</code> 白</td><td><code class="ic">initial.body.backgroundColor</code>；html 透明</td></tr><tr><td>深蓝 hero 色块</td><td><code class="ic">rgb(1, 66, 108)</code>，1178×518 @ (246,186)，sel=<code class="ic">div.imageBox</code></td><td><code class="ic">initial.layers[0]</code></td></tr><tr><td>渐变/点阵/光晕/backdrop-filter</td><td>探针未见（该层 backgroundImage=&quot;&quot;、backdropFilter=&quot;&quot;）</td><td><code class="ic">initial.layers[0]</code></td></tr><tr><td>伪元素 / Canvas / 视频 / keyframes</td><td>均为 0</td><td><code class="ic">initial.pseudo/canvases/videos</code>、<code class="ic">keyframes[]</code></td></tr><tr><td>鼠标/滚动响应</td><td>mouseLayers=[]、scrollLayers=[]、canvasMouseChanged=false（页面渲染不完整，结论不可靠）</td><td><code class="ic">reactivity</code></td></tr></tbody></table></div>
+<h2 id="5-2-截图可见但未采样-推断-无字段证据">5.2 截图可见但未采样（推断，无字段证据）</h2>
+<ul><li><code class="ic">primary-desktop-bgmove.png</code>（bg 探针运行时截图）可见：白底 + 左侧浅色导航栏 + 深蓝 hero 块（与 div.imageBox 实测一致，内部为插画图片）+ 下方 &quot;Auro Discussions&quot; <strong>照片底</strong>区段（木质桌面照片）。该照片区段未被图层枚举捕获，实现方式（background-image / img 元素）、尺寸、来源均为 Unknown。</li></ul>
+<h2 id="5-3-未知清单与复采建议">5.3 未知清单与复采建议</h2>
+<ul><li>全站配色/字体/组件级背景 Token：Unknown（阶段 1 未采到）。</li><li>hero 块内插画的实现层级、Discussions 照片底的定位/遮罩：Unknown。</li><li>复采建议：以更长超时（≥90s）+ <code class="ic">networkidle</code> 重跑整站；确认 scrollHeight 恢复正常后重跑背景探针，再按完整模板重写本文档并补做 demo。</li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-082.html">‹ Mozaic Design System</a>
+    <a class="pn-a pn-r" href="sites/GL-084.html">Altinn Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-083","title":"Auro","palette":["#ffffff"],"fonts":["Inter"],"radii":[],"spaces":[],"dark":false,"canvas":"#ffffff","ink":"#111111"};
+window.DSA_MD="# GL-083 Auro (Alaska Airlines) · 设计系统逆向提取（受限报告——渲染不可达）\n\n> 目标：https://auro.alaskaair.com · Alaska Airlines · 出行/旅游 · 全球 · 学习分值 81.9\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（均为空白白图）· 证据档案 dsx400工作区/sites/GL-083/raw/\n> ⚠️ **访问状态：页面渲染层完全不可达**——desktop 与 mobile 两次 `page.goto` 均 45s 超时（`waiting until \"domcontentloaded\"` 未达成），HTTP status=undefined，无 DOM 计算样式、无 CSS 资产落盘（raw/css/ 为空目录）。\n> ✅ 实际所得证据：2 张空白 hero 截图（11.3KB / 7.1KB，全白）+ 2 份含错误信息的采样 JSON（consoleErrors 为空）+ `_run.log`（`analysis ok: GL-083 colors=0 vars=0 buttons=0`）。\n> 按纪律 V2.0 §3：**以下除采样过程记录外，全部设计层章节 = Unknown，禁止编造。**\n> 体系识别：Unknown（无 classTokens/变量/组件名可考；\"Auro\" 名称与 org 信息仅来自任务元数据，非采样证据）\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | Blocked/Err |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://auro.alaskaair.com（未完成跳转，无 final URL） | undefined | page.goto Timeout 45000ms exceeded |\n| primary | mobile 390 | 同上 | undefined | page.goto Timeout 45000ms exceeded |\n\n## 01 Raw Color\n\nNot Observed —— 色彩聚类 0 组（colors=0），无任何 HEX 采样。截图为纯白空图，无色彩信息。\n\n## 02 Raw Typography\n\nNot Observed —— families/weights/sizes/lineHeights 全空（Timeout 导致 DOM 未就绪）。\n\n## 03 Raw Spacing\n\nNot Observed —— padding/margin/gap 采样 0 条。\n\n## 04 Raw Radius / Border / Shadow\n\nNot Observed —— radius 0 组、borders 0 条、shadows 无。\n\n## 05 站方 Token\n\n总变量数 **0**，无分组。站方 CSS 变量系统：Not Observed。\n\n# 阶段 2 · 组件与 Token 聚类（全部受限）\n\n## 06 Token Candidates\n\nUnknown —— 无 Raw 值可提名。（提示性线索：任务元数据显示该站学习分值 81.9，属设计系统域名 auro.alaskaair.com，但本次采样零渲染证据，不据此虚构 Token。）\n\n## 07 Color System\n\nUnknown —— Primitive/Semantic/Component 三层均无证据。\n\n## 08 Typography Scale\n\nUnknown —— 无字号/字重/行高样本。\n\n## 09 Spacing System\n\nUnknown —— 无法判定 4pt/8pt 或其他基准。\n\n## 10 Component Inventory\n\nUnknown —— 截图空白、无 DOM。按钮/输入/导航/卡片等全部 Not Observed（buttons=0, inputs 无）。\n\n## 11 状态矩阵\n\nNot Observed —— hover 探针未执行（返回 null）。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 12 Governance\n\nUnknown —— 无漂移证据可评（无 Token、无重复值分布）。\n\n## 13 Design Debt\n\n未检出（并非\"没有\"，而是**无证据**；复评需补采）。\n\n## 14 Design Principles\n\nUnknown —— 仅可记录元数据级事实：该域名被列为设计系统站点（score 81.9，与 3 个可采样设计系统站同批）。无页面证据支撑任何设计原则。\n\n## 15 Design DNA\n\n```text\n01 Color:     Unknown\n02 Typography: Unknown\n03 Spacing:   Unknown\n04 Radius:    Unknown\n05 Layout:    Unknown（连 1 条断点数据都没有）\n06 Component: Unknown\n07 Interaction: Unknown\n08 Motion:    Unknown\n09 Content:   Unknown\n10 Brand:     Unknown（仅任务元数据：org=Alaska Airlines）\n```\n\n# 阶段 4 · Figma / Code / Playground（受限）\n\n## 16 Figma Variables\n\nUnknown —— 无法规划 Collection（零颜色/数字/字符串变量证据）。\n\n## 17 Component Schema\n\nUnknown —— 无核心组件可建模。\n\n## 18 Code Mapping\n\nUnknown —— 无法给 CSS 变量建议或 Tailwind 映射（任何取值都会是编造）。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas / MaxWidth | Unknown |\n| 栅格 | Unknown |\n| 色彩 | Unknown |\n| 字体 | Unknown |\n| 间距 | Unknown |\n| 圆角 | Unknown |\n| 阴影 | Unknown |\n| 按钮 | Unknown |\n| Input | Unknown |\n| 导航 | Unknown |\n| 动效 | Unknown |\n\n**结论：本站当前不可参数化复刻。**\n\n## 20 QA / 复刻可行性\n\n| 项 | 状态 |\n|---|---|\n| Token 层 | ❌ 无证据 |\n| 组件层 | ❌ 无证据 |\n| 断点 | ❌ 无证据 |\n| 采样层 | ✅ 过程记录完整（2 次超时 + 空白截图已存档） |\n\n**根因判读**（采样层事实）：`domcontentloaded` 45s 未触发，属目标站可达性/反爬/网络出口问题（非页面渲染后问题；consoleErrors=0 说明无脚本错误记录）。风险：与 Grok 站（08 样例）不同，本次连静态 CSS 均未落盘，无替代证据链。\n\n**补采建议**：\n1. 更换出口 IP/网络后重跑采样（当前 45s 超时疑似网络封锁或 WAF 拦截无头 UA）；\n2. 若直连仍失败，改抓 auro.alaskaair.com 的静态资源域（Auro 组件库文档站通常有独立 CDN 路径，可解析其样式表得 Token——参照 08-grok 的 CSS 替代证据链做法）；\n3. 或改采样其 GitHub 组织的组件仓库样式源码作为 CSS 级证据；\n4. 补采成功后按完整模板重写本文档，废弃本受限版。\n\n---\n*证据：`raw/primary-desktop-hero.png` / `raw/primary-mobile-hero.png`（均空白）· `raw/primary.desktop.json` / `raw/primary.mobile.json`（error 记录）· `_run.log`（colors=0 vars=0 buttons=0）· `raw/css/`（空）*\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）· 受限说明\n\n> 采样：背景专用探针 · 2026-10-02\n> 证据：`sites/GL-083/raw/bg.json`（bg 探针本次 HTTP 200，但页面渲染不完整）· 演示代码：**未产出（受限）**\n\n## 5.0 受限状态\n- 阶段 1 主采样 `page.goto` 超时（45s，desktop/mobile 双双失败），`primary-desktop-hero.png` 为空白图（11KB），本文档其余章节仍为受限版。\n- 背景专用探针晚于主采样重跑（bg.json sampledAt 2026-10-02T11:54:15Z，HTTP 200），拿到**部分**背景字段；但 `scrollHeight=900` 恰等于视口高度，页面在探针时点疑似未完成渲染，数据完整度存疑。\n- 按协议：采样失败/不完整站不写 demo、不虚构参数，待整站复采后按完整模板重写本节。\n\n## 5.1 本次 bg.json 实际捕获（有限实测，仅供复采参考）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色底（页面） | `rgb(255, 255, 255)` 白 | `initial.body.backgroundColor`；html 透明 |\n| 深蓝 hero 色块 | `rgb(1, 66, 108)`，1178×518 @ (246,186)，sel=`div.imageBox` | `initial.layers[0]` |\n| 渐变/点阵/光晕/backdrop-filter | 探针未见（该层 backgroundImage=\"\"、backdropFilter=\"\"） | `initial.layers[0]` |\n| 伪元素 / Canvas / 视频 / keyframes | 均为 0 | `initial.pseudo/canvases/videos`、`keyframes[]` |\n| 鼠标/滚动响应 | mouseLayers=[]、scrollLayers=[]、canvasMouseChanged=false（页面渲染不完整，结论不可靠） | `reactivity` |\n\n## 5.2 截图可见但未采样（推断，无字段证据）\n- `primary-desktop-bgmove.png`（bg 探针运行时截图）可见：白底 + 左侧浅色导航栏 + 深蓝 hero 块（与 div.imageBox 实测一致，内部为插画图片）+ 下方 \"Auro Discussions\" **照片底**区段（木质桌面照片）。该照片区段未被图层枚举捕获，实现方式（background-image / img 元素）、尺寸、来源均为 Unknown。\n\n## 5.3 未知清单与复采建议\n- 全站配色/字体/组件级背景 Token：Unknown（阶段 1 未采到）。\n- hero 块内插画的实现层级、Discussions 照片底的定位/遮罩：Unknown。\n- 复采建议：以更长超时（≥90s）+ `networkidle` 重跑整站；确认 scrollHeight 恢复正常后重跑背景探针，再按完整模板重写本文档并补做 demo。\n";
+window.DSA_NEIGH={"prev":{"id":"GL-082","title":"Mozaic Design System"},"next":{"id":"GL-084","title":"Altinn Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

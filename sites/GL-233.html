@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spectrum · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Spectrum</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:50;background:#156bff"></span><span style="flex:50;background:#ff2bed"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#156bff;color:#fff">Sp</span>
+      <div class="dhead-t">
+        <h1>Spectrum</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-css">CSS级</span>
+          
+          <span class="org">Adobe</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>10.7k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 字族：adobe-clean×8 · Trebuchet MS×2 · adobe-clean-display×1 · Adobe Clean×1…</p>
+        <div class="topics"><span class="chip chip-t">Spectrum</span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://spectrum.adobe.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-233-Spectrum-design-system.md</code> · 总目录编号 GL-233</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#156bff" title="点击复制 #156bff"><span style="background:#156bff"></span><i>#156bff</i></button><button class="swatch" data-hex="#ff2bed" title="点击复制 #ff2bed"><span style="background:#ff2bed"></span><i>#ff2bed</i></button></div>
+      
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#156bff"></i>#156bff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f5f5f5"></i>#f5f5f5</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:11px">11px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:26px">64px</span></div></div>
+    
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:89.60000000000001px"></b><i>56px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>900px / 1200px / 1800px</b></span><span class="kv">动效 <b>300ms</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-233-spectrum-设计规范提取-css-级受限报告" class="lv1">GL-233 Spectrum · 设计规范提取（CSS 级受限报告）</a><a href="#阶段-1-css-实证-raw-data" class="lv1">阶段 1 · CSS 实证 Raw Data</a><a href="#01-站方-design-tokens-root-变量实证-共-233-个-下列为-top-60" class="lv2">01 站方 Design Tokens（:root 变量实证，共 233 个，下列为 Top 60）</a><a href="#02-色彩频次-top-20" class="lv2">02 色彩频次（Top 20）</a><a href="#03-字体" class="lv2">03 字体</a><a href="#04-字号频次" class="lv2">04 字号频次</a><a href="#05-字重-行高" class="lv2">05 字重 / 行高</a><a href="#06-圆角频次" class="lv2">06 圆角频次</a><a href="#07-间距频次-padding-margin-gap-首值" class="lv2">07 间距频次（padding/margin/gap 首值）</a><a href="#08-阴影-边框" class="lv2">08 阴影 / 边框</a><a href="#09-断点与媒体查询-top-10" class="lv2">09 断点与媒体查询（Top 10）</a><a href="#10-动效时长" class="lv2">10 动效时长</a><a href="#10b-背景效果证据-bg-protocol-css-级" class="lv2">10b 背景效果证据（BG Protocol · CSS 级）</a><a href="#阶段-2-token-candidates-仅-css-可证部分" class="lv1">阶段 2 · Token Candidates（仅 CSS 可证部分）</a><a href="#11-色彩聚类-容差-10" class="lv2">11 色彩聚类（容差 10）</a><a href="#12-圆角聚类" class="lv2">12 圆角聚类</a><a href="#13-component-inventory" class="lv2">13 Component Inventory</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#14-governance-漂移证据" class="lv2">14 Governance（漂移证据）</a><a href="#15-design-principles-仅-css-可证" class="lv2">15 Design Principles（仅 CSS 可证）</a><a href="#16-design-dna-受限版" class="lv2">16 Design DNA（受限版）</a><a href="#阶段-4-figma-code-受限" class="lv1">阶段 4 · Figma / Code（受限）</a><a href="#17-figma-variables-可建部分" class="lv2">17 Figma Variables（可建部分）</a><a href="#18-code-mapping-root-变量整表可复制" class="lv2">18 Code Mapping（:root 变量整表可复制）</a><a href="#19-qa-复刻可行性" class="lv2">19 QA / 复刻可行性</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-233-spectrum-设计规范提取-css-级受限报告">GL-233 Spectrum · 设计规范提取（CSS 级受限报告）</h1>
+<blockquote><p>目标：<code class="ic">https://spectrum.adobe.com/</code> · Adobe · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 0 ⚠️ <strong>采样等级：CSS 静态抓取（无渲染）</strong>——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 <strong>Unknown</strong>，按 V2.0 §3 纪律不作推断。 采样：2026-10-02 · HTTP 200 · CSS 26KB（1 个文件 + 0 个内联块）· :root 变量 233 个</p></blockquote>
+<h1 id="阶段-1-css-实证-raw-data">阶段 1 · CSS 实证 Raw Data</h1>
+<h2 id="01-站方-design-tokens-root-变量实证-共-233-个-下列为-top-60">01 站方 Design Tokens（:root 变量实证，共 233 个，下列为 Top 60）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th></tr></thead><tbody><tr><td><code class="ic">--s2-gray-25</code></td><td><code class="ic">light-dark(rgb(255 255 255), rgb(17 17 17))</code></td></tr><tr><td><code class="ic">--s2-gray-50</code></td><td><code class="ic">light-dark(rgb(248 248 248), rgb(27 27 27))</code></td></tr><tr><td><code class="ic">--s2-gray-75</code></td><td><code class="ic">light-dark(rgb(243 243 243), rgb(34 34 34))</code></td></tr><tr><td><code class="ic">--s2-gray-100</code></td><td><code class="ic">light-dark(rgb(233 233 233), rgb(44 44 44))</code></td></tr><tr><td><code class="ic">--s2-gray-200</code></td><td><code class="ic">light-dark(rgb(225 225 225), rgb(50 50 50))</code></td></tr><tr><td><code class="ic">--s2-gray-300</code></td><td><code class="ic">light-dark(rgb(218 218 218), rgb(57 57 57))</code></td></tr><tr><td><code class="ic">--s2-gray-400</code></td><td><code class="ic">light-dark(rgb(198 198 198), rgb(68 68 68))</code></td></tr><tr><td><code class="ic">--s2-gray-500</code></td><td><code class="ic">light-dark(rgb(143 143 143), rgb(109 109 109))</code></td></tr><tr><td><code class="ic">--s2-gray-600</code></td><td><code class="ic">light-dark(rgb(113 113 113), rgb(138 138 138))</code></td></tr><tr><td><code class="ic">--s2-gray-700</code></td><td><code class="ic">light-dark(rgb(80 80 80), rgb(175 175 175))</code></td></tr><tr><td><code class="ic">--s2-gray-800</code></td><td><code class="ic">light-dark(rgb(41 41 41), rgb(219 219 219))</code></td></tr><tr><td><code class="ic">--s2-gray-900</code></td><td><code class="ic">light-dark(rgb(19 19 19), rgb(242 242 242))</code></td></tr><tr><td><code class="ic">--s2-gray-1000</code></td><td><code class="ic">light-dark(rgb(0 0 0), rgb(255 255 255))</code></td></tr><tr><td><code class="ic">--s2-blue-100</code></td><td><code class="ic">light-dark(rgb(245 249 255), rgb(14 23 63))</code></td></tr><tr><td><code class="ic">--s2-blue-200</code></td><td><code class="ic">light-dark(rgb(229 240 254), rgb(15 28 82))</code></td></tr><tr><td><code class="ic">--s2-blue-300</code></td><td><code class="ic">light-dark(rgb(203 226 254), rgb(12 33 117))</code></td></tr><tr><td><code class="ic">--s2-blue-400</code></td><td><code class="ic">light-dark(rgb(172 207 253), rgb(18 45 154))</code></td></tr><tr><td><code class="ic">--s2-blue-500</code></td><td><code class="ic">light-dark(rgb(142 185 252), rgb(26 58 195))</code></td></tr><tr><td><code class="ic">--s2-blue-600</code></td><td><code class="ic">light-dark(rgb(114 158 253), rgb(37 73 229))</code></td></tr><tr><td><code class="ic">--s2-blue-700</code></td><td><code class="ic">light-dark(rgb(93 137 255), rgb(52 91 248))</code></td></tr><tr><td><code class="ic">--s2-blue-800</code></td><td><code class="ic">light-dark(rgb(75 117 255), rgb(64 105 253))</code></td></tr><tr><td><code class="ic">--s2-blue-900</code></td><td><code class="ic">light-dark(rgb(59 99 251), rgb(86 129 255))</code></td></tr><tr><td><code class="ic">--s2-blue-1000</code></td><td><code class="ic">light-dark(rgb(39 77 234), rgb(105 149 254))</code></td></tr><tr><td><code class="ic">--s2-blue-1100</code></td><td><code class="ic">light-dark(rgb(29 62 207), rgb(124 169 252))</code></td></tr><tr><td><code class="ic">--s2-blue-1200</code></td><td><code class="ic">light-dark(rgb(21 50 173), rgb(152 192 252))</code></td></tr><tr><td><code class="ic">--s2-red-100</code></td><td><code class="ic">light-dark(rgb(255 246 245), rgb(54 10 3))</code></td></tr><tr><td><code class="ic">--s2-red-200</code></td><td><code class="ic">light-dark(rgb(255 235 232), rgb(68 13 5))</code></td></tr><tr><td><code class="ic">--s2-red-300</code></td><td><code class="ic">light-dark(rgb(255 214 209), rgb(87 17 7))</code></td></tr><tr><td><code class="ic">--s2-red-400</code></td><td><code class="ic">light-dark(rgb(255 188 180), rgb(115 24 11))</code></td></tr><tr><td><code class="ic">--s2-red-500</code></td><td><code class="ic">light-dark(rgb(255 157 145), rgb(147 31 17))</code></td></tr><tr><td><code class="ic">--s2-red-600</code></td><td><code class="ic">light-dark(rgb(255 118 101), rgb(177 38 23))</code></td></tr><tr><td><code class="ic">--s2-red-700</code></td><td><code class="ic">light-dark(rgb(255 81 61), rgb(205 46 29))</code></td></tr><tr><td><code class="ic">--s2-red-800</code></td><td><code class="ic">light-dark(rgb(240 56 35), rgb(223 52 34))</code></td></tr><tr><td><code class="ic">--s2-red-900</code></td><td><code class="ic">light-dark(rgb(215 50 32), rgb(252 67 46))</code></td></tr><tr><td><code class="ic">--s2-red-1000</code></td><td><code class="ic">light-dark(rgb(183 40 24), rgb(255 103 86))</code></td></tr><tr><td><code class="ic">--s2-red-1100</code></td><td><code class="ic">light-dark(rgb(156 33 19), rgb(255 134 120))</code></td></tr><tr><td><code class="ic">--s2-red-1200</code></td><td><code class="ic">light-dark(rgb(129 27 14), rgb(255 167 157))</code></td></tr><tr><td><code class="ic">--s2-orange-100</code></td><td><code class="ic">light-dark(rgb(255 246 231), rgb(49 16 0))</code></td></tr><tr><td><code class="ic">--s2-orange-200</code></td><td><code class="ic">light-dark(rgb(255 236 207), rgb(61 21 0))</code></td></tr><tr><td><code class="ic">--s2-orange-300</code></td><td><code class="ic">light-dark(rgb(255 218 158), rgb(80 27 0))</code></td></tr><tr><td><code class="ic">--s2-orange-400</code></td><td><code class="ic">light-dark(rgb(255 193 94), rgb(106 36 0))</code></td></tr><tr><td><code class="ic">--s2-orange-500</code></td><td><code class="ic">light-dark(rgb(255 162 19), rgb(135 47 0))</code></td></tr><tr><td><code class="ic">--s2-orange-600</code></td><td><code class="ic">light-dark(rgb(252 125 0), rgb(162 59 0))</code></td></tr><tr><td><code class="ic">--s2-orange-700</code></td><td><code class="ic">light-dark(rgb(232 106 0), rgb(185 73 0))</code></td></tr><tr><td><code class="ic">--s2-orange-800</code></td><td><code class="ic">light-dark(rgb(212 91 0), rgb(199 82 0))</code></td></tr><tr><td><code class="ic">--s2-orange-900</code></td><td><code class="ic">light-dark(rgb(194 78 0), rgb(224 100 0))</code></td></tr><tr><td><code class="ic">--s2-orange-1000</code></td><td><code class="ic">light-dark(rgb(167 62 0), rgb(243 117 0))</code></td></tr><tr><td><code class="ic">--s2-orange-1100</code></td><td><code class="ic">light-dark(rgb(144 51 0), rgb(255 137 0))</code></td></tr><tr><td><code class="ic">--s2-orange-1200</code></td><td><code class="ic">light-dark(rgb(118 41 0), rgb(255 173 45))</code></td></tr><tr><td><code class="ic">--s2-yellow-100</code></td><td><code class="ic">light-dark(rgb(255 248 204), rgb(37 23 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-200</code></td><td><code class="ic">light-dark(rgb(255 241 151), rgb(47 29 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-300</code></td><td><code class="ic">light-dark(rgb(255 222 44), rgb(61 39 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-400</code></td><td><code class="ic">light-dark(rgb(245 199 0), rgb(83 52 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-500</code></td><td><code class="ic">light-dark(rgb(230 175 0), rgb(107 67 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-600</code></td><td><code class="ic">light-dark(rgb(210 149 0), rgb(130 82 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-700</code></td><td><code class="ic">light-dark(rgb(193 131 0), rgb(151 97 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-800</code></td><td><code class="ic">light-dark(rgb(175 116 0), rgb(164 106 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-900</code></td><td><code class="ic">light-dark(rgb(158 102 0), rgb(186 124 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-1000</code></td><td><code class="ic">light-dark(rgb(134 85 0), rgb(203 141 0))</code></td></tr><tr><td><code class="ic">--s2-yellow-1100</code></td><td><code class="ic">light-dark(rgb(114 72 0), rgb(218 159 0))</code></td></tr></tbody></table></div>
+<h2 id="02-色彩频次-top-20">02 色彩频次（Top 20）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">次数</th><th>明暗属性</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td style="text-align:right">1</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">000000</code></td><td style="text-align:right">1</td><td>深底</td></tr></tbody></table></div>
+<h2 id="03-字体">03 字体</h2>
+<ul><li>字族：adobe-clean×8 · Trebuchet MS×2 · adobe-clean-display×1 · Adobe Clean×1</li><li>@font-face：adobe-clean | w:400 · adobe-clean | w:500 · adobe-clean | w:700 · adobe-clean | w:800 · adobe-clean-display | w:900 · &quot;Trebuchet MS&quot; | w:400 · &quot;Trebuchet MS&quot; | w:700</li><li>var() 字族引用：var(--s2-font-family)</li></ul>
+<h2 id="04-字号频次">04 字号频次</h2>
+<p>11px×3 · 12px×3 · 14px×3 · 16px×3 · 18px×3 · 64px×1</p>
+<h2 id="05-字重-行高">05 字重 / 行高</h2>
+<ul><li>字重：400×9 · 500×7 · 600×2 · 700×9 · 800×2 · 900×1</li><li>行高：1×1 · 14px×3 · 16px×3 · 18px×3 · 20px×3 · 22px×3 · 1.2×1 · 1.5×1</li></ul>
+<h2 id="06-圆角频次">06 圆角频次</h2>
+<p>3px×1</p>
+<h2 id="07-间距频次-padding-margin-gap-首值">07 间距频次（padding/margin/gap 首值）</h2>
+<ul><li>padding：2px×1</li><li>margin：24px×2 · 56px×2</li><li>gap：6px×1</li></ul>
+<h2 id="08-阴影-边框">08 阴影 / 边框</h2>
+<ul><li>边框：Not Observed</li><li>阴影 Top3：Not Observed</li></ul>
+<h2 id="09-断点与媒体查询-top-10">09 断点与媒体查询（Top 10）</h2>
+<p><code class="ic">(prefers-reduced-motion: reduce)</code>×3</p>
+<ul><li><code class="ic">(width &gt;= 900px)</code>×2</li><li><code class="ic">(width &gt;= 1200px)</code>×2</li><li><code class="ic">(width &gt; 900px)</code>×2</li><li><code class="ic">(width &gt;= 1800px)</code>×1</li><li><code class="ic">(width &lt; 900px)</code>×1</li><li><code class="ic">(width &gt;= 900px) and (width &lt; 1200px)</code>×1</li></ul>
+<h2 id="10-动效时长">10 动效时长</h2>
+<p>0.2s×1 · 300ms×1</p>
+<h2 id="10b-背景效果证据-bg-protocol-css-级">10b 背景效果证据（BG Protocol · CSS 级）</h2>
+<p><strong>背景载体分类计数</strong>（声明次数）：linear×1</p>
+<ul><li>渐变原始值 Top 1：</li></ul>
+<pre class="code"><code>/* ×1 */ background-image: linear-gradient(135deg, #156bff01, #ff2bed00);</code></pre>
+<ul><li>⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 <strong>Unknown</strong>（需渲染采样，见 Playbook）。</li></ul>
+<h1 id="阶段-2-token-candidates-仅-css-可证部分">阶段 2 · Token Candidates（仅 CSS 可证部分）</h1>
+<h2 id="11-色彩聚类-容差-10">11 色彩聚类（容差 10）</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>聚合原始值</th><th style="text-align:right">总次数</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td>FFFFFF</td><td style="text-align:right">1</td></tr><tr><td><code class="ic">000000</code></td><td>000000</td><td style="text-align:right">1</td></tr></tbody></table></div>
+<h2 id="12-圆角聚类">12 圆角聚类</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>原始值</th><th style="text-align:right">次数</th></tr></thead><tbody><tr><td>3px</td><td>3px</td><td style="text-align:right">1</td></tr></tbody></table></div>
+<h2 id="13-component-inventory">13 Component Inventory</h2>
+<p><strong>Unknown</strong> —— CSS 级采样无法判定组件形态。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="14-governance-漂移证据">14 Governance（漂移证据）</h2>
+<ul><li>站方 :root 变量体系已建立（233 个），复刻应直接采用其变量名</li></ul>
+<h2 id="15-design-principles-仅-css-可证">15 Design Principles（仅 CSS 可证）</h2>
+<ol><li>Token 工程化：:root 变量 233 个，语义层完整。Confidence: High</li><li>响应式成体系：6 类视口条件查询。Confidence: High</li></ol>
+<h2 id="16-design-dna-受限版">16 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color 主底 FFFFFF（浅底·高饱和，频次 1）
+02 Type 主字族 adobe-clean
+03 Scale 主字号 11px（其余 5 档）
+04 Radius 主档 3px
+06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）</code></pre>
+<h1 id="阶段-4-figma-code-受限">阶段 4 · Figma / Code（受限）</h1>
+<h2 id="17-figma-variables-可建部分">17 Figma Variables（可建部分）</h2>
+<pre class="code"><code>Collection: GL-233/css-evidence
+  color/ffffff=FFFFFF
+  color/000000=000000
+  radius/1=3px
+  font=adobe-clean, Trebuchet MS, adobe-clean-display</code></pre>
+<h2 id="18-code-mapping-root-变量整表可复制">18 Code Mapping（:root 变量整表可复制）</h2>
+<pre class="code"><code>:root{
+  --s2-gray-25: light-dark(rgb(255 255 255), rgb(17 17 17));
+  --s2-gray-50: light-dark(rgb(248 248 248), rgb(27 27 27));
+  --s2-gray-75: light-dark(rgb(243 243 243), rgb(34 34 34));
+  --s2-gray-100: light-dark(rgb(233 233 233), rgb(44 44 44));
+  --s2-gray-200: light-dark(rgb(225 225 225), rgb(50 50 50));
+  --s2-gray-300: light-dark(rgb(218 218 218), rgb(57 57 57));
+  --s2-gray-400: light-dark(rgb(198 198 198), rgb(68 68 68));
+  --s2-gray-500: light-dark(rgb(143 143 143), rgb(109 109 109));
+  --s2-gray-600: light-dark(rgb(113 113 113), rgb(138 138 138));
+  --s2-gray-700: light-dark(rgb(80 80 80), rgb(175 175 175));
+  --s2-gray-800: light-dark(rgb(41 41 41), rgb(219 219 219));
+  --s2-gray-900: light-dark(rgb(19 19 19), rgb(242 242 242));
+  --s2-gray-1000: light-dark(rgb(0 0 0), rgb(255 255 255));
+  --s2-blue-100: light-dark(rgb(245 249 255), rgb(14 23 63));
+  --s2-blue-200: light-dark(rgb(229 240 254), rgb(15 28 82));
+  --s2-blue-300: light-dark(rgb(203 226 254), rgb(12 33 117));
+  --s2-blue-400: light-dark(rgb(172 207 253), rgb(18 45 154));
+  --s2-blue-500: light-dark(rgb(142 185 252), rgb(26 58 195));
+  --s2-blue-600: light-dark(rgb(114 158 253), rgb(37 73 229));
+  --s2-blue-700: light-dark(rgb(93 137 255), rgb(52 91 248));
+  --s2-blue-800: light-dark(rgb(75 117 255), rgb(64 105 253));
+  --s2-blue-900: light-dark(rgb(59 99 251), rgb(86 129 255));
+  --s2-blue-1000: light-dark(rgb(39 77 234), rgb(105 149 254));
+  --s2-blue-1100: light-dark(rgb(29 62 207), rgb(124 169 252));
+  --s2-blue-1200: light-dark(rgb(21 50 173), rgb(152 192 252));
+  --s2-red-100: light-dark(rgb(255 246 245), rgb(54 10 3));
+  --s2-red-200: light-dark(rgb(255 235 232), rgb(68 13 5));
+  --s2-red-300: light-dark(rgb(255 214 209), rgb(87 17 7));
+  --s2-red-400: light-dark(rgb(255 188 180), rgb(115 24 11));
+  --s2-red-500: light-dark(rgb(255 157 145), rgb(147 31 17));
+  --s2-red-600: light-dark(rgb(255 118 101), rgb(177 38 23));
+  --s2-red-700: light-dark(rgb(255 81 61), rgb(205 46 29));
+  --s2-red-800: light-dark(rgb(240 56 35), rgb(223 52 34));
+  --s2-red-900: light-dark(rgb(215 50 32), rgb(252 67 46));
+  --s2-red-1000: light-dark(rgb(183 40 24), rgb(255 103 86));
+  --s2-red-1100: light-dark(rgb(156 33 19), rgb(255 134 120));
+  --s2-red-1200: light-dark(rgb(129 27 14), rgb(255 167 157));
+  --s2-orange-100: light-dark(rgb(255 246 231), rgb(49 16 0));
+  --s2-orange-200: light-dark(rgb(255 236 207), rgb(61 21 0));
+  --s2-orange-300: light-dark(rgb(255 218 158), rgb(80 27 0));
+  --s2-orange-400: light-dark(rgb(255 193 94), rgb(106 36 0));
+  --s2-orange-500: light-dark(rgb(255 162 19), rgb(135 47 0));
+  --s2-orange-600: light-dark(rgb(252 125 0), rgb(162 59 0));
+  --s2-orange-700: light-dark(rgb(232 106 0), rgb(185 73 0));
+  --s2-orange-800: light-dark(rgb(212 91 0), rgb(199 82 0));
+  --s2-orange-900: light-dark(rgb(194 78 0), rgb(224 100 0));
+  --s2-orange-1000: light-dark(rgb(167 62 0), rgb(243 117 0));
+  --s2-orange-1100: light-dark(rgb(144 51 0), rgb(255 137 0));
+  --s2-orange-1200: light-dark(rgb(118 41 0), rgb(255 173 45));
+  --s2-yellow-100: light-dark(rgb(255 248 204), rgb(37 23 0));
+  --s2-yellow-200: light-dark(rgb(255 241 151), rgb(47 29 0));
+  --s2-yellow-300: light-dark(rgb(255 222 44), rgb(61 39 0));
+  --s2-yellow-400: light-dark(rgb(245 199 0), rgb(83 52 0));
+  --s2-yellow-500: light-dark(rgb(230 175 0), rgb(107 67 0));
+  --s2-yellow-600: light-dark(rgb(210 149 0), rgb(130 82 0));
+  --s2-yellow-700: light-dark(rgb(193 131 0), rgb(151 97 0));
+  --s2-yellow-800: light-dark(rgb(175 116 0), rgb(164 106 0));
+  --s2-yellow-900: light-dark(rgb(158 102 0), rgb(186 124 0));
+  --s2-yellow-1000: light-dark(rgb(134 85 0), rgb(203 141 0));
+  --s2-yellow-1100: light-dark(rgb(114 72 0), rgb(218 159 0));
+}</code></pre>
+<h2 id="19-qa-复刻可行性">19 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（CSS 实证）</td><td>✅ 可用</td></tr><tr><td>组件/状态/交互层</td><td>❌ Unknown（需渲染采样）</td></tr><tr><td>升级路径</td><td>按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-233 → 按模板补写</td></tr></tbody></table></div>
+<hr>
+<p><em>证据档案：<code class="ic">~/.zcode/workspace/default/dsx400/raw-b/GL-233.json</code> · 采样时间 2026-10-02T11:54 · 目录专题：Spectrum</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-232.html">‹ Carbon Design System</a>
+    <a class="pn-a pn-r" href="sites/GL-234.html">Lightning Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-233","title":"Spectrum","palette":["#156bff","#ff2bed"],"fonts":[],"radii":["3px"],"spaces":["2px","24px","56px","6px"],"dark":true,"canvas":"#156bff","ink":"#f5f5f5"};
+window.DSA_MD="# GL-233 Spectrum · 设计规范提取（CSS 级受限报告）\n\n> 目标：`https://spectrum.adobe.com/` · Adobe · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 0\n> ⚠️ **采样等级：CSS 静态抓取（无渲染）**——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 **Unknown**，按 V2.0 §3 纪律不作推断。\n> 采样：2026-10-02 · HTTP 200 · CSS 26KB（1 个文件 + 0 个内联块）· :root 变量 233 个\n\n# 阶段 1 · CSS 实证 Raw Data\n\n## 01 站方 Design Tokens（:root 变量实证，共 233 个，下列为 Top 60）\n\n| 变量 | 值 |\n|---|---|\n| `--s2-gray-25` | `light-dark(rgb(255 255 255), rgb(17 17 17))` |\n| `--s2-gray-50` | `light-dark(rgb(248 248 248), rgb(27 27 27))` |\n| `--s2-gray-75` | `light-dark(rgb(243 243 243), rgb(34 34 34))` |\n| `--s2-gray-100` | `light-dark(rgb(233 233 233), rgb(44 44 44))` |\n| `--s2-gray-200` | `light-dark(rgb(225 225 225), rgb(50 50 50))` |\n| `--s2-gray-300` | `light-dark(rgb(218 218 218), rgb(57 57 57))` |\n| `--s2-gray-400` | `light-dark(rgb(198 198 198), rgb(68 68 68))` |\n| `--s2-gray-500` | `light-dark(rgb(143 143 143), rgb(109 109 109))` |\n| `--s2-gray-600` | `light-dark(rgb(113 113 113), rgb(138 138 138))` |\n| `--s2-gray-700` | `light-dark(rgb(80 80 80), rgb(175 175 175))` |\n| `--s2-gray-800` | `light-dark(rgb(41 41 41), rgb(219 219 219))` |\n| `--s2-gray-900` | `light-dark(rgb(19 19 19), rgb(242 242 242))` |\n| `--s2-gray-1000` | `light-dark(rgb(0 0 0), rgb(255 255 255))` |\n| `--s2-blue-100` | `light-dark(rgb(245 249 255), rgb(14 23 63))` |\n| `--s2-blue-200` | `light-dark(rgb(229 240 254), rgb(15 28 82))` |\n| `--s2-blue-300` | `light-dark(rgb(203 226 254), rgb(12 33 117))` |\n| `--s2-blue-400` | `light-dark(rgb(172 207 253), rgb(18 45 154))` |\n| `--s2-blue-500` | `light-dark(rgb(142 185 252), rgb(26 58 195))` |\n| `--s2-blue-600` | `light-dark(rgb(114 158 253), rgb(37 73 229))` |\n| `--s2-blue-700` | `light-dark(rgb(93 137 255), rgb(52 91 248))` |\n| `--s2-blue-800` | `light-dark(rgb(75 117 255), rgb(64 105 253))` |\n| `--s2-blue-900` | `light-dark(rgb(59 99 251), rgb(86 129 255))` |\n| `--s2-blue-1000` | `light-dark(rgb(39 77 234), rgb(105 149 254))` |\n| `--s2-blue-1100` | `light-dark(rgb(29 62 207), rgb(124 169 252))` |\n| `--s2-blue-1200` | `light-dark(rgb(21 50 173), rgb(152 192 252))` |\n| `--s2-red-100` | `light-dark(rgb(255 246 245), rgb(54 10 3))` |\n| `--s2-red-200` | `light-dark(rgb(255 235 232), rgb(68 13 5))` |\n| `--s2-red-300` | `light-dark(rgb(255 214 209), rgb(87 17 7))` |\n| `--s2-red-400` | `light-dark(rgb(255 188 180), rgb(115 24 11))` |\n| `--s2-red-500` | `light-dark(rgb(255 157 145), rgb(147 31 17))` |\n| `--s2-red-600` | `light-dark(rgb(255 118 101), rgb(177 38 23))` |\n| `--s2-red-700` | `light-dark(rgb(255 81 61), rgb(205 46 29))` |\n| `--s2-red-800` | `light-dark(rgb(240 56 35), rgb(223 52 34))` |\n| `--s2-red-900` | `light-dark(rgb(215 50 32), rgb(252 67 46))` |\n| `--s2-red-1000` | `light-dark(rgb(183 40 24), rgb(255 103 86))` |\n| `--s2-red-1100` | `light-dark(rgb(156 33 19), rgb(255 134 120))` |\n| `--s2-red-1200` | `light-dark(rgb(129 27 14), rgb(255 167 157))` |\n| `--s2-orange-100` | `light-dark(rgb(255 246 231), rgb(49 16 0))` |\n| `--s2-orange-200` | `light-dark(rgb(255 236 207), rgb(61 21 0))` |\n| `--s2-orange-300` | `light-dark(rgb(255 218 158), rgb(80 27 0))` |\n| `--s2-orange-400` | `light-dark(rgb(255 193 94), rgb(106 36 0))` |\n| `--s2-orange-500` | `light-dark(rgb(255 162 19), rgb(135 47 0))` |\n| `--s2-orange-600` | `light-dark(rgb(252 125 0), rgb(162 59 0))` |\n| `--s2-orange-700` | `light-dark(rgb(232 106 0), rgb(185 73 0))` |\n| `--s2-orange-800` | `light-dark(rgb(212 91 0), rgb(199 82 0))` |\n| `--s2-orange-900` | `light-dark(rgb(194 78 0), rgb(224 100 0))` |\n| `--s2-orange-1000` | `light-dark(rgb(167 62 0), rgb(243 117 0))` |\n| `--s2-orange-1100` | `light-dark(rgb(144 51 0), rgb(255 137 0))` |\n| `--s2-orange-1200` | `light-dark(rgb(118 41 0), rgb(255 173 45))` |\n| `--s2-yellow-100` | `light-dark(rgb(255 248 204), rgb(37 23 0))` |\n| `--s2-yellow-200` | `light-dark(rgb(255 241 151), rgb(47 29 0))` |\n| `--s2-yellow-300` | `light-dark(rgb(255 222 44), rgb(61 39 0))` |\n| `--s2-yellow-400` | `light-dark(rgb(245 199 0), rgb(83 52 0))` |\n| `--s2-yellow-500` | `light-dark(rgb(230 175 0), rgb(107 67 0))` |\n| `--s2-yellow-600` | `light-dark(rgb(210 149 0), rgb(130 82 0))` |\n| `--s2-yellow-700` | `light-dark(rgb(193 131 0), rgb(151 97 0))` |\n| `--s2-yellow-800` | `light-dark(rgb(175 116 0), rgb(164 106 0))` |\n| `--s2-yellow-900` | `light-dark(rgb(158 102 0), rgb(186 124 0))` |\n| `--s2-yellow-1000` | `light-dark(rgb(134 85 0), rgb(203 141 0))` |\n| `--s2-yellow-1100` | `light-dark(rgb(114 72 0), rgb(218 159 0))` |\n\n## 02 色彩频次（Top 20）\n\n| HEX | 次数 | 明暗属性 |\n|---|---:|---|\n| `FFFFFF` | 1 | 浅底·高饱和 |\n| `000000` | 1 | 深底 |\n\n## 03 字体\n\n- 字族：adobe-clean×8 · Trebuchet MS×2 · adobe-clean-display×1 · Adobe Clean×1\n- @font-face：adobe-clean | w:400 · adobe-clean | w:500 · adobe-clean | w:700 · adobe-clean | w:800 · adobe-clean-display | w:900 · \"Trebuchet MS\" | w:400 · \"Trebuchet MS\" | w:700\n- var() 字族引用：var(--s2-font-family)\n\n## 04 字号频次\n\n11px×3 · 12px×3 · 14px×3 · 16px×3 · 18px×3 · 64px×1\n\n## 05 字重 / 行高\n\n- 字重：400×9 · 500×7 · 600×2 · 700×9 · 800×2 · 900×1\n- 行高：1×1 · 14px×3 · 16px×3 · 18px×3 · 20px×3 · 22px×3 · 1.2×1 · 1.5×1\n\n## 06 圆角频次\n\n3px×1\n\n## 07 间距频次（padding/margin/gap 首值）\n\n- padding：2px×1\n- margin：24px×2 · 56px×2\n- gap：6px×1\n\n## 08 阴影 / 边框\n\n- 边框：Not Observed\n- 阴影 Top3：Not Observed\n\n## 09 断点与媒体查询（Top 10）\n\n`(prefers-reduced-motion: reduce)`×3\n- `(width >= 900px)`×2\n- `(width >= 1200px)`×2\n- `(width > 900px)`×2\n- `(width >= 1800px)`×1\n- `(width < 900px)`×1\n- `(width >= 900px) and (width < 1200px)`×1\n\n## 10 动效时长\n\n0.2s×1 · 300ms×1\n\n## 10b 背景效果证据（BG Protocol · CSS 级）\n\n**背景载体分类计数**（声明次数）：linear×1\n- 渐变原始值 Top 1：\n\n```css\n/* ×1 */ background-image: linear-gradient(135deg, #156bff01, #ff2bed00);\n```\n- ⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 **Unknown**（需渲染采样，见 Playbook）。\n\n# 阶段 2 · Token Candidates（仅 CSS 可证部分）\n\n## 11 色彩聚类（容差 10）\n\n| Recommended | 聚合原始值 | 总次数 |\n|---|---|---:|\n| `FFFFFF` | FFFFFF | 1 |\n| `000000` | 000000 | 1 |\n\n## 12 圆角聚类\n\n| Recommended | 原始值 | 次数 |\n|---|---|---:|\n| 3px | 3px | 1 |\n\n## 13 Component Inventory\n\n**Unknown** —— CSS 级采样无法判定组件形态。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 14 Governance（漂移证据）\n\n- 站方 :root 变量体系已建立（233 个），复刻应直接采用其变量名\n\n## 15 Design Principles（仅 CSS 可证）\n\n1. Token 工程化：:root 变量 233 个，语义层完整。Confidence: High\n3. 响应式成体系：6 类视口条件查询。Confidence: High\n\n## 16 Design DNA（受限版）\n\n```\n01 Color 主底 FFFFFF（浅底·高饱和，频次 1）\n02 Type 主字族 adobe-clean\n03 Scale 主字号 11px（其余 5 档）\n04 Radius 主档 3px\n06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）\n```\n\n# 阶段 4 · Figma / Code（受限）\n\n## 17 Figma Variables（可建部分）\n\n```\nCollection: GL-233/css-evidence\n  color/ffffff=FFFFFF\n  color/000000=000000\n  radius/1=3px\n  font=adobe-clean, Trebuchet MS, adobe-clean-display\n```\n\n## 18 Code Mapping（:root 变量整表可复制）\n\n```css\n:root{\n  --s2-gray-25: light-dark(rgb(255 255 255), rgb(17 17 17));\n  --s2-gray-50: light-dark(rgb(248 248 248), rgb(27 27 27));\n  --s2-gray-75: light-dark(rgb(243 243 243), rgb(34 34 34));\n  --s2-gray-100: light-dark(rgb(233 233 233), rgb(44 44 44));\n  --s2-gray-200: light-dark(rgb(225 225 225), rgb(50 50 50));\n  --s2-gray-300: light-dark(rgb(218 218 218), rgb(57 57 57));\n  --s2-gray-400: light-dark(rgb(198 198 198), rgb(68 68 68));\n  --s2-gray-500: light-dark(rgb(143 143 143), rgb(109 109 109));\n  --s2-gray-600: light-dark(rgb(113 113 113), rgb(138 138 138));\n  --s2-gray-700: light-dark(rgb(80 80 80), rgb(175 175 175));\n  --s2-gray-800: light-dark(rgb(41 41 41), rgb(219 219 219));\n  --s2-gray-900: light-dark(rgb(19 19 19), rgb(242 242 242));\n  --s2-gray-1000: light-dark(rgb(0 0 0), rgb(255 255 255));\n  --s2-blue-100: light-dark(rgb(245 249 255), rgb(14 23 63));\n  --s2-blue-200: light-dark(rgb(229 240 254), rgb(15 28 82));\n  --s2-blue-300: light-dark(rgb(203 226 254), rgb(12 33 117));\n  --s2-blue-400: light-dark(rgb(172 207 253), rgb(18 45 154));\n  --s2-blue-500: light-dark(rgb(142 185 252), rgb(26 58 195));\n  --s2-blue-600: light-dark(rgb(114 158 253), rgb(37 73 229));\n  --s2-blue-700: light-dark(rgb(93 137 255), rgb(52 91 248));\n  --s2-blue-800: light-dark(rgb(75 117 255), rgb(64 105 253));\n  --s2-blue-900: light-dark(rgb(59 99 251), rgb(86 129 255));\n  --s2-blue-1000: light-dark(rgb(39 77 234), rgb(105 149 254));\n  --s2-blue-1100: light-dark(rgb(29 62 207), rgb(124 169 252));\n  --s2-blue-1200: light-dark(rgb(21 50 173), rgb(152 192 252));\n  --s2-red-100: light-dark(rgb(255 246 245), rgb(54 10 3));\n  --s2-red-200: light-dark(rgb(255 235 232), rgb(68 13 5));\n  --s2-red-300: light-dark(rgb(255 214 209), rgb(87 17 7));\n  --s2-red-400: light-dark(rgb(255 188 180), rgb(115 24 11));\n  --s2-red-500: light-dark(rgb(255 157 145), rgb(147 31 17));\n  --s2-red-600: light-dark(rgb(255 118 101), rgb(177 38 23));\n  --s2-red-700: light-dark(rgb(255 81 61), rgb(205 46 29));\n  --s2-red-800: light-dark(rgb(240 56 35), rgb(223 52 34));\n  --s2-red-900: light-dark(rgb(215 50 32), rgb(252 67 46));\n  --s2-red-1000: light-dark(rgb(183 40 24), rgb(255 103 86));\n  --s2-red-1100: light-dark(rgb(156 33 19), rgb(255 134 120));\n  --s2-red-1200: light-dark(rgb(129 27 14), rgb(255 167 157));\n  --s2-orange-100: light-dark(rgb(255 246 231), rgb(49 16 0));\n  --s2-orange-200: light-dark(rgb(255 236 207), rgb(61 21 0));\n  --s2-orange-300: light-dark(rgb(255 218 158), rgb(80 27 0));\n  --s2-orange-400: light-dark(rgb(255 193 94), rgb(106 36 0));\n  --s2-orange-500: light-dark(rgb(255 162 19), rgb(135 47 0));\n  --s2-orange-600: light-dark(rgb(252 125 0), rgb(162 59 0));\n  --s2-orange-700: light-dark(rgb(232 106 0), rgb(185 73 0));\n  --s2-orange-800: light-dark(rgb(212 91 0), rgb(199 82 0));\n  --s2-orange-900: light-dark(rgb(194 78 0), rgb(224 100 0));\n  --s2-orange-1000: light-dark(rgb(167 62 0), rgb(243 117 0));\n  --s2-orange-1100: light-dark(rgb(144 51 0), rgb(255 137 0));\n  --s2-orange-1200: light-dark(rgb(118 41 0), rgb(255 173 45));\n  --s2-yellow-100: light-dark(rgb(255 248 204), rgb(37 23 0));\n  --s2-yellow-200: light-dark(rgb(255 241 151), rgb(47 29 0));\n  --s2-yellow-300: light-dark(rgb(255 222 44), rgb(61 39 0));\n  --s2-yellow-400: light-dark(rgb(245 199 0), rgb(83 52 0));\n  --s2-yellow-500: light-dark(rgb(230 175 0), rgb(107 67 0));\n  --s2-yellow-600: light-dark(rgb(210 149 0), rgb(130 82 0));\n  --s2-yellow-700: light-dark(rgb(193 131 0), rgb(151 97 0));\n  --s2-yellow-800: light-dark(rgb(175 116 0), rgb(164 106 0));\n  --s2-yellow-900: light-dark(rgb(158 102 0), rgb(186 124 0));\n  --s2-yellow-1000: light-dark(rgb(134 85 0), rgb(203 141 0));\n  --s2-yellow-1100: light-dark(rgb(114 72 0), rgb(218 159 0));\n}\n```\n\n## 19 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（CSS 实证） | ✅ 可用 |\n| 组件/状态/交互层 | ❌ Unknown（需渲染采样） |\n| 升级路径 | 按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-233 → 按模板补写 |\n\n---\n*证据档案：`~/.zcode/workspace/default/dsx400/raw-b/GL-233.json` · 采样时间 2026-10-02T11:54 · 目录专题：Spectrum*";
+window.DSA_NEIGH={"prev":{"id":"GL-232","title":"Carbon Design System"},"next":{"id":"GL-234","title":"Lightning Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

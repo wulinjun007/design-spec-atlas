@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QMUI Web · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>QMUI Web</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:20;background:#000000"></span><span style="flex:20;background:#fcfcfc"></span><span style="flex:20;background:#fafafa"></span><span style="flex:20;background:#ffffff"></span><span style="flex:20;background:#1f1f1f"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#000000;color:#fff">QM</span>
+      <div class="dhead-t">
+        <h1>QMUI Web</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 92</span>
+          <span class="org">腾讯</span>
+          <span class="chip">互联网/云/社交</span>
+          <span class="kv">正文 <b>14.3k 字</b></span>
+        </div>
+        <p class="dhead-sum">技术栈（停放页）：Tailwind CSS v4（--tw- 变量族 + rem 断点 + lab/oklch 色彩函数）+ shadcn 风格语义层（--primary/--sidebar-primary/--norm…</p>
+        <div class="topics"><span class="chip chip-t">QMUI Web<i>92</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://qmuiteam.com/web/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-012-腾讯·QMUI Web-design-system.md</code> · 总目录编号 CN-012</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000"></span><i>#000000</i></button><button class="swatch" data-hex="#fcfcfc" title="点击复制 #fcfcfc"><span style="background:#fcfcfc"></span><i>#fcfcfc</i></button><button class="swatch" data-hex="#fafafa" title="点击复制 #fafafa"><span style="background:#fafafa"></span><i>#fafafa</i></button><button class="swatch" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff"></span><i>#ffffff</i></button><button class="swatch" data-hex="#1f1f1f" title="点击复制 #1f1f1f"><span style="background:#1f1f1f"></span><i>#1f1f1f</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#fcfcfc" title="点击复制 #fcfcfc"><span style="background:#fcfcfc;border:1px solid rgba(0,0,0,.08)"></span><i>#fcfcfc</i></button><button class="swatch sw-sm" data-hex="#fafafa" title="点击复制 #fafafa"><span style="background:#fafafa;border:1px solid rgba(0,0,0,.08)"></span><i>#fafafa</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#1f1f1f" title="点击复制 #1f1f1f"><span style="background:#1f1f1f;border:1px solid rgba(0,0,0,.08)"></span><i>#1f1f1f</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#fcfcfc"></i>#fcfcfc</b></span><span class="kv">文字 <b><i class="cdot" style="background:#000000"></i>#000000</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">30px</span><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:10px">10px</span><span class="typechip" style="font-size:14px">14px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Fira</span><span class="chip">Georgia</span><span class="chip">Inter</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span><span class="radchip"><b style="border-radius:10px"></b><i>10px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:11.200000000000001px"></b><i>7px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:44.800000000000004px"></b><i>28px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px / 520px / 420px</b></span><span class="kv">组件条目 <b>≈12</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-012-腾讯-qmui-web-设计系统逆向提取-受限采样报告" class="lv1">CN-012 腾讯·QMUI Web · 设计系统逆向提取（受限采样报告）</a><a href="#阶段-1-可得-raw-data-expireddomains-com-停放页-非-qmui" class="lv1">阶段 1 · 可得 Raw Data（expireddomains.com 停放页，非 QMUI）</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-受限-计算色聚类仅-1-条" class="lv2">01 Raw Color（受限：计算色聚类仅 1 条）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录" class="lv2">05 站方 Token（:root 变量摘录）</a><a href="#阶段-2-聚类-仅停放页可证部分" class="lv1">阶段 2 · 聚类（仅停放页可证部分）</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale-停放页" class="lv2">08 Typography Scale（停放页）</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#12-governance-仅停放页" class="lv2">12 Governance（仅停放页）</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles-停放页可证-2-条-本体-unknown" class="lv2">14 Design Principles（停放页可证 2 条 + 本体 Unknown）</a><a href="#15-design-dna-受限版" class="lv2">15 Design DNA（受限版）</a><a href="#阶段-4-figma-code-playground-受限" class="lv1">阶段 4 · Figma / Code / Playground（受限）</a><a href="#16-figma-variables-可建部分-均属停放页参照" class="lv2">16 Figma Variables（可建部分，均属停放页参照）</a><a href="#17-component-schema-bigcta-停放页" class="lv2">17 Component Schema（BigCTA，停放页）</a><a href="#18-code-mapping-停放页参照" class="lv2">18 Code Mapping（停放页参照）</a><a href="#19-reconstruction-sheet-仅当复刻-停放页-时适用" class="lv2">19 Reconstruction Sheet（⚠ 仅当复刻&quot;停放页&quot;时适用）</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-012-腾讯-qmui-web-设计系统逆向提取-受限采样报告">CN-012 腾讯·QMUI Web · 设计系统逆向提取（受限采样报告）</h1>
+<blockquote><p>目标：<code class="ic">https://qmuiteam.com/web/</code> · 腾讯 · 中国 · 互联网/云/社交 · 学习分值 <strong>92</strong> ⚠️ <strong>访问状态：目标站点已失效。</strong> <code class="ic">qmuiteam.com/web/</code> 重定向至 <strong><code class="ic">https://expireddomains.com/domain/qmuiteam.com?utm_source=redi</code></strong>（域名停放/出售页，HTTP 200）。截图实证：页头为 EXPIRED DOMAINS 品牌，h1 &quot;QmuiTeam.com&quot;，&quot;BUY-IT-NOW $195&quot; 出售卡。 ✅ <strong>替代证据边界</strong>：以下全部 Observed 数据属于 <strong>expireddomains.com 停放页</strong>（一个 Tailwind v4 + shadcn 风格 Token 的现代实现），可作为第三方参考样本；<strong>QMUI Web 设计体系本身：Unknown</strong>（本次零覆盖，未采到其官方 CSS/截图，禁止以记忆值填充）。 受限判定：计算色聚类仅 1 条（#000000，100%）——停放页色彩以 lab()/oklch()/hsl() 函数式颜色书写，十六进制聚类器未捕获（按钮表保留了 lab() 原值）；按 brief 降级为受限报告。</p></blockquote>
+<hr>
+<h1 id="阶段-1-可得-raw-data-expireddomains-com-停放页-非-qmui">阶段 1 · 可得 Raw Data（expireddomains.com 停放页，非 QMUI）</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td>expireddomains.com/domain/qmuiteam.com?utm_source=redi</td><td>200</td><td>重定向产物；出售页完整渲染</td></tr><tr><td>primary</td><td>mobile 390</td><td>同上</td><td>200</td><td>单列堆叠正常</td></tr></tbody></table></div>
+<p>技术栈（停放页）：<strong>Tailwind CSS v4</strong>（<code class="ic">--tw-*</code> 变量族 + rem 断点 + lab/oklch 色彩函数）+ shadcn 风格语义层（--primary/--sidebar-primary/--normal-bg/toast 变量组）· Confidence: High。</p>
+<h2 id="01-raw-color-受限-计算色聚类仅-1-条">01 Raw Color（受限：计算色聚类仅 1 条）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">Count</th><th style="text-align:right">Share%</th><th>说明</th></tr></thead><tbody><tr><td>#000000</td><td style="text-align:right">2</td><td style="text-align:right">100</td><td>聚类器仅捕获纯黑；lab/oklch 色未聚类（采样器局限，非无色）</td></tr></tbody></table></div>
+<p>函数式色彩实证（来自 vars/buttons 表，Observed 原值）：</p>
+<div class="twrap"><table><thead><tr><th>角色</th><th>原值</th><th>推定</th></tr></thead><tbody><tr><td>品牌绿 primary</td><td><code class="ic">lab(58.2507% -56.4388 49.6233)</code></td><td>与自带的 <code class="ic">--color-green-600: lab(59.10% -58.66 41.26)</code> 数值近邻 → 推定取自 Tailwind green-600 档（≈#16A34A 区间，Inferred Medium）</td></tr><tr><td>primary-foreground</td><td><code class="ic">lab(98.84% 0 0)</code></td><td>近白</td></tr><tr><td>页面文字</td><td><code class="ic">lab(5.26802 0 0)</code></td><td>近黑</td></tr><tr><td>描边</td><td><code class="ic">lab(88.4 0 0)</code>（42 处 1px）</td><td>浅灰 ≈ #E0 区间（Inferred Low）</td></tr><tr><td>深绿渐变卡</td><td><code class="ic">linear-gradient(135deg, oklch(.22 .06 153), oklch(.18 .1 153))</code></td><td>深墨绿卡（截图&quot;AVAILABLE — PREMIUM DOMAIN&quot;卡）</td></tr><tr><td>径向点纹</td><td><code class="ic">radial-gradient(circle at 1px 1px, #fff 1px, transparent 1px)</code></td><td>卡面点阵纹理</td></tr><tr><td>toast 语义色</td><td>--success-bg hsl(143,85%,96%) / --info-bg hsl(208,100%,97%) / --warning-bg hsl(49,100%,97%) / --error-bg hsl(359,100%,97%)（及各自 -text）</td><td>四态语义全套（Observed 变量值）</td></tr></tbody></table></div>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Families</td><td><strong>Fira Sans×555（正文）</strong> · <strong>DM Serif Display×22（标题衬线）</strong> · ui-sans-serif×2</td></tr><tr><td>变量注册</td><td>--font-sans: ui-sans-serif,system-ui… · --font-display: Georgia,&quot;Times New Roman&quot;,serif（实际渲染被 Fira/DM Serif 覆盖）· --font-mono: ui-monospace…</td></tr><tr><td>Weights</td><td>400×389 · 600×100 · 500×52 · 700×36 · 800×2（变量注册 400/500/600/700/800 五档）</td></tr><tr><td>字阶变量</td><td>--text-xs .75rem → --text-7xl 4.5rem（11 档，各带 --line-height calc 配对，Tailwind v4 标准）</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Size</th><th style="text-align:right">Count</th><th>LH</th><th></th><th>Headings 证据</th></tr></thead><tbody><tr><td>16px</td><td style="text-align:right">239</td><td>24px×221</td><td></td><td>h1 &quot;QmuiTeam.com&quot; → 30px / 700 / 36px / 近黑</td></tr><tr><td>12px</td><td style="text-align:right">136</td><td>16px×138</td><td></td><td>h2 &quot;Why QmuiTeam.com is worth it&quot; → 24px / 600 / 32px</td></tr><tr><td>14px</td><td style="text-align:right">74</td><td>20px×70</td><td></td><td>h3 &quot;Smart investment&quot; 等 → 16px / 600 / 24px</td></tr><tr><td>11px</td><td style="text-align:right">58</td><td>15px×52</td><td></td><td></td></tr><tr><td>10px</td><td style="text-align:right">46</td><td>13px×24</td><td></td><td>另有 128px×4（超大展示档，LH 192px×4 对应）</td></tr><tr><td>18/24/30px</td><td style="text-align:right">8/8/6</td><td>32/36/28</td><td></td><td></td></tr></tbody></table></div>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th style="text-align:right">Count</th><th>簇(±2px)</th><th style="text-align:right">n</th></tr></thead><tbody><tr><td>0</td><td style="text-align:right">519</td><td>1px</td><td style="text-align:right">14</td></tr><tr><td>20px</td><td style="text-align:right">12</td><td>20px</td><td style="text-align:right">14</td></tr><tr><td>48px 16px</td><td style="text-align:right">8</td><td>48px</td><td style="text-align:right">8</td></tr><tr><td>24px</td><td style="text-align:right">6</td><td>9px</td><td style="text-align:right">6</td></tr><tr><td>32px 16px / 4px 10px / 0 16px</td><td style="text-align:right">4+4+4</td><td>16px</td><td style="text-align:right">6</td></tr><tr><td>20px 28px（大 CTA）</td><td style="text-align:right">2</td><td>24px</td><td style="text-align:right">6</td></tr><tr><td>8px 12px / 2px 8px</td><td style="text-align:right">2+2</td><td>32px</td><td style="text-align:right">6</td></tr></tbody></table></div>
+<p><strong>Gap 簇：7px(n=52，徽章/芯片组高频微距) · 12px(n=14) · 16px(n=8) · 20px(n=4) · 24/32px(n=2+2)。</strong> 判定：4/8pt 混合（4/8/12/16/20/24/28/32/48 全在 4pt 栅格；7px 旁路为微间距特例）。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius</th><th style="text-align:right">Count</th><th>Borders</th><th>Shadows</th></tr></thead><tbody><tr><td>9999px×22（胶囊/圆点）</td><td style="text-align:right">16px×22（卡）</td><td><code class="ic">1px solid lab(88.4)</code>×42</td><td><code class="ic">rgba(0,0,0,.05) 0 1px 2px</code>×18（弱投影主档）</td></tr><tr><td>12px×10（大卡/按钮）</td><td style="text-align:right">6px×8（小钮）</td><td><code class="ic">1px dashed lab(88.4)</code>×2</td><td>绿光晕：<code class="ic">lab(58.25 -56.44 49.62/.22) 0 10px 30px -12px</code>×2；<code class="ic">0 0 0 1px + 0 0 24px -4px</code>×2</td></tr><tr><td>8px×2；--radius .5rem；--border-radius 8px</td><td style="text-align:right"></td><td>绿 30% 描边 <code class="ic">oklab(.62 -.164 .115/.3)</code>×2</td><td></td></tr></tbody></table></div>
+<h2 id="05-站方-token-root-变量摘录">05 站方 Token（:root 变量摘录）</h2>
+<p>总变量数 <strong>278</strong>；分组：tw-gradient(9) · tw-backdrop(9) · tw-ring(6) · tw-enter(6) · tw-exit(6) · font-weight(5) · tw-inset(5) · tw-animation(5) · color-amber(4) · color-violet(4) · tw-drop(4) · color-orange/emerald/blue/purple(3×4) · toast-close(3)。代表性 20 条：</p>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value</th></tr></thead><tbody><tr><td>--radius / --border-radius</td><td>.5rem / 8px</td></tr><tr><td>--font-sans / --font-mono</td><td>ui-sans-serif,system-ui… / ui-monospace…</td></tr><tr><td>--font-display</td><td>Georgia,&quot;Times New Roman&quot;,ui-serif,serif</td></tr><tr><td>--primary / --primary-foreground</td><td>lab(58.2507% -56.4388 49.6233) / lab(98.84%…)</td></tr><tr><td>--sidebar-primary(+foreground)</td><td>同 --primary（shadcn 命名残留）</td></tr><tr><td>--color-background/foreground/border</td><td>var(--background)/var(--foreground)/var(--border)</td></tr><tr><td>--color-cyber / --color-gold</td><td>var(--cyber-green) / var(--gold-2)（自定义语义别名）</td></tr><tr><td>--color-green-600</td><td>lab(59.0978% -58.6621 41.2579)</td></tr><tr><td>--color-emerald-400/500/600</td><td>lab 75.08/66.98/55.05 系</td></tr><tr><td>--color-amber-300..600 · violet-300..600 · blue-400..600</td><td>lab 函数全 ramp（见原表）</td></tr><tr><td>--text-xs…--text-7xl</td><td>.75rem…4.5rem + 行高 calc 配对</td></tr><tr><td>--font-weight-normal…extrabold</td><td>400/500/600/700/800</td></tr><tr><td>--normal-bg / --normal-text / --normal-bg-hover</td><td>#fff / var(--gray12) / hsl(0,0%,12%)</td></tr><tr><td>--success-bg/-text · --info · --warning · --error</td><td>hsl 语义四态全套（值见 §01）</td></tr><tr><td>--size</td><td>16px</td></tr><tr><td>--drop-shadow-md</td><td>0 3px 3px #0000001f</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-2-聚类-仅停放页可证部分">阶段 2 · 聚类（仅停放页可证部分）</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-primary（绿）</td><td>lab(58.25 -56.44 49.62)</td><td>对齐 --color-green-600 档统一</td><td>Medium</td></tr><tr><td>color-surface / line</td><td>lab(98.26 0 0) / lab(88.4 0 0)</td><td>白面 + 浅灰描边</td><td>Medium</td></tr><tr><td>radius-sm/md/lg/full</td><td>6 / 8–12 / 16 / 9999px</td><td>四档齐备</td><td>High</td></tr><tr><td>shadow-weak / glow</td><td>0 1px 2px rgba(0,0,0,.05) / 绿光晕两组</td><td>双档：中性弱影 + 品牌光晕</td><td>High</td></tr><tr><td>type-scale</td><td>--text-xs…7xl（11 档）+ 128px 展示</td><td>Tailwind v4 标准字阶</td><td>High</td></tr><tr><td>type-face</td><td>Fira Sans 正文 + DM Serif Display 标题</td><td>serif 标题 × sans 正文反差对</td><td>High</td></tr><tr><td>gap-micro</td><td>7px（n=52）</td><td>归一 → 6 或 8px</td><td>Medium</td></tr><tr><td>breakpoint</td><td>40/48/64/80/96rem（188/154/20/6/4 次）</td><td>Tailwind sm..2xl</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<p>Primitive：Tailwind lab() 全 ramp（red/orange/amber/green/emerald/sky/blue/violet/purple/fuchsia 各 300-600 档，Observed 变量）。Semantic：--primary 绿 / --primary-foreground 近白 / border lab(88.4) / toast 四态 bg+text 全套（hsl 值）。Component：Buy 主按钮=绿底白字、次按钮=近白底黑字、深绿渐变展示卡。 <strong>QMUI Web 本体色彩系统：Unknown。</strong></p>
+<h2 id="08-typography-scale-停放页">08 Typography Scale（停放页）</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Token</th><th>Size/Weight/LH</th><th>用途</th></tr></thead><tbody><tr><td>Display-Huge</td><td>（128px×4）</td><td>128 / 800? / 192px</td><td>展示数字（档位存在，用途未逐点核对）</td></tr><tr><td>H1</td><td>--text-3xl 级</td><td>30px / 700 / 36px</td><td>页题（serif 渲染）</td></tr><tr><td>H2</td><td>--text-2xl 级</td><td>24px / 600 / 32px</td><td>区块题</td></tr><tr><td>H3</td><td>--text-base</td><td>16px / 600 / 24px</td><td>卡题</td></tr><tr><td>Body</td><td>--text-base</td><td>16px / 400 / 24px</td><td>正文（Fira Sans）</td></tr><tr><td>Label/Caption</td><td>--text-xs/sm</td><td>12px / 400 / 16px；11/10px</td><td>徽章/元信息（高频小字层）</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>4pt 混合制：4/8/12/16/20/24/28/32/48；微间距 7px 旁路（n=52）；大 CTA 20px 28px；卡内 16/24/48px 16px。</p>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed（均为停放页）</th><th>形态一句话</th></tr></thead><tbody><tr><td>顶栏/面包屑</td><td>1</td><td>EXPIRED DOMAINS 白底顶栏 + Home&gt;.com&gt;QmuiTeam.com 面包屑</td></tr><tr><td>徽章/Chip</td><td>高频</td><td>&quot;PREMIUM DOMAIN · FOR SALE&quot; 绿字胶囊、&quot;Afternic / GoDaddy checkout&quot; 徽章组（7px gap）</td></tr><tr><td>价格卡</td><td>1</td><td>BUY-IT-NOW $195 卡（浅面 + 弱投影 + 内嵌大按钮）</td></tr><tr><td>主 CTA</td><td>2</td><td>76px 高全宽绿钮 r0 pad 20px 28px 16px/700（右侧圆形箭头钮）</td></tr><tr><td>次按钮</td><td>4</td><td>36px r6 &quot;View historical screenshot&quot;；79/95px r12 &quot;Not interested…&quot;（灰面）</td></tr><tr><td>深绿渐变卡</td><td>1</td><td>oklch 深墨绿渐变 + 径向点纹 + 居中域名（serif）</td></tr><tr><td>数据卡</td><td>1</td><td>AUTHORITY SNAPSHOT：三列统计（BACKLINKS/REF DOM/AGE）+ 登录锁提示钮</td></tr><tr><td>步骤列表卡</td><td>1</td><td>Pay→Verify→Push 编号步骤（圆号 + 标题 + 描述）</td></tr><tr><td>输入框/表格/弹层</td><td><strong>Not Observed</strong></td><td></td></tr><tr><td><strong>QMUI Web 组件本体</strong></td><td><strong>Unknown</strong></td><td>目标站未采样到</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<p>hover 探针：<code class="ic">changed:false</code>（&quot;View historical screenshot&quot; 钮 hover 前后无变化）；--normal-bg-hover: hsl(0,0%,12%) 存在 hover 语义变量但未触发于探针目标。其余状态 <strong>Not Observed</strong>。</p>
+<hr>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="12-governance-仅停放页">12 Governance（仅停放页）</h2>
+<div class="twrap"><table><thead><tr><th>对象</th><th>现状</th><th>Action</th></tr></thead><tbody><tr><td>--radius .5rem 与 --border-radius 8px 双注册</td><td>两套圆角语义并存</td><td>Merge 单源</td></tr><tr><td>shadcn 命名残留（--sidebar-primary 出现在无侧栏页面）</td><td>复制粘贴痕迹</td><td>清理死 Token</td></tr><tr><td>7px 微 gap</td><td>n=52 旁路</td><td>Normalize → 8px</td></tr><tr><td>主绿与 green-600 近邻不同值</td><td>lab 微差</td><td>并档</td></tr><tr><td>字体三轨（ui-sans-serif 注册 vs Fira 实渲染；Georgia 注册 vs DM Serif 实渲染）</td><td>注册与实渲染脱节</td><td>声明对齐</td></tr></tbody></table></div>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td><strong>目标站点失效（域名在售）</strong></td><td>Final URL + 截图 + h1</td><td><strong>Critical</strong></td><td>立即补采：Wayback Machine 快照 / GitHub 仓库 README / QMUI Demo 站</td></tr><tr><td>探针零状态变化</td><td>hover changed:false</td><td>Low</td><td>换目标重探</td></tr><tr><td>采样器不支持 lab/oklch 聚类</td><td>§01 仅 1 条</td><td>Medium（工具侧）</td><td>色彩聚类器扩函数式色彩</td></tr></tbody></table></div>
+<h2 id="14-design-principles-停放页可证-2-条-本体-unknown">14 Design Principles（停放页可证 2 条 + 本体 Unknown）</h2>
+<ol><li><strong>Token 工程化</strong>：278 变量、lab() 现代色彩空间、语义别名层（--color-cyber/--color-gold）。Evidence: §05 · High</li><li><strong>衬线反差营销风</strong>：DM Serif 标题 × Fira Sans 正文 × 绿光晕 CTA，域名销售转化导向。Evidence: §02/§04/截图 · High</li><li>QMUI Web 本体设计原则：<strong>Unknown</strong>。</li></ol>
+<h2 id="15-design-dna-受限版">15 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color        停放页：白面/浅灰描边 + Tailwind green-600 系品牌绿 + 深墨绿渐变卡；toast 四态 hsl 全套（QMUI 本体 Unknown）
+02 Typography   Fira Sans 正文 + DM Serif Display 衬线标题；Tailwind v4 十一档字阶 + 128px 展示档
+03 Spacing      4pt 混合：4…48px；7px 微 gap 旁路；CTA 20px 28px
+04 Radius       6/8/12/16px + 9999px 胶囊；--radius .5rem 注册
+05 Layout       左内容右卡栏（desktop 2 栏）；断点 40/48/64/80/96rem（移动 2 栏变 1 栏）
+06 Component    徽章 Chip/价格卡/全宽大 CTA/统计卡/步骤卡（均为停放页营销件）
+07 Interaction  探针无变化；存在 hover 语义变量（--normal-bg-hover）
+08 Motion       tw-enter/tw-exit/tw-animation 变量组注册（8 个动画 Token），具体动画 Unknown
+09 Content      域名销售话术（BUY-IT-NOW/Authority/步骤承诺）；英文
+10 Brand        QMUI Web 本体品牌表达：Unknown——本体需补采</code></pre>
+<hr>
+<h1 id="阶段-4-figma-code-playground-受限">阶段 4 · Figma / Code / Playground（受限）</h1>
+<h2 id="16-figma-variables-可建部分-均属停放页参照">16 Figma Variables（可建部分，均属停放页参照）</h2>
+<pre class="code"><code>Collection: expired-domains/ref（参考样本）
+  color/primary=lab(58.25,-56.44,49.62)→建议转 #16A34A 校验 · primary/fg=近白
+  color/surface=lab(98.26,0,0) · line=lab(88.4,0,0) · ink=lab(5.27,0,0)
+  toast/success|info|warning|error bg+text（hsl 值照 §01）
+  radius/sm=6 · md=8 · lg=16 · full=9999
+  type/xs…7xl（.75…4.5rem）· display=128/192
+  font/body=Fira Sans · font/display=DM Serif Display
+Modes: Light；Dark Unknown</code></pre>
+<h2 id="17-component-schema-bigcta-停放页">17 Component Schema（BigCTA，停放页）</h2>
+<pre class="code"><code>ComponentSet: FullWidthCTA
+ Properties: tone(BrandGreen|Muted) · state(Default|Hover=无变化实证)
+ BrandGreen: h76 · r0 · bg lab(58.25,-56.44,49.62) · fg 近白 · 16px/700 · pad 20px 28px · 前缀白圆箭头钮
+ Muted: h79-95 · r12 · 灰面 · 16px/400</code></pre>
+<h2 id="18-code-mapping-停放页参照">18 Code Mapping（停放页参照）</h2>
+<pre class="code"><code>:root{
+  --primary:lab(58.2507% -56.4388 49.6233); --primary-fg:lab(98.84% 0 0);
+  --line:lab(88.4% 0 0); --ink:lab(5.268% 0 0);
+  --radius:8px; --r-sm:6px; --r-lg:16px;
+  --shadow-1:0 1px 2px rgba(0,0,0,.05);
+  --glow:0 10px 30px -12px lab(58.2507% -56.4388 49.6233/.22);
+  --font-body:&quot;Fira Sans&quot;,ui-sans-serif; --font-display:&quot;DM Serif Display&quot;,Georgia,serif;
+}</code></pre>
+<p>Tailwind v4：变量即其原生 theme（--text-<em>、--color-</em>、--radius 直接复用）；断点 sm 40rem / md 48rem / lg 64rem / xl 80rem / 2xl 96rem。</p>
+<h2 id="19-reconstruction-sheet-仅当复刻-停放页-时适用">19 Reconstruction Sheet（⚠ 仅当复刻&quot;停放页&quot;时适用）</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas / 栅格</td><td>Desktop 1440 两栏（左主内容+右 380px 卡栏，截图度量 Medium）；Mobile 390 单列；断点 40/48/64/80/96rem</td></tr><tr><td>色彩</td><td>§01 表逐值；绿=lab(58.25,-56.44,49.62)</td></tr><tr><td>字体</td><td>Fira Sans 16/24 正文；DM Serif 30/36 H1、24/32 H2</td></tr><tr><td>间距</td><td>区块 48px 16px；卡内 20/24px；Chip gap 7px（建议复刻为 8）</td></tr><tr><td>圆角/阴影</td><td>6/8/12/16/9999px；0 1px 2px rgba(0,0,0,.05)；绿光晕 0 10px 30px -12px @22%</td></tr><tr><td>按钮</td><td>§17 schema</td></tr><tr><td>深绿卡</td><td>135deg oklch(.22 .06 153)→oklch(.18 .1 153) + 径向点纹</td></tr><tr><td><strong>QMUI Web 本体复刻参数</strong></td><td><strong>Unknown 全项</strong>（Canvas/色彩/字体/间距/组件均需补采后重写本表）</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（停放页）</td><td>✅ 可复刻（278 变量 + lab 色彩实证）</td></tr><tr><td>组件层</td><td>⚠️ 6 类营销件；无表单/表格</td></tr><tr><td><strong>QMUI Web 本体</strong></td><td>❌ <strong>完全未覆盖——本次采样不构成对 QMUI 的任何结论</strong></td></tr><tr><td>断点</td><td>✅ rem 五档 + px 兜底</td></tr><tr><td>风险</td><td>采样器 lab/oklch 聚类缺失导致色彩表失真；停放页与目标站无设计继承关系</td></tr><tr><td>补采建议</td><td>① Wayback Machine 取 qmuiteam.com/web 历史快照重跑采样 ② GitHub <code class="ic">QMUI/QMUIWeb</code> 仓库 README + demo 页 ③ 联系侧确认域名状态后重采</td></tr></tbody></table></div>
+<hr>
+<p><em>证据：<code class="ic">sites/CN-012/raw/</code>（4 截图 + 双端 JSON + 278 变量表）· DATA.md · analysis.json（hover changed=false 如实转述）。QMUI Web 本体零数据，全文无一处以记忆/推测填充其 Token。</em></p>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-012/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-012-background-demo.html</code></p>
+<p><strong>采样对象警示</strong>：2026-10-02 采样时 <code class="ic">qmuiteam.com/web/</code> 返回的是域名停放/待售页（&quot;EXPIRED DOMAINS · QmuiTeam.com — PREMIUM DOMAIN · FOR SALE&quot;，HTTP 200），<strong>非 QMUI 官网设计</strong>。本阶段全部记录均属该停放页实测，不代表 QMUI 设计语言；如需 QMUI 官网背景，建议域名恢复后复采。</p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底（极浅灰白）</td><td>body 与 <code class="ic">.min-h-screen.bg-background</code> 均 <code class="ic">lab(98.84 0.0000298023 -0.0000119209)</code>，1440×2930（≈#FCFCFC，换算近似）</td><td>initial.body / initial.layers[0]</td></tr><tr><td>线性渐变（hero 微渐变）</td><td><code class="ic">linear-gradient(lab(98.26 0 0) 0%, lab(98.84 0.0000298023 -0.0000119209) 100%)</code>，section 1440×807（y=94），自上而下极浅灰→页面底色，肉眼近不可察</td><td>initial.layers[1] backgroundImage</td></tr><tr><td>次级分区纯色</td><td><code class="ic">lab(98.26 0 0)</code>（≈#FAFAFA，换算近似），section 1440×711（y=1692）</td><td>initial.layers[2]</td></tr><tr><td>分区描边</td><td>layers[1] 类名含 <code class="ic">border-b border-border</code>、layers[2] 含 <code class="ic">border-t border-border</code>（类名证据；色值未逐项实测）</td><td>initial.layers[1..2].sel</td></tr><tr><td>伪元素背景 / Canvas / 视频 / @keyframes</td><td>均不存在（pseudo=0、canvases=0、videos=0、keyframes=0）</td><td>initial.* / keyframes</td></tr><tr><td>停放页右侧深绿卡片（截图可见其内点阵纹理）</td><td>属卡片组件背景，非页面背景层；探针未枚举（低于大尺寸图层阈值），参数未实测</td><td>原站 hero 截图（视觉观察）</td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>Inferred：lab → sRGB 换算近似值（lab(98.84 0 0)≈#FCFCFC、lab(98.26 0 0)≈#FAFAFA，D65），仅辅助理解，权威值为 lab 原文。</li><li>Inferred：<code class="ic">border-border</code> 描边为极低对比度浅灰（demo 取 rgba(0,0,0,0.08) 演示，非实测色值）。</li><li>Unknown：该停放页是否为临时状态及其与 QMUI 官网的关系；QMUI 官网真实背景（本次未采到）。</li><li>其余：无。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<ol><li><code class="ic">body</code> / <code class="ic">.bg-background</code>：极浅灰白 <code class="ic">lab(98.84 0 0)</code> 全页基色。</li><li>hero 区（y=94，高 807）：section 自身承载微渐变（顶 <code class="ic">lab(98.26)</code> → 底 <code class="ic">lab(98.84)</code>），底部 1px 描边。</li><li>次级分区（y=1692，高 711）：纯色 <code class="ic">lab(98.26)</code>，顶部 1px 描边。</li><li>内容（标题/卡片/按钮）为普通文档流；截图右侧深绿卡片为组件层（含点阵纹理与文字），不属页面背景体系。</li><li>无 fixed 背景、无鼠标跟随层、无视差层、无玻璃拟态。</li></ol>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无。<code class="ic">mouseLayers=[]</code>，<code class="ic">mouseSpringback: &quot;returned&quot;</code>。</li><li>滚动响应：无。<code class="ic">scrollLayers=[]</code>。</li><li>Canvas：无；pixelHash 差分不适用。</li><li>@keyframes：0 个。背景体系纯静态。</li><li>结论：无可交互背景效果（与停放页的静态营销页属性一致）。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>探针按 1440 视口采样；移动端截图（primary-mobile-hero.png）同为极浅灰底单列布局。</li><li>demo 已实现：≤768px hero 高 807→520px、次级分区 711→420px；底色/渐变不变。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">lab(98.84 0.0000298023 -0.0000119209)</code></td><td>页面底色（≈#FCFCFC）</td></tr><tr><td><code class="ic">--hero-grad-top</code></td><td><code class="ic">lab(98.26 0 0)</code></td><td>hero 渐变起点（≈#FAFAFA）</td></tr><tr><td><code class="ic">--hero-grad-bottom</code></td><td><code class="ic">lab(98.84 0.0000298023 -0.0000119209)</code></td><td>hero 渐变终点（=页面底色）</td></tr><tr><td><code class="ic">--hero-h</code></td><td><code class="ic">807px</code>（移动端 520px）</td><td>hero 区高度</td></tr><tr><td><code class="ic">--section-alt</code></td><td><code class="ic">lab(98.26 0 0)</code></td><td>次级分区底色</td></tr><tr><td><code class="ic">--section-alt-h</code></td><td><code class="ic">711px</code>（移动端 420px）</td><td>次级分区高度</td></tr><tr><td><code class="ic">--border-color</code></td><td><code class="ic">rgba(0,0,0,0.08)</code>（近似占位）</td><td>分区描边色（原站类名 border-border，色值未实测）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照（demo 极浅灰底 + hero 微渐变与停放页背景基调一致；渐变同样近不可察）；移动 390×844 demo 截图（分区降高后完整可读）。</li><li>未验证：QMUI 官网真实背景（域名停放导致未采到，建议复采）；深绿卡片点阵纹理参数（组件层，探针未枚举）。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-012-demo-desktop.png</code>、<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-012-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-011.html">‹ IconPark</a>
+    <a class="pn-a pn-r" href="sites/CN-013.html">Baidu amis ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-012","title":"QMUI Web","palette":["#000000","#fcfcfc","#fafafa","#ffffff","#1f1f1f"],"fonts":["Fira","Georgia","Inter"],"radii":["12px","8px","16px","2px","6px","10px","30px","24px"],"spaces":["16px","20px","48px","32px","7px","2px","24px","28px","8px","12px"],"dark":false,"canvas":"#fcfcfc","ink":"#000000"};
+window.DSA_MD="# CN-012 腾讯·QMUI Web · 设计系统逆向提取（受限采样报告）\n\n> 目标：`https://qmuiteam.com/web/` · 腾讯 · 中国 · 互联网/云/社交 · 学习分值 **92**\n> ⚠️ **访问状态：目标站点已失效。** `qmuiteam.com/web/` 重定向至 **`https://expireddomains.com/domain/qmuiteam.com?utm_source=redi`**（域名停放/出售页，HTTP 200）。截图实证：页头为 EXPIRED DOMAINS 品牌，h1 \"QmuiTeam.com\"，\"BUY-IT-NOW $195\" 出售卡。\n> ✅ **替代证据边界**：以下全部 Observed 数据属于 **expireddomains.com 停放页**（一个 Tailwind v4 + shadcn 风格 Token 的现代实现），可作为第三方参考样本；**QMUI Web 设计体系本身：Unknown**（本次零覆盖，未采到其官方 CSS/截图，禁止以记忆值填充）。\n> 受限判定：计算色聚类仅 1 条（#000000，100%）——停放页色彩以 lab()/oklch()/hsl() 函数式颜色书写，十六进制聚类器未捕获（按钮表保留了 lab() 原值）；按 brief 降级为受限报告。\n\n---\n\n# 阶段 1 · 可得 Raw Data（expireddomains.com 停放页，非 QMUI）\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | expireddomains.com/domain/qmuiteam.com?utm_source=redi | 200 | 重定向产物；出售页完整渲染 |\n| primary | mobile 390 | 同上 | 200 | 单列堆叠正常 |\n\n技术栈（停放页）：**Tailwind CSS v4**（`--tw-*` 变量族 + rem 断点 + lab/oklch 色彩函数）+ shadcn 风格语义层（--primary/--sidebar-primary/--normal-bg/toast 变量组）· Confidence: High。\n\n## 01 Raw Color（受限：计算色聚类仅 1 条）\n\n| HEX | Count | Share% | 说明 |\n|---|---:|---:|---|\n| #000000 | 2 | 100 | 聚类器仅捕获纯黑；lab/oklch 色未聚类（采样器局限，非无色） |\n\n函数式色彩实证（来自 vars/buttons 表，Observed 原值）：\n\n| 角色 | 原值 | 推定 |\n|---|---|---|\n| 品牌绿 primary | `lab(58.2507% -56.4388 49.6233)` | 与自带的 `--color-green-600: lab(59.10% -58.66 41.26)` 数值近邻 → 推定取自 Tailwind green-600 档（≈#16A34A 区间，Inferred Medium） |\n| primary-foreground | `lab(98.84% 0 0)` | 近白 |\n| 页面文字 | `lab(5.26802 0 0)` | 近黑 |\n| 描边 | `lab(88.4 0 0)`（42 处 1px） | 浅灰 ≈ #E0 区间（Inferred Low） |\n| 深绿渐变卡 | `linear-gradient(135deg, oklch(.22 .06 153), oklch(.18 .1 153))` | 深墨绿卡（截图\"AVAILABLE — PREMIUM DOMAIN\"卡） |\n| 径向点纹 | `radial-gradient(circle at 1px 1px, #fff 1px, transparent 1px)` | 卡面点阵纹理 |\n| toast 语义色 | --success-bg hsl(143,85%,96%) / --info-bg hsl(208,100%,97%) / --warning-bg hsl(49,100%,97%) / --error-bg hsl(359,100%,97%)（及各自 -text） | 四态语义全套（Observed 变量值） |\n\n## 02 Raw Typography\n\n| 项 | Observed |\n|---|---|\n| Families | **Fira Sans×555（正文）** · **DM Serif Display×22（标题衬线）** · ui-sans-serif×2 |\n| 变量注册 | --font-sans: ui-sans-serif,system-ui… · --font-display: Georgia,\"Times New Roman\",serif（实际渲染被 Fira/DM Serif 覆盖）· --font-mono: ui-monospace… |\n| Weights | 400×389 · 600×100 · 500×52 · 700×36 · 800×2（变量注册 400/500/600/700/800 五档） |\n| 字阶变量 | --text-xs .75rem → --text-7xl 4.5rem（11 档，各带 --line-height calc 配对，Tailwind v4 标准） |\n\n| Size | Count | LH | | Headings 证据 |\n|---|---:|---|---|---|\n| 16px | 239 | 24px×221 | | h1 \"QmuiTeam.com\" → 30px / 700 / 36px / 近黑 |\n| 12px | 136 | 16px×138 | | h2 \"Why QmuiTeam.com is worth it\" → 24px / 600 / 32px |\n| 14px | 74 | 20px×70 | | h3 \"Smart investment\" 等 → 16px / 600 / 24px |\n| 11px | 58 | 15px×52 | | |\n| 10px | 46 | 13px×24 | | 另有 128px×4（超大展示档，LH 192px×4 对应） |\n| 18/24/30px | 8/8/6 | 32/36/28 | | |\n\n## 03 Raw Spacing\n\n| Padding raw | Count | 簇(±2px) | n |\n|---|---:|---|---:|\n| 0 | 519 | 1px | 14 |\n| 20px | 12 | 20px | 14 |\n| 48px 16px | 8 | 48px | 8 |\n| 24px | 6 | 9px | 6 |\n| 32px 16px / 4px 10px / 0 16px | 4+4+4 | 16px | 6 |\n| 20px 28px（大 CTA） | 2 | 24px | 6 |\n| 8px 12px / 2px 8px | 2+2 | 32px | 6 |\n\n**Gap 簇：7px(n=52，徽章/芯片组高频微距) · 12px(n=14) · 16px(n=8) · 20px(n=4) · 24/32px(n=2+2)。**\n判定：4/8pt 混合（4/8/12/16/20/24/28/32/48 全在 4pt 栅格；7px 旁路为微间距特例）。\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius | Count | Borders | Shadows |\n|---|---:|---|---|\n| 9999px×22（胶囊/圆点） | 16px×22（卡） | `1px solid lab(88.4)`×42 | `rgba(0,0,0,.05) 0 1px 2px`×18（弱投影主档） |\n| 12px×10（大卡/按钮） | 6px×8（小钮） | `1px dashed lab(88.4)`×2 | 绿光晕：`lab(58.25 -56.44 49.62/.22) 0 10px 30px -12px`×2；`0 0 0 1px + 0 0 24px -4px`×2 |\n| 8px×2；--radius .5rem；--border-radius 8px | | 绿 30% 描边 `oklab(.62 -.164 .115/.3)`×2 | |\n\n## 05 站方 Token（:root 变量摘录）\n\n总变量数 **278**；分组：tw-gradient(9) · tw-backdrop(9) · tw-ring(6) · tw-enter(6) · tw-exit(6) · font-weight(5) · tw-inset(5) · tw-animation(5) · color-amber(4) · color-violet(4) · tw-drop(4) · color-orange/emerald/blue/purple(3×4) · toast-close(3)。代表性 20 条：\n\n| Variable | Value |\n|---|---|\n| --radius / --border-radius | .5rem / 8px |\n| --font-sans / --font-mono | ui-sans-serif,system-ui… / ui-monospace… |\n| --font-display | Georgia,\"Times New Roman\",ui-serif,serif |\n| --primary / --primary-foreground | lab(58.2507% -56.4388 49.6233) / lab(98.84%…) |\n| --sidebar-primary(+foreground) | 同 --primary（shadcn 命名残留） |\n| --color-background/foreground/border | var(--background)/var(--foreground)/var(--border) |\n| --color-cyber / --color-gold | var(--cyber-green) / var(--gold-2)（自定义语义别名） |\n| --color-green-600 | lab(59.0978% -58.6621 41.2579) |\n| --color-emerald-400/500/600 | lab 75.08/66.98/55.05 系 |\n| --color-amber-300..600 · violet-300..600 · blue-400..600 | lab 函数全 ramp（见原表） |\n| --text-xs…--text-7xl | .75rem…4.5rem + 行高 calc 配对 |\n| --font-weight-normal…extrabold | 400/500/600/700/800 |\n| --normal-bg / --normal-text / --normal-bg-hover | #fff / var(--gray12) / hsl(0,0%,12%) |\n| --success-bg/-text · --info · --warning · --error | hsl 语义四态全套（值见 §01） |\n| --size | 16px |\n| --drop-shadow-md | 0 3px 3px #0000001f |\n\n---\n\n# 阶段 2 · 聚类（仅停放页可证部分）\n\n## 06 Token Candidates\n\n| Token | Raw | Recommended | Confidence |\n|---|---|---|---|\n| color-primary（绿） | lab(58.25 -56.44 49.62) | 对齐 --color-green-600 档统一 | Medium |\n| color-surface / line | lab(98.26 0 0) / lab(88.4 0 0) | 白面 + 浅灰描边 | Medium |\n| radius-sm/md/lg/full | 6 / 8–12 / 16 / 9999px | 四档齐备 | High |\n| shadow-weak / glow | 0 1px 2px rgba(0,0,0,.05) / 绿光晕两组 | 双档：中性弱影 + 品牌光晕 | High |\n| type-scale | --text-xs…7xl（11 档）+ 128px 展示 | Tailwind v4 标准字阶 | High |\n| type-face | Fira Sans 正文 + DM Serif Display 标题 | serif 标题 × sans 正文反差对 | High |\n| gap-micro | 7px（n=52） | 归一 → 6 或 8px | Medium |\n| breakpoint | 40/48/64/80/96rem（188/154/20/6/4 次） | Tailwind sm..2xl | High |\n\n## 07 Color System\n\nPrimitive：Tailwind lab() 全 ramp（red/orange/amber/green/emerald/sky/blue/violet/purple/fuchsia 各 300-600 档，Observed 变量）。Semantic：--primary 绿 / --primary-foreground 近白 / border lab(88.4) / toast 四态 bg+text 全套（hsl 值）。Component：Buy 主按钮=绿底白字、次按钮=近白底黑字、深绿渐变展示卡。\n**QMUI Web 本体色彩系统：Unknown。**\n\n## 08 Typography Scale（停放页）\n\n| 档位 | Token | Size/Weight/LH | 用途 |\n|---|---|---|---|\n| Display-Huge | （128px×4） | 128 / 800? / 192px | 展示数字（档位存在，用途未逐点核对） |\n| H1 | --text-3xl 级 | 30px / 700 / 36px | 页题（serif 渲染） |\n| H2 | --text-2xl 级 | 24px / 600 / 32px | 区块题 |\n| H3 | --text-base | 16px / 600 / 24px | 卡题 |\n| Body | --text-base | 16px / 400 / 24px | 正文（Fira Sans） |\n| Label/Caption | --text-xs/sm | 12px / 400 / 16px；11/10px | 徽章/元信息（高频小字层） |\n\n## 09 Spacing System\n\n4pt 混合制：4/8/12/16/20/24/28/32/48；微间距 7px 旁路（n=52）；大 CTA 20px 28px；卡内 16/24/48px 16px。\n\n## 10 Component Inventory\n\n| 组件 | Observed（均为停放页） | 形态一句话 |\n|---|---|---|\n| 顶栏/面包屑 | 1 | EXPIRED DOMAINS 白底顶栏 + Home>.com>QmuiTeam.com 面包屑 |\n| 徽章/Chip | 高频 | \"PREMIUM DOMAIN · FOR SALE\" 绿字胶囊、\"Afternic / GoDaddy checkout\" 徽章组（7px gap） |\n| 价格卡 | 1 | BUY-IT-NOW $195 卡（浅面 + 弱投影 + 内嵌大按钮） |\n| 主 CTA | 2 | 76px 高全宽绿钮 r0 pad 20px 28px 16px/700（右侧圆形箭头钮） |\n| 次按钮 | 4 | 36px r6 \"View historical screenshot\"；79/95px r12 \"Not interested…\"（灰面） |\n| 深绿渐变卡 | 1 | oklch 深墨绿渐变 + 径向点纹 + 居中域名（serif） |\n| 数据卡 | 1 | AUTHORITY SNAPSHOT：三列统计（BACKLINKS/REF DOM/AGE）+ 登录锁提示钮 |\n| 步骤列表卡 | 1 | Pay→Verify→Push 编号步骤（圆号 + 标题 + 描述） |\n| 输入框/表格/弹层 | **Not Observed** | |\n| **QMUI Web 组件本体** | **Unknown** | 目标站未采样到 |\n\n## 11 状态矩阵\n\nhover 探针：`changed:false`（\"View historical screenshot\" 钮 hover 前后无变化）；--normal-bg-hover: hsl(0,0%,12%) 存在 hover 语义变量但未触发于探针目标。其余状态 **Not Observed**。\n\n---\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 12 Governance（仅停放页）\n\n| 对象 | 现状 | Action |\n|---|---|---|\n| --radius .5rem 与 --border-radius 8px 双注册 | 两套圆角语义并存 | Merge 单源 |\n| shadcn 命名残留（--sidebar-primary 出现在无侧栏页面） | 复制粘贴痕迹 | 清理死 Token |\n| 7px 微 gap | n=52 旁路 | Normalize → 8px |\n| 主绿与 green-600 近邻不同值 | lab 微差 | 并档 |\n| 字体三轨（ui-sans-serif 注册 vs Fira 实渲染；Georgia 注册 vs DM Serif 实渲染） | 注册与实渲染脱节 | 声明对齐 |\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| **目标站点失效（域名在售）** | Final URL + 截图 + h1 | **Critical** | 立即补采：Wayback Machine 快照 / GitHub 仓库 README / QMUI Demo 站 |\n| 探针零状态变化 | hover changed:false | Low | 换目标重探 |\n| 采样器不支持 lab/oklch 聚类 | §01 仅 1 条 | Medium（工具侧） | 色彩聚类器扩函数式色彩 |\n\n## 14 Design Principles（停放页可证 2 条 + 本体 Unknown）\n\n1. **Token 工程化**：278 变量、lab() 现代色彩空间、语义别名层（--color-cyber/--color-gold）。Evidence: §05 · High\n2. **衬线反差营销风**：DM Serif 标题 × Fira Sans 正文 × 绿光晕 CTA，域名销售转化导向。Evidence: §02/§04/截图 · High\n3. QMUI Web 本体设计原则：**Unknown**。\n\n## 15 Design DNA（受限版）\n\n```\n01 Color        停放页：白面/浅灰描边 + Tailwind green-600 系品牌绿 + 深墨绿渐变卡；toast 四态 hsl 全套（QMUI 本体 Unknown）\n02 Typography   Fira Sans 正文 + DM Serif Display 衬线标题；Tailwind v4 十一档字阶 + 128px 展示档\n03 Spacing      4pt 混合：4…48px；7px 微 gap 旁路；CTA 20px 28px\n04 Radius       6/8/12/16px + 9999px 胶囊；--radius .5rem 注册\n05 Layout       左内容右卡栏（desktop 2 栏）；断点 40/48/64/80/96rem（移动 2 栏变 1 栏）\n06 Component    徽章 Chip/价格卡/全宽大 CTA/统计卡/步骤卡（均为停放页营销件）\n07 Interaction  探针无变化；存在 hover 语义变量（--normal-bg-hover）\n08 Motion       tw-enter/tw-exit/tw-animation 变量组注册（8 个动画 Token），具体动画 Unknown\n09 Content      域名销售话术（BUY-IT-NOW/Authority/步骤承诺）；英文\n10 Brand        QMUI Web 本体品牌表达：Unknown——本体需补采\n```\n\n---\n\n# 阶段 4 · Figma / Code / Playground（受限）\n\n## 16 Figma Variables（可建部分，均属停放页参照）\n\n```\nCollection: expired-domains/ref（参考样本）\n  color/primary=lab(58.25,-56.44,49.62)→建议转 #16A34A 校验 · primary/fg=近白\n  color/surface=lab(98.26,0,0) · line=lab(88.4,0,0) · ink=lab(5.27,0,0)\n  toast/success|info|warning|error bg+text（hsl 值照 §01）\n  radius/sm=6 · md=8 · lg=16 · full=9999\n  type/xs…7xl（.75…4.5rem）· display=128/192\n  font/body=Fira Sans · font/display=DM Serif Display\nModes: Light；Dark Unknown\n```\n\n## 17 Component Schema（BigCTA，停放页）\n\n```\nComponentSet: FullWidthCTA\n Properties: tone(BrandGreen|Muted) · state(Default|Hover=无变化实证)\n BrandGreen: h76 · r0 · bg lab(58.25,-56.44,49.62) · fg 近白 · 16px/700 · pad 20px 28px · 前缀白圆箭头钮\n Muted: h79-95 · r12 · 灰面 · 16px/400\n```\n\n## 18 Code Mapping（停放页参照）\n\n```css\n:root{\n  --primary:lab(58.2507% -56.4388 49.6233); --primary-fg:lab(98.84% 0 0);\n  --line:lab(88.4% 0 0); --ink:lab(5.268% 0 0);\n  --radius:8px; --r-sm:6px; --r-lg:16px;\n  --shadow-1:0 1px 2px rgba(0,0,0,.05);\n  --glow:0 10px 30px -12px lab(58.2507% -56.4388 49.6233/.22);\n  --font-body:\"Fira Sans\",ui-sans-serif; --font-display:\"DM Serif Display\",Georgia,serif;\n}\n```\nTailwind v4：变量即其原生 theme（--text-*、--color-*、--radius 直接复用）；断点 sm 40rem / md 48rem / lg 64rem / xl 80rem / 2xl 96rem。\n\n## 19 Reconstruction Sheet（⚠ 仅当复刻\"停放页\"时适用）\n\n| 参数 | 值 |\n|---|---|\n| Canvas / 栅格 | Desktop 1440 两栏（左主内容+右 380px 卡栏，截图度量 Medium）；Mobile 390 单列；断点 40/48/64/80/96rem |\n| 色彩 | §01 表逐值；绿=lab(58.25,-56.44,49.62) |\n| 字体 | Fira Sans 16/24 正文；DM Serif 30/36 H1、24/32 H2 |\n| 间距 | 区块 48px 16px；卡内 20/24px；Chip gap 7px（建议复刻为 8） |\n| 圆角/阴影 | 6/8/12/16/9999px；0 1px 2px rgba(0,0,0,.05)；绿光晕 0 10px 30px -12px @22% |\n| 按钮 | §17 schema |\n| 深绿卡 | 135deg oklch(.22 .06 153)→oklch(.18 .1 153) + 径向点纹 |\n| **QMUI Web 本体复刻参数** | **Unknown 全项**（Canvas/色彩/字体/间距/组件均需补采后重写本表） |\n\n## 20 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（停放页） | ✅ 可复刻（278 变量 + lab 色彩实证） |\n| 组件层 | ⚠️ 6 类营销件；无表单/表格 |\n| **QMUI Web 本体** | ❌ **完全未覆盖——本次采样不构成对 QMUI 的任何结论** |\n| 断点 | ✅ rem 五档 + px 兜底 |\n| 风险 | 采样器 lab/oklch 聚类缺失导致色彩表失真；停放页与目标站无设计继承关系 |\n| 补采建议 | ① Wayback Machine 取 qmuiteam.com/web 历史快照重跑采样 ② GitHub `QMUI/QMUIWeb` 仓库 README + demo 页 ③ 联系侧确认域名状态后重采 |\n\n---\n*证据：`sites/CN-012/raw/`（4 截图 + 双端 JSON + 278 变量表）· DATA.md · analysis.json（hover changed=false 如实转述）。QMUI Web 本体零数据，全文无一处以记忆/推测填充其 Token。*\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-012/raw/bg.json` · 演示代码：`背景代码/CN-012-background-demo.html`\n>\n> **采样对象警示**：2026-10-02 采样时 `qmuiteam.com/web/` 返回的是域名停放/待售页（\"EXPIRED DOMAINS · QmuiTeam.com — PREMIUM DOMAIN · FOR SALE\"，HTTP 200），**非 QMUI 官网设计**。本阶段全部记录均属该停放页实测，不代表 QMUI 设计语言；如需 QMUI 官网背景，建议域名恢复后复采。\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色底（极浅灰白） | body 与 `.min-h-screen.bg-background` 均 `lab(98.84 0.0000298023 -0.0000119209)`，1440×2930（≈#FCFCFC，换算近似） | initial.body / initial.layers[0] |\n| 线性渐变（hero 微渐变） | `linear-gradient(lab(98.26 0 0) 0%, lab(98.84 0.0000298023 -0.0000119209) 100%)`，section 1440×807（y=94），自上而下极浅灰→页面底色，肉眼近不可察 | initial.layers[1] backgroundImage |\n| 次级分区纯色 | `lab(98.26 0 0)`（≈#FAFAFA，换算近似），section 1440×711（y=1692） | initial.layers[2] |\n| 分区描边 | layers[1] 类名含 `border-b border-border`、layers[2] 含 `border-t border-border`（类名证据；色值未逐项实测） | initial.layers[1..2].sel |\n| 伪元素背景 / Canvas / 视频 / @keyframes | 均不存在（pseudo=0、canvases=0、videos=0、keyframes=0） | initial.* / keyframes |\n| 停放页右侧深绿卡片（截图可见其内点阵纹理） | 属卡片组件背景，非页面背景层；探针未枚举（低于大尺寸图层阈值），参数未实测 | 原站 hero 截图（视觉观察） |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- Inferred：lab → sRGB 换算近似值（lab(98.84 0 0)≈#FCFCFC、lab(98.26 0 0)≈#FAFAFA，D65），仅辅助理解，权威值为 lab 原文。\n- Inferred：`border-border` 描边为极低对比度浅灰（demo 取 rgba(0,0,0,0.08) 演示，非实测色值）。\n- Unknown：该停放页是否为临时状态及其与 QMUI 官网的关系；QMUI 官网真实背景（本次未采到）。\n- 其余：无。\n\n## 5.3 图层结构\n1. `body` / `.bg-background`：极浅灰白 `lab(98.84 0 0)` 全页基色。\n2. hero 区（y=94，高 807）：section 自身承载微渐变（顶 `lab(98.26)` → 底 `lab(98.84)`），底部 1px 描边。\n3. 次级分区（y=1692，高 711）：纯色 `lab(98.26)`，顶部 1px 描边。\n4. 内容（标题/卡片/按钮）为普通文档流；截图右侧深绿卡片为组件层（含点阵纹理与文字），不属页面背景体系。\n- 无 fixed 背景、无鼠标跟随层、无视差层、无玻璃拟态。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无。`mouseLayers=[]`，`mouseSpringback: \"returned\"`。\n- 滚动响应：无。`scrollLayers=[]`。\n- Canvas：无；pixelHash 差分不适用。\n- @keyframes：0 个。背景体系纯静态。\n- 结论：无可交互背景效果（与停放页的静态营销页属性一致）。\n\n## 5.5 响应式行为\n- 探针按 1440 视口采样；移动端截图（primary-mobile-hero.png）同为极浅灰底单列布局。\n- demo 已实现：≤768px hero 高 807→520px、次级分区 711→420px；底色/渐变不变。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n| --- | --- | --- |\n| `--bg-base` | `lab(98.84 0.0000298023 -0.0000119209)` | 页面底色（≈#FCFCFC） |\n| `--hero-grad-top` | `lab(98.26 0 0)` | hero 渐变起点（≈#FAFAFA） |\n| `--hero-grad-bottom` | `lab(98.84 0.0000298023 -0.0000119209)` | hero 渐变终点（=页面底色） |\n| `--hero-h` | `807px`（移动端 520px） | hero 区高度 |\n| `--section-alt` | `lab(98.26 0 0)` | 次级分区底色 |\n| `--section-alt-h` | `711px`（移动端 420px） | 次级分区高度 |\n| `--border-color` | `rgba(0,0,0,0.08)`（近似占位） | 分区描边色（原站类名 border-border，色值未实测） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照（demo 极浅灰底 + hero 微渐变与停放页背景基调一致；渐变同样近不可察）；移动 390×844 demo 截图（分区降高后完整可读）。\n- 未验证：QMUI 官网真实背景（域名停放导致未采到，建议复采）；深绿卡片点阵纹理参数（组件层，探针未枚举）。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/CN-012-demo-desktop.png`、`~/.zcode/workspace/default/dsx400/demos/CN-012-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-011","title":"IconPark"},"next":{"id":"CN-013","title":"Baidu amis"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

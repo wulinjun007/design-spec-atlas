@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fountn.design · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Fountn.design</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:25;background:#f1e51b"></span><span style="flex:25;background:#ffe51f"></span><span style="flex:25;background:#f6ec47"></span><span style="flex:25;background:#d9cd00"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#f1e51b;color:#1a1a1a">Fo</span>
+      <div class="dhead-t">
+        <h1>Fountn.design</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>36.2k 字</b></span>
+        </div>
+        <p class="dhead-sum">本报告严格区分四类信息：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://fountn.design/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>Fountn-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#f1e51b" title="点击复制 #f1e51b"><span style="background:#f1e51b"></span><i>#f1e51b</i></button><button class="swatch" data-hex="#ffe51f" title="点击复制 #ffe51f"><span style="background:#ffe51f"></span><i>#ffe51f</i></button><button class="swatch" data-hex="#f6ec47" title="点击复制 #f6ec47"><span style="background:#f6ec47"></span><i>#f6ec47</i></button><button class="swatch" data-hex="#d9cd00" title="点击复制 #d9cd00"><span style="background:#d9cd00"></span><i>#d9cd00</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#090a08" title="点击复制 #090a08"><span style="background:#090a08;border:1px solid rgba(0,0,0,.08)"></span><i>#090a08</i></button><button class="swatch sw-sm" data-hex="#96998f" title="点击复制 #96998f"><span style="background:#96998f;border:1px solid rgba(0,0,0,.08)"></span><i>#96998f</i></button><button class="swatch sw-sm" data-hex="#f2f2ed" title="点击复制 #f2f2ed"><span style="background:#f2f2ed;border:1px solid rgba(0,0,0,.08)"></span><i>#f2f2ed</i></button><button class="swatch sw-sm" data-hex="#0b0c0a" title="点击复制 #0b0c0a"><span style="background:#0b0c0a;border:1px solid rgba(0,0,0,.08)"></span><i>#0b0c0a</i></button><button class="swatch sw-sm" data-hex="#10110f" title="点击复制 #10110f"><span style="background:#10110f;border:1px solid rgba(0,0,0,.08)"></span><i>#10110f</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#090a08"></i>#090a08</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f3f3ee"></i>#f3f3ee</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">56px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:13px">13px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Helvetica Neue</span><span class="chip">Arial</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:102.4px"></b><i>64px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">动效 <b>120ms / 180ms / 260ms</b></span><span class="kv">组件条目 <b>≈41</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#fountn-design-设计系统逆向提取报告" class="lv1">Fountn.design 设计系统逆向提取报告</a><a href="#0-证据规则与本次限制" class="lv2">0. 证据规则与本次限制</a><a href="#阶段-1-页面采样-raw-data" class="lv1">阶段 1 — 页面采样 + Raw Data</a><a href="#1-page-inventory" class="lv2">1. Page Inventory</a><a href="#2-信息架构-raw-observation" class="lv2">2. 信息架构 Raw Observation</a><a href="#3-design-language-dna-原始观察" class="lv2">3. Design Language DNA — 原始观察</a><a href="#4-visual-language-raw-database" class="lv2">4. Visual Language Raw Database</a><a href="#5-raw-layout-system" class="lv2">5. Raw Layout System</a><a href="#6-component-inventory-raw" class="lv2">6. Component Inventory — Raw</a><a href="#7-状态-raw-observation" class="lv2">7. 状态 Raw Observation</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 — 组件与 Token 聚类</a><a href="#8-frequency-coverage-clustering" class="lv2">8. Frequency / Coverage Clustering</a><a href="#9-token-candidate-clustering" class="lv2">9. Token Candidate Clustering</a><a href="#10-parent-child-merge-decision" class="lv2">10. Parent / Child / Merge Decision</a><a href="#阶段-3-治理-design-system" class="lv1">阶段 3 — 治理 + Design System</a><a href="#11-governed-design-tokens" class="lv2">11. Governed Design Tokens</a><a href="#12-typography-system" class="lv2">12. Typography System</a><a href="#13-spacing-system" class="lv2">13. Spacing System</a><a href="#14-radius-border-elevation" class="lv2">14. Radius / Border / Elevation</a><a href="#15-grid-layout-system" class="lv2">15. Grid &amp; Layout System</a><a href="#16-core-component-production-cards" class="lv2">16. Core Component Production Cards</a><a href="#17-global-overlay-architecture" class="lv2">17. Global Overlay Architecture</a><a href="#18-pattern-library" class="lv2">18. Pattern Library</a><a href="#19-page-templates" class="lv2">19. Page Templates</a><a href="#20-interaction-language" class="lv2">20. Interaction Language</a><a href="#21-responsive-system" class="lv2">21. Responsive System</a><a href="#22-localization-risk" class="lv2">22. Localization Risk</a><a href="#23-content-design" class="lv2">23. Content Design</a><a href="#24-design-system-debt-inconsistency" class="lv2">24. Design System Debt / Inconsistency</a><a href="#25-design-principles-治理后" class="lv2">25. Design Principles（治理后）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 — Figma / Code / Playground</a><a href="#26-figma-variables-architecture" class="lv2">26. Figma Variables Architecture</a><a href="#27-figma-component-schema" class="lv2">27. Figma Component Schema</a><a href="#28-figma-auto-layout-rules" class="lv2">28. Figma Auto Layout Rules</a><a href="#29-code-mapping" class="lv2">29. Code Mapping</a><a href="#30-playground-规格" class="lv2">30. Playground 规格</a><a href="#31-component-overview-page-建议" class="lv2">31. Component Overview Page 建议</a><a href="#32-stress-test-matrix" class="lv2">32. Stress Test Matrix</a><a href="#33-reconstruction-sheet" class="lv2">33. Reconstruction Sheet</a><a href="#34-qa-checklist" class="lv2">34. QA Checklist</a><a href="#35-design-dna-10-条" class="lv2">35. Design DNA — 10 条</a><a href="#36-本轮结论与下一次二次采样清单" class="lv1">36. 本轮结论与下一次二次采样清单</a><a href="#已完成" class="lv2">已完成</a><a href="#仍需二次实测-若以后允许-devtools-自动浏览器" class="lv2">仍需二次实测（若以后允许 DevTools / 自动浏览器）</a><a href="#37-sources-evidence-pages" class="lv1">37. Sources / Evidence Pages</a><a href="#38-使用说明" class="lv1">38. 使用说明</a></nav></aside>
+    <article class="mdoc"><h1 id="fountn-design-设计系统逆向提取报告">Fountn.design 设计系统逆向提取报告</h1>
+<blockquote><p>目标网站：Fountn   URL：https://fountn.design/   采样日期：2026-10-02   研究模式：GPT 聊天模式 / 公开网页采样 / 不强制登录   输出目标：网站复刻、Figma 建库、新页面扩展、组件治理、Code Token、Playground   执行框架：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」</p></blockquote>
+<hr>
+<h2 id="0-证据规则与本次限制">0. 证据规则与本次限制</h2>
+<p>本报告严格区分四类信息：</p>
+<ul><li><strong>Observed</strong>：页面公开内容/结构中直接观察到。</li><li><strong>Inferred</strong>：根据多页面重复结构、公开截图和可见资产推导。</li><li><strong>Recommended</strong>：为复刻、Figma 建库、前端实现而治理后的建议值。</li><li><strong>Unknown</strong>：当前公开采样证据不足，禁止补造。</li></ul>
+<p>置信度使用：<code class="ic">High / Medium / Low</code>。</p>
+<h3 id="0-1-当前可直接确认的事实">0.1 当前可直接确认的事实</h3>
+<ol><li>Fountn 公开站点具备：主页、资源总览/分类、网站灵感库、资源详情、网站详情、活动、Pro 付费、登录、注册、Curators、Manifest 等页面模板。</li><li>全站核心 IA 围绕 <code class="ic">Resources / Websites / Events / Search / Bookmarks / Account / Pro</code> 展开。</li><li>当前公开页面反复出现订阅 CTA、Pro 升级、收藏/集合相关 UI。</li><li>品牌视觉使用深色界面与高亮黄色/黄绿色强调色；当前页面资源中仍可观察到黄色 F 标识、黄色六边形/图形背景。</li></ol>
+<h3 id="0-2-重要限制">0.2 重要限制</h3>
+<ul><li>本次在聊天模式中未取得浏览器 DevTools 的计算样式、CSSOM、伪元素、运行时变量与完整 DOM 截图；因此 <strong>颜色 HEX、字号、间距、圆角、阴影、断点等数值不能声明为 CSS 实测值</strong>。</li><li>当前可用的第三方公开截图主要来自 2025 年版本，可用于识别长期稳定的视觉 DNA，但不能证明 2026-10-02 的每个像素仍完全相同。</li><li>当前没有移动端真实截图，因此移动端断点与组件变体主要标为 <code class="ic">Recommended / Unknown</code>。</li><li>Hover / Pressed / Focus / Loading 的视觉细节没有被真实交互测量；除页面文本明确出现外，不自行补全。</li></ul>
+<hr>
+<h1 id="阶段-1-页面采样-raw-data">阶段 1 — 页面采样 + Raw Data</h1>
+<h2 id="1-page-inventory">1. Page Inventory</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>页面</th><th>URL / Route</th><th>类型</th><th>主要观察</th><th>证据分类</th><th>置信度</th></tr></thead><tbody><tr><td>PAGE-001</td><td>Home</td><td><code class="ic">/</code></td><td>Landing / Directory Home</td><td>全局搜索、主 Hero、订阅、Featured、Website Inspiration、多资源频道、Footer/Pro/收藏相关全局层</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-002</td><td>Design Resources</td><td><code class="ic">/design-resources/</code></td><td>Resource List</td><td>标签筛选、列表内搜索、资源卡、Load more</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-003</td><td>UX Design</td><td><code class="ic">/resources/ux-design/</code></td><td>Category List</td><td>分类标题、资源数量、标签筛选、资源卡、Load more</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-004</td><td>Website Inspiration</td><td><code class="ic">/websites/</code></td><td>Website Gallery</td><td>Features / Type / Platform 三级筛选、搜索、网站卡、Generate Layered Figma</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-005</td><td>Resource Detail</td><td><code class="ic">/resource/aura-ai-landing-page-builder-for-high-quality-design-output/</code></td><td>Detail</td><td>分类、标题、摘要、Topics、Added on、Go to Website、Bookmark、主图、正文、相关推荐</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-006</td><td>Website Detail</td><td><code class="ic">/website/drewl/</code></td><td>Detail</td><td>网站类别、标题、描述、Features、Platform、Added on、Generate Editable Figma、Visit Site、截图与说明</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-007</td><td>Events</td><td><code class="ic">/events/</code></td><td>Event List</td><td>Upcoming Events、All/Conferences/Workshops、搜索、活动条目</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-008</td><td>Fountn Pro</td><td><code class="ic">/fountn-pro/</code></td><td>Pricing</td><td>Free / Annual / Monthly / Lifetime，多方案切换与 CTA</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-009</td><td>Login</td><td><code class="ic">/login/</code></td><td>Auth</td><td>Email、Password、Remember、Forgot、Login、Google 登录、注册链接</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-010</td><td>Sign Up</td><td><code class="ic">/sign-up/</code></td><td>Auth</td><td>Name、Email、Password、Newsletter opt-in、Google 注册</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-011</td><td>Curators</td><td><code class="ic">/curators/</code></td><td>Editorial / Team</td><td>使命说明、Curator 人员卡、经验/地点/Fun fact</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-012</td><td>Manifest</td><td><code class="ic">/manifest/</code></td><td>Editorial / Legacy-like</td><td>长文内容、五条原则、简化导航/Back to home</td><td>Observed</td><td>High</td></tr></tbody></table></div>
+<h3 id="页面模板覆盖结论">页面模板覆盖结论</h3>
+<pre class="code"><code>Fountn =
+Directory Home
++ Resource Listing
++ Website Inspiration Listing
++ Content Detail
++ Event Listing
++ Pricing
++ Authentication
++ Editorial / Team
++ Global Search / Bookmark / Collection / Upgrade overlays</code></pre>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="2-信息架构-raw-observation">2. 信息架构 Raw Observation</h2>
+<h3 id="2-1-全局一级入口">2.1 全局一级入口</h3>
+<p>Observed：</p>
+<ul><li>Home</li><li>Resources</li><li>Website Inspiration / Websites</li><li>Events</li><li>Profile</li><li>My Bookmarks</li><li>Sign Up</li><li>Login</li><li>Fountn Pro</li><li>Curators</li><li>Contact</li><li>Wall of Love</li><li>Submit</li></ul>
+<h3 id="2-2-resources-二级分类">2.2 Resources 二级分类</h3>
+<p>Observed：</p>
+<ul><li>All</li><li>Artificial Intelligence</li><li>Inspiration</li><li>Figma</li><li>Career &amp; Freelancing</li><li>Fonts</li><li>Communities</li><li>Design Systems</li><li>Framer</li><li>Icons</li><li>Coding</li><li>Learning</li><li>Marketing &amp; Business</li><li>Nice Finds</li><li>Podcasts</li><li>Repositories</li><li>Tutorials</li><li>UI &amp; Visual Design</li><li>UX Design</li><li>Web3</li></ul>
+<h3 id="2-3-website-inspiration-筛选维度">2.3 Website Inspiration 筛选维度</h3>
+<p>Observed：</p>
+<p><strong>Features</strong></p>
+<ul><li>Bento Grid</li><li>Dark Mode</li><li>Futuristic</li><li>Illustration</li><li>Creative</li><li>Tailwind CSS</li><li>Minimal</li><li>WebGL</li><li>GSAP</li><li>3D</li><li>Typographic</li><li>Progressive Blur</li></ul>
+<p><strong>Type</strong></p>
+<ul><li>Landing</li><li>SaaS</li><li>AI</li><li>Portfolio</li><li>Crypto</li><li>Ecommerce</li><li>Event</li></ul>
+<p><strong>Platform</strong></p>
+<ul><li>Nextjs</li><li>Framer</li><li>Webflow</li><li>Custom Build</li><li>WordPress</li><li>Astro</li></ul>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="3-design-language-dna-原始观察">3. Design Language DNA — 原始观察</h2>
+<h3 id="3-1-设计人格">3.1 设计人格</h3>
+<pre class="code"><code>Design Language =
+Curated Utility
++
+Editorial Dark Interface
++
+High-Contrast Yellow Accent
++
+Dense-but-Organized Resource Browsing</code></pre>
+<h3 id="3-2-证据">3.2 证据</h3>
+<ul><li><code class="ic">Curated Utility</code>：信息架构直接按设计工作流资源分类，强调 Search / Filter / Bookmark / Collections。</li><li><code class="ic">Editorial</code>：资源详情页同时提供摘要、Topic、日期、主图、长文说明与相关推荐，不只是工具目录。</li><li><code class="ic">Dark Interface</code>：公开产品截图长期呈现深黑/深灰 Canvas + Surface。</li><li><code class="ic">Yellow Accent</code>：当前站点资源仍出现黄色 F 标识和黄色几何图形背景；公开截图中黄色用于 CTA、强调和品牌边界。</li><li><code class="ic">Dense-but-Organized</code>：资源分类数量多，但被 Sidebar、标题层级、筛选器、卡片和 Section 分组控制。</li></ul>
+<p><strong>Confidence: Medium-High</strong></p>
+<hr>
+<h2 id="4-visual-language-raw-database">4. Visual Language Raw Database</h2>
+<blockquote><p>下表中的颜色与尺寸仅在明确写有 <code class="ic">Visual Estimate</code> 时作为视觉估计，不视为源码实测。</p></blockquote>
+<h3 id="4-1-raw-color-values">4.1 Raw Color Values</h3>
+<div class="twrap"><table><thead><tr><th>Raw Value</th><th>用途观察</th><th>来源</th><th>分类</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">#0B0C0A ~ #10110F</code></td><td>页面 Canvas / 深色主背景</td><td>当前公开截图/品牌截图</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td><code class="ic">#131411 ~ #1A1B17</code></td><td>Sidebar / Card / Input Surface</td><td>公开截图</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td><code class="ic">#252720 ~ #30322B</code></td><td>边框 / 分割线</td><td>公开截图</td><td>Inferred / Visual Estimate</td><td>Low-Medium</td></tr><tr><td><code class="ic">#F3F3EE ~ #FFFFFF</code></td><td>一级文字 / 大标题</td><td>公开截图</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td><code class="ic">#8B8D85 ~ #A8AAA1</code></td><td>二级文字 / 描述</td><td>公开截图</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td><code class="ic">#F1E51B ~ #FFE51F</code></td><td>品牌黄 / CTA / 图形标识</td><td>当前黄 F/黄几何图形 + 公开截图</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td>资源缩略图自身多色</td><td>卡片主视觉</td><td>Resource / Website 内容</td><td>Observed</td><td>High</td></tr></tbody></table></div>
+<h3 id="4-2-raw-typography-values">4.2 Raw Typography Values</h3>
+<div class="twrap"><table><thead><tr><th>属性</th><th>当前证据</th><th>分类</th><th>Confidence</th></tr></thead><tbody><tr><td>字体类型</td><td>无衬线 UI 字体，几何/中性方向</td><td>Inferred</td><td>Medium</td></tr><tr><td>大标题</td><td>粗/中粗，视觉约 44–56px</td><td>Inferred / Visual Estimate</td><td>Low-Medium</td></tr><tr><td>Section Title</td><td>视觉约 20–28px</td><td>Inferred / Visual Estimate</td><td>Low-Medium</td></tr><tr><td>Card Title</td><td>视觉约 16–20px</td><td>Inferred / Visual Estimate</td><td>Low-Medium</td></tr><tr><td>Body</td><td>视觉约 14–16px</td><td>Inferred / Visual Estimate</td><td>Low-Medium</td></tr><tr><td>Label / Meta</td><td>视觉约 11–13px</td><td>Inferred / Visual Estimate</td><td>Low</td></tr><tr><td>Font Family</td><td>未读取 CSS，未知</td><td>Unknown</td><td>High</td></tr><tr><td>Letter Spacing</td><td>未读取 CSS，未知</td><td>Unknown</td><td>High</td></tr></tbody></table></div>
+<h3 id="4-3-raw-spacing-values">4.3 Raw Spacing Values</h3>
+<p>从公开截图可见，间距呈 4/8 倍数感，但未经 CSS 测量。</p>
+<div class="twrap"><table><thead><tr><th style="text-align:right">视觉估计</th><th>场景</th><th>分类</th><th>Confidence</th></tr></thead><tbody><tr><td style="text-align:right">4–8px</td><td>Icon 与小标签 / 控件内部微间距</td><td>Inferred</td><td>Low</td></tr><tr><td style="text-align:right">8–12px</td><td>小控件 Gap</td><td>Inferred</td><td>Low</td></tr><tr><td style="text-align:right">12–16px</td><td>卡片内部局部间距</td><td>Inferred</td><td>Medium</td></tr><tr><td style="text-align:right">16–24px</td><td>控件与控件 / 内容组</td><td>Inferred</td><td>Medium</td></tr><tr><td style="text-align:right">24–32px</td><td>卡片区/Section 内部</td><td>Inferred</td><td>Medium</td></tr><tr><td style="text-align:right">48–64px</td><td>Section 之间</td><td>Inferred</td><td>Medium</td></tr></tbody></table></div>
+<h3 id="4-4-raw-radius-border-elevation">4.4 Raw Radius / Border / Elevation</h3>
+<div class="twrap"><table><thead><tr><th>属性</th><th>视觉观察</th><th>分类</th><th>Confidence</th></tr></thead><tbody><tr><td>Border</td><td>深色 Surface 之间主要用细描边分层</td><td>Inferred</td><td>Medium</td></tr><tr><td>Border Width</td><td>约 1px</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td>Radius Small</td><td>约 6–8px，输入/小按钮</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td>Radius Medium</td><td>约 10–12px，卡片</td><td>Inferred / Visual Estimate</td><td>Medium</td></tr><tr><td>Radius Large</td><td>约 16px，较大面板/营销卡</td><td>Inferred / Visual Estimate</td><td>Low</td></tr><tr><td>Shadow</td><td>整体弱阴影，更多依赖深浅面与边框</td><td>Inferred</td><td>Medium</td></tr><tr><td>Glow</td><td>非全局主语言；内容缩略图可自带</td><td>Observed/Inferred</td><td>Medium</td></tr></tbody></table></div>
+<hr>
+<h2 id="5-raw-layout-system">5. Raw Layout System</h2>
+<h3 id="5-1-desktop-shell">5.1 Desktop Shell</h3>
+<p>公开截图显示长期存在“窄 Sidebar + 主内容”的桌面结构。</p>
+<pre class="code"><code>Viewport
+└─ App Shell
+   ├─ Sidebar / Global Navigation
+   └─ Main Content
+      ├─ Hero / Page Header
+      ├─ Filters / Search
+      ├─ Content Sections / Grids
+      └─ Newsletter / Footer</code></pre>
+<p>Visual Estimate：</p>
+<ul><li>Sidebar：约 <code class="ic">220–250px</code></li><li>Main content：自适应 Fill</li><li>主内容左右 Padding：约 <code class="ic">32–56px</code></li><li>内容最大宽度：约 <code class="ic">1120–1280px</code></li></ul>
+<p><strong>分类：Inferred / Visual Estimate</strong>   <strong>Confidence: Medium</strong></p>
+<h3 id="5-2-listing-grid">5.2 Listing Grid</h3>
+<ul><li>Resource / Website 类型内容使用卡片列表或 Grid。</li><li>公开历史截图中桌面资源页呈约 3 列卡片；当前 2026 HTML 采样只证明“卡片列表存在”，不证明当前精确列数。</li></ul>
+<p><strong>Grid columns: Unknown for 2026 exact breakpoint</strong></p>
+<hr>
+<h2 id="6-component-inventory-raw">6. Component Inventory — Raw</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>组件</th><th>类别</th><th>观察页面</th><th>状态</th></tr></thead><tbody><tr><td>NAV-001</td><td>Global Sidebar / Global Nav</td><td>Navigation</td><td>PAGE-001~011 多数页面</td><td>Observed</td></tr><tr><td>NAV-002</td><td>Resource Category Nav</td><td>Navigation</td><td>PAGE-001/002/003</td><td>Observed</td></tr><tr><td>NAV-003</td><td>Footer Links</td><td>Navigation</td><td>多数页面</td><td>Observed</td></tr><tr><td>INP-001</td><td>Global Search</td><td>Input</td><td>多数主模板</td><td>Observed</td></tr><tr><td>INP-002</td><td>List Search</td><td>Input</td><td>PAGE-002/003/004/007</td><td>Observed</td></tr><tr><td>SEL-001</td><td>Filter Select</td><td>Input</td><td>PAGE-002/004</td><td>Observed</td></tr><tr><td>CHIP-001</td><td>Category / Topic Filter</td><td>Input/Navigation</td><td>PAGE-002/003/004/007</td><td>Observed</td></tr><tr><td>BTN-001</td><td>Primary CTA</td><td>Action</td><td>Subscribe / Pro / Login / Signup</td><td>Observed</td></tr><tr><td>BTN-002</td><td>Secondary CTA</td><td>Action</td><td>View all / Visit Site / actions</td><td>Observed</td></tr><tr><td>BTN-003</td><td>Load More</td><td>Action</td><td>PAGE-002/003/004</td><td>Observed</td></tr><tr><td>BTN-004</td><td>Generate Figma CTA</td><td>Action</td><td>PAGE-001/004/006</td><td>Observed</td></tr><tr><td>IBTN-001</td><td>Bookmark Toggle</td><td>Action</td><td>Resource cards / detail</td><td>Observed</td></tr><tr><td>CARD-001</td><td>Resource Card</td><td>Data Display</td><td>PAGE-001/002/003/005</td><td>Observed</td></tr><tr><td>CARD-002</td><td>Website Inspiration Card</td><td>Data Display</td><td>PAGE-001/004/006</td><td>Observed</td></tr><tr><td>CARD-003</td><td>Event Row/Card</td><td>Data Display</td><td>PAGE-007</td><td>Observed</td></tr><tr><td>CARD-004</td><td>Curator Card</td><td>Data Display</td><td>PAGE-011</td><td>Observed</td></tr><tr><td>CARD-005</td><td>Pricing Card</td><td>Data Display</td><td>PAGE-008 / global Pro layer</td><td>Observed</td></tr><tr><td>META-001</td><td>Topic / Tag</td><td>Data Display</td><td>Detail / resource lists</td><td>Observed</td></tr><tr><td>META-002</td><td>Added-on Date</td><td>Data Display</td><td>PAGE-005/006</td><td>Observed</td></tr><tr><td>SEC-001</td><td>Section Header + View All</td><td>Content</td><td>PAGE-001</td><td>Observed</td></tr><tr><td>CTA-001</td><td>Newsletter CTA</td><td>Content</td><td>PAGE-001/002/004/005/006/007/008</td><td>Observed</td></tr><tr><td>MOD-001</td><td>Upgrade to Pro</td><td>Feedback/Overlay</td><td>全局 DOM 反复出现</td><td>Observed in markup</td></tr><tr><td>MOD-002</td><td>Save Bookmark to Collection</td><td>Feedback/Overlay</td><td>全局 DOM 反复出现</td><td>Observed in markup</td></tr><tr><td>MOD-003</td><td>Sign up to Bookmark</td><td>Feedback/Overlay</td><td>全局 DOM 反复出现</td><td>Observed in markup</td></tr><tr><td>FORM-001</td><td>Auth Form</td><td>Input/Form</td><td>PAGE-009/010</td><td>Observed</td></tr><tr><td>TOG-001</td><td>Pricing Billing Toggle</td><td>Input</td><td>PAGE-008</td><td>Observed</td></tr></tbody></table></div>
+<hr>
+<h2 id="7-状态-raw-observation">7. 状态 Raw Observation</h2>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody><tr><td>Search</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>N/A</td><td>Unknown</td><td>Unknown</td><td>“No results found” Observed</td></tr><tr><td>Bookmark</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>Bookmark / Remove bookmark 文案证明双态</td><td>Unknown</td><td>Unknown</td><td>“An error occurred” Observed</td></tr><tr><td>Login Button</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>N/A</td><td>Unknown</td><td>“Logging in…” Observed</td><td>Unknown</td></tr><tr><td>Signup Button</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>N/A</td><td>Unknown</td><td>“Creating account…” Observed</td><td>Unknown</td></tr><tr><td>Pro CTA</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>Plan 状态有 Current Plan</td><td>Unknown</td><td>“Redirecting…” Observed</td><td>Unknown</td></tr><tr><td>Load More</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>N/A</td><td>Unknown</td><td>Unknown</td><td>Unknown</td></tr><tr><td>Filter</td><td>Observed</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>Filter choice implied</td><td>Unknown</td><td>Unknown</td><td>Unknown</td></tr></tbody></table></div>
+<blockquote><p>没有交互实测的状态不补造。</p></blockquote>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 — 组件与 Token 聚类</h1>
+<h2 id="8-frequency-coverage-clustering">8. Frequency / Coverage Clustering</h2>
+<p>按 12 个页面样本做覆盖判断（不是 DOM occurrence 精确计数）：</p>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th style="text-align:right">覆盖</th><th>类型</th><th>结论</th></tr></thead><tbody><tr><td>Global Navigation Shell</td><td style="text-align:right">高</td><td>Foundation</td><td>全站基础组件</td></tr><tr><td>Search</td><td style="text-align:right">高</td><td>Foundation</td><td>全局搜索 + 列表内搜索应归入 Input 家族</td></tr><tr><td>Resource/Website Card</td><td style="text-align:right">高</td><td>Product Common</td><td>两类卡片共享 Media + Meta + Title + Actions 框架</td></tr><tr><td>Bookmark</td><td style="text-align:right">高</td><td>Product Common</td><td>高价值复用动作</td></tr><tr><td>Filter</td><td style="text-align:right">中高</td><td>Product Common</td><td>Resource / Website / Event 三类页面均依赖筛选</td></tr><tr><td>Newsletter CTA</td><td style="text-align:right">高</td><td>Product Common</td><td>Footer 前固定转化模块</td></tr><tr><td>Pricing / Upgrade</td><td style="text-align:right">高（DOM）</td><td>Product Common</td><td>全局 monetization 模块</td></tr><tr><td>Auth Form</td><td style="text-align:right">低</td><td>Business Template</td><td>仅登录/注册</td></tr><tr><td>Curator Card</td><td style="text-align:right">低</td><td>Business Component</td><td>团队页专用</td></tr><tr><td>Event Card</td><td style="text-align:right">低</td><td>Business Component</td><td>活动域专用</td></tr><tr><td>Manifest Layout</td><td style="text-align:right">低</td><td>One-off / Special</td><td>需视为特殊模板，不应反向污染主系统</td></tr></tbody></table></div>
+<hr>
+<h2 id="9-token-candidate-clustering">9. Token Candidate Clustering</h2>
+<h3 id="9-1-color-candidate">9.1 Color Candidate</h3>
+<pre class="code"><code>Observed/Inferred raw dark values
+#0B0C0A / #10110F / #131411 / #1A1B17
+↓
+Cluster
+Neutral Dark Surfaces
+↓
+Recommended Primitive
+neutral-950 / neutral-900 / neutral-850</code></pre>
+<pre class="code"><code>Observed/Inferred bright yellow range
+#F1E51B ~ #FFE51F
+↓
+Cluster
+Brand Yellow
+↓
+Recommended Primitive
+brand-yellow-500</code></pre>
+<h3 id="9-2-spacing-candidate">9.2 Spacing Candidate</h3>
+<pre class="code"><code>Visual estimates
+4 / 8 / 12 / 16 / 24 / 32 / 48 / 64
+↓
+Cluster
+4pt-based mixed scale
+↓
+Recommended
+space-1...space-8</code></pre>
+<h3 id="9-3-radius-candidate">9.3 Radius Candidate</h3>
+<pre class="code"><code>Visual estimates
+6–8 / 10–12 / 16
+↓
+Recommended
+radius-sm = 8
+radius-md = 12
+radius-lg = 16
+radius-full = 9999</code></pre>
+<h3 id="9-4-type-candidate">9.4 Type Candidate</h3>
+<pre class="code"><code>Display 44–56
+Section 20–28
+Card 16–20
+Body 14–16
+Meta 11–13
+↓
+Recommended Scale
+48 / 32 / 24 / 20 / 16 / 14 / 12</code></pre>
+<hr>
+<h2 id="10-parent-child-merge-decision">10. Parent / Child / Merge Decision</h2>
+<h3 id="10-1-search-家族">10.1 Search 家族</h3>
+<p>Recommended：</p>
+<pre class="code"><code>Input / Search
+Properties:
+- Scope = Global | Page
+- Size = M | L
+- LeadingIcon = Search
+- Clearable = Boolean
+- State = Default | Focus | Filled | NoResult | Loading</code></pre>
+<p>不要把 Global Search 和 Page Search 做成两个完全独立组件。</p>
+<h3 id="10-2-resource-website-卡片">10.2 Resource / Website 卡片</h3>
+<p>Recommended：保留两个语义组件，但共享 Card Base。</p>
+<pre class="code"><code>Card Base
+├─ Media
+├─ Meta
+├─ Title
+├─ Description?
+└─ Actions
+
+Resource Card = Card Base + Bookmark + Topic
+Website Card  = Card Base + Generate Figma + Website metadata</code></pre>
+<p>原因：结构相似但业务动作不同，适合 <code class="ic">Composition / Semantic Variant</code>，不建议硬合并成一个超大组件。</p>
+<h3 id="10-3-filter">10.3 Filter</h3>
+<p>Recommended：</p>
+<pre class="code"><code>Filter Control
+├─ Select
+├─ Chip Group
+└─ Search-within-list</code></pre>
+<p>Select 不应与 Chip 强行合并；仅在 <code class="ic">Filter Bar</code> Pattern 层组合。</p>
+<hr>
+<h1 id="阶段-3-治理-design-system">阶段 3 — 治理 + Design System</h1>
+<h2 id="11-governed-design-tokens">11. Governed Design Tokens</h2>
+<blockquote><p>以下是为了“复刻 + 新页面扩展”生成的 <strong>Recommended Token</strong>，不是宣称为 Fountn 源码原值。</p></blockquote>
+<h3 id="11-1-color-primitive">11.1 Color — Primitive</h3>
+<pre class="code"><code>--neutral-1000: #090A08;
+--neutral-950:  #0D0E0C;
+--neutral-900:  #131410;
+--neutral-850:  #191A16;
+--neutral-800:  #22231E;
+--neutral-700:  #2D2F28;
+--neutral-500:  #6F7268;
+--neutral-400:  #96998F;
+--neutral-200:  #D8D9D3;
+--neutral-100:  #F2F2ED;
+--white:        #FFFFFF;
+
+--brand-yellow-400: #F6EC47;
+--brand-yellow-500: #F1E51B;
+--brand-yellow-600: #D9CD00;</code></pre>
+<h3 id="11-2-color-semantic">11.2 Color — Semantic</h3>
+<pre class="code"><code>--color-bg-canvas:       var(--neutral-1000);
+--color-bg-sidebar:      var(--neutral-950);
+--color-surface-default: var(--neutral-900);
+--color-surface-raised:  var(--neutral-850);
+--color-surface-hover:   var(--neutral-800);
+
+--color-text-primary:    var(--neutral-100);
+--color-text-secondary:  var(--neutral-400);
+--color-text-muted:      var(--neutral-500);
+--color-text-inverse:    var(--neutral-1000);
+
+--color-border-subtle:   var(--neutral-800);
+--color-border-default:  var(--neutral-700);
+
+--color-action-primary:  var(--brand-yellow-500);
+--color-action-hover:    var(--brand-yellow-400);
+--color-action-pressed:  var(--brand-yellow-600);</code></pre>
+<h3 id="11-3-component-tokens">11.3 Component Tokens</h3>
+<pre class="code"><code>--nav-item-bg-selected: var(--neutral-850);
+--nav-item-text: var(--color-text-secondary);
+--nav-item-text-selected: var(--color-text-primary);
+
+--button-primary-bg: var(--color-action-primary);
+--button-primary-text: var(--color-text-inverse);
+
+--input-bg: var(--neutral-850);
+--input-border: var(--color-border-subtle);
+--input-text: var(--color-text-primary);
+--input-placeholder: var(--color-text-muted);
+
+--card-bg: var(--neutral-900);
+--card-border: var(--color-border-subtle);</code></pre>
+<hr>
+<h2 id="12-typography-system">12. Typography System</h2>
+<h3 id="12-1-font-family">12.1 Font Family</h3>
+<p><strong>Observed:</strong> 无衬线 UI 风格。   <strong>Unknown:</strong> 原站精确字体。   <strong>Recommended fallback for reconstruction:</strong></p>
+<pre class="code"><code>--font-sans: Inter, &quot;Helvetica Neue&quot;, Arial, sans-serif;</code></pre>
+<h3 id="12-2-type-scale">12.2 Type Scale</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th>Usage</th><th>类型</th></tr></thead><tbody><tr><td>type.display</td><td style="text-align:right">48px</td><td style="text-align:right">600</td><td style="text-align:right">1.10</td><td>Home Hero</td><td>Recommended</td></tr><tr><td>type.h1</td><td style="text-align:right">32px</td><td style="text-align:right">600</td><td style="text-align:right">1.20</td><td>Page Title</td><td>Recommended</td></tr><tr><td>type.h2</td><td style="text-align:right">24px</td><td style="text-align:right">600</td><td style="text-align:right">1.25</td><td>Section</td><td>Recommended</td></tr><tr><td>type.h3</td><td style="text-align:right">20px</td><td style="text-align:right">600</td><td style="text-align:right">1.30</td><td>Card / Subsection</td><td>Recommended</td></tr><tr><td>type.body</td><td style="text-align:right">16px</td><td style="text-align:right">400</td><td style="text-align:right">1.55</td><td>Detail paragraph</td><td>Recommended</td></tr><tr><td>type.body-sm</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">1.50</td><td>Card description</td><td>Recommended</td></tr><tr><td>type.label</td><td style="text-align:right">13px</td><td style="text-align:right">500</td><td style="text-align:right">1.30</td><td>Form / Filter</td><td>Recommended</td></tr><tr><td>type.meta</td><td style="text-align:right">12px</td><td style="text-align:right">500</td><td style="text-align:right">1.30</td><td>Date / Topic / Count</td><td>Recommended</td></tr></tbody></table></div>
+<p>治理原则：标题强调靠 <code class="ic">size + weight + whitespace</code>，避免过多色彩层级。</p>
+<hr>
+<h2 id="13-spacing-system">13. Spacing System</h2>
+<pre class="code"><code>space-0 = 0
+space-1 = 4px
+space-2 = 8px
+space-3 = 12px
+space-4 = 16px
+space-5 = 24px
+space-6 = 32px
+space-7 = 48px
+space-8 = 64px
+space-9 = 96px</code></pre>
+<p>Recommended usage：</p>
+<ul><li>Icon ↔ Label：8px</li><li>Input 内部 Padding：12–16px</li><li>Card 内部正文区：16px</li><li>Filter Bar gap：8–12px</li><li>Card grid gap：16–24px</li><li>Section 内部：24–32px</li><li>Section 之间：48–64px</li><li>Hero → 首个内容区：48–64px</li></ul>
+<hr>
+<h2 id="14-radius-border-elevation">14. Radius / Border / Elevation</h2>
+<pre class="code"><code>radius-sm = 8px
+radius-md = 12px
+radius-lg = 16px
+radius-full = 9999px
+
+border-default = 1px
+focus-ring = 2px</code></pre>
+<p>Recommended elevation：</p>
+<pre class="code"><code>--elevation-0: none;
+--elevation-1: 0 1px 2px rgba(0,0,0,.24);
+--elevation-2: 0 8px 24px rgba(0,0,0,.22);</code></pre>
+<p>设计治理：默认使用 <code class="ic">Surface contrast + 1px Border</code>，阴影只服务 Overlay / 浮层，不将强阴影做成基础卡片语言。</p>
+<hr>
+<h2 id="15-grid-layout-system">15. Grid &amp; Layout System</h2>
+<h3 id="desktop-recommended">Desktop（Recommended）</h3>
+<pre class="code"><code>Sidebar width: 232px
+Main min width: 0 / Fill
+Main padding-x: 40px
+Content max-width: 1240px
+Grid: 12 columns
+Gutter: 24px</code></pre>
+<h3 id="laptop-recommended">Laptop（Recommended）</h3>
+<pre class="code"><code>Sidebar width: 216px
+Main padding-x: 32px
+Gutter: 20px</code></pre>
+<h3 id="tablet-recommended">Tablet（Recommended）</h3>
+<pre class="code"><code>Sidebar → collapsed drawer
+Main padding-x: 24px
+Card grid: 2 columns</code></pre>
+<h3 id="mobile-recommended-not-observed">Mobile（Recommended, not observed）</h3>
+<pre class="code"><code>Viewport: 375–430px
+Sidebar → off-canvas / bottom sheet
+Main padding-x: 16px
+Card grid: 1 column
+Filter → horizontal scroll / sheet</code></pre>
+<blockquote><p>Breakpoints 未经原站 CSS 实测，应在二次 DevTools 采样时替换。</p></blockquote>
+<hr>
+<h2 id="16-core-component-production-cards">16. Core Component Production Cards</h2>
+<h3 id="nav-001-global-sidebar">NAV-001 — Global Sidebar</h3>
+<p><strong>Usage</strong>：全站一级导航。   <strong>Anatomy</strong>：</p>
+<pre class="code"><code>Sidebar
+├─ Brand
+├─ Utility Row
+│  ├─ Account/Profile
+│  └─ Search Shortcut
+├─ Primary Nav
+│  ├─ Home
+│  ├─ Resources
+│  ├─ Websites
+│  └─ Events
+├─ Secondary / Meta
+│  ├─ Pro
+│  ├─ Curators
+│  ├─ Wall of Love
+│  └─ Submit
+└─ Footer-ish links</code></pre>
+<p>Recommended：</p>
+<ul><li>Width：232px desktop</li><li>Padding：16px</li><li>Item height：36–40px</li><li>Item gap：4px</li><li>Item radius：8px</li><li>Icon：16–18px</li><li>Text：14px / 500</li><li>Selected：raised dark surface + primary text</li><li>Hover：surface lightening only，不做大幅位移</li></ul>
+<p>States：Default / Hover / Selected / Focus / Disabled(rare)</p>
+<hr>
+<h3 id="inp-001-search">INP-001 — Search</h3>
+<p><strong>Variants</strong>：Global / Page   <strong>Anatomy</strong>：Leading search icon + text/placeholder + optional clear / shortcut。  </p>
+<p>Recommended：</p>
+<ul><li>Height：40px（Page）/ 44px（Global）</li><li>Padding-x：12px</li><li>Gap：8px</li><li>Radius：8px</li><li>Border：1px subtle</li><li>Placeholder：secondary/muted</li><li>Focus：2px brand-yellow ring 或 border 强化（二选一，避免双描边）</li></ul>
+<p>Content constraints：</p>
+<ul><li>Placeholder 单行</li><li>超长 query 左侧保留、末尾横向滚动/截断</li><li>Search result overlay 必须限制最大高度并可滚动</li></ul>
+<p>Observed content state：<code class="ic">No results found</code> + 搜索建议。</p>
+<hr>
+<h3 id="card-001-resource-card">CARD-001 — Resource Card</h3>
+<p><strong>Anatomy</strong>：</p>
+<pre class="code"><code>Resource Card
+├─ Media / Thumbnail
+├─ Topic / Meta
+├─ Title
+├─ Optional description
+└─ Bookmark action</code></pre>
+<p>Recommended：</p>
+<ul><li>Width：Fill grid column</li><li>Radius：12px</li><li>Border：1px subtle</li><li>Media ratio：16:10 或 4:3（按来源图适配）</li><li>Content padding：16px</li><li>Title：16–18px / 600</li><li>Meta：12px</li><li>Bookmark：32–36px hit area ≥ 40px via invisible padding</li><li>Card content 最多 2–3 个信息层级，不在卡片内堆完整详情正文</li></ul>
+<hr>
+<h3 id="card-002-website-inspiration-card">CARD-002 — Website Inspiration Card</h3>
+<p>与 Resource Card 共享 Base，但增加：</p>
+<ul><li>Generate Layered Figma / Editable Figma action</li><li>Website name</li><li>可选 Type / Feature / Platform metadata</li></ul>
+<p>Recommended：Figma Action 是产品差异化功能，应保持比普通 Bookmark 更高的视觉优先级，但低于页面主 CTA。</p>
+<hr>
+<h3 id="sel-001-filter-select">SEL-001 — Filter Select</h3>
+<p>Recommended：</p>
+<ul><li>Height：40px</li><li>Min width：120px</li><li>Max width：240px</li><li>Radius：8px</li><li>Padding-x：12px</li><li>Text：13–14px</li><li>Chevron：16px</li><li>Dropdown item：36–40px</li></ul>
+<p>Variants：Feature / Type / Platform / Generic。</p>
+<hr>
+<h3 id="chip-001-filter-chip">CHIP-001 — Filter Chip</h3>
+<p>Recommended：</p>
+<ul><li>Height：30–32px</li><li>Padding-x：10–12px</li><li>Radius：full 或 8px（二者选一并全站统一）</li><li>Label：12–13px</li><li>Selected：brand-yellow 或 raised surface，避免同时改变尺寸</li></ul>
+<hr>
+<h3 id="btn-001-primary-button">BTN-001 — Primary Button</h3>
+<p>Recommended：</p>
+<ul><li>Height：40px（M）/ 44px（L）</li><li>Padding-x：16px / 20px</li><li>Radius：8px</li><li>BG：brand-yellow</li><li>Text：dark inverse</li><li>Weight：600</li></ul>
+<p>States：Default / Hover / Pressed / Focus / Loading / Disabled。</p>
+<p>Observed loading copy examples：</p>
+<ul><li>Logging in…</li><li>Creating account…</li><li>Redirecting…</li></ul>
+<hr>
+<h3 id="ibtn-001-bookmark-toggle">IBTN-001 — Bookmark Toggle</h3>
+<p>Observed semantic states：</p>
+<pre class="code"><code>Bookmark this
+↔
+Remove bookmark</code></pre>
+<p>Recommended：</p>
+<ul><li>Visual size：20px icon</li><li>Hit target：40×40px minimum</li><li>State change 同时使用 icon fill + accessible label，不只靠颜色</li><li>未登录触发 <code class="ic">MOD-003 Sign up to bookmark</code></li><li>已登录触发 <code class="ic">MOD-002 Save Bookmark to…</code></li></ul>
+<hr>
+<h3 id="cta-001-newsletter-cta">CTA-001 — Newsletter CTA</h3>
+<p>Observed：多页面底部统一出现 <code class="ic">Stay in the loop</code> + 邮箱输入 + Subscribe。</p>
+<p>Recommended：作为跨页面 Pattern，而不是每页复制自由样式。</p>
+<pre class="code"><code>Newsletter CTA
+├─ Decorative brand graphic
+├─ Heading
+├─ Support copy
+└─ Email Form
+   ├─ Input
+   └─ Subscribe Button</code></pre>
+<hr>
+<h3 id="card-005-pricing-card">CARD-005 — Pricing Card</h3>
+<p>Observed plans：</p>
+<ul><li>Free Forever — $0</li><li>Fountn Pro Annual — $6/month billed yearly</li><li>Fountn Pro Monthly — $9.90/month</li><li>Lifetime Deal — $88 paid once（页面采样时显示 limited availability）</li></ul>
+<p>Recommended：</p>
+<ul><li>Plan 卡片结构统一，不因金额长度改变内部对齐</li><li>Current Plan 用 Badge/State 表示，不创建独立卡片结构</li><li>Billing period 是 Toggle property，不是另一个页面组件</li></ul>
+<hr>
+<h2 id="17-global-overlay-architecture">17. Global Overlay Architecture</h2>
+<p>页面抓取结果反复出现以下全局 Overlay 文本，说明这些应作为 Shell 级组件治理：</p>
+<pre class="code"><code>MOD-001 Upgrade to Pro
+MOD-002 Save Bookmark to Collection
+MOD-003 Sign up to Bookmark</code></pre>
+<p>Recommended dependency：</p>
+<pre class="code"><code>Global Overlay
+├─ Overlay Backdrop
+├─ Dialog Surface
+├─ Heading
+├─ Body
+├─ Button
+├─ Input (optional)
+└─ Icon Button / Close</code></pre>
+<p>避免在每个业务页面重复制造 Dialog Base。</p>
+<hr>
+<h2 id="18-pattern-library">18. Pattern Library</h2>
+<h3 id="pat-001-resource-discovery">PAT-001 Resource Discovery</h3>
+<pre class="code"><code>Page Header
++ Category / Count
++ Filters
++ Search within results
++ Resource Grid
++ Bookmark
++ Load More</code></pre>
+<h3 id="pat-002-website-discovery">PAT-002 Website Discovery</h3>
+<pre class="code"><code>Page Header
++ Features Filter
++ Type Filter
++ Platform Filter
++ Search
++ Website Card Grid
++ Generate Figma Action
++ Load More</code></pre>
+<h3 id="pat-003-content-detail">PAT-003 Content Detail</h3>
+<pre class="code"><code>Breadcrumb / Category
++ Title
++ Description
++ Meta / Topics / Date
++ Primary External Action
++ Bookmark
++ Hero Media
++ Editorial Body
++ Related Resources</code></pre>
+<h3 id="pat-004-auth">PAT-004 Auth</h3>
+<pre class="code"><code>Title + Intro
++ Form Fields
++ Primary Submit
++ Google OAuth
++ Cross-link Login/Signup</code></pre>
+<h3 id="pat-005-monetization">PAT-005 Monetization</h3>
+<pre class="code"><code>Pro Intro
++ Billing Toggle
++ Plan Cards
++ Current Plan state
++ Upgrade CTA</code></pre>
+<hr>
+<h2 id="19-page-templates">19. Page Templates</h2>
+<div class="twrap"><table><thead><tr><th>Template</th><th>页面</th><th>核心结构</th></tr></thead><tbody><tr><td>Landing Directory</td><td>Home</td><td>Hero → Featured → Category Sections → Newsletter → Footer</td></tr><tr><td>Listing</td><td>Resources / UX</td><td>Header → Filters/Search → Card Grid → Load More</td></tr><tr><td>Website Gallery</td><td>Websites</td><td>Header → 3D filter set → Grid → Load More</td></tr><tr><td>Detail</td><td>Resource / Website Detail</td><td>Meta → Title → Actions → Media → Body → Related</td></tr><tr><td>Event Listing</td><td>Events</td><td>Upcoming → Category Tabs → Search → Event Results</td></tr><tr><td>Pricing</td><td>Pro</td><td>Intro → Toggle → Plan Cards → CTA</td></tr><tr><td>Auth</td><td>Login / Signup</td><td>Form → Social Auth → Cross-link</td></tr><tr><td>Editorial</td><td>Curators / Manifest</td><td>Story / People / Principles</td></tr></tbody></table></div>
+<hr>
+<h2 id="20-interaction-language">20. Interaction Language</h2>
+<h3 id="observed">Observed</h3>
+<ul><li>Search 支持“无结果”状态。</li><li>Bookmark 存在 Add / Remove 双态。</li><li>Login / Signup / Pro CTA 有处理中状态文案。</li><li>多列表使用 <code class="ic">Load more</code>，而非公开证据中的页码 Pagination。</li><li>Filter 体系包含 Select、Category/Topic 等多种筛选形式。</li></ul>
+<h3 id="inferred">Inferred</h3>
+<p>整体更可能采用：</p>
+<pre class="code"><code>Low-to-Moderate Motion
++ Color / Surface Feedback
++ Minimal Position Shift</code></pre>
+<p><strong>Confidence: Low-Medium</strong>（未做真实 hover/motion 录屏）。</p>
+<h3 id="recommended-motion-tokens">Recommended Motion Tokens</h3>
+<pre class="code"><code>motion-fast   = 120ms
+motion-normal = 180ms
+motion-slow   = 260ms
+
+easing-standard = cubic-bezier(.2,.8,.2,1)</code></pre>
+<p>仅作为实现建议，不作为原站实测。</p>
+<hr>
+<h2 id="21-responsive-system">21. Responsive System</h2>
+<h3 id="observed-2">Observed</h3>
+<ul><li>Desktop 视觉证据明确。</li><li>Mobile 精确布局未采样。</li></ul>
+<h3 id="recommended-responsive-behavior">Recommended responsive behavior</h3>
+<div class="twrap"><table><thead><tr><th>区域</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead><tbody><tr><td>Sidebar</td><td>固定</td><td>折叠/Drawer</td><td>Off-canvas</td></tr><tr><td>Hero</td><td>大字号居中/主内容区</td><td>缩小</td><td>32–36px，左对齐优先</td></tr><tr><td>Resource Grid</td><td>3 列建议</td><td>2 列</td><td>1 列</td></tr><tr><td>Website Filters</td><td>横向多控件</td><td>可换行</td><td>Filter Sheet / 横向滚动</td></tr><tr><td>Newsletter Form</td><td>Inline</td><td>Inline/Wrap</td><td>Stack</td></tr><tr><td>Pricing</td><td>2–3 列</td><td>2 列</td><td>1 列</td></tr><tr><td>Detail Actions</td><td>Inline</td><td>Wrap</td><td>Stack/Sticky 可选</td></tr></tbody></table></div>
+<hr>
+<h2 id="22-localization-risk">22. Localization Risk</h2>
+<p>当前公开内容以英文为主，未观察到 RTL 版本。</p>
+<h3 id="高风险组件">高风险组件</h3>
+<ul><li>Card Title：长德语标题</li><li>Filter labels：长分类名</li><li>Pricing feature rows</li><li>CTA / Generate Editable Figma</li><li>Event location / price</li><li>Topic chips</li></ul>
+<h3 id="recommended">Recommended</h3>
+<pre class="code"><code>Text expansion reserve: +30%
+Card title: max 3 lines
+Button: label 优先不截断，必要时增宽
+Chip: 允许最大宽度 + ellipsis
+Sidebar item: 单行 + tooltip 或可换两行（二选一）
+RTL: Sidebar icon/label direction, chevron, breadcrumb 需镜像治理</code></pre>
+<hr>
+<h2 id="23-content-design">23. Content Design</h2>
+<h3 id="tone">Tone</h3>
+<p>Observed：简洁、直接、设计师语境、轻度品牌化。</p>
+<p>示例结构：</p>
+<ul><li><code class="ic">World’s largest collection of design resources, curated by designers.</code></li><li><code class="ic">Smart tools. Faster flows. Better work.</code></li><li><code class="ic">Power tools for pixel pushers.</code></li><li><code class="ic">Stay in the loop</code></li></ul>
+<p>治理原则：</p>
+<ol><li>Headline 可短而有态度。</li><li>功能动作标签必须直接：<code class="ic">View all / Subscribe / Load more / Visit Site / Generate Editable Figma</code>。</li><li>卡片描述比营销文案更信息密集。</li><li>元数据使用短标签，避免完整句子。</li></ol>
+<hr>
+<h2 id="24-design-system-debt-inconsistency">24. Design System Debt / Inconsistency</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Issue</th><th>Evidence</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>DEBT-001</td><td>Manifest 模板与主 Shell 差异明显</td><td><code class="ic">/manifest/</code> 公开抓取呈简化 Back-to-home 结构</td><td>Medium</td><td>Investigate / Keep as special template</td></tr><tr><td>DEBT-002</td><td>Signup 文案“save unlimited resources”与 Free plan “15 bookmarks”可能产生理解冲突</td><td>Sign Up + Pricing 文案</td><td>Medium</td><td>Investigate content semantics</td></tr><tr><td>DEBT-003</td><td>多页面 DOM 反复挂载 Pro/Bookmark Dialog 文本</td><td>多个公开页面抓取</td><td>Low-Medium</td><td>Keep global overlay; 检查性能/可访问性</td></tr><tr><td>DEBT-004</td><td>Resource 与 Website 两套卡片可能出现重复基础样式</td><td>Listing + Detail</td><td>Medium</td><td>Merge base, preserve semantic variants</td></tr><tr><td>DEBT-005</td><td>旧公开截图与 2026 内容结构仍接近，但具体视觉参数可能漂移</td><td>历史截图 vs 当前 crawl</td><td>Medium</td><td>二次 DevTools 采样后更新 Token</td></tr></tbody></table></div>
+<hr>
+<h2 id="25-design-principles-治理后">25. Design Principles（治理后）</h2>
+<h3 id="01-dark-surfaces-first">01 — Dark surfaces first</h3>
+<p>以深色 Canvas + 深色 Surface 建层级，不依赖大片渐变。</p>
+<h3 id="02-yellow-is-scarce-and-meaningful">02 — Yellow is scarce and meaningful</h3>
+<p>品牌黄只用于 CTA、品牌标识、关键反馈/强调；不能铺满普通信息卡。</p>
+<h3 id="03-browsing-efficiency-over-decoration">03 — Browsing efficiency over decoration</h3>
+<p>Search、Filter、Tag、Bookmark 是一等组件，装饰必须让位于资源发现效率。</p>
+<h3 id="04-media-carries-variety-shell-stays-quiet">04 — Media carries variety; shell stays quiet</h3>
+<p>内容缩略图可以多彩，Shell 保持克制中性，避免与资源预览竞争。</p>
+<h3 id="05-one-card-one-primary-intent">05 — One card, one primary intent</h3>
+<p>Resource Card 的主意图是“判断是否值得打开/收藏”；Website Card 的差异化意图是“浏览 + Figma 转换”。</p>
+<h3 id="06-borders-before-shadows">06 — Borders before shadows</h3>
+<p>常规层级用 1px border + surface tone；大阴影只给 Overlay。</p>
+<h3 id="07-reuse-patterns-not-copied-pages">07 — Reuse patterns, not copied pages</h3>
+<p>Filter Bar、Newsletter、Detail Meta、Overlay 必须以 Pattern/Component 复用。</p>
+<h3 id="08-editorial-metadata-is-functional">08 — Editorial metadata is functional</h3>
+<p>Topic、Added on、Feature、Platform 不是装饰标签，而是发现与筛选体系的一部分。</p>
+<h3 id="09-progressive-depth">09 — Progressive depth</h3>
+<p>列表先给简要信息，详情再展开完整描述，避免卡片信息过载。</p>
+<h3 id="10-special-pages-do-not-redefine-the-core-system">10 — Special pages do not redefine the core system</h3>
+<p>Manifest/特殊 Campaign 页允许例外，但不能反向污染全局 Token 和基础组件。</p>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 — Figma / Code / Playground</h1>
+<h2 id="26-figma-variables-architecture">26. Figma Variables Architecture</h2>
+<h3 id="collection-fountn-color">Collection: <code class="ic">Fountn / Color</code></h3>
+<pre class="code"><code>Primitive/Neutral/1000
+Primitive/Neutral/950
+Primitive/Neutral/900
+Primitive/Neutral/850
+Primitive/Neutral/800
+Primitive/Neutral/700
+Primitive/Neutral/500
+Primitive/Neutral/400
+Primitive/Neutral/200
+Primitive/Neutral/100
+Primitive/Brand/Yellow/400
+Primitive/Brand/Yellow/500
+Primitive/Brand/Yellow/600
+
+Semantic/Bg/Canvas
+Semantic/Bg/Sidebar
+Semantic/Surface/Default
+Semantic/Surface/Raised
+Semantic/Text/Primary
+Semantic/Text/Secondary
+Semantic/Text/Muted
+Semantic/Text/Inverse
+Semantic/Border/Subtle
+Semantic/Border/Default
+Semantic/Action/Primary
+Semantic/Action/Hover
+Semantic/Action/Pressed</code></pre>
+<h3 id="collection-fountn-number">Collection: <code class="ic">Fountn / Number</code></h3>
+<pre class="code"><code>Space/1 = 4
+Space/2 = 8
+Space/3 = 12
+Space/4 = 16
+Space/5 = 24
+Space/6 = 32
+Space/7 = 48
+Space/8 = 64
+
+Radius/Sm = 8
+Radius/Md = 12
+Radius/Lg = 16
+
+Control/Height/Sm = 32
+Control/Height/Md = 40
+Control/Height/Lg = 44
+
+Layout/Sidebar/Desktop = 232
+Layout/Content/Max = 1240</code></pre>
+<hr>
+<h2 id="27-figma-component-schema">27. Figma Component Schema</h2>
+<h3 id="navigation-sidebar-item"><code class="ic">Navigation / Sidebar / Item</code></h3>
+<p>Properties：</p>
+<pre class="code"><code>State = Default | Hover | Selected | Focus | Disabled
+Icon = Instance Swap
+Label = Text
+Badge = Boolean</code></pre>
+<p>Auto Layout：Horizontal / Hug / Fixed 40h / Fill width / Gap 8 / Padding 10×12。</p>
+<h3 id="input-search"><code class="ic">Input / Search</code></h3>
+<pre class="code"><code>Scope = Global | Page
+State = Default | Focus | Filled | NoResult | Loading | Disabled
+Size = M | L
+Clear = Boolean
+Shortcut = Boolean
+Value = Text</code></pre>
+<h3 id="card-resource"><code class="ic">Card / Resource</code></h3>
+<pre class="code"><code>State = Default | Hover
+Media = Instance Swap / Image
+Topic = Text
+Title = Text
+Description = Boolean + Text
+Bookmark = Boolean
+BookmarkState = Default | Saved</code></pre>
+<h3 id="card-website"><code class="ic">Card / Website</code></h3>
+<pre class="code"><code>State = Default | Hover
+Media = Image
+Title = Text
+Type = Text
+Platform = Text
+GenerateFigma = Boolean
+Bookmark = Boolean</code></pre>
+<h3 id="button"><code class="ic">Button</code></h3>
+<pre class="code"><code>Variant = Primary | Secondary | Ghost
+Size = S | M | L
+State = Default | Hover | Pressed | Focus | Disabled | Loading
+LeadingIcon = Boolean
+TrailingIcon = Boolean
+Label = Text
+FullWidth = Boolean</code></pre>
+<h3 id="filter-select"><code class="ic">Filter / Select</code></h3>
+<pre class="code"><code>State = Default | Hover | Focus | Open | Disabled
+Label = Text
+Value = Text
+Icon = Chevron</code></pre>
+<h3 id="overlay-dialog"><code class="ic">Overlay / Dialog</code></h3>
+<pre class="code"><code>Type = Upgrade | SaveBookmark | AuthGate | Generic
+State = Default | Loading | Error | Success
+Close = Boolean</code></pre>
+<hr>
+<h2 id="28-figma-auto-layout-rules">28. Figma Auto Layout Rules</h2>
+<h3 id="card-base">Card Base</h3>
+<pre class="code"><code>Direction: Vertical
+Width: Fill
+Height: Hug
+Gap: 12–16
+Padding: 0 (media) + 16 content wrapper
+Alignment: Stretch
+Overflow: Clip</code></pre>
+<h3 id="filter-bar">Filter Bar</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Fill
+Height: Hug
+Gap: 8–12
+Wrap: On (desktop/laptop), mobile 改 sheet/scroll</code></pre>
+<h3 id="detail-meta-row">Detail Meta Row</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Fill
+Height: Hug
+Gap: 8
+Wrap: On</code></pre>
+<h3 id="pricing-grid">Pricing Grid</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Fill
+Gap: 16–24
+Children: Fill equally
+Mobile: Vertical</code></pre>
+<hr>
+<h2 id="29-code-mapping">29. Code Mapping</h2>
+<pre class="code"><code>:root {
+  --f-bg-canvas: #090a08;
+  --f-bg-sidebar: #0d0e0c;
+  --f-surface: #131410;
+  --f-surface-raised: #191a16;
+  --f-border: #22231e;
+
+  --f-text: #f2f2ed;
+  --f-text-secondary: #96998f;
+  --f-text-muted: #6f7268;
+
+  --f-accent: #f1e51b;
+  --f-accent-hover: #f6ec47;
+  --f-accent-pressed: #d9cd00;
+
+  --f-space-1: 4px;
+  --f-space-2: 8px;
+  --f-space-3: 12px;
+  --f-space-4: 16px;
+  --f-space-5: 24px;
+  --f-space-6: 32px;
+  --f-space-7: 48px;
+  --f-space-8: 64px;
+
+  --f-radius-sm: 8px;
+  --f-radius-md: 12px;
+  --f-radius-lg: 16px;
+
+  --f-control-sm: 32px;
+  --f-control-md: 40px;
+  --f-control-lg: 44px;
+
+  --f-sidebar: 232px;
+  --f-content-max: 1240px;
+}</code></pre>
+<h3 id="suggested-component-props">Suggested component props</h3>
+<pre class="code"><code>type ButtonProps = {
+  variant: 'primary' | 'secondary' | 'ghost'
+  size: 'sm' | 'md' | 'lg'
+  loading?: boolean
+  disabled?: boolean
+  leadingIcon?: ReactNode
+  trailingIcon?: ReactNode
+  fullWidth?: boolean
+}
+
+type ResourceCardProps = {
+  image: string
+  topic?: string
+  title: string
+  description?: string
+  bookmarked?: boolean
+  onBookmark?: () =&gt; void
+}
+
+type WebsiteCardProps = {
+  image: string
+  title: string
+  type?: string
+  platform?: string
+  canGenerateFigma?: boolean
+}</code></pre>
+<hr>
+<h2 id="30-playground-规格">30. Playground 规格</h2>
+<h3 id="button-playground">Button Playground</h3>
+<p>Controls：</p>
+<ul><li>Variant</li><li>Size</li><li>State</li><li>Label</li><li>Leading Icon</li><li>Trailing Icon</li><li>Full Width</li><li>Language</li></ul>
+<h3 id="search-playground">Search Playground</h3>
+<p>Controls：</p>
+<ul><li>Scope</li><li>Size</li><li>State</li><li>Placeholder</li><li>Value</li><li>Clear Button</li><li>Shortcut</li><li>Width 240–720px</li></ul>
+<h3 id="resource-card-playground">Resource Card Playground</h3>
+<p>Controls：</p>
+<ul><li>Card width</li><li>Image ratio</li><li>Topic</li><li>Short/Long title</li><li>Description on/off</li><li>Bookmark state</li><li>Language EN / DE / TH / AR / ZH</li></ul>
+<h3 id="website-card-playground">Website Card Playground</h3>
+<p>Controls：</p>
+<ul><li>Feature labels</li><li>Platform</li><li>Generate Figma on/off</li><li>Bookmark state</li><li>Media crop</li></ul>
+<h3 id="overlay-playground">Overlay Playground</h3>
+<p>Controls：</p>
+<ul><li>Type</li><li>Width</li><li>Title length</li><li>Body length</li><li>Primary/Secondary actions</li><li>Loading/Error</li></ul>
+<hr>
+<h2 id="31-component-overview-page-建议">31. Component Overview Page 建议</h2>
+<p>Figma 中建立：</p>
+<pre class="code"><code>00 Cover
+01 Foundations
+02 Navigation
+03 Search &amp; Filter
+04 Buttons &amp; Actions
+05 Cards
+06 Tags &amp; Meta
+07 Forms
+08 Overlays
+09 Patterns
+10 Templates
+11 Responsive
+12 Stress Test
+13 Deprecated / Exceptions</code></pre>
+<p>每个核心组件必须平铺：</p>
+<pre class="code"><code>All Variants
++ All Sizes
++ All States
++ Long Text
++ Empty / Missing Media
++ Mobile Width</code></pre>
+<hr>
+<h2 id="32-stress-test-matrix">32. Stress Test Matrix</h2>
+<div class="twrap"><table><thead><tr><th>Test</th><th>Search</th><th>Button</th><th>Resource Card</th><th>Website Card</th><th>Pricing</th><th>Dialog</th></tr></thead><tbody><tr><td>Short Text</td><td>Pass target</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Very Long Text</td><td>Test</td><td>Test</td><td>Test</td><td>Test</td><td>Test</td><td>Test</td></tr><tr><td>No Image</td><td>N/A</td><td>N/A</td><td>Required fallback</td><td>Required fallback</td><td>N/A</td><td>N/A</td></tr><tr><td>Loading</td><td>Required</td><td>Required</td><td>Optional</td><td>Optional</td><td>CTA required</td><td>Required</td></tr><tr><td>Disabled</td><td>Required</td><td>Required</td><td>N/A</td><td>N/A</td><td>CTA</td><td>Required</td></tr><tr><td>Narrow Width</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td></tr><tr><td>German</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td></tr><tr><td>Thai</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td></tr><tr><td>Arabic / RTL</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td><td>Required</td></tr></tbody></table></div>
+<hr>
+<h2 id="33-reconstruction-sheet">33. Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>推荐复刻参数</th><th>证据类型</th></tr></thead><tbody><tr><td>Theme</td><td>Dark</td><td>Observed/Inferred</td></tr><tr><td>Canvas</td><td>#090A08</td><td>Recommended from visual estimate</td></tr><tr><td>Sidebar</td><td>232px</td><td>Recommended</td></tr><tr><td>Content Max</td><td>1240px</td><td>Recommended</td></tr><tr><td>Grid</td><td>12 columns</td><td>Recommended</td></tr><tr><td>Gutter</td><td>24px</td><td>Recommended</td></tr><tr><td>Page Margin</td><td>40px desktop</td><td>Recommended</td></tr><tr><td>Breakpoints</td><td>1280 / 1024 / 768 / 480</td><td>Recommended, not observed</td></tr><tr><td>Primary Accent</td><td>#F1E51B</td><td>Recommended from visual estimate</td></tr><tr><td>Text Primary</td><td>#F2F2ED</td><td>Recommended</td></tr><tr><td>Text Secondary</td><td>#96998F</td><td>Recommended</td></tr><tr><td>Typography</td><td>Neutral sans-serif</td><td>Inferred</td></tr><tr><td>Display</td><td>48/1.1/600</td><td>Recommended</td></tr><tr><td>Body</td><td>16/1.55/400</td><td>Recommended</td></tr><tr><td>Spacing</td><td>4,8,12,16,24,32,48,64</td><td>Recommended</td></tr><tr><td>Radius</td><td>8 / 12 / 16</td><td>Recommended</td></tr><tr><td>Border</td><td>1px subtle</td><td>Inferred + Recommended</td></tr><tr><td>Shadow</td><td>minimal</td><td>Inferred</td></tr><tr><td>Input Height</td><td>40/44</td><td>Recommended</td></tr><tr><td>Button Height</td><td>40/44</td><td>Recommended</td></tr><tr><td>Card</td><td>dark surface + border + media</td><td>Observed/Inferred</td></tr><tr><td>Modal</td><td>centered overlay, global shell</td><td>Observed structure + Recommended visual</td></tr><tr><td>Navigation</td><td>left sidebar desktop</td><td>Inferred from public screenshot</td></tr><tr><td>Icon</td><td>simple monochrome line/solid mix</td><td>Inferred</td></tr><tr><td>Motion</td><td>120–260ms, low-moderate</td><td>Recommended</td></tr></tbody></table></div>
+<hr>
+<h2 id="34-qa-checklist">34. QA Checklist</h2>
+<h3 id="foundation">Foundation</h3>
+<ul><li>☐ 二次 DevTools 采样替换所有 Visual Estimate 色值。</li><li>☐ 核对真实 Font Family / Weight / Line Height。</li><li>☐ 核对真实 spacing、radius、border、shadow frequency。</li><li>☐ 检查品牌黄对深色/浅色文字的 WCAG 对比度。</li></ul>
+<h3 id="components">Components</h3>
+<ul><li>☐ Resource Card / Website Card 是否共享 Base。</li><li>☐ Global Search / Page Search 是否统一 Input Base。</li><li>☐ Bookmark 是否覆盖 logged-out / logged-in / saved / error。</li><li>☐ Dialog 是否统一 Overlay Base。</li><li>☐ Pricing Current Plan 是否只是 State，不产生重复组件。</li></ul>
+<h3 id="responsive">Responsive</h3>
+<ul><li>☐ 375 / 390 / 430 手机宽度实测。</li><li>☐ 768 / 1024 平板与小笔记本实测。</li><li>☐ Sidebar 折叠规则实测。</li><li>☐ Filter 在窄屏下不破版。</li></ul>
+<h3 id="localization">Localization</h3>
+<ul><li>☐ 德语 +30% 文本扩张。</li><li>☐ 泰语换行。</li><li>☐ 阿拉伯语 RTL。</li><li>☐ 超长资源标题与 Event location。</li></ul>
+<h3 id="accessibility">Accessibility</h3>
+<ul><li>☐ Focus visible。</li><li>☐ Bookmark 不只靠颜色表达状态。</li><li>☐ Icon button hit area ≥ 40×40（推荐 44×44）。</li><li>☐ Modal focus trap / Esc / aria-modal。</li><li>☐ Search results 支持键盘上下选择。</li></ul>
+<h3 id="governance">Governance</h3>
+<ul><li>☐ Manifest 作为特殊模板隔离。</li><li>☐ 清理重复历史卡片样式。</li><li>☐ 统一 Tag / Chip 命名与状态。</li><li>☐ 统一 <code class="ic">View all / Load more / Visit Site / Generate Figma</code> 层级。</li></ul>
+<hr>
+<h2 id="35-design-dna-10-条">35. Design DNA — 10 条</h2>
+<p>01 <strong>Color</strong>：深黑/深灰为主，品牌黄只承担关键强调。   02 <strong>Typography</strong>：中性无衬线，大标题清晰，正文克制，不做过多装饰字型。   03 <strong>Spacing</strong>：4pt/8pt 节奏，页面 Section 留白明显大于组件内部间距。   04 <strong>Radius</strong>：8/12/16 三档足以覆盖控制、卡片、面板。   05 <strong>Layout</strong>：桌面优先“侧栏 + 内容区”，内容区再使用 Grid / Section。   06 <strong>Component</strong>：Search、Filter、Card、Bookmark 是资源发现体验的核心组件。   07 <strong>Interaction</strong>：反馈轻量，优先表面/颜色变化，避免炫技干扰浏览。   08 <strong>Motion</strong>：以微交互和 Overlay 过渡为主，不把大动画作为主层级工具。   09 <strong>Content</strong>：短 CTA + 高信息密度 Metadata + 详情页完整说明。   10 <strong>Brand</strong>：Shell 安静，资源缩略图多彩；“内容负责丰富，框架负责秩序”。</p>
+<hr>
+<h1 id="36-本轮结论与下一次二次采样清单">36. 本轮结论与下一次二次采样清单</h1>
+<h2 id="已完成">已完成</h2>
+<ul><li>公开页面样本库：12 页模板</li><li>IA 与业务模式识别</li><li>组件 Inventory</li><li>State Observation</li><li>Token Candidate 聚类</li><li>Design System 治理版</li><li>Figma Variables / Component Schema</li><li>Code Token Mapping</li><li>Playground / Stress Test / QA</li><li>Reconstruction Sheet</li></ul>
+<h2 id="仍需二次实测-若以后允许-devtools-自动浏览器">仍需二次实测（若以后允许 DevTools / 自动浏览器）</h2>
+<ol><li>CSS computed color 全量频次。</li><li>Font family、weight、line-height、letter-spacing。</li><li>Sidebar 精确宽度与 sticky/scroll 规则。</li><li>Card grid 实际列数与 responsive breakpoint。</li><li>Hover / Press / Focus / Transition duration / easing。</li><li>Modal 实际尺寸、padding、overlay opacity、focus trap。</li><li>Mobile 页面真实截图。</li><li>Dark/Light mode 是否存在第二主题。</li><li>原站 icon set 来源、stroke width 与尺寸分布。</li><li>页面 DOM 中实际 CSS Variable / custom properties。</li></ol>
+<hr>
+<h1 id="37-sources-evidence-pages">37. Sources / Evidence Pages</h1>
+<p>本报告公开采样的主要页面：</p>
+<ul><li><a href="https://fountn.design/" target="_blank" rel="noopener">https://fountn.design/</a></li><li><a href="https://fountn.design/design-resources/" target="_blank" rel="noopener">https://fountn.design/design-resources/</a></li><li><a href="https://fountn.design/resources/ux-design/" target="_blank" rel="noopener">https://fountn.design/resources/ux-design/</a></li><li><a href="https://fountn.design/websites/" target="_blank" rel="noopener">https://fountn.design/websites/</a></li><li><a href="https://fountn.design/resource/aura-ai-landing-page-builder-for-high-quality-design-output/" target="_blank" rel="noopener">https://fountn.design/resource/aura-ai-landing-page-builder-for-high-quality-design-output/</a></li><li><a href="https://fountn.design/website/drewl/" target="_blank" rel="noopener">https://fountn.design/website/drewl/</a></li><li><a href="https://fountn.design/events/" target="_blank" rel="noopener">https://fountn.design/events/</a></li><li><a href="https://fountn.design/fountn-pro/" target="_blank" rel="noopener">https://fountn.design/fountn-pro/</a></li><li><a href="https://fountn.design/login/" target="_blank" rel="noopener">https://fountn.design/login/</a></li><li><a href="https://fountn.design/sign-up/" target="_blank" rel="noopener">https://fountn.design/sign-up/</a></li><li><a href="https://fountn.design/curators/" target="_blank" rel="noopener">https://fountn.design/curators/</a></li><li><a href="https://fountn.design/manifest/" target="_blank" rel="noopener">https://fountn.design/manifest/</a></li></ul>
+<p>公开视觉参考仅用于视觉方向验证，不作为 2026 精确 CSS 实测值：</p>
+<ul><li>FinalUI / Fountn homepage screenshot</li><li>Layers / Fountn screenshot</li><li>BetaList / Fountn historical screenshot</li></ul>
+<hr>
+<h1 id="38-使用说明">38. 使用说明</h1>
+<p>如果后续由另一个 AI / Codex / Claude Code 调用本文件：</p>
+<ol><li>优先读取 <strong>Recommended Design Tokens</strong> 作为开发基线。</li><li>对明确标为 <code class="ic">Observed</code> 的结构保持产品逻辑一致。</li><li>对 <code class="ic">Inferred / Visual Estimate</code> 的值允许在视觉对照后修正。</li><li>对 <code class="ic">Unknown</code> 项目禁止自动脑补成“原站事实”。</li><li>新页面先复用 <code class="ic">Pattern Library</code>，再组合组件；不要重新发明卡片/筛选/弹窗。</li><li>Figma 与代码命名保持一致，确保 Token → Component → Pattern → Template 可追踪。</li></ol></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-019.html">‹ CocoLoop Hub（OpenClaw Skill 市场）</a>
+    <a class="pn-a pn-r" href="sites/X-021.html">Google Vids ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-020","title":"Fountn.design","palette":["#f1e51b","#ffe51f","#f6ec47","#d9cd00"],"fonts":["Inter","Helvetica Neue","Arial"],"radii":["8px","12px","16px","2px","24px"],"spaces":["16px","64px","8px","12px","24px","32px","4px","48px","96px"],"dark":true,"canvas":"#090a08","ink":"#f3f3ee"};
+window.DSA_MD="# Fountn.design 设计系统逆向提取报告\n\n> 目标网站：Fountn  \n> URL：https://fountn.design/  \n> 采样日期：2026-10-02  \n> 研究模式：GPT 聊天模式 / 公开网页采样 / 不强制登录  \n> 输出目标：网站复刻、Figma 建库、新页面扩展、组件治理、Code Token、Playground  \n> 执行框架：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」\n\n---\n\n## 0. 证据规则与本次限制\n\n本报告严格区分四类信息：\n\n- **Observed**：页面公开内容/结构中直接观察到。\n- **Inferred**：根据多页面重复结构、公开截图和可见资产推导。\n- **Recommended**：为复刻、Figma 建库、前端实现而治理后的建议值。\n- **Unknown**：当前公开采样证据不足，禁止补造。\n\n置信度使用：`High / Medium / Low`。\n\n### 0.1 当前可直接确认的事实\n\n1. Fountn 公开站点具备：主页、资源总览/分类、网站灵感库、资源详情、网站详情、活动、Pro 付费、登录、注册、Curators、Manifest 等页面模板。\n2. 全站核心 IA 围绕 `Resources / Websites / Events / Search / Bookmarks / Account / Pro` 展开。\n3. 当前公开页面反复出现订阅 CTA、Pro 升级、收藏/集合相关 UI。\n4. 品牌视觉使用深色界面与高亮黄色/黄绿色强调色；当前页面资源中仍可观察到黄色 F 标识、黄色六边形/图形背景。\n\n### 0.2 重要限制\n\n- 本次在聊天模式中未取得浏览器 DevTools 的计算样式、CSSOM、伪元素、运行时变量与完整 DOM 截图；因此 **颜色 HEX、字号、间距、圆角、阴影、断点等数值不能声明为 CSS 实测值**。\n- 当前可用的第三方公开截图主要来自 2025 年版本，可用于识别长期稳定的视觉 DNA，但不能证明 2026-10-02 的每个像素仍完全相同。\n- 当前没有移动端真实截图，因此移动端断点与组件变体主要标为 `Recommended / Unknown`。\n- Hover / Pressed / Focus / Loading 的视觉细节没有被真实交互测量；除页面文本明确出现外，不自行补全。\n\n---\n\n# 阶段 1 — 页面采样 + Raw Data\n\n## 1. Page Inventory\n\n| Page ID | 页面 | URL / Route | 类型 | 主要观察 | 证据分类 | 置信度 |\n|---|---|---|---|---|---|---|\n| PAGE-001 | Home | `/` | Landing / Directory Home | 全局搜索、主 Hero、订阅、Featured、Website Inspiration、多资源频道、Footer/Pro/收藏相关全局层 | Observed | High |\n| PAGE-002 | Design Resources | `/design-resources/` | Resource List | 标签筛选、列表内搜索、资源卡、Load more | Observed | High |\n| PAGE-003 | UX Design | `/resources/ux-design/` | Category List | 分类标题、资源数量、标签筛选、资源卡、Load more | Observed | High |\n| PAGE-004 | Website Inspiration | `/websites/` | Website Gallery | Features / Type / Platform 三级筛选、搜索、网站卡、Generate Layered Figma | Observed | High |\n| PAGE-005 | Resource Detail | `/resource/aura-ai-landing-page-builder-for-high-quality-design-output/` | Detail | 分类、标题、摘要、Topics、Added on、Go to Website、Bookmark、主图、正文、相关推荐 | Observed | High |\n| PAGE-006 | Website Detail | `/website/drewl/` | Detail | 网站类别、标题、描述、Features、Platform、Added on、Generate Editable Figma、Visit Site、截图与说明 | Observed | High |\n| PAGE-007 | Events | `/events/` | Event List | Upcoming Events、All/Conferences/Workshops、搜索、活动条目 | Observed | High |\n| PAGE-008 | Fountn Pro | `/fountn-pro/` | Pricing | Free / Annual / Monthly / Lifetime，多方案切换与 CTA | Observed | High |\n| PAGE-009 | Login | `/login/` | Auth | Email、Password、Remember、Forgot、Login、Google 登录、注册链接 | Observed | High |\n| PAGE-010 | Sign Up | `/sign-up/` | Auth | Name、Email、Password、Newsletter opt-in、Google 注册 | Observed | High |\n| PAGE-011 | Curators | `/curators/` | Editorial / Team | 使命说明、Curator 人员卡、经验/地点/Fun fact | Observed | High |\n| PAGE-012 | Manifest | `/manifest/` | Editorial / Legacy-like | 长文内容、五条原则、简化导航/Back to home | Observed | High |\n\n### 页面模板覆盖结论\n\n```text\nFountn =\nDirectory Home\n+ Resource Listing\n+ Website Inspiration Listing\n+ Content Detail\n+ Event Listing\n+ Pricing\n+ Authentication\n+ Editorial / Team\n+ Global Search / Bookmark / Collection / Upgrade overlays\n```\n\n**Confidence: High**\n\n---\n\n## 2. 信息架构 Raw Observation\n\n### 2.1 全局一级入口\n\nObserved：\n\n- Home\n- Resources\n- Website Inspiration / Websites\n- Events\n- Profile\n- My Bookmarks\n- Sign Up\n- Login\n- Fountn Pro\n- Curators\n- Contact\n- Wall of Love\n- Submit\n\n### 2.2 Resources 二级分类\n\nObserved：\n\n- All\n- Artificial Intelligence\n- Inspiration\n- Figma\n- Career & Freelancing\n- Fonts\n- Communities\n- Design Systems\n- Framer\n- Icons\n- Coding\n- Learning\n- Marketing & Business\n- Nice Finds\n- Podcasts\n- Repositories\n- Tutorials\n- UI & Visual Design\n- UX Design\n- Web3\n\n### 2.3 Website Inspiration 筛选维度\n\nObserved：\n\n**Features**\n- Bento Grid\n- Dark Mode\n- Futuristic\n- Illustration\n- Creative\n- Tailwind CSS\n- Minimal\n- WebGL\n- GSAP\n- 3D\n- Typographic\n- Progressive Blur\n\n**Type**\n- Landing\n- SaaS\n- AI\n- Portfolio\n- Crypto\n- Ecommerce\n- Event\n\n**Platform**\n- Nextjs\n- Framer\n- Webflow\n- Custom Build\n- WordPress\n- Astro\n\n**Confidence: High**\n\n---\n\n## 3. Design Language DNA — 原始观察\n\n### 3.1 设计人格\n\n```text\nDesign Language =\nCurated Utility\n+\nEditorial Dark Interface\n+\nHigh-Contrast Yellow Accent\n+\nDense-but-Organized Resource Browsing\n```\n\n### 3.2 证据\n\n- `Curated Utility`：信息架构直接按设计工作流资源分类，强调 Search / Filter / Bookmark / Collections。\n- `Editorial`：资源详情页同时提供摘要、Topic、日期、主图、长文说明与相关推荐，不只是工具目录。\n- `Dark Interface`：公开产品截图长期呈现深黑/深灰 Canvas + Surface。\n- `Yellow Accent`：当前站点资源仍出现黄色 F 标识和黄色几何图形背景；公开截图中黄色用于 CTA、强调和品牌边界。\n- `Dense-but-Organized`：资源分类数量多，但被 Sidebar、标题层级、筛选器、卡片和 Section 分组控制。\n\n**Confidence: Medium-High**\n\n---\n\n## 4. Visual Language Raw Database\n\n> 下表中的颜色与尺寸仅在明确写有 `Visual Estimate` 时作为视觉估计，不视为源码实测。\n\n### 4.1 Raw Color Values\n\n| Raw Value | 用途观察 | 来源 | 分类 | Confidence |\n|---|---|---|---|---|\n| `#0B0C0A ~ #10110F` | 页面 Canvas / 深色主背景 | 当前公开截图/品牌截图 | Inferred / Visual Estimate | Medium |\n| `#131411 ~ #1A1B17` | Sidebar / Card / Input Surface | 公开截图 | Inferred / Visual Estimate | Medium |\n| `#252720 ~ #30322B` | 边框 / 分割线 | 公开截图 | Inferred / Visual Estimate | Low-Medium |\n| `#F3F3EE ~ #FFFFFF` | 一级文字 / 大标题 | 公开截图 | Inferred / Visual Estimate | Medium |\n| `#8B8D85 ~ #A8AAA1` | 二级文字 / 描述 | 公开截图 | Inferred / Visual Estimate | Medium |\n| `#F1E51B ~ #FFE51F` | 品牌黄 / CTA / 图形标识 | 当前黄 F/黄几何图形 + 公开截图 | Inferred / Visual Estimate | Medium |\n| 资源缩略图自身多色 | 卡片主视觉 | Resource / Website 内容 | Observed | High |\n\n### 4.2 Raw Typography Values\n\n| 属性 | 当前证据 | 分类 | Confidence |\n|---|---|---|---|\n| 字体类型 | 无衬线 UI 字体，几何/中性方向 | Inferred | Medium |\n| 大标题 | 粗/中粗，视觉约 44–56px | Inferred / Visual Estimate | Low-Medium |\n| Section Title | 视觉约 20–28px | Inferred / Visual Estimate | Low-Medium |\n| Card Title | 视觉约 16–20px | Inferred / Visual Estimate | Low-Medium |\n| Body | 视觉约 14–16px | Inferred / Visual Estimate | Low-Medium |\n| Label / Meta | 视觉约 11–13px | Inferred / Visual Estimate | Low |\n| Font Family | 未读取 CSS，未知 | Unknown | High |\n| Letter Spacing | 未读取 CSS，未知 | Unknown | High |\n\n### 4.3 Raw Spacing Values\n\n从公开截图可见，间距呈 4/8 倍数感，但未经 CSS 测量。\n\n| 视觉估计 | 场景 | 分类 | Confidence |\n|---:|---|---|---|\n| 4–8px | Icon 与小标签 / 控件内部微间距 | Inferred | Low |\n| 8–12px | 小控件 Gap | Inferred | Low |\n| 12–16px | 卡片内部局部间距 | Inferred | Medium |\n| 16–24px | 控件与控件 / 内容组 | Inferred | Medium |\n| 24–32px | 卡片区/Section 内部 | Inferred | Medium |\n| 48–64px | Section 之间 | Inferred | Medium |\n\n### 4.4 Raw Radius / Border / Elevation\n\n| 属性 | 视觉观察 | 分类 | Confidence |\n|---|---|---|---|\n| Border | 深色 Surface 之间主要用细描边分层 | Inferred | Medium |\n| Border Width | 约 1px | Inferred / Visual Estimate | Medium |\n| Radius Small | 约 6–8px，输入/小按钮 | Inferred / Visual Estimate | Medium |\n| Radius Medium | 约 10–12px，卡片 | Inferred / Visual Estimate | Medium |\n| Radius Large | 约 16px，较大面板/营销卡 | Inferred / Visual Estimate | Low |\n| Shadow | 整体弱阴影，更多依赖深浅面与边框 | Inferred | Medium |\n| Glow | 非全局主语言；内容缩略图可自带 | Observed/Inferred | Medium |\n\n---\n\n## 5. Raw Layout System\n\n### 5.1 Desktop Shell\n\n公开截图显示长期存在“窄 Sidebar + 主内容”的桌面结构。\n\n```text\nViewport\n└─ App Shell\n   ├─ Sidebar / Global Navigation\n   └─ Main Content\n      ├─ Hero / Page Header\n      ├─ Filters / Search\n      ├─ Content Sections / Grids\n      └─ Newsletter / Footer\n```\n\nVisual Estimate：\n\n- Sidebar：约 `220–250px`\n- Main content：自适应 Fill\n- 主内容左右 Padding：约 `32–56px`\n- 内容最大宽度：约 `1120–1280px`\n\n**分类：Inferred / Visual Estimate**  \n**Confidence: Medium**\n\n### 5.2 Listing Grid\n\n- Resource / Website 类型内容使用卡片列表或 Grid。\n- 公开历史截图中桌面资源页呈约 3 列卡片；当前 2026 HTML 采样只证明“卡片列表存在”，不证明当前精确列数。\n\n**Grid columns: Unknown for 2026 exact breakpoint**\n\n---\n\n## 6. Component Inventory — Raw\n\n| ID | 组件 | 类别 | 观察页面 | 状态 |\n|---|---|---|---|---|\n| NAV-001 | Global Sidebar / Global Nav | Navigation | PAGE-001~011 多数页面 | Observed |\n| NAV-002 | Resource Category Nav | Navigation | PAGE-001/002/003 | Observed |\n| NAV-003 | Footer Links | Navigation | 多数页面 | Observed |\n| INP-001 | Global Search | Input | 多数主模板 | Observed |\n| INP-002 | List Search | Input | PAGE-002/003/004/007 | Observed |\n| SEL-001 | Filter Select | Input | PAGE-002/004 | Observed |\n| CHIP-001 | Category / Topic Filter | Input/Navigation | PAGE-002/003/004/007 | Observed |\n| BTN-001 | Primary CTA | Action | Subscribe / Pro / Login / Signup | Observed |\n| BTN-002 | Secondary CTA | Action | View all / Visit Site / actions | Observed |\n| BTN-003 | Load More | Action | PAGE-002/003/004 | Observed |\n| BTN-004 | Generate Figma CTA | Action | PAGE-001/004/006 | Observed |\n| IBTN-001 | Bookmark Toggle | Action | Resource cards / detail | Observed |\n| CARD-001 | Resource Card | Data Display | PAGE-001/002/003/005 | Observed |\n| CARD-002 | Website Inspiration Card | Data Display | PAGE-001/004/006 | Observed |\n| CARD-003 | Event Row/Card | Data Display | PAGE-007 | Observed |\n| CARD-004 | Curator Card | Data Display | PAGE-011 | Observed |\n| CARD-005 | Pricing Card | Data Display | PAGE-008 / global Pro layer | Observed |\n| META-001 | Topic / Tag | Data Display | Detail / resource lists | Observed |\n| META-002 | Added-on Date | Data Display | PAGE-005/006 | Observed |\n| SEC-001 | Section Header + View All | Content | PAGE-001 | Observed |\n| CTA-001 | Newsletter CTA | Content | PAGE-001/002/004/005/006/007/008 | Observed |\n| MOD-001 | Upgrade to Pro | Feedback/Overlay | 全局 DOM 反复出现 | Observed in markup |\n| MOD-002 | Save Bookmark to Collection | Feedback/Overlay | 全局 DOM 反复出现 | Observed in markup |\n| MOD-003 | Sign up to Bookmark | Feedback/Overlay | 全局 DOM 反复出现 | Observed in markup |\n| FORM-001 | Auth Form | Input/Form | PAGE-009/010 | Observed |\n| TOG-001 | Pricing Billing Toggle | Input | PAGE-008 | Observed |\n\n---\n\n## 7. 状态 Raw Observation\n\n| Component | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n| Search | Observed | Unknown | Unknown | Unknown | N/A | Unknown | Unknown | “No results found” Observed |\n| Bookmark | Observed | Unknown | Unknown | Unknown | Bookmark / Remove bookmark 文案证明双态 | Unknown | Unknown | “An error occurred” Observed |\n| Login Button | Observed | Unknown | Unknown | Unknown | N/A | Unknown | “Logging in…” Observed | Unknown |\n| Signup Button | Observed | Unknown | Unknown | Unknown | N/A | Unknown | “Creating account…” Observed | Unknown |\n| Pro CTA | Observed | Unknown | Unknown | Unknown | Plan 状态有 Current Plan | Unknown | “Redirecting…” Observed | Unknown |\n| Load More | Observed | Unknown | Unknown | Unknown | N/A | Unknown | Unknown | Unknown |\n| Filter | Observed | Unknown | Unknown | Unknown | Filter choice implied | Unknown | Unknown | Unknown |\n\n> 没有交互实测的状态不补造。\n\n---\n\n# 阶段 2 — 组件与 Token 聚类\n\n## 8. Frequency / Coverage Clustering\n\n按 12 个页面样本做覆盖判断（不是 DOM occurrence 精确计数）：\n\n| Cluster | 覆盖 | 类型 | 结论 |\n|---|---:|---|---|\n| Global Navigation Shell | 高 | Foundation | 全站基础组件 |\n| Search | 高 | Foundation | 全局搜索 + 列表内搜索应归入 Input 家族 |\n| Resource/Website Card | 高 | Product Common | 两类卡片共享 Media + Meta + Title + Actions 框架 |\n| Bookmark | 高 | Product Common | 高价值复用动作 |\n| Filter | 中高 | Product Common | Resource / Website / Event 三类页面均依赖筛选 |\n| Newsletter CTA | 高 | Product Common | Footer 前固定转化模块 |\n| Pricing / Upgrade | 高（DOM） | Product Common | 全局 monetization 模块 |\n| Auth Form | 低 | Business Template | 仅登录/注册 |\n| Curator Card | 低 | Business Component | 团队页专用 |\n| Event Card | 低 | Business Component | 活动域专用 |\n| Manifest Layout | 低 | One-off / Special | 需视为特殊模板，不应反向污染主系统 |\n\n---\n\n## 9. Token Candidate Clustering\n\n### 9.1 Color Candidate\n\n```text\nObserved/Inferred raw dark values\n#0B0C0A / #10110F / #131411 / #1A1B17\n↓\nCluster\nNeutral Dark Surfaces\n↓\nRecommended Primitive\nneutral-950 / neutral-900 / neutral-850\n```\n\n```text\nObserved/Inferred bright yellow range\n#F1E51B ~ #FFE51F\n↓\nCluster\nBrand Yellow\n↓\nRecommended Primitive\nbrand-yellow-500\n```\n\n### 9.2 Spacing Candidate\n\n```text\nVisual estimates\n4 / 8 / 12 / 16 / 24 / 32 / 48 / 64\n↓\nCluster\n4pt-based mixed scale\n↓\nRecommended\nspace-1...space-8\n```\n\n### 9.3 Radius Candidate\n\n```text\nVisual estimates\n6–8 / 10–12 / 16\n↓\nRecommended\nradius-sm = 8\nradius-md = 12\nradius-lg = 16\nradius-full = 9999\n```\n\n### 9.4 Type Candidate\n\n```text\nDisplay 44–56\nSection 20–28\nCard 16–20\nBody 14–16\nMeta 11–13\n↓\nRecommended Scale\n48 / 32 / 24 / 20 / 16 / 14 / 12\n```\n\n---\n\n## 10. Parent / Child / Merge Decision\n\n### 10.1 Search 家族\n\nRecommended：\n\n```text\nInput / Search\nProperties:\n- Scope = Global | Page\n- Size = M | L\n- LeadingIcon = Search\n- Clearable = Boolean\n- State = Default | Focus | Filled | NoResult | Loading\n```\n\n不要把 Global Search 和 Page Search 做成两个完全独立组件。\n\n### 10.2 Resource / Website 卡片\n\nRecommended：保留两个语义组件，但共享 Card Base。\n\n```text\nCard Base\n├─ Media\n├─ Meta\n├─ Title\n├─ Description?\n└─ Actions\n\nResource Card = Card Base + Bookmark + Topic\nWebsite Card  = Card Base + Generate Figma + Website metadata\n```\n\n原因：结构相似但业务动作不同，适合 `Composition / Semantic Variant`，不建议硬合并成一个超大组件。\n\n### 10.3 Filter\n\nRecommended：\n\n```text\nFilter Control\n├─ Select\n├─ Chip Group\n└─ Search-within-list\n```\n\nSelect 不应与 Chip 强行合并；仅在 `Filter Bar` Pattern 层组合。\n\n---\n\n# 阶段 3 — 治理 + Design System\n\n## 11. Governed Design Tokens\n\n> 以下是为了“复刻 + 新页面扩展”生成的 **Recommended Token**，不是宣称为 Fountn 源码原值。\n\n### 11.1 Color — Primitive\n\n```css\n--neutral-1000: #090A08;\n--neutral-950:  #0D0E0C;\n--neutral-900:  #131410;\n--neutral-850:  #191A16;\n--neutral-800:  #22231E;\n--neutral-700:  #2D2F28;\n--neutral-500:  #6F7268;\n--neutral-400:  #96998F;\n--neutral-200:  #D8D9D3;\n--neutral-100:  #F2F2ED;\n--white:        #FFFFFF;\n\n--brand-yellow-400: #F6EC47;\n--brand-yellow-500: #F1E51B;\n--brand-yellow-600: #D9CD00;\n```\n\n### 11.2 Color — Semantic\n\n```css\n--color-bg-canvas:       var(--neutral-1000);\n--color-bg-sidebar:      var(--neutral-950);\n--color-surface-default: var(--neutral-900);\n--color-surface-raised:  var(--neutral-850);\n--color-surface-hover:   var(--neutral-800);\n\n--color-text-primary:    var(--neutral-100);\n--color-text-secondary:  var(--neutral-400);\n--color-text-muted:      var(--neutral-500);\n--color-text-inverse:    var(--neutral-1000);\n\n--color-border-subtle:   var(--neutral-800);\n--color-border-default:  var(--neutral-700);\n\n--color-action-primary:  var(--brand-yellow-500);\n--color-action-hover:    var(--brand-yellow-400);\n--color-action-pressed:  var(--brand-yellow-600);\n```\n\n### 11.3 Component Tokens\n\n```css\n--nav-item-bg-selected: var(--neutral-850);\n--nav-item-text: var(--color-text-secondary);\n--nav-item-text-selected: var(--color-text-primary);\n\n--button-primary-bg: var(--color-action-primary);\n--button-primary-text: var(--color-text-inverse);\n\n--input-bg: var(--neutral-850);\n--input-border: var(--color-border-subtle);\n--input-text: var(--color-text-primary);\n--input-placeholder: var(--color-text-muted);\n\n--card-bg: var(--neutral-900);\n--card-border: var(--color-border-subtle);\n```\n\n---\n\n## 12. Typography System\n\n### 12.1 Font Family\n\n**Observed:** 无衬线 UI 风格。  \n**Unknown:** 原站精确字体。  \n**Recommended fallback for reconstruction:**\n\n```css\n--font-sans: Inter, \"Helvetica Neue\", Arial, sans-serif;\n```\n\n### 12.2 Type Scale\n\n| Token | Size | Weight | Line Height | Usage | 类型 |\n|---|---:|---:|---:|---|---|\n| type.display | 48px | 600 | 1.10 | Home Hero | Recommended |\n| type.h1 | 32px | 600 | 1.20 | Page Title | Recommended |\n| type.h2 | 24px | 600 | 1.25 | Section | Recommended |\n| type.h3 | 20px | 600 | 1.30 | Card / Subsection | Recommended |\n| type.body | 16px | 400 | 1.55 | Detail paragraph | Recommended |\n| type.body-sm | 14px | 400 | 1.50 | Card description | Recommended |\n| type.label | 13px | 500 | 1.30 | Form / Filter | Recommended |\n| type.meta | 12px | 500 | 1.30 | Date / Topic / Count | Recommended |\n\n治理原则：标题强调靠 `size + weight + whitespace`，避免过多色彩层级。\n\n---\n\n## 13. Spacing System\n\n```text\nspace-0 = 0\nspace-1 = 4px\nspace-2 = 8px\nspace-3 = 12px\nspace-4 = 16px\nspace-5 = 24px\nspace-6 = 32px\nspace-7 = 48px\nspace-8 = 64px\nspace-9 = 96px\n```\n\nRecommended usage：\n\n- Icon ↔ Label：8px\n- Input 内部 Padding：12–16px\n- Card 内部正文区：16px\n- Filter Bar gap：8–12px\n- Card grid gap：16–24px\n- Section 内部：24–32px\n- Section 之间：48–64px\n- Hero → 首个内容区：48–64px\n\n---\n\n## 14. Radius / Border / Elevation\n\n```text\nradius-sm = 8px\nradius-md = 12px\nradius-lg = 16px\nradius-full = 9999px\n\nborder-default = 1px\nfocus-ring = 2px\n```\n\nRecommended elevation：\n\n```css\n--elevation-0: none;\n--elevation-1: 0 1px 2px rgba(0,0,0,.24);\n--elevation-2: 0 8px 24px rgba(0,0,0,.22);\n```\n\n设计治理：默认使用 `Surface contrast + 1px Border`，阴影只服务 Overlay / 浮层，不将强阴影做成基础卡片语言。\n\n---\n\n## 15. Grid & Layout System\n\n### Desktop（Recommended）\n\n```text\nSidebar width: 232px\nMain min width: 0 / Fill\nMain padding-x: 40px\nContent max-width: 1240px\nGrid: 12 columns\nGutter: 24px\n```\n\n### Laptop（Recommended）\n\n```text\nSidebar width: 216px\nMain padding-x: 32px\nGutter: 20px\n```\n\n### Tablet（Recommended）\n\n```text\nSidebar → collapsed drawer\nMain padding-x: 24px\nCard grid: 2 columns\n```\n\n### Mobile（Recommended, not observed）\n\n```text\nViewport: 375–430px\nSidebar → off-canvas / bottom sheet\nMain padding-x: 16px\nCard grid: 1 column\nFilter → horizontal scroll / sheet\n```\n\n> Breakpoints 未经原站 CSS 实测，应在二次 DevTools 采样时替换。\n\n---\n\n## 16. Core Component Production Cards\n\n### NAV-001 — Global Sidebar\n\n**Usage**：全站一级导航。  \n**Anatomy**：\n\n```text\nSidebar\n├─ Brand\n├─ Utility Row\n│  ├─ Account/Profile\n│  └─ Search Shortcut\n├─ Primary Nav\n│  ├─ Home\n│  ├─ Resources\n│  ├─ Websites\n│  └─ Events\n├─ Secondary / Meta\n│  ├─ Pro\n│  ├─ Curators\n│  ├─ Wall of Love\n│  └─ Submit\n└─ Footer-ish links\n```\n\nRecommended：\n\n- Width：232px desktop\n- Padding：16px\n- Item height：36–40px\n- Item gap：4px\n- Item radius：8px\n- Icon：16–18px\n- Text：14px / 500\n- Selected：raised dark surface + primary text\n- Hover：surface lightening only，不做大幅位移\n\nStates：Default / Hover / Selected / Focus / Disabled(rare)\n\n---\n\n### INP-001 — Search\n\n**Variants**：Global / Page  \n**Anatomy**：Leading search icon + text/placeholder + optional clear / shortcut。  \n\nRecommended：\n\n- Height：40px（Page）/ 44px（Global）\n- Padding-x：12px\n- Gap：8px\n- Radius：8px\n- Border：1px subtle\n- Placeholder：secondary/muted\n- Focus：2px brand-yellow ring 或 border 强化（二选一，避免双描边）\n\nContent constraints：\n\n- Placeholder 单行\n- 超长 query 左侧保留、末尾横向滚动/截断\n- Search result overlay 必须限制最大高度并可滚动\n\nObserved content state：`No results found` + 搜索建议。\n\n---\n\n### CARD-001 — Resource Card\n\n**Anatomy**：\n\n```text\nResource Card\n├─ Media / Thumbnail\n├─ Topic / Meta\n├─ Title\n├─ Optional description\n└─ Bookmark action\n```\n\nRecommended：\n\n- Width：Fill grid column\n- Radius：12px\n- Border：1px subtle\n- Media ratio：16:10 或 4:3（按来源图适配）\n- Content padding：16px\n- Title：16–18px / 600\n- Meta：12px\n- Bookmark：32–36px hit area ≥ 40px via invisible padding\n- Card content 最多 2–3 个信息层级，不在卡片内堆完整详情正文\n\n---\n\n### CARD-002 — Website Inspiration Card\n\n与 Resource Card 共享 Base，但增加：\n\n- Generate Layered Figma / Editable Figma action\n- Website name\n- 可选 Type / Feature / Platform metadata\n\nRecommended：Figma Action 是产品差异化功能，应保持比普通 Bookmark 更高的视觉优先级，但低于页面主 CTA。\n\n---\n\n### SEL-001 — Filter Select\n\nRecommended：\n\n- Height：40px\n- Min width：120px\n- Max width：240px\n- Radius：8px\n- Padding-x：12px\n- Text：13–14px\n- Chevron：16px\n- Dropdown item：36–40px\n\nVariants：Feature / Type / Platform / Generic。\n\n---\n\n### CHIP-001 — Filter Chip\n\nRecommended：\n\n- Height：30–32px\n- Padding-x：10–12px\n- Radius：full 或 8px（二者选一并全站统一）\n- Label：12–13px\n- Selected：brand-yellow 或 raised surface，避免同时改变尺寸\n\n---\n\n### BTN-001 — Primary Button\n\nRecommended：\n\n- Height：40px（M）/ 44px（L）\n- Padding-x：16px / 20px\n- Radius：8px\n- BG：brand-yellow\n- Text：dark inverse\n- Weight：600\n\nStates：Default / Hover / Pressed / Focus / Loading / Disabled。\n\nObserved loading copy examples：\n- Logging in…\n- Creating account…\n- Redirecting…\n\n---\n\n### IBTN-001 — Bookmark Toggle\n\nObserved semantic states：\n\n```text\nBookmark this\n↔\nRemove bookmark\n```\n\nRecommended：\n\n- Visual size：20px icon\n- Hit target：40×40px minimum\n- State change 同时使用 icon fill + accessible label，不只靠颜色\n- 未登录触发 `MOD-003 Sign up to bookmark`\n- 已登录触发 `MOD-002 Save Bookmark to…`\n\n---\n\n### CTA-001 — Newsletter CTA\n\nObserved：多页面底部统一出现 `Stay in the loop` + 邮箱输入 + Subscribe。\n\nRecommended：作为跨页面 Pattern，而不是每页复制自由样式。\n\n```text\nNewsletter CTA\n├─ Decorative brand graphic\n├─ Heading\n├─ Support copy\n└─ Email Form\n   ├─ Input\n   └─ Subscribe Button\n```\n\n---\n\n### CARD-005 — Pricing Card\n\nObserved plans：\n\n- Free Forever — $0\n- Fountn Pro Annual — $6/month billed yearly\n- Fountn Pro Monthly — $9.90/month\n- Lifetime Deal — $88 paid once（页面采样时显示 limited availability）\n\nRecommended：\n\n- Plan 卡片结构统一，不因金额长度改变内部对齐\n- Current Plan 用 Badge/State 表示，不创建独立卡片结构\n- Billing period 是 Toggle property，不是另一个页面组件\n\n---\n\n## 17. Global Overlay Architecture\n\n页面抓取结果反复出现以下全局 Overlay 文本，说明这些应作为 Shell 级组件治理：\n\n```text\nMOD-001 Upgrade to Pro\nMOD-002 Save Bookmark to Collection\nMOD-003 Sign up to Bookmark\n```\n\nRecommended dependency：\n\n```text\nGlobal Overlay\n├─ Overlay Backdrop\n├─ Dialog Surface\n├─ Heading\n├─ Body\n├─ Button\n├─ Input (optional)\n└─ Icon Button / Close\n```\n\n避免在每个业务页面重复制造 Dialog Base。\n\n---\n\n## 18. Pattern Library\n\n### PAT-001 Resource Discovery\n\n```text\nPage Header\n+ Category / Count\n+ Filters\n+ Search within results\n+ Resource Grid\n+ Bookmark\n+ Load More\n```\n\n### PAT-002 Website Discovery\n\n```text\nPage Header\n+ Features Filter\n+ Type Filter\n+ Platform Filter\n+ Search\n+ Website Card Grid\n+ Generate Figma Action\n+ Load More\n```\n\n### PAT-003 Content Detail\n\n```text\nBreadcrumb / Category\n+ Title\n+ Description\n+ Meta / Topics / Date\n+ Primary External Action\n+ Bookmark\n+ Hero Media\n+ Editorial Body\n+ Related Resources\n```\n\n### PAT-004 Auth\n\n```text\nTitle + Intro\n+ Form Fields\n+ Primary Submit\n+ Google OAuth\n+ Cross-link Login/Signup\n```\n\n### PAT-005 Monetization\n\n```text\nPro Intro\n+ Billing Toggle\n+ Plan Cards\n+ Current Plan state\n+ Upgrade CTA\n```\n\n---\n\n## 19. Page Templates\n\n| Template | 页面 | 核心结构 |\n|---|---|---|\n| Landing Directory | Home | Hero → Featured → Category Sections → Newsletter → Footer |\n| Listing | Resources / UX | Header → Filters/Search → Card Grid → Load More |\n| Website Gallery | Websites | Header → 3D filter set → Grid → Load More |\n| Detail | Resource / Website Detail | Meta → Title → Actions → Media → Body → Related |\n| Event Listing | Events | Upcoming → Category Tabs → Search → Event Results |\n| Pricing | Pro | Intro → Toggle → Plan Cards → CTA |\n| Auth | Login / Signup | Form → Social Auth → Cross-link |\n| Editorial | Curators / Manifest | Story / People / Principles |\n\n---\n\n## 20. Interaction Language\n\n### Observed\n\n- Search 支持“无结果”状态。\n- Bookmark 存在 Add / Remove 双态。\n- Login / Signup / Pro CTA 有处理中状态文案。\n- 多列表使用 `Load more`，而非公开证据中的页码 Pagination。\n- Filter 体系包含 Select、Category/Topic 等多种筛选形式。\n\n### Inferred\n\n整体更可能采用：\n\n```text\nLow-to-Moderate Motion\n+ Color / Surface Feedback\n+ Minimal Position Shift\n```\n\n**Confidence: Low-Medium**（未做真实 hover/motion 录屏）。\n\n### Recommended Motion Tokens\n\n```text\nmotion-fast   = 120ms\nmotion-normal = 180ms\nmotion-slow   = 260ms\n\neasing-standard = cubic-bezier(.2,.8,.2,1)\n```\n\n仅作为实现建议，不作为原站实测。\n\n---\n\n## 21. Responsive System\n\n### Observed\n\n- Desktop 视觉证据明确。\n- Mobile 精确布局未采样。\n\n### Recommended responsive behavior\n\n| 区域 | Desktop | Tablet | Mobile |\n|---|---|---|---|\n| Sidebar | 固定 | 折叠/Drawer | Off-canvas |\n| Hero | 大字号居中/主内容区 | 缩小 | 32–36px，左对齐优先 |\n| Resource Grid | 3 列建议 | 2 列 | 1 列 |\n| Website Filters | 横向多控件 | 可换行 | Filter Sheet / 横向滚动 |\n| Newsletter Form | Inline | Inline/Wrap | Stack |\n| Pricing | 2–3 列 | 2 列 | 1 列 |\n| Detail Actions | Inline | Wrap | Stack/Sticky 可选 |\n\n---\n\n## 22. Localization Risk\n\n当前公开内容以英文为主，未观察到 RTL 版本。\n\n### 高风险组件\n\n- Card Title：长德语标题\n- Filter labels：长分类名\n- Pricing feature rows\n- CTA / Generate Editable Figma\n- Event location / price\n- Topic chips\n\n### Recommended\n\n```text\nText expansion reserve: +30%\nCard title: max 3 lines\nButton: label 优先不截断，必要时增宽\nChip: 允许最大宽度 + ellipsis\nSidebar item: 单行 + tooltip 或可换两行（二选一）\nRTL: Sidebar icon/label direction, chevron, breadcrumb 需镜像治理\n```\n\n---\n\n## 23. Content Design\n\n### Tone\n\nObserved：简洁、直接、设计师语境、轻度品牌化。\n\n示例结构：\n\n- `World’s largest collection of design resources, curated by designers.`\n- `Smart tools. Faster flows. Better work.`\n- `Power tools for pixel pushers.`\n- `Stay in the loop`\n\n治理原则：\n\n1. Headline 可短而有态度。\n2. 功能动作标签必须直接：`View all / Subscribe / Load more / Visit Site / Generate Editable Figma`。\n3. 卡片描述比营销文案更信息密集。\n4. 元数据使用短标签，避免完整句子。\n\n---\n\n## 24. Design System Debt / Inconsistency\n\n| ID | Issue | Evidence | Severity | Action |\n|---|---|---|---|---|\n| DEBT-001 | Manifest 模板与主 Shell 差异明显 | `/manifest/` 公开抓取呈简化 Back-to-home 结构 | Medium | Investigate / Keep as special template |\n| DEBT-002 | Signup 文案“save unlimited resources”与 Free plan “15 bookmarks”可能产生理解冲突 | Sign Up + Pricing 文案 | Medium | Investigate content semantics |\n| DEBT-003 | 多页面 DOM 反复挂载 Pro/Bookmark Dialog 文本 | 多个公开页面抓取 | Low-Medium | Keep global overlay; 检查性能/可访问性 |\n| DEBT-004 | Resource 与 Website 两套卡片可能出现重复基础样式 | Listing + Detail | Medium | Merge base, preserve semantic variants |\n| DEBT-005 | 旧公开截图与 2026 内容结构仍接近，但具体视觉参数可能漂移 | 历史截图 vs 当前 crawl | Medium | 二次 DevTools 采样后更新 Token |\n\n---\n\n## 25. Design Principles（治理后）\n\n### 01 — Dark surfaces first\n以深色 Canvas + 深色 Surface 建层级，不依赖大片渐变。\n\n### 02 — Yellow is scarce and meaningful\n品牌黄只用于 CTA、品牌标识、关键反馈/强调；不能铺满普通信息卡。\n\n### 03 — Browsing efficiency over decoration\nSearch、Filter、Tag、Bookmark 是一等组件，装饰必须让位于资源发现效率。\n\n### 04 — Media carries variety; shell stays quiet\n内容缩略图可以多彩，Shell 保持克制中性，避免与资源预览竞争。\n\n### 05 — One card, one primary intent\nResource Card 的主意图是“判断是否值得打开/收藏”；Website Card 的差异化意图是“浏览 + Figma 转换”。\n\n### 06 — Borders before shadows\n常规层级用 1px border + surface tone；大阴影只给 Overlay。\n\n### 07 — Reuse patterns, not copied pages\nFilter Bar、Newsletter、Detail Meta、Overlay 必须以 Pattern/Component 复用。\n\n### 08 — Editorial metadata is functional\nTopic、Added on、Feature、Platform 不是装饰标签，而是发现与筛选体系的一部分。\n\n### 09 — Progressive depth\n列表先给简要信息，详情再展开完整描述，避免卡片信息过载。\n\n### 10 — Special pages do not redefine the core system\nManifest/特殊 Campaign 页允许例外，但不能反向污染全局 Token 和基础组件。\n\n---\n\n# 阶段 4 — Figma / Code / Playground\n\n## 26. Figma Variables Architecture\n\n### Collection: `Fountn / Color`\n\n```text\nPrimitive/Neutral/1000\nPrimitive/Neutral/950\nPrimitive/Neutral/900\nPrimitive/Neutral/850\nPrimitive/Neutral/800\nPrimitive/Neutral/700\nPrimitive/Neutral/500\nPrimitive/Neutral/400\nPrimitive/Neutral/200\nPrimitive/Neutral/100\nPrimitive/Brand/Yellow/400\nPrimitive/Brand/Yellow/500\nPrimitive/Brand/Yellow/600\n\nSemantic/Bg/Canvas\nSemantic/Bg/Sidebar\nSemantic/Surface/Default\nSemantic/Surface/Raised\nSemantic/Text/Primary\nSemantic/Text/Secondary\nSemantic/Text/Muted\nSemantic/Text/Inverse\nSemantic/Border/Subtle\nSemantic/Border/Default\nSemantic/Action/Primary\nSemantic/Action/Hover\nSemantic/Action/Pressed\n```\n\n### Collection: `Fountn / Number`\n\n```text\nSpace/1 = 4\nSpace/2 = 8\nSpace/3 = 12\nSpace/4 = 16\nSpace/5 = 24\nSpace/6 = 32\nSpace/7 = 48\nSpace/8 = 64\n\nRadius/Sm = 8\nRadius/Md = 12\nRadius/Lg = 16\n\nControl/Height/Sm = 32\nControl/Height/Md = 40\nControl/Height/Lg = 44\n\nLayout/Sidebar/Desktop = 232\nLayout/Content/Max = 1240\n```\n\n---\n\n## 27. Figma Component Schema\n\n### `Navigation / Sidebar / Item`\n\nProperties：\n\n```text\nState = Default | Hover | Selected | Focus | Disabled\nIcon = Instance Swap\nLabel = Text\nBadge = Boolean\n```\n\nAuto Layout：Horizontal / Hug / Fixed 40h / Fill width / Gap 8 / Padding 10×12。\n\n### `Input / Search`\n\n```text\nScope = Global | Page\nState = Default | Focus | Filled | NoResult | Loading | Disabled\nSize = M | L\nClear = Boolean\nShortcut = Boolean\nValue = Text\n```\n\n### `Card / Resource`\n\n```text\nState = Default | Hover\nMedia = Instance Swap / Image\nTopic = Text\nTitle = Text\nDescription = Boolean + Text\nBookmark = Boolean\nBookmarkState = Default | Saved\n```\n\n### `Card / Website`\n\n```text\nState = Default | Hover\nMedia = Image\nTitle = Text\nType = Text\nPlatform = Text\nGenerateFigma = Boolean\nBookmark = Boolean\n```\n\n### `Button`\n\n```text\nVariant = Primary | Secondary | Ghost\nSize = S | M | L\nState = Default | Hover | Pressed | Focus | Disabled | Loading\nLeadingIcon = Boolean\nTrailingIcon = Boolean\nLabel = Text\nFullWidth = Boolean\n```\n\n### `Filter / Select`\n\n```text\nState = Default | Hover | Focus | Open | Disabled\nLabel = Text\nValue = Text\nIcon = Chevron\n```\n\n### `Overlay / Dialog`\n\n```text\nType = Upgrade | SaveBookmark | AuthGate | Generic\nState = Default | Loading | Error | Success\nClose = Boolean\n```\n\n---\n\n## 28. Figma Auto Layout Rules\n\n### Card Base\n\n```text\nDirection: Vertical\nWidth: Fill\nHeight: Hug\nGap: 12–16\nPadding: 0 (media) + 16 content wrapper\nAlignment: Stretch\nOverflow: Clip\n```\n\n### Filter Bar\n\n```text\nDirection: Horizontal\nWidth: Fill\nHeight: Hug\nGap: 8–12\nWrap: On (desktop/laptop), mobile 改 sheet/scroll\n```\n\n### Detail Meta Row\n\n```text\nDirection: Horizontal\nWidth: Fill\nHeight: Hug\nGap: 8\nWrap: On\n```\n\n### Pricing Grid\n\n```text\nDirection: Horizontal\nWidth: Fill\nGap: 16–24\nChildren: Fill equally\nMobile: Vertical\n```\n\n---\n\n## 29. Code Mapping\n\n```css\n:root {\n  --f-bg-canvas: #090a08;\n  --f-bg-sidebar: #0d0e0c;\n  --f-surface: #131410;\n  --f-surface-raised: #191a16;\n  --f-border: #22231e;\n\n  --f-text: #f2f2ed;\n  --f-text-secondary: #96998f;\n  --f-text-muted: #6f7268;\n\n  --f-accent: #f1e51b;\n  --f-accent-hover: #f6ec47;\n  --f-accent-pressed: #d9cd00;\n\n  --f-space-1: 4px;\n  --f-space-2: 8px;\n  --f-space-3: 12px;\n  --f-space-4: 16px;\n  --f-space-5: 24px;\n  --f-space-6: 32px;\n  --f-space-7: 48px;\n  --f-space-8: 64px;\n\n  --f-radius-sm: 8px;\n  --f-radius-md: 12px;\n  --f-radius-lg: 16px;\n\n  --f-control-sm: 32px;\n  --f-control-md: 40px;\n  --f-control-lg: 44px;\n\n  --f-sidebar: 232px;\n  --f-content-max: 1240px;\n}\n```\n\n### Suggested component props\n\n```ts\ntype ButtonProps = {\n  variant: 'primary' | 'secondary' | 'ghost'\n  size: 'sm' | 'md' | 'lg'\n  loading?: boolean\n  disabled?: boolean\n  leadingIcon?: ReactNode\n  trailingIcon?: ReactNode\n  fullWidth?: boolean\n}\n\ntype ResourceCardProps = {\n  image: string\n  topic?: string\n  title: string\n  description?: string\n  bookmarked?: boolean\n  onBookmark?: () => void\n}\n\ntype WebsiteCardProps = {\n  image: string\n  title: string\n  type?: string\n  platform?: string\n  canGenerateFigma?: boolean\n}\n```\n\n---\n\n## 30. Playground 规格\n\n### Button Playground\n\nControls：\n- Variant\n- Size\n- State\n- Label\n- Leading Icon\n- Trailing Icon\n- Full Width\n- Language\n\n### Search Playground\n\nControls：\n- Scope\n- Size\n- State\n- Placeholder\n- Value\n- Clear Button\n- Shortcut\n- Width 240–720px\n\n### Resource Card Playground\n\nControls：\n- Card width\n- Image ratio\n- Topic\n- Short/Long title\n- Description on/off\n- Bookmark state\n- Language EN / DE / TH / AR / ZH\n\n### Website Card Playground\n\nControls：\n- Feature labels\n- Platform\n- Generate Figma on/off\n- Bookmark state\n- Media crop\n\n### Overlay Playground\n\nControls：\n- Type\n- Width\n- Title length\n- Body length\n- Primary/Secondary actions\n- Loading/Error\n\n---\n\n## 31. Component Overview Page 建议\n\nFigma 中建立：\n\n```text\n00 Cover\n01 Foundations\n02 Navigation\n03 Search & Filter\n04 Buttons & Actions\n05 Cards\n06 Tags & Meta\n07 Forms\n08 Overlays\n09 Patterns\n10 Templates\n11 Responsive\n12 Stress Test\n13 Deprecated / Exceptions\n```\n\n每个核心组件必须平铺：\n\n```text\nAll Variants\n+ All Sizes\n+ All States\n+ Long Text\n+ Empty / Missing Media\n+ Mobile Width\n```\n\n---\n\n## 32. Stress Test Matrix\n\n| Test | Search | Button | Resource Card | Website Card | Pricing | Dialog |\n|---|---|---|---|---|---|---|\n| Short Text | Pass target | Pass | Pass | Pass | Pass | Pass |\n| Very Long Text | Test | Test | Test | Test | Test | Test |\n| No Image | N/A | N/A | Required fallback | Required fallback | N/A | N/A |\n| Loading | Required | Required | Optional | Optional | CTA required | Required |\n| Disabled | Required | Required | N/A | N/A | CTA | Required |\n| Narrow Width | Required | Required | Required | Required | Required | Required |\n| German | Required | Required | Required | Required | Required | Required |\n| Thai | Required | Required | Required | Required | Required | Required |\n| Arabic / RTL | Required | Required | Required | Required | Required | Required |\n\n---\n\n## 33. Reconstruction Sheet\n\n| 项 | 推荐复刻参数 | 证据类型 |\n|---|---|---|\n| Theme | Dark | Observed/Inferred |\n| Canvas | #090A08 | Recommended from visual estimate |\n| Sidebar | 232px | Recommended |\n| Content Max | 1240px | Recommended |\n| Grid | 12 columns | Recommended |\n| Gutter | 24px | Recommended |\n| Page Margin | 40px desktop | Recommended |\n| Breakpoints | 1280 / 1024 / 768 / 480 | Recommended, not observed |\n| Primary Accent | #F1E51B | Recommended from visual estimate |\n| Text Primary | #F2F2ED | Recommended |\n| Text Secondary | #96998F | Recommended |\n| Typography | Neutral sans-serif | Inferred |\n| Display | 48/1.1/600 | Recommended |\n| Body | 16/1.55/400 | Recommended |\n| Spacing | 4,8,12,16,24,32,48,64 | Recommended |\n| Radius | 8 / 12 / 16 | Recommended |\n| Border | 1px subtle | Inferred + Recommended |\n| Shadow | minimal | Inferred |\n| Input Height | 40/44 | Recommended |\n| Button Height | 40/44 | Recommended |\n| Card | dark surface + border + media | Observed/Inferred |\n| Modal | centered overlay, global shell | Observed structure + Recommended visual |\n| Navigation | left sidebar desktop | Inferred from public screenshot |\n| Icon | simple monochrome line/solid mix | Inferred |\n| Motion | 120–260ms, low-moderate | Recommended |\n\n---\n\n## 34. QA Checklist\n\n### Foundation\n\n- [ ] 二次 DevTools 采样替换所有 Visual Estimate 色值。\n- [ ] 核对真实 Font Family / Weight / Line Height。\n- [ ] 核对真实 spacing、radius、border、shadow frequency。\n- [ ] 检查品牌黄对深色/浅色文字的 WCAG 对比度。\n\n### Components\n\n- [ ] Resource Card / Website Card 是否共享 Base。\n- [ ] Global Search / Page Search 是否统一 Input Base。\n- [ ] Bookmark 是否覆盖 logged-out / logged-in / saved / error。\n- [ ] Dialog 是否统一 Overlay Base。\n- [ ] Pricing Current Plan 是否只是 State，不产生重复组件。\n\n### Responsive\n\n- [ ] 375 / 390 / 430 手机宽度实测。\n- [ ] 768 / 1024 平板与小笔记本实测。\n- [ ] Sidebar 折叠规则实测。\n- [ ] Filter 在窄屏下不破版。\n\n### Localization\n\n- [ ] 德语 +30% 文本扩张。\n- [ ] 泰语换行。\n- [ ] 阿拉伯语 RTL。\n- [ ] 超长资源标题与 Event location。\n\n### Accessibility\n\n- [ ] Focus visible。\n- [ ] Bookmark 不只靠颜色表达状态。\n- [ ] Icon button hit area ≥ 40×40（推荐 44×44）。\n- [ ] Modal focus trap / Esc / aria-modal。\n- [ ] Search results 支持键盘上下选择。\n\n### Governance\n\n- [ ] Manifest 作为特殊模板隔离。\n- [ ] 清理重复历史卡片样式。\n- [ ] 统一 Tag / Chip 命名与状态。\n- [ ] 统一 `View all / Load more / Visit Site / Generate Figma` 层级。\n\n---\n\n## 35. Design DNA — 10 条\n\n01 **Color**：深黑/深灰为主，品牌黄只承担关键强调。  \n02 **Typography**：中性无衬线，大标题清晰，正文克制，不做过多装饰字型。  \n03 **Spacing**：4pt/8pt 节奏，页面 Section 留白明显大于组件内部间距。  \n04 **Radius**：8/12/16 三档足以覆盖控制、卡片、面板。  \n05 **Layout**：桌面优先“侧栏 + 内容区”，内容区再使用 Grid / Section。  \n06 **Component**：Search、Filter、Card、Bookmark 是资源发现体验的核心组件。  \n07 **Interaction**：反馈轻量，优先表面/颜色变化，避免炫技干扰浏览。  \n08 **Motion**：以微交互和 Overlay 过渡为主，不把大动画作为主层级工具。  \n09 **Content**：短 CTA + 高信息密度 Metadata + 详情页完整说明。  \n10 **Brand**：Shell 安静，资源缩略图多彩；“内容负责丰富，框架负责秩序”。\n\n---\n\n# 36. 本轮结论与下一次二次采样清单\n\n## 已完成\n\n- 公开页面样本库：12 页模板\n- IA 与业务模式识别\n- 组件 Inventory\n- State Observation\n- Token Candidate 聚类\n- Design System 治理版\n- Figma Variables / Component Schema\n- Code Token Mapping\n- Playground / Stress Test / QA\n- Reconstruction Sheet\n\n## 仍需二次实测（若以后允许 DevTools / 自动浏览器）\n\n1. CSS computed color 全量频次。\n2. Font family、weight、line-height、letter-spacing。\n3. Sidebar 精确宽度与 sticky/scroll 规则。\n4. Card grid 实际列数与 responsive breakpoint。\n5. Hover / Press / Focus / Transition duration / easing。\n6. Modal 实际尺寸、padding、overlay opacity、focus trap。\n7. Mobile 页面真实截图。\n8. Dark/Light mode 是否存在第二主题。\n9. 原站 icon set 来源、stroke width 与尺寸分布。\n10. 页面 DOM 中实际 CSS Variable / custom properties。\n\n---\n\n# 37. Sources / Evidence Pages\n\n本报告公开采样的主要页面：\n\n- https://fountn.design/\n- https://fountn.design/design-resources/\n- https://fountn.design/resources/ux-design/\n- https://fountn.design/websites/\n- https://fountn.design/resource/aura-ai-landing-page-builder-for-high-quality-design-output/\n- https://fountn.design/website/drewl/\n- https://fountn.design/events/\n- https://fountn.design/fountn-pro/\n- https://fountn.design/login/\n- https://fountn.design/sign-up/\n- https://fountn.design/curators/\n- https://fountn.design/manifest/\n\n公开视觉参考仅用于视觉方向验证，不作为 2026 精确 CSS 实测值：\n\n- FinalUI / Fountn homepage screenshot\n- Layers / Fountn screenshot\n- BetaList / Fountn historical screenshot\n\n---\n\n# 38. 使用说明\n\n如果后续由另一个 AI / Codex / Claude Code 调用本文件：\n\n1. 优先读取 **Recommended Design Tokens** 作为开发基线。\n2. 对明确标为 `Observed` 的结构保持产品逻辑一致。\n3. 对 `Inferred / Visual Estimate` 的值允许在视觉对照后修正。\n4. 对 `Unknown` 项目禁止自动脑补成“原站事实”。\n5. 新页面先复用 `Pattern Library`，再组合组件；不要重新发明卡片/筛选/弹窗。\n6. Figma 与代码命名保持一致，确保 Token → Component → Pattern → Template 可追踪。\n\n";
+window.DSA_NEIGH={"prev":{"id":"X-019","title":"CocoLoop Hub（OpenClaw Skill 市场）"},"next":{"id":"X-021","title":"Google Vids"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

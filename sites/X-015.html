@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek（11站精编） · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>DeepSeek（11站精编）</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:50;background:#4176e6"></span><span style="flex:50;background:#5362ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#4176e6;color:#fff">De</span>
+      <div class="dhead-t">
+        <h1>DeepSeek（11站精编）</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-ref">精编</span>
+          
+          
+          
+          <span class="kv">正文 <b>7.1k 字</b></span>
+        </div>
+        <p class="dhead-sum">DOM 144 元素 / 6 img / 1 svg —— 极简下载页。…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.deepseek.com/download/`（下载页" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>设计系统提取文档_11站_2026-10/11-DeepSeek/design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#4176e6" title="点击复制 #4176e6"><span style="background:#4176e6"></span><i>#4176e6</i></button><button class="swatch" data-hex="#5362ff" title="点击复制 #5362ff"><span style="background:#5362ff"></span><i>#5362ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#17181c" title="点击复制 #17181c"><span style="background:#17181c;border:1px solid rgba(0,0,0,.08)"></span><i>#17181c</i></button><button class="swatch sw-sm" data-hex="#f9f8f8" title="点击复制 #f9f8f8"><span style="background:#f9f8f8;border:1px solid rgba(0,0,0,.08)"></span><i>#f9f8f8</i></button><button class="swatch sw-sm" data-hex="#1e232c" title="点击复制 #1e232c"><span style="background:#1e232c;border:1px solid rgba(0,0,0,.08)"></span><i>#1e232c</i></button><button class="swatch sw-sm" data-hex="#0f1115" title="点击复制 #0f1115"><span style="background:#0f1115;border:1px solid rgba(0,0,0,.08)"></span><i>#0f1115</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#f9f8f8"></i>#f9f8f8</b></span><span class="kv">文字 <b><i class="cdot" style="background:#1e232c"></i>#1e232c</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:22px">22px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:15px">15px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">DM Sans</span><span class="chip">Montserrat</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:14.667px"></b><i>14.667px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:153.60000000000002px"></b><i>100px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:23.467200000000002px"></b><i>14.667px</i></span><span class="spacechip"><b style="width:4.800000000000001px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈23</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#11-deepseek-设计系统逆向提取" class="lv1">11 DeepSeek · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-001-页面清单" class="lv2">PAGE-001 页面清单</a><a href="#01-raw-color" class="lv2">01 Raw Color</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing-radius-shadow" class="lv2">03 Raw Spacing / Radius / Shadow</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#04-token-candidates" class="lv2">04 Token Candidates</a><a href="#05-component-inventory" class="lv2">05 Component Inventory</a><a href="#06-状态矩阵" class="lv2">06 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#07-governance" class="lv2">07 Governance</a><a href="#08-design-debt" class="lv2">08 Design Debt</a><a href="#09-patterns-templates" class="lv2">09 Patterns &amp; Templates</a><a href="#10-design-principles" class="lv2">10 Design Principles</a><a href="#11-design-dna-10-条" class="lv2">11 Design DNA（10 条）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#12-figma-variables" class="lv2">12 Figma Variables</a><a href="#13-component-schema" class="lv2">13 Component Schema</a><a href="#14-code-mapping" class="lv2">14 Code Mapping</a><a href="#15-playground-stress-qa" class="lv2">15 Playground / Stress / QA</a><a href="#16-reconstruction-sheet" class="lv2">16 Reconstruction Sheet</a></nav></aside>
+    <article class="mdoc"><h1 id="11-deepseek-设计系统逆向提取">11 DeepSeek · 设计系统逆向提取</h1>
+<blockquote><p>采样对象：<code class="ic">https://www.deepseek.com/download/</code>（下载页，桌面+移动）+ <code class="ic">https://www.deepseek.com/</code>（首页） 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色主题（bodyBg #F9F8F8） 技术栈识别：<strong>自有设计 Token 体系 <code class="ic">ds-*</code> ×355</strong>——<code class="ic">dsw-alias</code>(75)/<code class="ic">dsw-static</code>(72)/<code class="ic">ds-color</code>(38)/<code class="ic">ds-btn</code>(21)/<code class="ic">dsl-button</code>(19)/<code class="ic">ds-space</code>(13)/<code class="ic">dsl-notification</code>(11)/<code class="ic">dsl-toast</code>(10)/<code class="ic">dsl-banner</code>(8) + tw-*（Tailwind 并用）。命名分层：<code class="ic">ds</code>=primitive、<code class="ic">dsw</code>=web alias、<code class="ic">dsl</code>=组件级。<strong>11 站中 Token 工程化程度最高</strong>。Confidence: High</p></blockquote>
+<hr>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-001-页面清单">PAGE-001 页面清单</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Label</th><th>URL</th><th>视口</th><th>状态</th></tr></thead><tbody><tr><td>PAGE-001</td><td>download</td><td>deepseek.com/download/</td><td>Desktop</td><td>200 ✅</td></tr><tr><td>PAGE-002</td><td>download</td><td>同上</td><td>Mobile</td><td><strong>202</strong>（反爬响应，DOM 已采到）</td></tr><tr><td>PAGE-003</td><td>home</td><td>deepseek.com/</td><td>Desktop</td><td><strong>202</strong>（同上）</td></tr></tbody></table></div>
+<p>DOM 144 元素 / 6 img / 1 svg —— 极简下载页。</p>
+<p>页面结构（Observed）：</p>
+<ol><li>浅灰白底居中布局：DeepSeek 鲸鱼 logo + 语言胶囊组（中文/EN 互斥切换）</li><li>H1 22px/400「DeepSeek Harness 全新桌…」（<strong>克制的标题字级</strong>）</li><li>「DeepSeek 客户端」H2 22/400 + 平台下载按钮组</li><li><strong>深色下载按钮</strong>「下载 macOS 版」「下载 iOS 版」「下载 Android 版」+ 白描边胶囊「和 DeepSeek 对话」「API 开放平台」</li></ol>
+<h2 id="01-raw-color">01 Raw Color</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">Share</th><th>判定</th></tr></thead><tbody><tr><td><strong>#1E232C</strong></td><td style="text-align:right">38%</td><td>主墨（蓝调深灰，非纯黑）</td></tr><tr><td><strong>#4176E6</strong></td><td style="text-align:right">17%</td><td><strong>品牌蓝 A</strong>（链接/强调/品牌渐变端 1）</td></tr><tr><td>#0F1115</td><td style="text-align:right">14%</td><td>深黑（按钮 hover 底/深色块）</td></tr><tr><td><strong>#5362FF</strong></td><td style="text-align:right">9%</td><td><strong>品牌蓝 B（靛蓝）</strong>——渐变端 2</td></tr><tr><td>#17181C</td><td style="text-align:right">—</td><td>深色按钮底（下载钮 Observed bg）</td></tr><tr><td>rgba(0,0,0,.65/.7)</td><td style="text-align:right">16%</td><td>次级文字（深灰两档）</td></tr><tr><td>#81858C</td><td style="text-align:right">2%</td><td>三级灰</td></tr><tr><td>#F9F8F8 / #FDFEFF</td><td style="text-align:right">—</td><td>页面底</td></tr></tbody></table></div>
+<ul><li><strong>双蓝渐变品牌</strong>：#4176E6→#5362FF（蓝→靛）是 DeepSeek 2026 版品牌资产，本页以单色出现为主（渐变用于 logo/图形，Inferred）。Confidence: High。</li></ul>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Family</td><td><strong>DM Sans ×217</strong>（拉丁主力）+ system-ui ×83 + 「Montserrat Download」×3（自定义字体加载中的临时名，证据：字体子集化痕迹）</td></tr><tr><td>H1/H2</td><td><strong>22px / w400</strong>（11 站中最小页面标题——工具理性气质）</td></tr><tr><td>正文</td><td>16px ×191 主导 · 14 ×39 · 13 ×32 · 15 ×21</td></tr><tr><td>Weight</td><td>400 ×241 / 500 ×65 —— <strong>仅两档字重</strong></td></tr><tr><td>CTA 字</td><td>14–15px/w500</td></tr></tbody></table></div>
+<h2 id="03-raw-spacing-radius-shadow">03 Raw Spacing / Radius / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Radius</td><td><strong>100px 胶囊 ×17</strong>（语言/对话胶囊）· <strong>12px ×9</strong>（下载按钮主档）· 14.667px ×3（=页脚缩放产物，记录 drift）· 16/18/24（卡）</td></tr><tr><td>Shadow</td><td><code class="ic">0 1px 3px rgba(0,0,0,.08)</code>（轻影）+ 双层复合微影</td></tr><tr><td>断点</td><td>768 ×48（主）· 1024 · 640 · 1280 · 1560</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="04-token-candidates">04 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">color-ink</code></td><td>#1E232C</td><td>#1E232C</td><td>High</td></tr><tr><td><code class="ic">color-ink-secondary</code></td><td>rgba(0,0,0,.65/.7)</td><td>归一 → rgba(0,0,0,.68)</td><td>Medium</td></tr><tr><td><code class="ic">color-brand</code></td><td>#4176E6</td><td>#4176E6</td><td>High</td></tr><tr><td><code class="ic">color-brand-indigo</code></td><td>#5362FF</td><td>#5362FF</td><td>High</td></tr><tr><td><code class="ic">color-btn-dark</code></td><td>#17181C / #0F1115</td><td>#17181C 底 / #0F1115 hover（推断）</td><td>High</td></tr><tr><td><code class="ic">color-bg</code></td><td>#F9F8F8</td><td>#F9F8F8</td><td>High</td></tr><tr><td><code class="ic">color-text-tertiary</code></td><td>#81858C</td><td>#81858C</td><td>High</td></tr><tr><td><code class="ic">radius-pill</code></td><td>100px</td><td>胶囊（100px 实现）</td><td>High</td></tr><tr><td><code class="ic">radius-btn</code></td><td>12px</td><td>12px</td><td>High</td></tr><tr><td><code class="ic">radius-card</code></td><td>16–24px</td><td>16px 基准</td><td>Medium</td></tr><tr><td><code class="ic">type-h1</code></td><td>22/400</td><td>22/400</td><td>High</td></tr><tr><td><code class="ic">type-body</code></td><td>16/400</td><td>16/400</td><td>High</td></tr><tr><td><code class="ic">font</code></td><td>DM Sans + system</td><td>—</td><td>High</td></tr></tbody></table></div>
+<h2 id="05-component-inventory">05 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>组件</th><th>证据</th><th>参数</th></tr></thead><tbody><tr><td>BTN-001</td><td>深色下载按钮</td><td>3</td><td>#17181C 白字 14/w500 · H44 · r12 · 左对齐图标+双行可能（macOS/iOS/Android）</td></tr><tr><td>BTN-002</td><td>白描边胶囊</td><td>2</td><td>白@0.4 底 + hairline ·「和 DeepSeek 对话」「API 开放平台」15/w500 墨字 · H44 · r100</td></tr><tr><td>SEG-001</td><td>语言切换组</td><td>1</td><td>「中文」白@0.45 底胶囊(活动) +「EN」透明胶囊 · H24 · r100 · 12/w500</td></tr><tr><td>LOGO-001</td><td>鲸鱼 logo</td><td>1</td><td>品牌图形（渐变蓝）</td></tr><tr><td>HEAD-001</td><td>标题组</td><td>2</td><td>22/400 + 次级说明</td></tr><tr><td>FOOT-001</td><td>页脚</td><td>1</td><td>未全展（202 响应影响）</td></tr></tbody></table></div>
+<h2 id="06-状态矩阵">06 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Disabled</th></tr></thead><tbody><tr><td>BTN-001 深色</td><td>✅</td><td>Not Observed（dsl-btn 变量含 hover 档，Inferred: #0F1115）</td><td>—</td><td>—</td></tr><tr><td>SEG-001 活动/非活动</td><td>✅ 双态已证</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="07-governance">07 Governance</h2>
+<div class="twrap"><table><thead><tr><th>对象</th><th>现状</th><th>Action</th></tr></thead><tbody><tr><td>胶囊半径双写 100px/9999px</td><td>并存</td><td><strong>Normalize → 9999px 语义 Token</strong>（100px 是实现值）</td></tr><tr><td>次级黑 0.65 vs 0.70</td><td>两档</td><td><strong>Merge → 0.7</strong></td></tr><tr><td>14.667px 缩放半径</td><td>页脚变换产物</td><td><strong>Deprecate</strong>（transform scale 引起，非 Token）</td></tr><tr><td>ds/dsw/dsl 三层命名</td><td>清晰</td><td><strong>Keep</strong>——直接作为复刻命名规范</td></tr></tbody></table></div>
+<h2 id="08-design-debt">08 Design Debt</h2>
+<ul><li>H1 22px 极克制，与营销需求张力（首页 202 未能对比验证，Unknown）。</li><li>「Montserrat Download」临时字体名 = 字体子集加载链路未完成清理（Investigate）。</li></ul>
+<h2 id="09-patterns-templates">09 Patterns &amp; Templates</h2>
+<div class="twrap"><table><thead><tr><th>Pattern</th><th>公式</th></tr></thead><tbody><tr><td><code class="ic">Platform-Download-Stack</code></td><td>深色平台钮纵排（macOS/iOS/Android）</td></tr><tr><td><code class="ic">Lang-Segment-Pill</code></td><td>双语互斥胶囊切换（H24 小胶囊）</td></tr><tr><td><code class="ic">Quiet-Utility-Page</code></td><td>22/400 标题 + 大留白 + 少按钮</td></tr><tr><td><code class="ic">Dual-CTA</code></td><td>深色实心（下载）+ 描边胶囊（对话/API）二元并置</td></tr></tbody></table></div>
+<h2 id="10-design-principles">10 Design Principles</h2>
+<ol><li><strong>工具页不喊叫</strong>：22/400 标题、两档字重、无营销字阶。Confidence: High</li><li><strong>深色按钮承载动作，品牌蓝只做识别</strong>——蓝在按钮上缺席是刻意克制。Confidence: High</li><li>Token 三层命名（ds→dsw→dsl）即工程规范，组件级 token 直达按钮/通知/横幅。Confidence: High</li><li>胶囊用于「轻动作」，12px 圆角用于「重下载动作」——形状区分动作权重。Confidence: Medium</li></ol>
+<h2 id="11-design-dna-10-条">11 Design DNA（10 条）</h2>
+<pre class="code"><code>01 Color    #F9F8F8 底 · #1E232C 墨 · 双品牌蓝 #4176E6/#5362FF（图形专用）· 深钮 #17181C
+02 Type     DM Sans + system · 22/400 标题 · 16/400 正文 · 400/500 双字重
+03 Radius   胶囊(100px)轻动作 · 12px 下载钮 · 16–24 卡
+04 Button   深色 H44 r12 白字14/500 · 描边胶囊 H44 · 语言小胶囊 H24
+05 Surface  无卡面依赖 · 轻影 0 1px 3px 8%
+06 Spacing  居中窄栏 · 大留白 · Section 节奏 4pt
+07 Layout   单轴居中 · 下载钮纵排栈
+08 Motion   Not Observed
+09 Content  直给（下载 macOS 版/API 开放平台）· 双语平权
+10 Brand    鲸鱼 logo + 蓝靛渐变 · 工程理性气质 · ds-* Token 体系</code></pre>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="12-figma-variables">12 Figma Variables</h2>
+<pre class="code"><code>Collection: deepseek/core（沿用站方 ds-* 命名）
+  ds-color/ink=#1E232C · ink/2=rgba(0,0,0,.7) · ink/3=#81858C
+  ds-color/brand=#4176E6 · brand/indigo=#5362FF
+  dsw-alias/btn-dark=#17181C · btn-dark/hover=#0F1115（Inferred）
+  ds-color/bg=#F9F8F8
+  radius/btn=12 · pill=9999 · card=16
+  ds-space/1..6（13 个间距 Token，值待渲染验证）
+  type/h1=22/400 · body=16/400 · btn=14/500 · DM Sans
+Component tokens: dsl-button · dsl-toast · dsl-notification · dsl-banner（变量组已证存在）</code></pre>
+<h2 id="13-component-schema">13 Component Schema</h2>
+<pre class="code"><code>Button/Download-Dark  Property: platform=macOS|iOS|Android · icon · State: default|hover*
+Button/Outline-Pill   Property: label
+Segment/Lang          Property: options[中文,EN] · active
+Logo/Whale            Property: gradient=true</code></pre>
+<h2 id="14-code-mapping">14 Code Mapping</h2>
+<pre class="code"><code>:root{ /* 沿用 ds-* */
+  --ds-ink:#1e232c; --ds-ink2:rgba(0,0,0,.7); --ds-brand:#4176e6; --ds-brand2:#5362ff;
+  --dsw-btn-dark:#17181c; --ds-bg:#f9f8f8;
+  --ds-radius-btn:12px; --ds-radius-pill:9999px;
+  --ds-font:&quot;DM Sans&quot;,system-ui;
+}
+.btn-download{background:var(--dsw-btn-dark);color:#fff;height:44px;border-radius:var(--ds-radius-btn);font:500 14px var(--ds-font)}</code></pre>
+<p>Tailwind：<code class="ic">rounded-xl(12) rounded-full · bg-[#17181c] · text-[#1e232c] · screens:{sm:640,md:768,lg:1024,xl:1280,2xl:1560}</code></p>
+<h2 id="15-playground-stress-qa">15 Playground / Stress / QA</h2>
+<ul><li>Playground：Download-Dark（3 平台×长标签「下载 macOS 版 (Apple Silicon)」）· Lang-Segment · 双 CTA 并置</li><li>Stress：15 字中文钮标签单行安全 ✅；德语 &quot;macOS-Version herunterladen&quot; 44px 钮内两行 <strong>Risk</strong>（建议国际版改 icon+短词）；语言胶囊 H24 触控 ⚠️ 低于 44px（桌面站取舍）。</li><li>QA：#1E232C/#F9F8F8 = 14.8:1 ✅；白字/#17181C = 16.2:1 ✅；#4176E6/白 = 4.6:1 ✅（链接可用）；状态覆盖 ⚠️ 仅 Default 实证。</li></ul>
+<h2 id="16-reconstruction-sheet">16 Reconstruction Sheet</h2>
+<pre class="code"><code>Canvas 1440 · BG #F9F8F8 · Ink #1E232C · Brand #4176E6/#5362FF(图形) · 深钮 #17181C
+H1/H2 22/400 · Body 16/400 · Btn 14/500 · DM Sans
+Button: 下载=深色 H44 r12 · 次级=描边胶囊 H44 · 语言=胶囊 H24
+Radius: 12/100(胶囊)/16–24(卡) · Shadow 0 1px 3px rgba(0,0,0,.08)
+Layout: 居中单轴 · 下载栈纵排 · 断点 768 主
+Token 命名: ds-*(primitive) → dsw-*(web alias) → dsl-*(组件)</code></pre>
+<hr>
+<p><em>证据：<code class="ic">DATA.md</code> · <code class="ic">analysis.json</code> · <code class="ic">raw/download-desktop*.png</code> · ds-</em> 变量组 Observed（355 个）*</p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-014.html">‹ MuseMeta（11站精编）</a>
+    <a class="pn-a pn-r" href="sites/X-016.html">CocoLoop-Hub ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-015","title":"DeepSeek（11站精编）","palette":["#4176e6","#5362ff"],"fonts":["DM Sans","Montserrat"],"radii":["12px","14.667px","3px"],"spaces":["100px","12px","14.667px","3px"],"dark":false,"canvas":"#f9f8f8","ink":"#1e232c"};
+window.DSA_MD="# 11 DeepSeek · 设计系统逆向提取\n\n> 采样对象：`https://www.deepseek.com/download/`（下载页，桌面+移动）+ `https://www.deepseek.com/`（首页）\n> 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色主题（bodyBg #F9F8F8）\n> 技术栈识别：**自有设计 Token 体系 `ds-*` ×355**——`dsw-alias`(75)/`dsw-static`(72)/`ds-color`(38)/`ds-btn`(21)/`dsl-button`(19)/`ds-space`(13)/`dsl-notification`(11)/`dsl-toast`(10)/`dsl-banner`(8) + tw-*（Tailwind 并用）。命名分层：`ds`=primitive、`dsw`=web alias、`dsl`=组件级。**11 站中 Token 工程化程度最高**。Confidence: High\n\n---\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE-001 页面清单\n\n| Page ID | Label | URL | 视口 | 状态 |\n|---|---|---|---|---|\n| PAGE-001 | download | deepseek.com/download/ | Desktop | 200 ✅ |\n| PAGE-002 | download | 同上 | Mobile | **202**（反爬响应，DOM 已采到）|\n| PAGE-003 | home | deepseek.com/ | Desktop | **202**（同上）|\n\nDOM 144 元素 / 6 img / 1 svg —— 极简下载页。\n\n页面结构（Observed）：\n1. 浅灰白底居中布局：DeepSeek 鲸鱼 logo + 语言胶囊组（中文/EN 互斥切换）\n2. H1 22px/400「DeepSeek Harness 全新桌…」（**克制的标题字级**）\n3. 「DeepSeek 客户端」H2 22/400 + 平台下载按钮组\n4. **深色下载按钮**「下载 macOS 版」「下载 iOS 版」「下载 Android 版」+ 白描边胶囊「和 DeepSeek 对话」「API 开放平台」\n\n## 01 Raw Color\n\n| HEX | Share | 判定 |\n|---|---:|---|\n| **#1E232C** | 38% | 主墨（蓝调深灰，非纯黑）|\n| **#4176E6** | 17% | **品牌蓝 A**（链接/强调/品牌渐变端 1）|\n| #0F1115 | 14% | 深黑（按钮 hover 底/深色块）|\n| **#5362FF** | 9% | **品牌蓝 B（靛蓝）**——渐变端 2 |\n| #17181C | — | 深色按钮底（下载钮 Observed bg）|\n| rgba(0,0,0,.65/.7) | 16% | 次级文字（深灰两档）|\n| #81858C | 2% | 三级灰 |\n| #F9F8F8 / #FDFEFF | — | 页面底 |\n\n- **双蓝渐变品牌**：#4176E6→#5362FF（蓝→靛）是 DeepSeek 2026 版品牌资产，本页以单色出现为主（渐变用于 logo/图形，Inferred）。Confidence: High。\n\n## 02 Raw Typography\n\n| 项 | Observed |\n|---|---|\n| Family | **DM Sans ×217**（拉丁主力）+ system-ui ×83 + 「Montserrat Download」×3（自定义字体加载中的临时名，证据：字体子集化痕迹）|\n| H1/H2 | **22px / w400**（11 站中最小页面标题——工具理性气质）|\n| 正文 | 16px ×191 主导 · 14 ×39 · 13 ×32 · 15 ×21 |\n| Weight | 400 ×241 / 500 ×65 —— **仅两档字重** |\n| CTA 字 | 14–15px/w500 |\n\n## 03 Raw Spacing / Radius / Shadow\n\n| 项 | Observed |\n|---|---|\n| Radius | **100px 胶囊 ×17**（语言/对话胶囊）· **12px ×9**（下载按钮主档）· 14.667px ×3（=页脚缩放产物，记录 drift）· 16/18/24（卡）|\n| Shadow | `0 1px 3px rgba(0,0,0,.08)`（轻影）+ 双层复合微影 |\n| 断点 | 768 ×48（主）· 1024 · 640 · 1280 · 1560 |\n\n---\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 04 Token Candidates\n\n| Token | Raw | Recommended | Confidence |\n|---|---|---|---|\n| `color-ink` | #1E232C | #1E232C | High |\n| `color-ink-secondary` | rgba(0,0,0,.65/.7) | 归一 → rgba(0,0,0,.68) | Medium |\n| `color-brand` | #4176E6 | #4176E6 | High |\n| `color-brand-indigo` | #5362FF | #5362FF | High |\n| `color-btn-dark` | #17181C / #0F1115 | #17181C 底 / #0F1115 hover（推断）| High |\n| `color-bg` | #F9F8F8 | #F9F8F8 | High |\n| `color-text-tertiary` | #81858C | #81858C | High |\n| `radius-pill` | 100px | 胶囊（100px 实现）| High |\n| `radius-btn` | 12px | 12px | High |\n| `radius-card` | 16–24px | 16px 基准 | Medium |\n| `type-h1` | 22/400 | 22/400 | High |\n| `type-body` | 16/400 | 16/400 | High |\n| `font` | DM Sans + system | — | High |\n\n## 05 Component Inventory\n\n| ID | 组件 | 证据 | 参数 |\n|---|---|---|---|\n| BTN-001 | 深色下载按钮 | 3 | #17181C 白字 14/w500 · H44 · r12 · 左对齐图标+双行可能（macOS/iOS/Android）|\n| BTN-002 | 白描边胶囊 | 2 | 白@0.4 底 + hairline ·「和 DeepSeek 对话」「API 开放平台」15/w500 墨字 · H44 · r100 |\n| SEG-001 | 语言切换组 | 1 | 「中文」白@0.45 底胶囊(活动) +「EN」透明胶囊 · H24 · r100 · 12/w500 |\n| LOGO-001 | 鲸鱼 logo | 1 | 品牌图形（渐变蓝）|\n| HEAD-001 | 标题组 | 2 | 22/400 + 次级说明 |\n| FOOT-001 | 页脚 | 1 | 未全展（202 响应影响）|\n\n## 06 状态矩阵\n\n| 组件 | Default | Hover | Pressed | Disabled |\n|---|---|---|---|---|\n| BTN-001 深色 | ✅ | Not Observed（dsl-btn 变量含 hover 档，Inferred: #0F1115） | — | — |\n| SEG-001 活动/非活动 | ✅ 双态已证 | — | — | — |\n\n---\n\n# 阶段 3 · 治理与 Design System\n\n## 07 Governance\n\n| 对象 | 现状 | Action |\n|---|---|---|\n| 胶囊半径双写 100px/9999px | 并存 | **Normalize → 9999px 语义 Token**（100px 是实现值）|\n| 次级黑 0.65 vs 0.70 | 两档 | **Merge → 0.7** |\n| 14.667px 缩放半径 | 页脚变换产物 | **Deprecate**（transform scale 引起，非 Token）|\n| ds/dsw/dsl 三层命名 | 清晰 | **Keep**——直接作为复刻命名规范 |\n\n## 08 Design Debt\n- H1 22px 极克制，与营销需求张力（首页 202 未能对比验证，Unknown）。\n- 「Montserrat Download」临时字体名 = 字体子集加载链路未完成清理（Investigate）。\n\n## 09 Patterns & Templates\n\n| Pattern | 公式 |\n|---|---|\n| `Platform-Download-Stack` | 深色平台钮纵排（macOS/iOS/Android）|\n| `Lang-Segment-Pill` | 双语互斥胶囊切换（H24 小胶囊）|\n| `Quiet-Utility-Page` | 22/400 标题 + 大留白 + 少按钮 |\n| `Dual-CTA` | 深色实心（下载）+ 描边胶囊（对话/API）二元并置 |\n\n## 10 Design Principles\n\n1. **工具页不喊叫**：22/400 标题、两档字重、无营销字阶。Confidence: High\n2. **深色按钮承载动作，品牌蓝只做识别**——蓝在按钮上缺席是刻意克制。Confidence: High\n3. Token 三层命名（ds→dsw→dsl）即工程规范，组件级 token 直达按钮/通知/横幅。Confidence: High\n4. 胶囊用于「轻动作」，12px 圆角用于「重下载动作」——形状区分动作权重。Confidence: Medium\n\n## 11 Design DNA（10 条）\n\n```\n01 Color    #F9F8F8 底 · #1E232C 墨 · 双品牌蓝 #4176E6/#5362FF（图形专用）· 深钮 #17181C\n02 Type     DM Sans + system · 22/400 标题 · 16/400 正文 · 400/500 双字重\n03 Radius   胶囊(100px)轻动作 · 12px 下载钮 · 16–24 卡\n04 Button   深色 H44 r12 白字14/500 · 描边胶囊 H44 · 语言小胶囊 H24\n05 Surface  无卡面依赖 · 轻影 0 1px 3px 8%\n06 Spacing  居中窄栏 · 大留白 · Section 节奏 4pt\n07 Layout   单轴居中 · 下载钮纵排栈\n08 Motion   Not Observed\n09 Content  直给（下载 macOS 版/API 开放平台）· 双语平权\n10 Brand    鲸鱼 logo + 蓝靛渐变 · 工程理性气质 · ds-* Token 体系\n```\n\n---\n\n# 阶段 4 · Figma / Code / Playground\n\n## 12 Figma Variables\n\n```\nCollection: deepseek/core（沿用站方 ds-* 命名）\n  ds-color/ink=#1E232C · ink/2=rgba(0,0,0,.7) · ink/3=#81858C\n  ds-color/brand=#4176E6 · brand/indigo=#5362FF\n  dsw-alias/btn-dark=#17181C · btn-dark/hover=#0F1115（Inferred）\n  ds-color/bg=#F9F8F8\n  radius/btn=12 · pill=9999 · card=16\n  ds-space/1..6（13 个间距 Token，值待渲染验证）\n  type/h1=22/400 · body=16/400 · btn=14/500 · DM Sans\nComponent tokens: dsl-button · dsl-toast · dsl-notification · dsl-banner（变量组已证存在）\n```\n\n## 13 Component Schema\n\n```\nButton/Download-Dark  Property: platform=macOS|iOS|Android · icon · State: default|hover*\nButton/Outline-Pill   Property: label\nSegment/Lang          Property: options[中文,EN] · active\nLogo/Whale            Property: gradient=true\n```\n\n## 14 Code Mapping\n\n```css\n:root{ /* 沿用 ds-* */\n  --ds-ink:#1e232c; --ds-ink2:rgba(0,0,0,.7); --ds-brand:#4176e6; --ds-brand2:#5362ff;\n  --dsw-btn-dark:#17181c; --ds-bg:#f9f8f8;\n  --ds-radius-btn:12px; --ds-radius-pill:9999px;\n  --ds-font:\"DM Sans\",system-ui;\n}\n.btn-download{background:var(--dsw-btn-dark);color:#fff;height:44px;border-radius:var(--ds-radius-btn);font:500 14px var(--ds-font)}\n```\nTailwind：`rounded-xl(12) rounded-full · bg-[#17181c] · text-[#1e232c] · screens:{sm:640,md:768,lg:1024,xl:1280,2xl:1560}`\n\n## 15 Playground / Stress / QA\n\n- Playground：Download-Dark（3 平台×长标签「下载 macOS 版 (Apple Silicon)」）· Lang-Segment · 双 CTA 并置\n- Stress：15 字中文钮标签单行安全 ✅；德语 \"macOS-Version herunterladen\" 44px 钮内两行 **Risk**（建议国际版改 icon+短词）；语言胶囊 H24 触控 ⚠️ 低于 44px（桌面站取舍）。\n- QA：#1E232C/#F9F8F8 = 14.8:1 ✅；白字/#17181C = 16.2:1 ✅；#4176E6/白 = 4.6:1 ✅（链接可用）；状态覆盖 ⚠️ 仅 Default 实证。\n\n## 16 Reconstruction Sheet\n\n```\nCanvas 1440 · BG #F9F8F8 · Ink #1E232C · Brand #4176E6/#5362FF(图形) · 深钮 #17181C\nH1/H2 22/400 · Body 16/400 · Btn 14/500 · DM Sans\nButton: 下载=深色 H44 r12 · 次级=描边胶囊 H44 · 语言=胶囊 H24\nRadius: 12/100(胶囊)/16–24(卡) · Shadow 0 1px 3px rgba(0,0,0,.08)\nLayout: 居中单轴 · 下载栈纵排 · 断点 768 主\nToken 命名: ds-*(primitive) → dsw-*(web alias) → dsl-*(组件)\n```\n\n---\n*证据：`DATA.md` · `analysis.json` · `raw/download-desktop*.png` · ds-* 变量组 Observed（355 个）*\n";
+window.DSA_NEIGH={"prev":{"id":"X-014","title":"MuseMeta（11站精编）"},"next":{"id":"X-016","title":"CocoLoop-Hub"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geist · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Geist</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#0070f3"></span><span style="flex:16.666666666666668;background:#0072f5"></span><span style="flex:16.666666666666668;background:#ae292f"></span><span style="flex:16.666666666666668;background:#7c1316"></span><span style="flex:16.666666666666668;background:#eb367f"></span><span style="flex:16.666666666666668;background:#7928ca"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#0070f3;color:#fff">Ge</span>
+      <div class="dhead-t">
+        <h1>Geist</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 90.5</span>
+          <span class="org">Vercel</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>14.4k 字</b></span>
+        </div>
+        <p class="dhead-sum">辅助色（变量/描边层 Observed）：#0072f5（2px 焦点描边×12，ds-blue-700 同族）、#ebebeb/#eaeaea（1px 中性描边）、#a8a8a8；控制台色 #0070f3/#eb367…</p>
+        <div class="topics"><span class="chip chip-t">Geist<i>90.5</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://vercel.com/geist" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-074-Vercel·Geist-design-system.md</code> · 总目录编号 GL-074</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#0070f3" title="点击复制 #0070f3"><span style="background:#0070f3"></span><i>#0070f3</i></button><button class="swatch" data-hex="#0072f5" title="点击复制 #0072f5"><span style="background:#0072f5"></span><i>#0072f5</i></button><button class="swatch" data-hex="#ae292f" title="点击复制 #ae292f"><span style="background:#ae292f"></span><i>#ae292f</i></button><button class="swatch" data-hex="#7c1316" title="点击复制 #7c1316"><span style="background:#7c1316"></span><i>#7c1316</i></button><button class="swatch" data-hex="#eb367f" title="点击复制 #eb367f"><span style="background:#eb367f"></span><i>#eb367f</i></button><button class="swatch" data-hex="#7928ca" title="点击复制 #7928ca"><span style="background:#7928ca"></span><i>#7928ca</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#171717" title="点击复制 #171717"><span style="background:#171717;border:1px solid rgba(0,0,0,.08)"></span><i>#171717</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#fafafa" title="点击复制 #fafafa"><span style="background:#fafafa;border:1px solid rgba(0,0,0,.08)"></span><i>#fafafa</i></button><button class="swatch sw-sm" data-hex="#8f8f8f" title="点击复制 #8f8f8f"><span style="background:#8f8f8f;border:1px solid rgba(0,0,0,.08)"></span><i>#8f8f8f</i></button><button class="swatch sw-sm" data-hex="#4d4d4d" title="点击复制 #4d4d4d"><span style="background:#4d4d4d;border:1px solid rgba(0,0,0,.08)"></span><i>#4d4d4d</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#fafafa"></i>#fafafa</b></span><span class="kv">文字 <b><i class="cdot" style="background:#0070f3"></i>#0070f3</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:26px">40px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:26px">48px</span><span class="typechip" style="font-size:26px">32px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Menlo</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>30px</i></span><span class="radchip"><b style="border-radius:7px"></b><i>07px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈45</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-074-vercel-geist-设计系统逆向提取" class="lv1">GL-074 Vercel Geist · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-聚类后-容差-8" class="lv2">01 Raw Color（聚类后，容差 8）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录-共-526-条" class="lv2">05 站方 Token（:root 变量摘录，共 526 条）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-button" class="lv2">17 Component Schema — Button</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-074-vercel-geist-设计系统逆向提取">GL-074 Vercel Geist · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://vercel.com/geist/introduction · Vercel · 互联网/软件/设计系统 · 全球 · 学习分值 90.5 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/GL-074/raw/ 体系识别：**Geist（Vercel 自研）+ 自有 ds-<em> Token 体系<strong>。证据：Geist/GeistSans/Geist Mono 字族（873 次）、ds-gray/ds-blue/ds-red/ds-amber/ds-green/ds-teal/ds-purple/ds-pink 各 20 条 + geist-space/gap 组 + ds-shadow 19 条、页面标题 &quot;Geist Design System&quot;。Confidence: </strong>High</em>*</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://vercel.com/geist/introduction" target="_blank" rel="noopener">https://vercel.com/geist/introduction</a></td><td>200</td><td>文档首页，左侧栏+双列卡格</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://vercel.com/geist/introduction" target="_blank" rel="noopener">https://vercel.com/geist/introduction</a></td><td>200</td><td>单列，侧栏收起为搜索按钮</td></tr></tbody></table></div>
+<h2 id="01-raw-color-聚类后-容差-8">01 Raw Color（聚类后，容差 8）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#171717</td><td>1</td><td>478</td><td>54.8</td><td>主文字/近黑（ds-gray-1000 级）</td><td>17.93/1.17</td></tr><tr><td>#4d4d4d</td><td>1</td><td>319</td><td>36.5</td><td>次级文字</td><td>8.45/2.48</td></tr><tr><td>#8f8f8f</td><td>1</td><td>62</td><td>7.1</td><td>三级文字/占位符</td><td>3.23/6.49</td></tr><tr><td>#000000</td><td>0</td><td>6</td><td>0.7</td><td>遮罩 scrim</td><td>21/1</td></tr><tr><td>#ffffff</td><td>1</td><td>4</td><td>0.5</td><td>surface</td><td>1/21</td></tr><tr><td>#ff0000</td><td>1</td><td>2</td><td>0.2</td><td>错误（radio 描边实测）</td><td>4/5.25</td></tr><tr><td>#000000</td><td>1</td><td>2</td><td>0.2</td><td>ink</td><td>21/1</td></tr></tbody></table></div>
+<p>辅助色（变量/描边层 Observed）：#0072f5（2px 焦点描边×12，ds-blue-700 同族）、#ebebeb/#eaeaea（1px 中性描边）、#a8a8a8；控制台色 #0070f3/#eb367f/#7928ca；develop/preview/ship oklch 三色（蓝/粉/橙）。整体为<strong>灰阶单色系 + 蓝焦点</strong>。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>Families: <strong>Geist</strong>×716 · GeistSans×152 · <strong>Geist Mono</strong>×5（代码/终端）。fallback=Inter/system（变量原文）。</li><li>Weights: 400×802 · 500×51 · 600×20 — Regular 绝对主体，Medium 次级 UI，SemiBold 仅 H1。</li></ul>
+<div class="twrap"><table><thead><tr><th>Size</th><th>Count</th><th>Grade</th><th>Observed 用途（LH）</th></tr></thead><tbody><tr><td>16px</td><td>686</td><td>Common</td><td>正文/导航/按钮（lh24）</td></tr><tr><td>14px</td><td>167</td><td>Occasional</td><td>次级 UI/按钮/侧栏（lh20/21）</td></tr><tr><td>12px</td><td>9</td><td>Rare</td><td>标签（lh16）</td></tr><tr><td>24px</td><td>5</td><td>Rare</td><td>H2 级（lh32）</td></tr><tr><td>40px</td><td>1</td><td>Rare</td><td>H1 &quot;Geist Design System&quot;（w600 lh48，实测）</td></tr><tr><td>20px</td><td>1</td><td>Rare</td><td>中标题</td></tr></tbody></table></div>
+<p>LineHeights: 24×686 · 20×126 · 21×46 · 32×5 · 16×6 — 严格 1.5（16→24）与 1.43（14→20）。</p>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th>归属判断</th></tr></thead><tbody><tr><td>0</td><td>653</td><td>默认</td></tr><tr><td>6px 12px</td><td>81</td><td>主按钮/可点击行</td></tr><tr><td>2px 0px</td><td>72</td><td>行内元素垂直</td></tr><tr><td>32px</td><td>12</td><td>区块内边距</td></tr><tr><td>0px 6px</td><td>11</td><td>紧凑控件</td></tr><tr><td>8px / 16px / 12px</td><td>10</td><td>面板</td></tr><tr><td>10px 48px 10px 12px</td><td>2</td><td>代码块</td></tr></tbody></table></div>
+<p>Padding clusters(±2px): <strong>4px(n=198) · 32px(n=14) · 16px(n=6) · 24px(n=1) · 48px(n=1)</strong> Gap clusters(±2px): <strong>9px(n=27)（8-10 实测带） · 24px(n=12) · 16px(n=6) · 4px(n=2) · 28px(n=2)</strong> 站方间距（变量原文）：<code class="ic">--geist-space:4px</code>，倍率 2x=8/3x=12/4x=16/6x=24/8x=32/10x=40/16x=64/24x=96/32x=128/48x=192/64x=256；small/medium/large=32/36/40；gap=24；全套负值镜像。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th><th>备注</th></tr></thead><tbody><tr><td>0</td><td>718</td><td>文档分隔线体系（1px 线代替圆角卡）</td></tr><tr><td>6px</td><td>102</td><td><strong>控件标准圆角</strong>（--geist-radius:6px 原文）</td></tr><tr><td>3.35544e+07px</td><td>37</td><td>pill（圆形 icon 按钮/胶囊）</td></tr><tr><td>50%</td><td>8</td><td>圆形</td></tr><tr><td>4px</td><td>6</td><td>搜索按钮等小控件</td></tr><tr><td>30px</td><td>2</td><td>大胶囊（marketing-radius 8px 另有原文）</td></tr></tbody></table></div>
+<p>Borders: <code class="ic">0px none #171717</code>×29 · <code class="ic">1px solid #000000@0.08</code>×16（<strong>8% 黑发丝线，核心描边</strong>）· <code class="ic">2px solid #0072f5</code>×12（焦点）· <code class="ic">1px solid #ebebeb</code>×4 · <code class="ic">1px dashed #ebebeb</code>×2（虚线示意框，截图 Typeface 卡）· <code class="ic">0px solid #a8a8a8</code>×4 Shadows（ds-shadow 体系原文，ring 化）: <code class="ic">--ds-shadow-border-base:0 0 0 1px #00000014</code>；<code class="ic">2xs:0 1px 1px #0000000a</code>；<code class="ic">small:0 2px 2px #0000000a</code>；<code class="ic">medium:0 2px 2px + 0 8px 8px -8px</code>；<code class="ic">large:0 2px 2px + 0 8px 16px -4px</code>；<code class="ic">xl/2xl</code> 三层；<code class="ic">menu/modal/tooltip/fullscreen</code> 组件专用；旧版 <code class="ic">--shadow-medium:0 8px 30px #0000001f</code> 等。特性：<strong>描边即阴影（shadow 容器 = border shadow + elevation）</strong>。</p>
+<h2 id="05-站方-token-root-变量摘录-共-526-条">05 站方 Token（:root 变量摘录，共 526 条）</h2>
+<p>分组：geist-space(33) · ds-gray(30) · ds-blue/ds-red/ds-amber/ds-green/ds-teal/ds-purple/ds-pink(各20) · ds-shadow(19) · geist-gap(9) · geist-form(9) · tw-gradient(9) · geist-violet(7) · ds-motion(6)。代表条目（Observed 原文）：</p>
+<pre class="code"><code>--geist-space:4px; --geist-space-6x:24px; --geist-space-gap:24px;
+--geist-radius:6px; --geist-marketing-radius:8px;
+--geist-text-gradient:linear-gradient(180deg,#000c 0%,#000 100%);
+--font-mono:&quot;Geist Mono&quot;,ui-monospace,SFMono-Regular,Menlo,Monaco,…;
+--ds-shadow-border:var(--ds-shadow-border-base),var(--ds-shadow-background-border);
+--ds-focus-color:var(--ds-blue-700);
+--geist-link-color:var(--ds-blue-700);
+--geist-console-text-color-blue:#0070f3; -pink:#eb367f; -purple:#7928ca;
+--develop-text:oklch(57.49% .249 257.84); --preview-text:oklch(59.93% .274 352.55); --ship-text:oklch(68.79% .25 27.76);</code></pre>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>text-primary</td><td>#171717（54.8%）</td><td>#171717</td><td>High</td></tr><tr><td>text-secondary</td><td>#4d4d4d</td><td>#4d4d4d</td><td>High</td></tr><tr><td>text-tertiary</td><td>#8f8f8f</td><td>#8f8f8f（占位/禁用级）</td><td>High</td></tr><tr><td>border-hairline</td><td>#000000@8%（≈#ebebeb 白底）</td><td>1px rgba(0,0,0,.08)</td><td>High</td></tr><tr><td>focus</td><td>#0072f5 2px（描边实测）</td><td>2px #0072f5</td><td>High</td></tr><tr><td>accent-blue</td><td>#0070f3（console 蓝）</td><td>#0070f3</td><td>High</td></tr><tr><td>error</td><td>#ff0000（radio）→ themed-hover #ae292f / press #7c1316</td><td>#ae292f 系</td><td>Medium</td></tr><tr><td>radius-control</td><td>6px</td><td>6px</td><td>High</td></tr><tr><td>radius-pill</td><td>3.35e7px/50%</td><td>999px/50%</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>Token</th><th>Observed 依据</th></tr></thead><tbody><tr><td>Primitive</td><td>ds-gray(30) + blue/red/amber/green/teal/purple/pink(各20) + geist-violet(7) — 8 色相 ×20 阶 + 灰 30 阶</td><td>分组统计（步进值未全量展开）</td></tr><tr><td>Semantic</td><td>focus=ds-blue-700；link=ds-blue-700；overlay=ds-gray-100；error-lighter/hover #ae292f/press #7c1316</td><td>变量原文</td></tr><tr><td>Component</td><td>console-text(blue/pink/purple)、develop/preview/ship（部署状态三色）、dropdown-shadow、popover-row-radius</td><td>变量原文</td></tr><tr><td>彩色条带</td><td>截图 Colors 卡 8 根竖条：gray/blue/purple/pink/red/amber/green/teal — 与 8 个 ds-hue 组一一对应</td><td>截图 Observed</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>LH</th><th>用途（Observed）</th></tr></thead><tbody><tr><td>H1</td><td>40px</td><td>600</td><td>48px(1.2)</td><td>页题（唯一实测 H1）</td></tr><tr><td>H2</td><td>24px</td><td>600(Inferred)</td><td>32px</td><td>区块标题（5 次）</td></tr><tr><td>Body-L</td><td>16px</td><td>400</td><td>24px</td><td>正文/副标题（686 次）</td></tr><tr><td>Body-S</td><td>14px</td><td>400/500</td><td>20-21px</td><td>按钮/侧栏/次要（167 次）</td></tr><tr><td>Caption</td><td>12px</td><td>400</td><td>16px</td><td>标签</td></tr><tr><td>渐变标题</td><td>—</td><td>—</td><td>—</td><td>--geist-text-gradient 180deg #000c→#000（营销标题专用）</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>判断：<strong>严格 4pt 倍率制</strong>（--geist-space=4px 乘 N，全部档位 8/12/16/24/32/40/64/96/128/192/256 + 负值镜像 —— 语义层 small/medium/large=32/36/40 供控件高度）。</p>
+<div class="twrap"><table><thead><tr><th>space-N</th><th>值</th><th>证据</th></tr></thead><tbody><tr><td>1x</td><td>4px</td><td>变量原文 + cluster n=198</td></tr><tr><td>2x</td><td>8px</td><td>gap 9px 实测带（8-10）</td></tr><tr><td>3x</td><td>12px</td><td>按钮 pad 6 12 的横向半档</td></tr><tr><td>4x</td><td>16px</td><td>面板 pad</td></tr><tr><td>6x</td><td>24px</td><td>gap n=12、gap 变量</td></tr><tr><td>8x</td><td>32px</td><td>区块 pad n=14</td></tr></tbody></table></div>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed 形态（截图 + DATA.md）</th><th>数量/形态</th></tr></thead><tbody><tr><td>顶栏</td><td>无边框透明：三角 logo + &quot;Geist Design System&quot; 16px/500 + 搜索框（&quot;Search Geist ⌘K&quot; r4）+ 右侧 book/sun/moon 主题切换 pill 组</td><td>1 条</td></tr><tr><td>左侧栏</td><td>纯文字导航，激活项 = 浅灰 #fafafa 圆角 pill 底；分组标题 14px/600（Foundations/Brands/Components）+ 品牌 logo 行</td><td>~15 项可见</td></tr><tr><td>卡片格</td><td><strong>无卡片盒</strong>：2 列网格由 1px #ebebeb 发丝线分隔（截图 Observed），每格 = 示意图 + 16px/600 标题 + 16px 灰描述</td><td>8 格可见</td></tr><tr><td>按钮 Secondary</td><td>白底 1px 发丝边 h36 r6 14/500 &quot;Collaborate&quot;</td><td>≥4</td></tr><tr><td>按钮 Solid</td><td>#171717 底白字 h32 r6 14/500 &quot;Send&quot;</td><td>2</td></tr><tr><td>按钮 Icon</td><td>透明底圆形 h32 r50%</td><td>8</td></tr><tr><td>代码块</td><td>浅灰底终端 &quot;$ npx create-next-app&quot; Geist Mono + 复制按钮</td><td>1</td></tr><tr><td>分段控件</td><td>icon toggle 组（grid/list）白底发丝边 r6</td><td>1</td></tr><tr><td>Input</td><td>text h36 r0（边由 shadow 提供）、textarea h100、Label</td><td>Value 拼接输入对、radio 自绘（h1 基元，#ff0000 错误描边）</td></tr><tr><td>Badge/Banner/Book…</td><td>侧栏列出组件名，本页未渲染形态 → Not Observed</td><td>—</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<p>Hover 探针<strong>成功</strong>（Observed）：导航/可点行 default=<code class="ic">bg transparent, color #8f8f8f, r4</code> → hover=<code class="ic">bg rgb(250,250,250)</code>（#fafafa 灰底浮现，文字色不变，无位移/无阴影）。CSS 层 Observed：--themed-hover-bg #ae292f / --themed-press-bg #7c1316（themed 按钮 hover/press 深两档）、--ds-focus-color=蓝。Confidence: High。</p>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：发丝线即体系 —— 边框/阴影/分隔全部走 rgba(0,0,0,8%) 单一黑基色（16 处 border + shadow-border-base 同源），亮暗主题自适应。Evidence: §04。</li><li><strong>Keep</strong>：4pt 倍率 + 负值镜像完整（33 条 space 变量），间距零漂移。Evidence: §05。</li><li><strong>Normalize</strong>：双圆角体系并存 —— geist-radius 6px（产品）vs marketing-radius 8px（营销），另有旧 4px 残留（n=6）。建议文档明确分层。Evidence: §04/§06。</li><li><strong>Merge</strong>：#0072f5（focus 描边）与 #0070f3（console 蓝）近邻双值，且 link 走 ds-blue-700 —— 三蓝并存，建议统一引用 ds-blue-700。Evidence: §01/§05。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>三种蓝（#0072f5/#0070f3/ds-blue-700）</td><td>§01/§05</td><td>Medium</td><td>收敛到 ds-blue-700 单源</td></tr><tr><td>旧 shadow 组（--shadow-small 0 5px 10px #0000001f 等）与 ds-shadow 组并存</td><td>§05 变量原文</td><td>Low</td><td>迁移至 ds-shadow-*</td></tr><tr><td>4px 圆角残留（r6 标准下 n=6）</td><td>§04</td><td>Low</td><td>并入 6px</td></tr><tr><td>其余</td><td>未检出</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>灰阶优先，色彩即状态</strong>：97%+ 面积为三级灰（#171717/#4d4d4d/#8f8f8f），彩色仅出现在焦点、链接、错误、状态条。Evidence: §01。Confidence: High</li><li><strong>1px 发丝线代替卡片</strong>：内容网格用 8% 黑线切分，无投影无圆角盒 —— &quot;文档即界面&quot;。Evidence: 截图 + §04。</li><li><strong>三层文字灰</strong>：primary/secondary/tertiary = 17.93/8.45/3.23 对白底对比，层级只用灰度表达。Evidence: §01。</li><li><strong>环式阴影</strong>：shadow = border(0 0 0 1px 8% 黑) + 微高差层，暗色主题同构。Evidence: §05 ds-shadow 组。</li><li><strong>开发者语境</strong>：终端代码块、⌘K 快捷键、Geist Mono、npx 命令作为首屏组件展示。Evidence: 截图。</li><li><strong>多主题就绪</strong>：顶栏 book/sun/moon 切换 + ds-* 变量命名即主题中立。Evidence: 截图 + §05。</li><li><strong>4pt 纪律</strong>：全部间距为 4 的倍率，含负值用于补偿网格。Evidence: §05。</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:      灰阶三级 #171717/#4d4d4d/#8f8f8f · 发丝线 rgba(0,0,0,.08) · 焦点/链接蓝 ds-blue-700
+            错误 #ae292f 系 · 8 色相 ds-* 各 20 阶 · console 三色 #0070f3/#eb367f/#7928ca
+Typography: Geist Sans（400/500/600）+ Geist Mono · 40/24/16/14/12 · LH 严格 1.2/1.5
+Spacing:    --geist-space 4px 倍率 2x…64x · small/medium/large=32/36/40 · gap=24 · 全负值镜像
+Radius:     控件 6px · marketing 8px · pill 999px/50% · 文档分隔 0
+Layout:     左侧栏(~336px 灰 pill 激活) + 2 列发丝线网格 · 断点 600/960/1200 为主
+Component:  白底发丝边按钮 h36 r6 · 纯黑 Solid 按钮 h32 · 圆 icon 按钮 · Label|Value 拼接输入
+Interaction: hover=透明→#fafafa 灰底(r4) · press 深两档(#7c1316) · focus 2px #0072f5
+Motion:     Unknown（ds-motion 组 6 条存在，值未采样）
+Content:    &quot;Vercel design system for building consistent web experiences.&quot; · 组件名即导航
+Brand:      三角 logo（点阵构成）· Geist 字体本身即品牌资产 · 黑白极简 + Vercel 三角</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<div class="twrap"><table><thead><tr><th>Collection</th><th>变量清单（可直接抄）</th><th>类型</th></tr></thead><tbody><tr><td>gray</td><td>gray-1000 #171717 / -700 #4d4d4d / -400 #8f8f8f / -200 #ebebeb / surface #fff / hover #fafafa</td><td>color</td></tr><tr><td>accent</td><td>blue-700（focus/link）、console-blue #0070f3、violet #7928ca、pink #eb367f、error #ae292f、error-press #7c1316</td><td>color</td></tr><tr><td>status-hues</td><td>amber/green/teal/purple/pink/red 各 20 阶（Figma 建议先建 500 中间档）</td><td>color</td></tr><tr><td>mode</td><td>light/dark 双 Mode（ds-* 命名即主题中立，黑基色 rgba(0,0,0,.08) 自动反转）</td><td>color</td></tr><tr><td>spacing</td><td>4/8/12/16/24/32/40/64/96/128（number）</td><td></td></tr><tr><td>radius</td><td>ctl=6、marketing=8、pill=999</td><td>number</td></tr><tr><td>type</td><td>40/24/16/14/12 各配 48/32/24/20/16</td><td>number</td></tr></tbody></table></div>
+<h2 id="17-component-schema-button">17 Component Schema — Button</h2>
+<ul><li><strong>Component Set</strong>: <code class="ic">Button</code> · Properties: <code class="ic">variant</code>(secondary 白底发丝边 / solid #171717 / icon 圆形) × <code class="ic">size</code>(s h32 / m h36) × <code class="ic">state</code>(default/hover/active/disabled)</li><li>值：secondary=bg #fff、border 1px rgba(0,0,0,.08)、r6、pad 0 10px、14/500；solid=bg #171717、text #fff、pad 0 6-12px；icon=32 圆形透明，hover bg #fafafa；focus=2px #0072f5 外环。</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --text-1:#171717; --text-2:#4d4d4d; --text-3:#8f8f8f;
+  --hairline:rgba(0,0,0,.08); --focus:#0072f5; --accent:#0070f3; --error:#ae292f;
+  --hover-bg:#fafafa; --radius:6px; --radius-mkt:8px;
+  --shadow-border:0 0 0 1px rgba(0,0,0,.08);
+  --shadow-2:0 2px 2px rgba(0,0,0,.04),0 8px 8px -8px rgba(0,0,0,.04);
+  --sp:4px; /* 2x/3x/4x/6x/8x=8/12/16/24/32 */
+  --font-sans:&quot;Geist&quot;,Inter,system-ui; --font-mono:&quot;Geist Mono&quot;,ui-monospace;
+}</code></pre>
+<p>Tailwind：<code class="ic">colors:{ink:{1:'#171717',2:'#4D4D4D',3:'#8F8F8F'},line:'rgba(0,0,0,0.08)',accent:'#0070F3'}</code>；<code class="ic">borderColor:{DEFAULT:'rgba(0,0,0,0.08)'}</code>；<code class="ic">borderRadius:{DEFAULT:'6px',pill:'9999px'}</code>；<code class="ic">fontFamily:{sans:['Geist','Inter'],mono:['Geist Mono']}</code>；分隔网格用 <code class="ic">divide-y divide-black/[0.08]</code>。</p>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>值（全部 Observed）</th></tr></thead><tbody><tr><td>Canvas/MaxWidth</td><td>左侧栏 ~336px + 主内容 2 列（列间隔 1px 线）；文档列宽 24px 间隙；1200/1340/1400 容器档</td></tr><tr><td>栅格</td><td>4pt；gap 8/16/24/28</td></tr><tr><td>色彩</td><td>#171717/#4d4d4d/#8f8f8f/#ebebeb/rgba(0,0,0,.08)/#0072f5/#0070f3/#ae292f</td></tr><tr><td>字体</td><td>Geist；H1 40/48·600、Body 16/24·400、UI 14/20、Mono 14</td></tr><tr><td>间距</td><td>4/8/12/16/24/32/40（pad 6 12 = 按钮标准）</td></tr><tr><td>圆角</td><td>控件 6px / 小件 4px / 圆 50% / 分隔 0</td></tr><tr><td>阴影</td><td>ring 0 0 0 1px rgba(0,0,0,.08)；elev = 0 2px 2px + 0 8px 16px -4px rgba(0,0,0,.04)</td></tr><tr><td>按钮</td><td>secondary h36 r6 白底 14/500；solid h32 r6 #171717；icon 32 圆</td></tr><tr><td>Input</td><td>text h36、textarea h100、r0（边靠 shadow）、form-font .875rem</td></tr><tr><td>导航</td><td>透明顶栏 h~88 + 文字侧栏（激活=#fafafa r6 pill）</td></tr><tr><td>动效</td><td>ds-motion 6 条存在，具体 Unknown</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：高 —— 526 条变量含完整 spacing/shadow 原值；ds-* 色阶仅分组计数（8×20 阶未逐条采样，色相中间值需补采）。Confidence: Medium-High</li><li>组件层：首屏组件可 1:1；Badge/Modal/Table 等仅见导航名，Not Observed。</li><li>风险：Geist 字体（SIL 开源，可直接用）；发丝线在暗色主题需反转公式；彩色条带对应 ds-* 20 阶需取 /colors 页补值。</li><li>补采建议：/geist/colors 页抽 ds-* 色阶全值；hover 探针扩到按钮 solid 态；采 dark 模式截图验证灰阶反转。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/GL-074/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/GL-074-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底（双层）</td><td>body = <code class="ic">rgb(255, 255, 255)</code> 白；页面表面层 <code class="ic">.bg-background-200.min-h-screen</code> = <code class="ic">rgb(250, 250, 250)</code> 灰白（1425×1075 全屏）</td><td><code class="ic">initial.body.backgroundColor</code>、<code class="ic">initial.layers[0]</code></td></tr><tr><td>大尺寸背景图层</td><td>2 层：① <code class="ic">.bg-background-200</code>（灰白实底）；② <code class="ic">div.w-full.h-full</code>（position:fixed、背景透明、<code class="ic">pointerEvents: none</code> 的覆盖容器，无视觉贡献）</td><td><code class="ic">initial.layers[0..1]</code></td></tr><tr><td>线性/径向/锥形渐变</td><td>不存在</td><td>两层 <code class="ic">backgroundImage = &quot;&quot;</code>、<code class="ic">pseudo = []</code></td></tr><tr><td>网格线 / 点阵 / 噪点 / 光晕 / 玻璃拟态</td><td>不存在</td><td>layers/pseudo 无 backgroundImage、<code class="ic">backdropFilter = &quot;&quot;</code></td></tr><tr><td>图片底 / 视频底 / Canvas</td><td>不存在</td><td><code class="ic">initial.videos = []</code>、<code class="ic">initial.canvases = []</code></td></tr><tr><td>固定底 attachment:fixed</td><td>不存在</td><td><code class="ic">body.backgroundAttachment = &quot;scroll&quot;</code>（layers[1] 的 fixed 是容器定位而非背景 attachment）</td></tr><tr><td>关键帧动画</td><td>不存在</td><td><code class="ic">keyframes = []</code></td></tr></tbody></table></div>
+<p>注：Brand Assets 区 Vercel 标志周围的虚线构图线/刻度线属于插画 SVG，非 CSS 背景；页面卡片分隔靠 1px 边框（border），非背景层。</p>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>推断：bgmove 截图与 hero 存在差异，但 <code class="ic">mouseLayers = []</code> → 判定为输入框光标/链接 hover 态渲染差异，非背景效果（Inferred）。</li><li>未知：Dark 模式底色（Geist 支持主题切换，探针仅采样亮色态）；<code class="ic">.bg-background-200</code> 对应 token 的全灰阶梯度。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<ul><li>从底到顶：<code class="ic">body</code>（白）→ <code class="ic">.bg-background-200.min-h-screen</code>（灰白 rgb(250,250,250) 页面表面，全部内容位于其上）→ 一个 fixed 透明覆盖容器（pointer-events:none，无视觉作用）→ 内容网格。</li><li>背景视觉 = 白 body + 灰白表面层，卡片区隔完全靠边框而非背景差。</li></ul>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无背景响应——<code class="ic">reactivity.mouseLayers = []</code>。</li><li>滚动响应：无——<code class="ic">scrollLayers = []</code>；<code class="ic">canvasMouseChanged/canvasScrollChanged</code> 均 false（无 canvas）。</li><li><code class="ic">mouseSpringback = &quot;returned&quot;</code>（无跟随型效果，此项无对象）。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>背景为纯色，无密度/强度可降。</li><li>demo 已实现：≤768px 内容留白收缩，底色/表面色不变。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">rgb(255, 255, 255)</code></td><td>页面底色（body 白）</td></tr><tr><td><code class="ic">--surface</code></td><td><code class="ic">rgb(250, 250, 250)</code></td><td>页面表面色（.bg-background-200 灰白）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——demo 表面色 rgb(250,250,250) 与原站灰白底一致、无多余纹理 ✓；移动 390×844 demo 截图底色一致、面板贴边正常 ✓。</li><li>未验证：Dark 模式底色、1px 边框精确色值（边框非背景层，探针未采样）、其他浏览器渲染。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/GL-074-demo-desktop.png</code>、<code class="ic">GL-074-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-073.html">‹ Calcite</a>
+    <a class="pn-a pn-r" href="sites/GL-075.html">Goldman Sachs Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-074","title":"Geist","palette":["#0070f3","#0072f5","#ae292f","#7c1316","#eb367f","#7928ca"],"fonts":["Inter","Menlo"],"radii":["2px","8px","6px","4px","30px","07px","16px"],"spaces":["4px","12px","16px","2px","32px","24px","6px","8px","10px","48px"],"dark":false,"canvas":"#fafafa","ink":"#0070f3"};
+window.DSA_MD="# GL-074 Vercel Geist · 设计系统逆向提取\n\n> 目标：https://vercel.com/geist/introduction · Vercel · 互联网/软件/设计系统 · 全球 · 学习分值 90.5\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/GL-074/raw/\n> 体系识别：**Geist（Vercel 自研）+ 自有 ds-* Token 体系**。证据：Geist/GeistSans/Geist Mono 字族（873 次）、ds-gray/ds-blue/ds-red/ds-amber/ds-green/ds-teal/ds-purple/ds-pink 各 20 条 + geist-space/gap 组 + ds-shadow 19 条、页面标题 \"Geist Design System\"。Confidence: **High**\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://vercel.com/geist/introduction | 200 | 文档首页，左侧栏+双列卡格 |\n| primary | mobile 390 | https://vercel.com/geist/introduction | 200 | 单列，侧栏收起为搜索按钮 |\n\n## 01 Raw Color（聚类后，容差 8）\n\n| HEX | Alpha | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|---|\n| #171717 | 1 | 478 | 54.8 | 主文字/近黑（ds-gray-1000 级） | 17.93/1.17 |\n| #4d4d4d | 1 | 319 | 36.5 | 次级文字 | 8.45/2.48 |\n| #8f8f8f | 1 | 62 | 7.1 | 三级文字/占位符 | 3.23/6.49 |\n| #000000 | 0 | 6 | 0.7 | 遮罩 scrim | 21/1 |\n| #ffffff | 1 | 4 | 0.5 | surface | 1/21 |\n| #ff0000 | 1 | 2 | 0.2 | 错误（radio 描边实测） | 4/5.25 |\n| #000000 | 1 | 2 | 0.2 | ink | 21/1 |\n\n辅助色（变量/描边层 Observed）：#0072f5（2px 焦点描边×12，ds-blue-700 同族）、#ebebeb/#eaeaea（1px 中性描边）、#a8a8a8；控制台色 #0070f3/#eb367f/#7928ca；develop/preview/ship oklch 三色（蓝/粉/橙）。整体为**灰阶单色系 + 蓝焦点**。\n\n## 02 Raw Typography\n\n- Families: **Geist**×716 · GeistSans×152 · **Geist Mono**×5（代码/终端）。fallback=Inter/system（变量原文）。\n- Weights: 400×802 · 500×51 · 600×20 — Regular 绝对主体，Medium 次级 UI，SemiBold 仅 H1。\n\n| Size | Count | Grade | Observed 用途（LH） |\n|---|---|---|---|\n| 16px | 686 | Common | 正文/导航/按钮（lh24） |\n| 14px | 167 | Occasional | 次级 UI/按钮/侧栏（lh20/21） |\n| 12px | 9 | Rare | 标签（lh16） |\n| 24px | 5 | Rare | H2 级（lh32） |\n| 40px | 1 | Rare | H1 \"Geist Design System\"（w600 lh48，实测） |\n| 20px | 1 | Rare | 中标题 |\n\nLineHeights: 24×686 · 20×126 · 21×46 · 32×5 · 16×6 — 严格 1.5（16→24）与 1.43（14→20）。\n\n## 03 Raw Spacing\n\n| Padding raw | Count | 归属判断 |\n|---|---|---|\n| 0 | 653 | 默认 |\n| 6px 12px | 81 | 主按钮/可点击行 |\n| 2px 0px | 72 | 行内元素垂直 |\n| 32px | 12 | 区块内边距 |\n| 0px 6px | 11 | 紧凑控件 |\n| 8px / 16px / 12px | 10 | 面板 |\n| 10px 48px 10px 12px | 2 | 代码块 |\n\nPadding clusters(±2px): **4px(n=198) · 32px(n=14) · 16px(n=6) · 24px(n=1) · 48px(n=1)**\nGap clusters(±2px): **9px(n=27)（8-10 实测带） · 24px(n=12) · 16px(n=6) · 4px(n=2) · 28px(n=2)**\n站方间距（变量原文）：`--geist-space:4px`，倍率 2x=8/3x=12/4x=16/6x=24/8x=32/10x=40/16x=64/24x=96/32x=128/48x=192/64x=256；small/medium/large=32/36/40；gap=24；全套负值镜像。\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count | 备注 |\n|---|---|---|\n| 0 | 718 | 文档分隔线体系（1px 线代替圆角卡） |\n| 6px | 102 | **控件标准圆角**（--geist-radius:6px 原文） |\n| 3.35544e+07px | 37 | pill（圆形 icon 按钮/胶囊） |\n| 50% | 8 | 圆形 |\n| 4px | 6 | 搜索按钮等小控件 |\n| 30px | 2 | 大胶囊（marketing-radius 8px 另有原文） |\n\nBorders: `0px none #171717`×29 · `1px solid #000000@0.08`×16（**8% 黑发丝线，核心描边**）· `2px solid #0072f5`×12（焦点）· `1px solid #ebebeb`×4 · `1px dashed #ebebeb`×2（虚线示意框，截图 Typeface 卡）· `0px solid #a8a8a8`×4\nShadows（ds-shadow 体系原文，ring 化）: `--ds-shadow-border-base:0 0 0 1px #00000014`；`2xs:0 1px 1px #0000000a`；`small:0 2px 2px #0000000a`；`medium:0 2px 2px + 0 8px 8px -8px`；`large:0 2px 2px + 0 8px 16px -4px`；`xl/2xl` 三层；`menu/modal/tooltip/fullscreen` 组件专用；旧版 `--shadow-medium:0 8px 30px #0000001f` 等。特性：**描边即阴影（shadow 容器 = border shadow + elevation）**。\n\n## 05 站方 Token（:root 变量摘录，共 526 条）\n\n分组：geist-space(33) · ds-gray(30) · ds-blue/ds-red/ds-amber/ds-green/ds-teal/ds-purple/ds-pink(各20) · ds-shadow(19) · geist-gap(9) · geist-form(9) · tw-gradient(9) · geist-violet(7) · ds-motion(6)。代表条目（Observed 原文）：\n\n```css\n--geist-space:4px; --geist-space-6x:24px; --geist-space-gap:24px;\n--geist-radius:6px; --geist-marketing-radius:8px;\n--geist-text-gradient:linear-gradient(180deg,#000c 0%,#000 100%);\n--font-mono:\"Geist Mono\",ui-monospace,SFMono-Regular,Menlo,Monaco,…;\n--ds-shadow-border:var(--ds-shadow-border-base),var(--ds-shadow-background-border);\n--ds-focus-color:var(--ds-blue-700);\n--geist-link-color:var(--ds-blue-700);\n--geist-console-text-color-blue:#0070f3; -pink:#eb367f; -purple:#7928ca;\n--develop-text:oklch(57.49% .249 257.84); --preview-text:oklch(59.93% .274 352.55); --ship-text:oklch(68.79% .25 27.76);\n```\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| text-primary | #171717（54.8%） | #171717 | High |\n| text-secondary | #4d4d4d | #4d4d4d | High |\n| text-tertiary | #8f8f8f | #8f8f8f（占位/禁用级） | High |\n| border-hairline | #000000@8%（≈#ebebeb 白底） | 1px rgba(0,0,0,.08) | High |\n| focus | #0072f5 2px（描边实测） | 2px #0072f5 | High |\n| accent-blue | #0070f3（console 蓝） | #0070f3 | High |\n| error | #ff0000（radio）→ themed-hover #ae292f / press #7c1316 | #ae292f 系 | Medium |\n| radius-control | 6px | 6px | High |\n| radius-pill | 3.35e7px/50% | 999px/50% | High |\n\n## 07 Color System\n\n| 层 | Token | Observed 依据 |\n|---|---|---|\n| Primitive | ds-gray(30) + blue/red/amber/green/teal/purple/pink(各20) + geist-violet(7) — 8 色相 ×20 阶 + 灰 30 阶 | 分组统计（步进值未全量展开） |\n| Semantic | focus=ds-blue-700；link=ds-blue-700；overlay=ds-gray-100；error-lighter/hover #ae292f/press #7c1316 | 变量原文 |\n| Component | console-text(blue/pink/purple)、develop/preview/ship（部署状态三色）、dropdown-shadow、popover-row-radius | 变量原文 |\n| 彩色条带 | 截图 Colors 卡 8 根竖条：gray/blue/purple/pink/red/amber/green/teal — 与 8 个 ds-hue 组一一对应 | 截图 Observed |\n\n## 08 Typography Scale\n\n| Token | Size | Weight | LH | 用途（Observed） |\n|---|---|---|---|---|\n| H1 | 40px | 600 | 48px(1.2) | 页题（唯一实测 H1） |\n| H2 | 24px | 600(Inferred) | 32px | 区块标题（5 次） |\n| Body-L | 16px | 400 | 24px | 正文/副标题（686 次） |\n| Body-S | 14px | 400/500 | 20-21px | 按钮/侧栏/次要（167 次） |\n| Caption | 12px | 400 | 16px | 标签 |\n| 渐变标题 | — | — | — | --geist-text-gradient 180deg #000c→#000（营销标题专用） |\n\n## 09 Spacing System\n\n判断：**严格 4pt 倍率制**（--geist-space=4px 乘 N，全部档位 8/12/16/24/32/40/64/96/128/192/256 + 负值镜像 —— 语义层 small/medium/large=32/36/40 供控件高度）。\n\n| space-N | 值 | 证据 |\n|---|---|---|\n| 1x | 4px | 变量原文 + cluster n=198 |\n| 2x | 8px | gap 9px 实测带（8-10） |\n| 3x | 12px | 按钮 pad 6 12 的横向半档 |\n| 4x | 16px | 面板 pad |\n| 6x | 24px | gap n=12、gap 变量 |\n| 8x | 32px | 区块 pad n=14 |\n\n## 10 Component Inventory\n\n| 组件 | Observed 形态（截图 + DATA.md） | 数量/形态 |\n|---|---|---|\n| 顶栏 | 无边框透明：三角 logo + \"Geist Design System\" 16px/500 + 搜索框（\"Search Geist ⌘K\" r4）+ 右侧 book/sun/moon 主题切换 pill 组 | 1 条 |\n| 左侧栏 | 纯文字导航，激活项 = 浅灰 #fafafa 圆角 pill 底；分组标题 14px/600（Foundations/Brands/Components）+ 品牌 logo 行 | ~15 项可见 |\n| 卡片格 | **无卡片盒**：2 列网格由 1px #ebebeb 发丝线分隔（截图 Observed），每格 = 示意图 + 16px/600 标题 + 16px 灰描述 | 8 格可见 |\n| 按钮 Secondary | 白底 1px 发丝边 h36 r6 14/500 \"Collaborate\" | ≥4 |\n| 按钮 Solid | #171717 底白字 h32 r6 14/500 \"Send\" | 2 |\n| 按钮 Icon | 透明底圆形 h32 r50% | 8 |\n| 代码块 | 浅灰底终端 \"$ npx create-next-app\" Geist Mono + 复制按钮 | 1 |\n| 分段控件 | icon toggle 组（grid/list）白底发丝边 r6 | 1 |\n| Input | text h36 r0（边由 shadow 提供）、textarea h100、Label|Value 拼接输入对、radio 自绘（h1 基元，#ff0000 错误描边） | 6 |\n| Badge/Banner/Book… | 侧栏列出组件名，本页未渲染形态 → Not Observed | — |\n\n## 11 状态矩阵\n\nHover 探针**成功**（Observed）：导航/可点行 default=`bg transparent, color #8f8f8f, r4` → hover=`bg rgb(250,250,250)`（#fafafa 灰底浮现，文字色不变，无位移/无阴影）。CSS 层 Observed：--themed-hover-bg #ae292f / --themed-press-bg #7c1316（themed 按钮 hover/press 深两档）、--ds-focus-color=蓝。Confidence: High。\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：发丝线即体系 —— 边框/阴影/分隔全部走 rgba(0,0,0,8%) 单一黑基色（16 处 border + shadow-border-base 同源），亮暗主题自适应。Evidence: §04。\n- **Keep**：4pt 倍率 + 负值镜像完整（33 条 space 变量），间距零漂移。Evidence: §05。\n- **Normalize**：双圆角体系并存 —— geist-radius 6px（产品）vs marketing-radius 8px（营销），另有旧 4px 残留（n=6）。建议文档明确分层。Evidence: §04/§06。\n- **Merge**：#0072f5（focus 描边）与 #0070f3（console 蓝）近邻双值，且 link 走 ds-blue-700 —— 三蓝并存，建议统一引用 ds-blue-700。Evidence: §01/§05。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 三种蓝（#0072f5/#0070f3/ds-blue-700） | §01/§05 | Medium | 收敛到 ds-blue-700 单源 |\n| 旧 shadow 组（--shadow-small 0 5px 10px #0000001f 等）与 ds-shadow 组并存 | §05 变量原文 | Low | 迁移至 ds-shadow-* |\n| 4px 圆角残留（r6 标准下 n=6） | §04 | Low | 并入 6px |\n| 其余 | 未检出 | — | — |\n\n## 14 Design Principles\n\n1. **灰阶优先，色彩即状态**：97%+ 面积为三级灰（#171717/#4d4d4d/#8f8f8f），彩色仅出现在焦点、链接、错误、状态条。Evidence: §01。Confidence: High\n2. **1px 发丝线代替卡片**：内容网格用 8% 黑线切分，无投影无圆角盒 —— \"文档即界面\"。Evidence: 截图 + §04。\n3. **三层文字灰**：primary/secondary/tertiary = 17.93/8.45/3.23 对白底对比，层级只用灰度表达。Evidence: §01。\n4. **环式阴影**：shadow = border(0 0 0 1px 8% 黑) + 微高差层，暗色主题同构。Evidence: §05 ds-shadow 组。\n5. **开发者语境**：终端代码块、⌘K 快捷键、Geist Mono、npx 命令作为首屏组件展示。Evidence: 截图。\n6. **多主题就绪**：顶栏 book/sun/moon 切换 + ds-* 变量命名即主题中立。Evidence: 截图 + §05。\n7. **4pt 纪律**：全部间距为 4 的倍率，含负值用于补偿网格。Evidence: §05。\n\n## 15 Design DNA\n\n```\nColor:      灰阶三级 #171717/#4d4d4d/#8f8f8f · 发丝线 rgba(0,0,0,.08) · 焦点/链接蓝 ds-blue-700\n            错误 #ae292f 系 · 8 色相 ds-* 各 20 阶 · console 三色 #0070f3/#eb367f/#7928ca\nTypography: Geist Sans（400/500/600）+ Geist Mono · 40/24/16/14/12 · LH 严格 1.2/1.5\nSpacing:    --geist-space 4px 倍率 2x…64x · small/medium/large=32/36/40 · gap=24 · 全负值镜像\nRadius:     控件 6px · marketing 8px · pill 999px/50% · 文档分隔 0\nLayout:     左侧栏(~336px 灰 pill 激活) + 2 列发丝线网格 · 断点 600/960/1200 为主\nComponent:  白底发丝边按钮 h36 r6 · 纯黑 Solid 按钮 h32 · 圆 icon 按钮 · Label|Value 拼接输入\nInteraction: hover=透明→#fafafa 灰底(r4) · press 深两档(#7c1316) · focus 2px #0072f5\nMotion:     Unknown（ds-motion 组 6 条存在，值未采样）\nContent:    \"Vercel design system for building consistent web experiences.\" · 组件名即导航\nBrand:      三角 logo（点阵构成）· Geist 字体本身即品牌资产 · 黑白极简 + Vercel 三角\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n| Collection | 变量清单（可直接抄） | 类型 |\n|---|---|---|\n| gray | gray-1000 #171717 / -700 #4d4d4d / -400 #8f8f8f / -200 #ebebeb / surface #fff / hover #fafafa | color |\n| accent | blue-700（focus/link）、console-blue #0070f3、violet #7928ca、pink #eb367f、error #ae292f、error-press #7c1316 | color |\n| status-hues | amber/green/teal/purple/pink/red 各 20 阶（Figma 建议先建 500 中间档） | color |\n| mode | light/dark 双 Mode（ds-* 命名即主题中立，黑基色 rgba(0,0,0,.08) 自动反转） | color |\n| spacing | 4/8/12/16/24/32/40/64/96/128（number） |\n| radius | ctl=6、marketing=8、pill=999 | number |\n| type | 40/24/16/14/12 各配 48/32/24/20/16 | number |\n\n## 17 Component Schema — Button\n\n- **Component Set**: `Button` · Properties: `variant`(secondary 白底发丝边 / solid #171717 / icon 圆形) × `size`(s h32 / m h36) × `state`(default/hover/active/disabled)\n- 值：secondary=bg #fff、border 1px rgba(0,0,0,.08)、r6、pad 0 10px、14/500；solid=bg #171717、text #fff、pad 0 6-12px；icon=32 圆形透明，hover bg #fafafa；focus=2px #0072f5 外环。\n\n## 18 Code Mapping\n\n```css\n:root{\n  --text-1:#171717; --text-2:#4d4d4d; --text-3:#8f8f8f;\n  --hairline:rgba(0,0,0,.08); --focus:#0072f5; --accent:#0070f3; --error:#ae292f;\n  --hover-bg:#fafafa; --radius:6px; --radius-mkt:8px;\n  --shadow-border:0 0 0 1px rgba(0,0,0,.08);\n  --shadow-2:0 2px 2px rgba(0,0,0,.04),0 8px 8px -8px rgba(0,0,0,.04);\n  --sp:4px; /* 2x/3x/4x/6x/8x=8/12/16/24/32 */\n  --font-sans:\"Geist\",Inter,system-ui; --font-mono:\"Geist Mono\",ui-monospace;\n}\n```\nTailwind：`colors:{ink:{1:'#171717',2:'#4D4D4D',3:'#8F8F8F'},line:'rgba(0,0,0,0.08)',accent:'#0070F3'}`；`borderColor:{DEFAULT:'rgba(0,0,0,0.08)'}`；`borderRadius:{DEFAULT:'6px',pill:'9999px'}`；`fontFamily:{sans:['Geist','Inter'],mono:['Geist Mono']}`；分隔网格用 `divide-y divide-black/[0.08]`。\n\n## 19 Reconstruction Sheet\n\n| 项 | 值（全部 Observed） |\n|---|---|\n| Canvas/MaxWidth | 左侧栏 ~336px + 主内容 2 列（列间隔 1px 线）；文档列宽 24px 间隙；1200/1340/1400 容器档 |\n| 栅格 | 4pt；gap 8/16/24/28 |\n| 色彩 | #171717/#4d4d4d/#8f8f8f/#ebebeb/rgba(0,0,0,.08)/#0072f5/#0070f3/#ae292f |\n| 字体 | Geist；H1 40/48·600、Body 16/24·400、UI 14/20、Mono 14 |\n| 间距 | 4/8/12/16/24/32/40（pad 6 12 = 按钮标准） |\n| 圆角 | 控件 6px / 小件 4px / 圆 50% / 分隔 0 |\n| 阴影 | ring 0 0 0 1px rgba(0,0,0,.08)；elev = 0 2px 2px + 0 8px 16px -4px rgba(0,0,0,.04) |\n| 按钮 | secondary h36 r6 白底 14/500；solid h32 r6 #171717；icon 32 圆 |\n| Input | text h36、textarea h100、r0（边靠 shadow）、form-font .875rem |\n| 导航 | 透明顶栏 h~88 + 文字侧栏（激活=#fafafa r6 pill） |\n| 动效 | ds-motion 6 条存在，具体 Unknown |\n\n## 20 QA / 复刻可行性\n\n- Token 层：高 —— 526 条变量含完整 spacing/shadow 原值；ds-* 色阶仅分组计数（8×20 阶未逐条采样，色相中间值需补采）。Confidence: Medium-High\n- 组件层：首屏组件可 1:1；Badge/Modal/Table 等仅见导航名，Not Observed。\n- 风险：Geist 字体（SIL 开源，可直接用）；发丝线在暗色主题需反转公式；彩色条带对应 ds-* 20 阶需取 /colors 页补值。\n- 补采建议：/geist/colors 页抽 ds-* 色阶全值；hover 探针扩到按钮 solid 态；采 dark 模式截图验证灰阶反转。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/GL-074/raw/bg.json` · 演示代码：`背景代码/GL-074-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n|---|---|---|\n| 纯色底（双层） | body = `rgb(255, 255, 255)` 白；页面表面层 `.bg-background-200.min-h-screen` = `rgb(250, 250, 250)` 灰白（1425×1075 全屏） | `initial.body.backgroundColor`、`initial.layers[0]` |\n| 大尺寸背景图层 | 2 层：① `.bg-background-200`（灰白实底）；② `div.w-full.h-full`（position:fixed、背景透明、`pointerEvents: none` 的覆盖容器，无视觉贡献） | `initial.layers[0..1]` |\n| 线性/径向/锥形渐变 | 不存在 | 两层 `backgroundImage = \"\"`、`pseudo = []` |\n| 网格线 / 点阵 / 噪点 / 光晕 / 玻璃拟态 | 不存在 | layers/pseudo 无 backgroundImage、`backdropFilter = \"\"` |\n| 图片底 / 视频底 / Canvas | 不存在 | `initial.videos = []`、`initial.canvases = []` |\n| 固定底 attachment:fixed | 不存在 | `body.backgroundAttachment = \"scroll\"`（layers[1] 的 fixed 是容器定位而非背景 attachment） |\n| 关键帧动画 | 不存在 | `keyframes = []` |\n\n注：Brand Assets 区 Vercel 标志周围的虚线构图线/刻度线属于插画 SVG，非 CSS 背景；页面卡片分隔靠 1px 边框（border），非背景层。\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- 推断：bgmove 截图与 hero 存在差异，但 `mouseLayers = []` → 判定为输入框光标/链接 hover 态渲染差异，非背景效果（Inferred）。\n- 未知：Dark 模式底色（Geist 支持主题切换，探针仅采样亮色态）；`.bg-background-200` 对应 token 的全灰阶梯度。\n\n## 5.3 图层结构\n- 从底到顶：`body`（白）→ `.bg-background-200.min-h-screen`（灰白 rgb(250,250,250) 页面表面，全部内容位于其上）→ 一个 fixed 透明覆盖容器（pointer-events:none，无视觉作用）→ 内容网格。\n- 背景视觉 = 白 body + 灰白表面层，卡片区隔完全靠边框而非背景差。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无背景响应——`reactivity.mouseLayers = []`。\n- 滚动响应：无——`scrollLayers = []`；`canvasMouseChanged/canvasScrollChanged` 均 false（无 canvas）。\n- `mouseSpringback = \"returned\"`（无跟随型效果，此项无对象）。\n\n## 5.5 响应式行为\n- 背景为纯色，无密度/强度可降。\n- demo 已实现：≤768px 内容留白收缩，底色/表面色不变。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n|---|---|---|\n| `--bg-base` | `rgb(255, 255, 255)` | 页面底色（body 白） |\n| `--surface` | `rgb(250, 250, 250)` | 页面表面色（.bg-background-200 灰白） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照——demo 表面色 rgb(250,250,250) 与原站灰白底一致、无多余纹理 ✓；移动 390×844 demo 截图底色一致、面板贴边正常 ✓。\n- 未验证：Dark 模式底色、1px 边框精确色值（边框非背景层，探针未采样）、其他浏览器渲染。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/GL-074-demo-desktop.png`、`GL-074-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"GL-073","title":"Calcite"},"next":{"id":"GL-075","title":"Goldman Sachs Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

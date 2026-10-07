@@ -1,0 +1,1554 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#302a45"></span><span style="flex:16.666666666666668;background:#9a5cff"></span><span style="flex:16.666666666666668;background:#62e9f4"></span><span style="flex:16.666666666666668;background:#ff5f86"></span><span style="flex:16.666666666666668;background:#d9f8dd"></span><span style="flex:16.666666666666668;background:#b86bff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#302a45;color:#fff">妙呀</span>
+      <div class="dhead-t">
+        <h1>妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>31.2k 字</b></span>
+        </div>
+        <p class="dhead-sum">本文严格区分：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.miaoyaai.cn/`" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>妙呀_miaoyaai_design-system_V1.0.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#302a45" title="点击复制 #302a45"><span style="background:#302a45"></span><i>#302a45</i></button><button class="swatch" data-hex="#9a5cff" title="点击复制 #9a5cff"><span style="background:#9a5cff"></span><i>#9a5cff</i></button><button class="swatch" data-hex="#62e9f4" title="点击复制 #62e9f4"><span style="background:#62e9f4"></span><i>#62e9f4</i></button><button class="swatch" data-hex="#ff5f86" title="点击复制 #ff5f86"><span style="background:#ff5f86"></span><i>#ff5f86</i></button><button class="swatch" data-hex="#d9f8dd" title="点击复制 #d9f8dd"><span style="background:#d9f8dd"></span><i>#d9f8dd</i></button><button class="swatch" data-hex="#b86bff" title="点击复制 #b86bff"><span style="background:#b86bff"></span><i>#b86bff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#171719" title="点击复制 #171719"><span style="background:#171719;border:1px solid rgba(0,0,0,.08)"></span><i>#171719</i></button><button class="swatch sw-sm" data-hex="#24212f" title="点击复制 #24212f"><span style="background:#24212f;border:1px solid rgba(0,0,0,.08)"></span><i>#24212f</i></button><button class="swatch sw-sm" data-hex="#f7f7fa" title="点击复制 #f7f7fa"><span style="background:#f7f7fa;border:1px solid rgba(0,0,0,.08)"></span><i>#f7f7fa</i></button><button class="swatch sw-sm" data-hex="#111113" title="点击复制 #111113"><span style="background:#111113;border:1px solid rgba(0,0,0,.08)"></span><i>#111113</i></button><button class="swatch sw-sm" data-hex="#b9b6c6" title="点击复制 #b9b6c6"><span style="background:#b9b6c6;border:1px solid rgba(0,0,0,.08)"></span><i>#b9b6c6</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#111113"></i>#111113</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f7f7fa"></i>#f7f7fa</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:24px">24px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">PingFang</span><span class="chip">Microsoft YaHei</span><span class="chip">Noto Sans</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:10px"></b><i>10px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span><span class="radchip"><b style="border-radius:18px"></b><i>18px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">动效 <b>120ms / 180ms / 260ms</b></span><span class="kv">组件条目 <b>≈53</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#妙呀-miaoyaai-网站设计系统逆向提取-v1-0" class="lv1">妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0</a><a href="#0-证据等级与限制" class="lv2">0. 证据等级与限制</a><a href="#阶段-1-采样-raw-data" class="lv1">阶段 1：采样 + Raw Data</a><a href="#1-page-inventory" class="lv2">1. Page Inventory</a><a href="#2-product-ia-observed-inferred" class="lv2">2. Product IA（Observed + Inferred）</a><a href="#3-design-language-dna" class="lv1">3. Design Language DNA</a><a href="#3-1-核心设计语言" class="lv2">3.1 核心设计语言</a><a href="#4-visual-signature" class="lv1">4. Visual Signature</a><a href="#5-raw-style-database" class="lv1">5. Raw Style Database</a><a href="#5-1-raw-color-samples" class="lv2">5.1 Raw Color Samples</a><a href="#5-2-raw-typography" class="lv2">5.2 Raw Typography</a><a href="#5-3-raw-spacing" class="lv2">5.3 Raw Spacing</a><a href="#5-4-raw-radius" class="lv2">5.4 Raw Radius</a><a href="#5-5-raw-border-shadow-effects" class="lv2">5.5 Raw Border / Shadow / Effects</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2：组件与 Token 聚类</a><a href="#6-component-inventory" class="lv1">6. Component Inventory</a><a href="#6-1-navigation" class="lv2">6.1 Navigation</a><a href="#6-2-action" class="lv2">6.2 Action</a><a href="#6-3-input-generator" class="lv2">6.3 Input / Generator</a><a href="#6-4-data-display" class="lv2">6.4 Data Display</a><a href="#6-5-conversational-agent" class="lv2">6.5 Conversational Agent</a><a href="#6-6-feedback-overlay" class="lv2">6.6 Feedback / Overlay</a><a href="#7-component-anatomy" class="lv1">7. Component Anatomy</a><a href="#7-1-input-001-prompt-composer" class="lv2">7.1 INPUT-001 Prompt Composer</a><a href="#7-2-select-001-004-generator-select" class="lv2">7.2 SELECT-001～004 Generator Select</a><a href="#7-3-card-004-activity-card" class="lv2">7.3 CARD-004 Activity Card</a><a href="#7-4-media-001-result-viewer" class="lv2">7.4 MEDIA-001 Result Viewer</a><a href="#7-5-modal-001-publish-modal" class="lv2">7.5 MODAL-001 Publish Modal</a><a href="#8-variant-size-state-property-matrix" class="lv1">8. Variant / Size / State / Property Matrix</a><a href="#button" class="lv2">Button</a><a href="#activitycard" class="lv2">ActivityCard</a><a href="#stylethumbnail" class="lv2">StyleThumbnail</a><a href="#9-frequency-coverage" class="lv1">9. Frequency &amp; Coverage</a><a href="#10-token-candidate-clustering" class="lv1">10. Token Candidate Clustering</a><a href="#10-1-radius" class="lv2">10.1 Radius</a><a href="#10-2-spacing" class="lv2">10.2 Spacing</a><a href="#阶段-3-治理-design-system" class="lv1">阶段 3：治理 + Design System</a><a href="#11-governed-color-system" class="lv1">11. Governed Color System</a><a href="#11-1-primitive" class="lv2">11.1 Primitive</a><a href="#11-2-semantic" class="lv2">11.2 Semantic</a><a href="#11-3-component-tokens" class="lv2">11.3 Component Tokens</a><a href="#12-typography-system" class="lv1">12. Typography System</a><a href="#recommended-font-stack" class="lv2">Recommended Font Stack</a><a href="#scale" class="lv2">Scale</a><a href="#13-spacing-system" class="lv1">13. Spacing System</a><a href="#recommended-usage" class="lv2">Recommended Usage</a><a href="#14-radius-border-elevation" class="lv1">14. Radius / Border / Elevation</a><a href="#radius" class="lv2">Radius</a><a href="#border" class="lv2">Border</a><a href="#elevation" class="lv2">Elevation</a><a href="#15-grid-layout" class="lv1">15. Grid &amp; Layout</a><a href="#desktop-app-shell-recommended-from-observed-structure" class="lv2">Desktop App Shell（Recommended from Observed Structure）</a><a href="#workspace-pattern" class="lv2">Workspace Pattern</a><a href="#16-responsive-system" class="lv1">16. Responsive System</a><a href="#17-icon-system" class="lv1">17. Icon System</a><a href="#18-image-media-language" class="lv1">18. Image / Media Language</a><a href="#observed" class="lv2">Observed</a><a href="#recommended" class="lv2">Recommended</a><a href="#19-interaction-language" class="lv1">19. Interaction Language</a><a href="#observed-2" class="lv2">Observed</a><a href="#inferred-principle" class="lv2">Inferred Principle</a><a href="#20-motion-system" class="lv1">20. Motion System</a><a href="#21-content-design" class="lv1">21. Content Design</a><a href="#tone" class="lv2">Tone</a><a href="#22-pattern-library" class="lv1">22. Pattern Library</a><a href="#pattern-a-prompt-to-image" class="lv2">Pattern A：Prompt-to-Image</a><a href="#pattern-b-agent-guided-ip-creation" class="lv2">Pattern B：Agent-guided IP Creation</a><a href="#pattern-c-work-publishing" class="lv2">Pattern C：Work Publishing</a><a href="#pattern-d-community-discovery" class="lv2">Pattern D：Community Discovery</a><a href="#pattern-e-activity-participation" class="lv2">Pattern E：Activity Participation</a><a href="#23-page-templates" class="lv1">23. Page Templates</a><a href="#creation-workspace" class="lv2">Creation Workspace</a><a href="#agent-project" class="lv2">Agent Project</a><a href="#result-detail" class="lv2">Result Detail</a><a href="#discover-activity" class="lv2">Discover / Activity</a><a href="#publish" class="lv2">Publish</a><a href="#24-governance-rules" class="lv1">24. Governance Rules</a><a href="#25-design-system-debt-风险" class="lv1">25. Design System Debt / 风险</a><a href="#26-design-principles" class="lv1">26. Design Principles</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4：Figma / Code / Playground</a><a href="#27-figma-architecture" class="lv1">27. Figma Architecture</a><a href="#28-figma-component-schema" class="lv1">28. Figma Component Schema</a><a href="#button-2" class="lv2">Button</a><a href="#select" class="lv2">Select</a><a href="#activitycard-2" class="lv2">ActivityCard</a><a href="#agentmessage" class="lv2">AgentMessage</a><a href="#29-figma-auto-layout" class="lv1">29. Figma Auto Layout</a><a href="#button-3" class="lv2">Button</a><a href="#generator-controls" class="lv2">Generator Controls</a><a href="#activity-grid" class="lv2">Activity Grid</a><a href="#publish-modal" class="lv2">Publish Modal</a><a href="#30-figma-variables-mapping" class="lv1">30. Figma Variables Mapping</a><a href="#color-variables" class="lv2">Color Variables</a><a href="#number-variables" class="lv2">Number Variables</a><a href="#31-naming-convention" class="lv1">31. Naming Convention</a><a href="#32-code-mapping" class="lv1">32. Code Mapping</a><a href="#css-variables" class="lv2">CSS Variables</a><a href="#react-props-recommended" class="lv2">React Props（Recommended）</a><a href="#33-tailwind-mapping-recommended" class="lv1">33. Tailwind Mapping（Recommended）</a><a href="#34-component-playground" class="lv1">34. Component Playground</a><a href="#playground-controls" class="lv2">Playground Controls</a><a href="#35-component-overview-page" class="lv1">35. Component Overview Page</a><a href="#36-stress-test" class="lv1">36. Stress Test</a><a href="#必测" class="lv2">必测</a><a href="#localization" class="lv2">Localization</a><a href="#37-accessibility-qa" class="lv1">37. Accessibility QA</a><a href="#必须补足的开发规范" class="lv2">必须补足的开发规范</a><a href="#38-design-dna-10-条复刻规则" class="lv1">38. Design DNA — 10 条复刻规则</a><a href="#01-color" class="lv2">01 Color</a><a href="#02-typography" class="lv2">02 Typography</a><a href="#03-spacing" class="lv2">03 Spacing</a><a href="#04-radius" class="lv2">04 Radius</a><a href="#05-layout" class="lv2">05 Layout</a><a href="#06-component" class="lv2">06 Component</a><a href="#07-interaction" class="lv2">07 Interaction</a><a href="#08-motion" class="lv2">08 Motion</a><a href="#09-content" class="lv2">09 Content</a><a href="#10-brand" class="lv2">10 Brand</a><a href="#39-reconstruction-sheet" class="lv1">39. Reconstruction Sheet</a><a href="#40-目标-activity-431-专项记录" class="lv1">40. 目标 Activity 431 专项记录</a><a href="#41-下一轮实测清单" class="lv1">41. 下一轮实测清单</a><a href="#42-source-register" class="lv1">42. Source Register</a><a href="#primary-target" class="lv2">Primary Target</a><a href="#public-product-test-screenshots" class="lv2">Public Product Test / Screenshots</a><a href="#public-product-description-cross-check" class="lv2">Public Product Description / Cross-check</a><a href="#43-最终结论" class="lv1">43. 最终结论</a></nav></aside>
+    <article class="mdoc"><h1 id="妙呀-miaoyaai-网站设计系统逆向提取-v1-0">妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0</h1>
+<blockquote><p>目标站点：<code class="ic">https://www.miaoyaai.cn/</code>   用户提供入口：<code class="ic">/login?...returnUrl=/activityDetail?activityId=431...</code>   分析日期：2026-10-02   输出目的：网站复刻 / Figma 建库 / 新页面扩展 / 组件生成 / 设计审查 / Code Token 映射   执行方法：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」</p></blockquote>
+<hr>
+<h2 id="0-证据等级与限制">0. 证据等级与限制</h2>
+<p>本文严格区分：</p>
+<ul><li><strong>Observed</strong>：从公开页面文本、产品截图、公开产品实测中可直接确认。</li><li><strong>Inferred</strong>：从多个页面 / 截图重复模式推导，但未获得官网 DOM / Computed Style 直接证明。</li><li><strong>Recommended</strong>：为便于复刻、建库与开发而做的治理建议，不代表原站真实代码。</li><li><strong>Unknown</strong>：当前证据不足，不能写成事实。</li></ul>
+<h3 id="当前最大限制">当前最大限制</h3>
+<ol><li>本次目标官网 <code class="ic">www.miaoyaai.cn</code> 在直接抓取通道出现超时 / 无法解析，无法读取其 DOM、CSS、Computed Style、伪元素、实际动画参数。</li><li>用户提供的 <code class="ic">activityId=431</code> 活动详情通过登录页回跳；当前未完成官网账号登录，因此活动 431 的详情正文、按钮状态、报名逻辑、活动规则等均标记为 <strong>Unknown</strong>。</li><li>公开资料显示妙呀支持 <strong>手机号 / 支付宝</strong> 登录；未发现可确认的 Google 登录入口，因此本次没有尝试 Google 账号授权。</li><li>本文颜色、字号、圆角、间距中凡未注明 DOM 实测者，均属于 <strong>Visual Estimate</strong> 或 <strong>Recommended</strong>，不可当成原站源码值。</li><li>不对全站组件出现次数做虚构统计；只能统计“样本是否出现”，无法做可靠的全站 Frequency Count。</li></ol>
+<hr>
+<h1 id="阶段-1-采样-raw-data">阶段 1：采样 + Raw Data</h1>
+<h2 id="1-page-inventory">1. Page Inventory</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>页面</th><th>路由 / 来源</th><th>页面类型</th><th>证据状态</th><th>备注</th></tr></thead><tbody><tr><td>PAGE-001</td><td>登录页</td><td><code class="ic">/login</code></td><td>Authentication</td><td>Unknown / Partial</td><td>目标入口可确认会先经过登录；视觉未直接获取</td></tr><tr><td>PAGE-002</td><td>创作首页</td><td><code class="ic">/create</code> 或登录后首页</td><td>Creation Workspace</td><td>Observed</td><td>公开实测：进入首页即创作页，以提示词输入为核心</td></tr><tr><td>PAGE-003</td><td>最近项目</td><td>创作首页下方</td><td>Project List</td><td>Observed</td><td>项目分潮玩 Agent / 快速生成</td></tr><tr><td>PAGE-004</td><td>潮玩 Agent</td><td>项目创作</td><td>Conversational Workspace</td><td>Observed</td><td>艺术总监 → IP 设计师 → 商品总监</td></tr><tr><td>PAGE-005</td><td>DIY 快速生成</td><td>快速生成</td><td>Generator</td><td>Observed</td><td>提示词 + 风格 + 模型 + 比例 + 张数</td></tr><tr><td>PAGE-006</td><td>生成结果详情</td><td>作品详情</td><td>Detail / Media Viewer</td><td>Observed</td><td>顶部工具条：返回、设置、收藏、下载、发布、存证申请等</td></tr><tr><td>PAGE-007</td><td>发布作品</td><td>发布弹窗</td><td>Modal / Form</td><td>Observed</td><td>标题、内容、活动选择等字段</td></tr><tr><td>PAGE-008</td><td>发现页</td><td>Discover</td><td>Community</td><td>Observed</td><td>推荐 / 关注 / 活动等切换，作品社区</td></tr><tr><td>PAGE-009</td><td>活动列表</td><td>Discover &gt; 活动</td><td>Event List</td><td>Observed</td><td>Banner + 活动卡；投稿中 / 已开奖等状态</td></tr><tr><td>PAGE-010</td><td>活动详情 431</td><td><code class="ic">/activityDetail?activityId=431</code></td><td>Event Detail</td><td>Unknown</td><td>目标页本身未被直接获取</td></tr><tr><td>PAGE-011</td><td>版权存证</td><td>作品操作流程</td><td>Certification</td><td>Partial</td><td>已确认存在存证入口与流程，但具体表单结构不完整</td></tr><tr><td>PAGE-012</td><td>个人主页 / 历史作品</td><td>Profile</td><td>Profile / Asset</td><td>Partial</td><td>公开资料确认存在个人主页、历史作品管理</td></tr></tbody></table></div>
+<h3 id="evidence">Evidence</h3>
+<ul><li>PAGE-002～009 来自 2026 年公开产品实测截图、产品介绍与活动页截图。</li><li>PAGE-010 仅能确认 URL 与登录回跳关系。</li><li>Confidence：PAGE-002～009 = <strong>Medium / High</strong>；PAGE-001 / PAGE-010 = <strong>Low / Unknown</strong>。</li></ul>
+<hr>
+<h2 id="2-product-ia-observed-inferred">2. Product IA（Observed + Inferred）</h2>
+<pre class="code"><code>App Shell
+├─ 创作
+│  ├─ Prompt Composer
+│  ├─ 随机魔法
+│  ├─ 上传参考图
+│  ├─ 好图推荐
+│  ├─ 最近项目
+│  │  ├─ 潮玩 Agent
+│  │  └─ DIY 快速生成
+│  ├─ Agent 项目
+│  │  ├─ 艺术总监
+│  │  ├─ IP 设计师
+│  │  └─ 商品总监
+│  └─ 生成结果
+│     ├─ 下载
+│     ├─ 发布
+│     ├─ 收藏
+│     └─ 存证申请
+├─ 发现
+│  ├─ 推荐
+│  ├─ 关注
+│  └─ 活动
+│     ├─ 活动列表
+│     └─ 活动详情
+└─ 个人 / 项目资产
+   ├─ 历史作品
+   ├─ 项目
+   └─ 存证</code></pre>
+<h3 id="信息架构特征">信息架构特征</h3>
+<p><strong>Observed</strong></p>
+<ul><li>产品不是“传统后台 + 大量菜单”，核心入口是创作。</li><li>创作同时提供“对话式 Agent”与“参数式 DIY”两条路径。</li><li>创作结果可以继续进入社区分发与版权存证。</li><li>活动模块与社区发现强关联。</li></ul>
+<p><strong>Inferred</strong></p>
+<ul><li>产品 IA 是“Create → Refine → Publish → Discover → Commercialize / Certify”的闭环。</li><li>产品主导航数量较少，复杂度集中在项目内部，而非一级导航。</li></ul>
+<p>Confidence：<strong>High</strong>（产品结构） / <strong>Medium</strong>（精确导航位置）。</p>
+<hr>
+<h1 id="3-design-language-dna">3. Design Language DNA</h1>
+<h2 id="3-1-核心设计语言">3.1 核心设计语言</h2>
+<pre class="code"><code>Dark Creative Studio
++
+Toy / Pop Visual Accent
++
+Media-first Workspace
++
+Conversational AI Collaboration</code></pre>
+<h3 id="证据解释">证据解释</h3>
+<h4 id="1-dark-creative-studio">1）Dark Creative Studio</h4>
+<p><strong>Observed</strong></p>
+<ul><li>生成器、结果详情、参数区域大面积使用深色背景与深紫 / 深灰 Surface。</li><li>白色主文字与浅灰次文字形成高对比。</li><li>深色容器用来托住高饱和的潮玩图片。</li></ul>
+<p><strong>Inferred</strong></p>
+<ul><li>这是典型的“创作工具壳层后退、内容图像前进”的策略。</li><li>深色不是品牌唯一色，而是工作区的舞台底色。</li></ul>
+<p>Confidence：<strong>High</strong></p>
+<h4 id="2-toy-pop-visual-accent">2）Toy / Pop Visual Accent</h4>
+<p><strong>Observed</strong></p>
+<ul><li>活动 Banner、潮玩作品、风格缩略图使用蓝、青、紫、粉、黄等高饱和色。</li><li>活动 CTA 明显偏紫色。</li><li>潮玩 IP 图片本身承担大量品牌情绪表达。</li></ul>
+<p>Confidence：<strong>High</strong></p>
+<h4 id="3-media-first-workspace">3）Media-first Workspace</h4>
+<p><strong>Observed</strong></p>
+<ul><li>页面核心对象是大图、缩略图、作品卡、结果预览。</li><li>生成参数围绕图片结果组织，而不是围绕文本表单组织。</li></ul>
+<p>Confidence：<strong>High</strong></p>
+<h4 id="4-conversational-ai-collaboration">4）Conversational AI Collaboration</h4>
+<p><strong>Observed</strong></p>
+<ul><li>艺术总监、IP 设计师、商品总监以多个 Agent 角色参与同一创作链路。</li><li>用户通过轻量确认与自然语言反馈推进创作。</li></ul>
+<p>Confidence：<strong>High</strong></p>
+<hr>
+<h1 id="4-visual-signature">4. Visual Signature</h1>
+<blockquote><p>如果去掉 Logo，仍能识别妙呀的视觉特征：</p></blockquote>
+<ol><li>近黑色画布 + 深紫灰 Surface。</li><li>大量胶囊型、圆角型暗色控件。</li><li>参数控件与 AI 生图缩略图混排。</li><li>UI 本身克制，潮玩图像极高饱和。</li><li>创作区强调“提示词 + 图像 + 参数”三位一体。</li><li>活动 / 社区模块从深色工具壳切换到更明亮、更“玩具包装化”的卡片。</li><li>紫色承担高优先级 CTA 与选中态。</li><li>媒体卡大圆角，按钮多圆角 / Pill。</li><li>作品详情仍维持暗色沉浸背景，让大图成为视觉中心。</li><li>社区与活动承担更强的品牌化装饰，工具区承担更强的效率感。</li></ol>
+<hr>
+<h1 id="5-raw-style-database">5. Raw Style Database</h1>
+<blockquote><p>以下数值除明确写“Observed Text”外，视觉参数均为 <strong>Visual Estimate</strong>，不是 DOM 实测。</p></blockquote>
+<h2 id="5-1-raw-color-samples">5.1 Raw Color Samples</h2>
+<div class="twrap"><table><thead><tr><th>Raw Value</th><th>类型</th><th>来源</th><th>分类</th><th>证据</th></tr></thead><tbody><tr><td><code class="ic">#111113</code> ±</td><td>Canvas</td><td>创作 / 结果截图</td><td>Background</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#171719</code> ±</td><td>Base Surface</td><td>创作截图</td><td>Surface</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#24212F</code> ±</td><td>Raised Surface</td><td>控件 / 结果工具条</td><td>Surface</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#302A45</code> ±</td><td>Purple Surface</td><td>发布表单 / 暗色卡</td><td>Surface</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#F7F7FA</code> ±</td><td>主文字</td><td>深色页面</td><td>Text</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#B9B6C6</code> ±</td><td>次文字</td><td>深色页面</td><td>Text</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#7169FF</code> ～ <code class="ic">#C35CFF</code></td><td>紫色强调</td><td>CTA / 活动按钮 / 强调</td><td>Action</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#37B8FF</code> ～ <code class="ic">#62E9F4</code></td><td>蓝青强调</td><td>活动 Banner</td><td>Decorative</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#FFF2F8</code> ～ <code class="ic">#FFFFFF</code></td><td>活动卡底</td><td>活动列表</td><td>Surface</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#FF5F86</code> ±</td><td>状态点 / 粉色</td><td>活动卡</td><td>Status</td><td>Visual Estimate</td></tr><tr><td><code class="ic">#D9F8DD</code> ±</td><td>已开奖浅绿块</td><td>活动卡</td><td>Status Surface</td><td>Visual Estimate</td></tr></tbody></table></div>
+<h3 id="结论">结论</h3>
+<ul><li><strong>Observed</strong>：深色壳层 + 紫色动作 + 高饱和媒体资产。</li><li><strong>Unknown</strong>：真实 CSS HEX、渐变角度、Alpha、P3 色域与暗色主题变量名。</li></ul>
+<hr>
+<h2 id="5-2-raw-typography">5.2 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>属性</th><th style="text-align:right">观察值 / 估计值</th><th>证据分类</th></tr></thead><tbody><tr><td>中文字体</td><td style="text-align:right">无法确认；视觉接近系统无衬线</td><td>Unknown</td></tr><tr><td>正文</td><td style="text-align:right">14–16px</td><td>Visual Estimate</td></tr><tr><td>次级说明</td><td style="text-align:right">12–14px</td><td>Visual Estimate</td></tr><tr><td>控件 Label</td><td style="text-align:right">14–16px</td><td>Visual Estimate</td></tr><tr><td>页面 / 模块标题</td><td style="text-align:right">18–24px</td><td>Visual Estimate</td></tr><tr><td>活动 Banner 大标题</td><td style="text-align:right">图片资产内字形，不应当作 UI Typography Token</td><td>Observed</td></tr><tr><td>字重</td><td style="text-align:right">400 / 500 / 600 为主</td><td>Visual Estimate</td></tr><tr><td>行高</td><td style="text-align:right">1.4–1.6 倍较合理</td><td>Recommended</td></tr></tbody></table></div>
+<h3 id="关键规则">关键规则</h3>
+<ul><li>活动主视觉中的“云朵 / 软胶 / 3D 字”属于 <strong>Graphic Asset Language</strong>，不可直接归入网页字体系统。</li><li>UI 字体应与活动物料字体分层治理。</li></ul>
+<hr>
+<h2 id="5-3-raw-spacing">5.3 Raw Spacing</h2>
+<p>从截图可观察到的节奏主要聚集于：</p>
+<pre class="code"><code>4 / 8 / 12 / 16 / 20 / 24 / 32</code></pre>
+<p><strong>Inferred</strong></p>
+<ul><li>基础系统大概率接近 4pt / 8pt 混合网格。</li><li>组件内部常用 8 / 12，卡片内部常用 16 / 20 / 24。</li><li>大区块间距明显高于普通控件间距。</li></ul>
+<p><strong>Unknown</strong></p>
+<ul><li>实际 CSS gap / padding 值。</li></ul>
+<hr>
+<h2 id="5-4-raw-radius">5.4 Raw Radius</h2>
+<div class="twrap"><table><thead><tr><th>场景</th><th style="text-align:right">Visual Estimate</th></tr></thead><tbody><tr><td>小控件</td><td style="text-align:right">8–10px</td></tr><tr><td>输入 / Select / 小卡</td><td style="text-align:right">10–12px</td></tr><tr><td>图片卡 / 活动卡</td><td style="text-align:right">14–18px</td></tr><tr><td>大面板</td><td style="text-align:right">16–24px</td></tr><tr><td>Pill 按钮</td><td style="text-align:right">999px / 50%</td></tr></tbody></table></div>
+<p><strong>Observed</strong></p>
+<ul><li>Pill 与中大圆角在妙呀中是高频视觉语法。</li></ul>
+<hr>
+<h2 id="5-5-raw-border-shadow-effects">5.5 Raw Border / Shadow / Effects</h2>
+<p><strong>Observed</strong></p>
+<ul><li>深色工作区主要靠“Surface 色差”建立层级，重阴影很少。</li><li>作品图片边界主要靠圆角与背景对比。</li><li>活动卡可通过浅底 + 边缘 / 外框与深背景分离。</li><li>CTA 更依赖高饱和填充而不是重阴影。</li></ul>
+<p><strong>Unknown</strong></p>
+<ul><li>原始 shadow blur / spread / alpha。</li><li>Focus Ring 样式。</li><li>选中态是否使用边框、内发光或背景色变化。</li></ul>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2：组件与 Token 聚类</h1>
+<h1 id="6-component-inventory">6. Component Inventory</h1>
+<h2 id="6-1-navigation">6.1 Navigation</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Observed</th><th>说明</th></tr></thead><tbody><tr><td>NAV-001</td><td>App Side Navigation</td><td>Yes</td><td>至少包含“创作 / 发现”</td></tr><tr><td>NAV-002</td><td>Discover Tabs</td><td>Yes</td><td>推荐 / 关注 / 活动</td></tr><tr><td>NAV-003</td><td>Result Toolbar</td><td>Yes</td><td>返回 / 设置 / 收藏 / 下载 / 发布 / 存证申请</td></tr><tr><td>NAV-004</td><td>Project Mode Switch</td><td>Yes</td><td>潮玩 Agent / DIY 快速生成</td></tr><tr><td>NAV-005</td><td>Back Control</td><td>Yes</td><td>结果详情顶部</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-2-action">6.2 Action</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Variant</th></tr></thead><tbody><tr><td>BTN-001</td><td>Primary CTA</td><td>Purple Filled</td></tr><tr><td>BTN-002</td><td>Dark Pill Button</td><td>Neutral / Toolbar</td></tr><tr><td>BTN-003</td><td>Icon Button</td><td>Dark Circle / Rounded</td></tr><tr><td>BTN-004</td><td>Activity CTA</td><td>Purple / Light Card</td></tr><tr><td>BTN-005</td><td>Generate Button</td><td>Primary Generation</td></tr><tr><td>BTN-006</td><td>Secondary Action</td><td>Dark Surface</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-3-input-generator">6.3 Input / Generator</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>结构</th></tr></thead><tbody><tr><td>INPUT-001</td><td>Prompt Composer</td><td>Text Area + Media + Actions</td></tr><tr><td>INPUT-002</td><td>Upload Reference</td><td>Icon / Trigger</td></tr><tr><td>INPUT-003</td><td>Random Magic</td><td>Utility Action</td></tr><tr><td>SELECT-001</td><td>Style Select</td><td>Pill Select</td></tr><tr><td>SELECT-002</td><td>Model Select</td><td>e.g. Wan 2.7</td></tr><tr><td>SELECT-003</td><td>Aspect Ratio</td><td>e.g. 3:4</td></tr><tr><td>SELECT-004</td><td>Count Select</td><td>e.g. 4 张</td></tr><tr><td>PICKER-001</td><td>Style Thumbnail Picker</td><td>Grid of visual presets</td></tr><tr><td>INPUT-004</td><td>Publish Title</td><td>Text Input</td></tr><tr><td>INPUT-005</td><td>Publish Content</td><td>Text Area</td></tr><tr><td>SELECT-005</td><td>Publish Activity</td><td>Activity Selector</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-4-data-display">6.4 Data Display</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>结构</th></tr></thead><tbody><tr><td>CARD-001</td><td>Project Card</td><td>Thumbnail + Type + Meta</td></tr><tr><td>CARD-002</td><td>Style Thumbnail</td><td>Image + Label + Selected State</td></tr><tr><td>CARD-003</td><td>Generation Result</td><td>Image + Status / Actions</td></tr><tr><td>CARD-004</td><td>Activity Card</td><td>Artwork + Title + Status + Time + CTA</td></tr><tr><td>CARD-005</td><td>Community Work Card</td><td>Media + Creator + Social Meta</td></tr><tr><td>MEDIA-001</td><td>Main Result Viewer</td><td>Large Media + Carousel</td></tr><tr><td>BADGE-001</td><td>AI Generated Badge</td><td>Overlay</td></tr><tr><td>STATUS-001</td><td>Activity Status</td><td>Dot / Text / State Surface</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-5-conversational-agent">6.5 Conversational Agent</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>结构</th></tr></thead><tbody><tr><td>AGENT-001</td><td>Agent Message</td><td>Avatar + Role + Message</td></tr><tr><td>AGENT-002</td><td>User Message</td><td>Message Bubble</td></tr><tr><td>AGENT-003</td><td>Agent Step</td><td>Role + Task + Progress + Result</td></tr><tr><td>AGENT-004</td><td>Agent Handoff</td><td>艺术总监 → IP 设计师 → 商品总监</td></tr><tr><td>AGENT-005</td><td>Option Response</td><td>轻量选择 / 确认动作</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-6-feedback-overlay">6.6 Feedback / Overlay</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>状态</th></tr></thead><tbody><tr><td>MODAL-001</td><td>Publish Modal</td><td>Default / Validation</td></tr><tr><td>MODAL-002</td><td>Image / Detail Overlay</td><td>Viewer</td></tr><tr><td>LOADING-001</td><td>Generation Loading</td><td>Unknown Visual</td></tr><tr><td>EMPTY-001</td><td>Empty Project</td><td>Unknown</td></tr><tr><td>ERROR-001</td><td>Generation Error</td><td>Unknown</td></tr><tr><td>TOAST-001</td><td>Operation Feedback</td><td>Unknown</td></tr></tbody></table></div>
+<hr>
+<h1 id="7-component-anatomy">7. Component Anatomy</h1>
+<h2 id="7-1-input-001-prompt-composer">7.1 INPUT-001 Prompt Composer</h2>
+<pre class="code"><code>PromptComposer
+├─ TextArea
+│  └─ Placeholder / Prompt
+├─ AttachmentArea
+│  ├─ UploadReference
+│  └─ SuggestedImage
+├─ UtilityActions
+│  └─ RandomMagic
+└─ SubmitArea
+   └─ GenerateCTA</code></pre>
+<h3 id="layout-constraints">Layout Constraints</h3>
+<ul><li>Width: <strong>Fill Container</strong>（Recommended）</li><li>Height: <strong>Hug / Min Height</strong></li><li>Text: Multi-line</li><li>Attachment: Optional</li><li>Suggested Image: Optional</li><li>Button: Fixed / Hug</li></ul>
+<h3 id="content-constraints">Content Constraints</h3>
+<ul><li>允许自然语言长提示词。</li><li>应支持中英文混排。</li><li>超长 Prompt 应滚动而非无限撑高（Recommended）。</li><li>不建议将模型 / 比例 / 张数全部塞入输入框内部。</li></ul>
+<hr>
+<h2 id="7-2-select-001-004-generator-select">7.2 SELECT-001～004 Generator Select</h2>
+<pre class="code"><code>GeneratorSelect
+├─ Optional Leading Icon
+├─ Label / Value
+└─ Chevron</code></pre>
+<p><strong>Observed</strong></p>
+<ul><li>深色胶囊 / 圆角矩形。</li><li>多个 Select 横向排列。</li><li>模型、比例、张数使用统一交互模式。</li></ul>
+<p><strong>Governance Candidate</strong></p>
+<ul><li>合并成统一 <code class="ic">Select / Compact / Dark</code> 组件，通过 <code class="ic">Icon</code> 与 <code class="ic">Value</code> Property 控制。</li></ul>
+<hr>
+<h2 id="7-3-card-004-activity-card">7.3 CARD-004 Activity Card</h2>
+<pre class="code"><code>ActivityCard
+├─ Artwork / Illustration
+├─ Title
+├─ StatusRow
+│  ├─ StatusDot
+│  └─ StatusText
+├─ Time / Result
+└─ CTA</code></pre>
+<h3 id="variants">Variants</h3>
+<ul><li><code class="ic">Submission</code></li><li><code class="ic">Ended</code></li><li><code class="ic">Awarded</code></li><li><code class="ic">Upcoming</code>（Recommended，未直接观察）</li></ul>
+<h3 id="observed-states">Observed States</h3>
+<ul><li>投稿中 + 剩余时间</li><li>已开奖 + 查看作品 / 状态信息</li></ul>
+<hr>
+<h2 id="7-4-media-001-result-viewer">7.4 MEDIA-001 Result Viewer</h2>
+<pre class="code"><code>ResultViewer
+├─ TopToolbar
+│  ├─ Back
+│  ├─ Settings
+│  ├─ Favorite
+│  ├─ Download
+│  ├─ Publish
+│  └─ Certificate
+├─ MainImage
+│  └─ AIGeneratedBadge
+├─ Prev / Next
+└─ Optional Filmstrip</code></pre>
+<h3 id="interaction">Interaction</h3>
+<ul><li>左右切图。</li><li>作品层级高于工具条。</li><li>动作分成“本地操作（下载）”“社区操作（发布）”“资产操作（存证）”。</li></ul>
+<hr>
+<h2 id="7-5-modal-001-publish-modal">7.5 MODAL-001 Publish Modal</h2>
+<pre class="code"><code>PublishModal
+├─ Preview
+├─ Form
+│  ├─ Title
+│  ├─ Content
+│  └─ ActivitySelector
+└─ Actions</code></pre>
+<h3 id="governance">Governance</h3>
+<ul><li>预览与表单两栏布局适合 Desktop。</li><li>Mobile 推荐改为上下结构 / Bottom Sheet；原站 Mobile 尚未验证。</li></ul>
+<hr>
+<h1 id="8-variant-size-state-property-matrix">8. Variant / Size / State / Property Matrix</h1>
+<h2 id="button">Button</h2>
+<h3 id="variant">Variant</h3>
+<pre class="code"><code>Primary
+Neutral Dark
+Ghost / Toolbar
+Activity</code></pre>
+<h3 id="size">Size</h3>
+<pre class="code"><code>S / M / L</code></pre>
+<h3 id="state">State</h3>
+<pre class="code"><code>Default
+Hover      = Not Measured
+Pressed    = Not Measured
+Focus      = Not Measured
+Disabled   = Not Measured
+Loading    = Not Measured</code></pre>
+<h3 id="properties">Properties</h3>
+<pre class="code"><code>LeadingIcon: Boolean
+TrailingIcon: Boolean
+Label: String
+FullWidth: Boolean
+Round: Boolean</code></pre>
+<hr>
+<h2 id="activitycard">ActivityCard</h2>
+<h3 id="variant-2">Variant</h3>
+<pre class="code"><code>Submission
+Awarded
+Ended</code></pre>
+<h3 id="properties-2">Properties</h3>
+<pre class="code"><code>Artwork
+Title
+Status
+StatusText
+Countdown
+CTA Label</code></pre>
+<h3 id="states">States</h3>
+<pre class="code"><code>Default
+Hover = Not Observed
+Disabled = N/A / Unknown</code></pre>
+<hr>
+<h2 id="stylethumbnail">StyleThumbnail</h2>
+<h3 id="states-2">States</h3>
+<pre class="code"><code>Default
+Hover = Unknown
+Selected = Observed
+Disabled = Unknown</code></pre>
+<h3 id="properties-3">Properties</h3>
+<pre class="code"><code>Image
+Label
+Selected</code></pre>
+<hr>
+<h1 id="9-frequency-coverage">9. Frequency &amp; Coverage</h1>
+<blockquote><p>因未能直接抓取全站 DOM，本节不输出虚构的组件计数。</p></blockquote>
+<div class="twrap"><table><thead><tr><th>Component</th><th>样本覆盖</th><th>分类</th></tr></thead><tbody><tr><td>Dark Pill Control</td><td>多个创作截图</td><td>Foundation Candidate</td></tr><tr><td>Rounded Media Card</td><td>创作 / 结果 / 活动</td><td>Foundation Candidate</td></tr><tr><td>Purple CTA</td><td>生成 / 活动</td><td>Product Common</td></tr><tr><td>Prompt Composer</td><td>创作页</td><td>Product Core</td></tr><tr><td>Agent Message</td><td>Agent 项目</td><td>Business Core</td></tr><tr><td>Activity Card</td><td>活动页</td><td>Business Component</td></tr><tr><td>Publish Modal</td><td>作品发布</td><td>Product Common</td></tr><tr><td>Result Toolbar</td><td>作品详情</td><td>Product Common</td></tr></tbody></table></div>
+<hr>
+<h1 id="10-token-candidate-clustering">10. Token Candidate Clustering</h1>
+<h2 id="10-1-radius">10.1 Radius</h2>
+<p>Observed / Estimated:</p>
+<pre class="code"><code>8 / 10 / 12 / 14 / 16 / 18 / 20+ / Pill</code></pre>
+<p>Recommended:</p>
+<pre class="code"><code>radius-xs   = 8px
+radius-sm   = 10px
+radius-md   = 12px
+radius-lg   = 16px
+radius-xl   = 20px
+radius-2xl  = 24px
+radius-full = 999px</code></pre>
+<p>Cluster Reason:</p>
+<ul><li>小控件集中 8–12。</li><li>媒体 / 活动卡集中 16–20。</li><li>Toolbar / CTA 大量 Pill。</li></ul>
+<p>Confidence：<strong>Medium</strong></p>
+<hr>
+<h2 id="10-2-spacing">10.2 Spacing</h2>
+<p>Recommended:</p>
+<pre class="code"><code>space-025 = 2px
+space-050 = 4px
+space-100 = 8px
+space-150 = 12px
+space-200 = 16px
+space-250 = 20px
+space-300 = 24px
+space-400 = 32px
+space-500 = 40px
+space-600 = 48px
+space-800 = 64px</code></pre>
+<p><strong>Inferred Base Grid</strong>：4pt / 8pt Hybrid   Confidence：<strong>Medium</strong></p>
+<hr>
+<h1 id="阶段-3-治理-design-system">阶段 3：治理 + Design System</h1>
+<h1 id="11-governed-color-system">11. Governed Color System</h1>
+<blockquote><p>以下是 <strong>Recommended</strong> Token，便于复刻。不是原站 CSS 变量。</p></blockquote>
+<h2 id="11-1-primitive">11.1 Primitive</h2>
+<pre class="code"><code>--gray-000: #FFFFFF;
+--gray-050: #F7F7FA;
+--gray-100: #E8E7ED;
+--gray-300: #B9B6C6;
+--gray-500: #787384;
+--gray-700: #3B3746;
+--gray-800: #292531;
+--gray-850: #24212F;
+--gray-900: #171719;
+--gray-950: #111113;
+
+--purple-400: #B86BFF;
+--purple-500: #9A5CFF;
+--purple-600: #7A54F8;
+
+--cyan-400: #62E9F4;
+--blue-500: #37A9F8;
+
+--pink-500: #FF5F86;
+--green-100: #D9F8DD;
+--green-500: #47C96C;</code></pre>
+<hr>
+<h2 id="11-2-semantic">11.2 Semantic</h2>
+<pre class="code"><code>--color-bg-canvas: var(--gray-950);
+--color-bg-workspace: var(--gray-900);
+--color-surface-default: var(--gray-850);
+--color-surface-raised: #302A45;
+--color-surface-light: var(--gray-000);
+
+--color-text-primary: var(--gray-050);
+--color-text-secondary: var(--gray-300);
+--color-text-muted: var(--gray-500);
+--color-text-on-light: #171719;
+
+--color-border-default: #3A3547;
+--color-border-subtle: #2B2832;
+
+--color-action-primary: var(--purple-500);
+--color-action-primary-hover: var(--purple-400);
+--color-action-primary-pressed: var(--purple-600);
+
+--color-status-live: var(--pink-500);
+--color-status-success: var(--green-500);</code></pre>
+<hr>
+<h2 id="11-3-component-tokens">11.3 Component Tokens</h2>
+<pre class="code"><code>--button-primary-bg: var(--color-action-primary);
+--button-primary-text: #FFFFFF;
+
+--button-dark-bg: #24212F;
+--button-dark-text: #F7F7FA;
+
+--select-bg: #24212F;
+--select-border: #353040;
+
+--activity-card-bg: #FFFFFF;
+--activity-card-text: #171719;
+
+--modal-bg: #302A45;
+--composer-bg: #1C1A20;</code></pre>
+<hr>
+<h1 id="12-typography-system">12. Typography System</h1>
+<h2 id="recommended-font-stack">Recommended Font Stack</h2>
+<pre class="code"><code>font-family:
+  Inter,
+  &quot;PingFang SC&quot;,
+  &quot;Microsoft YaHei&quot;,
+  &quot;Noto Sans CJK SC&quot;,
+  system-ui,
+  sans-serif;</code></pre>
+<blockquote><p>原站精确字体：<strong>Unknown</strong>。</p></blockquote>
+<h2 id="scale">Scale</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th>Usage</th></tr></thead><tbody><tr><td>display-sm</td><td style="text-align:right">28</td><td style="text-align:right">600</td><td style="text-align:right">36</td><td>大型工作区标题</td></tr><tr><td>heading-lg</td><td style="text-align:right">24</td><td style="text-align:right">600</td><td style="text-align:right">32</td><td>页面标题</td></tr><tr><td>heading-md</td><td style="text-align:right">20</td><td style="text-align:right">600</td><td style="text-align:right">28</td><td>模块标题</td></tr><tr><td>heading-sm</td><td style="text-align:right">18</td><td style="text-align:right">600</td><td style="text-align:right">26</td><td>卡片标题</td></tr><tr><td>body-md</td><td style="text-align:right">16</td><td style="text-align:right">400</td><td style="text-align:right">24</td><td>正文</td></tr><tr><td>body-sm</td><td style="text-align:right">14</td><td style="text-align:right">400</td><td style="text-align:right">22</td><td>控件 / 内容</td></tr><tr><td>label-md</td><td style="text-align:right">14</td><td style="text-align:right">500</td><td style="text-align:right">20</td><td>Button / Select</td></tr><tr><td>caption</td><td style="text-align:right">12</td><td style="text-align:right">400</td><td style="text-align:right">18</td><td>状态 / Meta</td></tr></tbody></table></div>
+<h3 id="typography-principles">Typography Principles</h3>
+<ol><li>UI 文本保持克制，不与潮玩作品抢视觉。</li><li>作品 / 活动视觉中的装饰字体视为图片资产。</li><li>关键动作通过颜色和容器强调，不靠超大字号。</li></ol>
+<hr>
+<h1 id="13-spacing-system">13. Spacing System</h1>
+<pre class="code"><code>2 / 4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 64</code></pre>
+<h2 id="recommended-usage">Recommended Usage</h2>
+<div class="twrap"><table><thead><tr><th>Context</th><th>Token</th></tr></thead><tbody><tr><td>Icon 与 Label</td><td>8</td></tr><tr><td>Compact Controls</td><td>8 / 12</td></tr><tr><td>Card 内部</td><td>16 / 20</td></tr><tr><td>Modal 区域</td><td>24</td></tr><tr><td>Section</td><td>32 / 40</td></tr><tr><td>Major Page Region</td><td>48 / 64</td></tr></tbody></table></div>
+<hr>
+<h1 id="14-radius-border-elevation">14. Radius / Border / Elevation</h1>
+<h2 id="radius">Radius</h2>
+<pre class="code"><code>xs 8
+sm 10
+md 12
+lg 16
+xl 20
+2xl 24
+full 999</code></pre>
+<h2 id="border">Border</h2>
+<pre class="code"><code>border-width-default = 1px
+border-width-focus   = 2px (Recommended)</code></pre>
+<h2 id="elevation">Elevation</h2>
+<p>妙呀工作区不应依赖重阴影。</p>
+<pre class="code"><code>elevation-0 = none
+elevation-1 = subtle border / surface shift
+elevation-2 = modal / popover only</code></pre>
+<hr>
+<h1 id="15-grid-layout">15. Grid &amp; Layout</h1>
+<h2 id="desktop-app-shell-recommended-from-observed-structure">Desktop App Shell（Recommended from Observed Structure）</h2>
+<pre class="code"><code>Viewport: 1280–1920
+Sidebar: 64–88px compact rail 或 160–220px expanded
+Main: Fill
+Right Inspector / History: 280–360px optional
+Content Max Width: 场景决定，不建议 Landing-style 固定 1200px</code></pre>
+<h2 id="workspace-pattern">Workspace Pattern</h2>
+<pre class="code"><code>Navigation
++
+Creation / Conversation
++
+Media Preview / Parameter Area</code></pre>
+<h3 id="关键原则">关键原则</h3>
+<ul><li>工具型页面优先 Fill，而不是窄内容居中。</li><li>结果详情优先“媒体居中 + 工具悬浮 / 顶部工具条”。</li><li>活动 / 社区可以使用更传统的 Card Grid。</li></ul>
+<hr>
+<h1 id="16-responsive-system">16. Responsive System</h1>
+<blockquote><p><strong>原站 Mobile 行为未验证</strong>。以下全部是 Recommended。</p></blockquote>
+<pre class="code"><code>&gt;= 1440  Desktop XL
+1280–1439 Desktop
+1024–1279 Compact Desktop
+768–1023 Tablet
+&lt; 768 Mobile</code></pre>
+<h3 id="recommended-changes">Recommended Changes</h3>
+<h4 id="desktop-tablet">Desktop → Tablet</h4>
+<ul><li>Sidebar 收缩为 Icon Rail。</li><li>右侧 Inspector 转 Drawer。</li><li>Select 参数支持 Wrap。</li><li>Result Toolbar 保持一行，低优先级动作进入 More。</li></ul>
+<h4 id="tablet-mobile">Tablet → Mobile</h4>
+<ul><li>Prompt Composer 固定底部或进入单独创作页。</li><li>Agent 对话单列。</li><li>媒体预览全宽。</li><li>Publish Modal → Bottom Sheet / Full-height Sheet。</li><li>Activity Grid → 单列。</li><li>顶部 Action 保留返回 + 主动作，其余进入 overflow menu。</li></ul>
+<hr>
+<h1 id="17-icon-system">17. Icon System</h1>
+<p><strong>Observed</strong></p>
+<ul><li>Toolbar 大量使用单色功能图标。</li><li>Icon 置于 Dark Pill / Dark Circle 中。</li><li>常见语义：Back / Settings / Favorite / Download / Publish / Certify / Chevron。</li></ul>
+<p><strong>Recommended</strong></p>
+<pre class="code"><code>Icon 16 = compact inline
+Icon 20 = control default
+Icon 24 = toolbar
+Icon 32 = featured / empty
+Stroke = 1.5–2px</code></pre>
+<p>图标颜色优先继承：</p>
+<pre class="code"><code>currentColor</code></pre>
+<hr>
+<h1 id="18-image-media-language">18. Image / Media Language</h1>
+<h2 id="observed">Observed</h2>
+<ul><li>图片是核心信息，不是装饰。</li><li>潮玩形象多为高完成度 3D / 2.5D / 插画。</li><li>Thumbnail 常使用近方形 / 3:4。</li><li>大结果图使用中大圆角。</li><li>活动 Banner 使用品牌化 3D 字与卡通场景。</li></ul>
+<h2 id="recommended">Recommended</h2>
+<pre class="code"><code>media-square = 1:1
+media-portrait = 3:4
+media-banner = 16:5 / 16:6</code></pre>
+<h3 id="rule">Rule</h3>
+<p>不可把活动 Banner 的高饱和配色复制到所有工具面板，否则会破坏“壳层克制、内容高饱和”的信息层级。</p>
+<hr>
+<h1 id="19-interaction-language">19. Interaction Language</h1>
+<h2 id="observed-2">Observed</h2>
+<pre class="code"><code>Select
+Tab Switch
+Media Select
+Agent Confirm / Continue
+Carousel Prev / Next
+Publish
+Download
+Favorite
+Activity Join</code></pre>
+<h2 id="inferred-principle">Inferred Principle</h2>
+<pre class="code"><code>Low-friction Actions
++
+High-visibility Media Feedback
++
+Conversation-led Progression
++
+Compact Parameter Controls</code></pre>
+<h3 id="unknown">Unknown</h3>
+<ul><li>Hover 动画</li><li>Pressed 动画</li><li>Easing</li><li>Transition Duration</li><li>Drag interaction</li><li>Keyboard shortcuts</li></ul>
+<hr>
+<h1 id="20-motion-system">20. Motion System</h1>
+<p>由于没有真实运行页面录像 / DOM：</p>
+<pre class="code"><code>motion-fast   = Unknown
+motion-normal = Unknown
+motion-slow   = Unknown</code></pre>
+<h3 id="recommended-2">Recommended</h3>
+<pre class="code"><code>--motion-fast: 120ms;
+--motion-normal: 180ms;
+--motion-slow: 260ms;
+
+--ease-standard: cubic-bezier(.2,.8,.2,1);</code></pre>
+<p>用途：</p>
+<ul><li>Hover / Press：120ms</li><li>Select / Tab：180ms</li><li>Modal / Drawer：260ms</li><li>图片生成 Skeleton / Progress：独立处理</li></ul>
+<hr>
+<h1 id="21-content-design">21. Content Design</h1>
+<h2 id="tone">Tone</h2>
+<pre class="code"><code>Direct
++
+Creative
++
+Friendly
++
+Low-technical-barrier</code></pre>
+<h3 id="observed-examples">Observed Examples</h3>
+<ul><li>“随机魔法”</li><li>“好图推荐”</li><li>“生成图片”</li><li>“立即参与”</li><li>“发布”</li><li>“存证申请”</li></ul>
+<h3 id="guideline">Guideline</h3>
+<ol><li>避免暴露底层模型术语过多。</li><li>将复杂设计能力包装成动作型词语。</li><li>对新手给推荐选项而非强制填写专业参数。</li><li>Agent 角色应体现专业分工，但文案不要变成行业术语堆积。</li></ol>
+<hr>
+<h1 id="22-pattern-library">22. Pattern Library</h1>
+<h2 id="pattern-a-prompt-to-image">Pattern A：Prompt-to-Image</h2>
+<pre class="code"><code>Prompt
++ Reference
++ Random Magic
++ Parameters
++ Generate
++ Result Grid</code></pre>
+<h2 id="pattern-b-agent-guided-ip-creation">Pattern B：Agent-guided IP Creation</h2>
+<pre class="code"><code>User Idea
+→ Art Director
+→ Style Confirmation
+→ IP Designer
+→ Main Character
+→ Three-view
+→ Product Director
+→ Merchandise</code></pre>
+<h2 id="pattern-c-work-publishing">Pattern C：Work Publishing</h2>
+<pre class="code"><code>Result Detail
+→ Publish
+→ Preview + Metadata
+→ Activity Binding
+→ Submit</code></pre>
+<h2 id="pattern-d-community-discovery">Pattern D：Community Discovery</h2>
+<pre class="code"><code>Discover
+→ Recommend / Follow / Activity
+→ Card Feed
+→ Detail
+→ Like / Comment / Follow</code></pre>
+<h2 id="pattern-e-activity-participation">Pattern E：Activity Participation</h2>
+<pre class="code"><code>Activity List
+→ Status
+→ Activity Detail
+→ Join
+→ Submit Work
+→ Countdown / Result</code></pre>
+<hr>
+<h1 id="23-page-templates">23. Page Templates</h1>
+<h2 id="creation-workspace">Creation Workspace</h2>
+<pre class="code"><code>App Nav
++ Main Composer
++ Parameters
++ Recent Projects</code></pre>
+<h2 id="agent-project">Agent Project</h2>
+<pre class="code"><code>Project Header
++ Agent Conversation
++ Generation Result
++ Iteration Actions</code></pre>
+<h2 id="result-detail">Result Detail</h2>
+<pre class="code"><code>Top Toolbar
++ Main Media
++ Prev / Next
++ Optional Asset Rail</code></pre>
+<h2 id="discover-activity">Discover / Activity</h2>
+<pre class="code"><code>Nav
++ Category Tabs
++ Feature Banner
++ Card Grid</code></pre>
+<h2 id="publish">Publish</h2>
+<pre class="code"><code>Media Preview
++ Metadata Form
++ Activity Selector
++ Primary CTA</code></pre>
+<hr>
+<h1 id="24-governance-rules">24. Governance Rules</h1>
+<div class="twrap"><table><thead><tr><th>Object</th><th>Action</th><th>Reason</th></tr></thead><tbody><tr><td>模型 / 比例 / 张数 Select</td><td>Merge</td><td>结构和交互高度一致</td></tr><tr><td>Toolbar Dark Buttons</td><td>Merge</td><td>图标 + 文本差异可由 Property 控制</td></tr><tr><td>Activity CTA / Generate CTA</td><td>Same Base + Semantic Variant</td><td>交互都是 Primary Action，但 Surface 语境不同</td></tr><tr><td>Style Thumbnail / Work Thumbnail</td><td>Split</td><td>前者为选择器，后者为内容卡</td></tr><tr><td>Activity Card / Work Card</td><td>Split</td><td>信息模型与状态模型明显不同</td></tr><tr><td>Agent Role Messages</td><td>Same Base + Role Variant</td><td>结构一致、角色语义不同</td></tr><tr><td>Work Area Surface / Activity Light Card</td><td>Do Not Merge Visual Token</td><td>两个产品区域的语义不同</td></tr><tr><td>Banner Artwork Color</td><td>Do Not Tokenize as UI Color</td><td>属于媒体资产而非系统色</td></tr></tbody></table></div>
+<hr>
+<h1 id="25-design-system-debt-风险">25. Design System Debt / 风险</h1>
+<blockquote><p>以下主要是“复刻时的治理风险”，不是对原站源码的断言。</p></blockquote>
+<div class="twrap"><table><thead><tr><th>Issue</th><th>Risk</th><th>Action</th></tr></thead><tbody><tr><td>深灰 / 深紫可能存在大量近似值</td><td>Token 漂移</td><td>Normalize 成 3–4 个 Surface</td></tr><tr><td>Pill 控件较多</td><td>容易出现半径漂移</td><td>统一 radius-full 与 compact height</td></tr><tr><td>活动页与工作区风格差异大</td><td>容易错误“强行统一”</td><td>保留两种语境，通过 Semantic Token 统一底层</td></tr><tr><td>缩略图风格多样</td><td>不应从内容图片取 UI 色</td><td>Content / UI 分层</td></tr><tr><td>Agent / DIY 两套工作流</td><td>容易做成两套重复控件</td><td>公共 Input / Select / Media 组件复用</td></tr><tr><td>状态视觉资料不足</td><td>AI 容易脑补 Hover / Error</td><td>所有未观察状态必须标记 Not Observed</td></tr></tbody></table></div>
+<hr>
+<h1 id="26-design-principles">26. Design Principles</h1>
+<h3 id="01-内容比工具壳更亮">01 内容比工具壳更亮</h3>
+<p><strong>Evidence</strong>：深色工作区承托高饱和潮玩图片。   Confidence：High</p>
+<h3 id="02-创作入口优先-而非设置入口优先">02 创作入口优先，而非设置入口优先</h3>
+<p><strong>Evidence</strong>：首页直接进入创作，视觉焦点为 Prompt。   Confidence：High</p>
+<h3 id="03-复杂专业流程通过-agent-角色拆解">03 复杂专业流程通过 Agent 角色拆解</h3>
+<p><strong>Evidence</strong>：艺术总监、IP 设计师、商品总监。   Confidence：High</p>
+<h3 id="04-参数选择应-compact-不占据画布">04 参数选择应 Compact，不占据画布</h3>
+<p><strong>Evidence</strong>：模型、比例、数量等以小型 Select 横向排列。   Confidence：High</p>
+<h3 id="05-媒体对象使用大圆角-控件使用-pill">05 媒体对象使用大圆角，控件使用 Pill</h3>
+<p><strong>Evidence</strong>：结果图片、活动卡、工具条截图。   Confidence：Medium</p>
+<h3 id="06-工具区中性色-品牌感交给作品和活动">06 工具区中性色，品牌感交给作品和活动</h3>
+<p><strong>Evidence</strong>：工作区深色中性；活动和作品高饱和。   Confidence：High</p>
+<h3 id="07-社区是创作链路的一部分-不是附属信息流">07 社区是创作链路的一部分，不是附属信息流</h3>
+<p><strong>Evidence</strong>：作品可直接发布、活动投稿、发现互动。   Confidence：High</p>
+<h3 id="08-结果页动作按-使用-分发-资产化-分组">08 结果页动作按“使用 / 分发 / 资产化”分组</h3>
+<p><strong>Evidence</strong>：下载、发布、存证同时存在。   Confidence：High</p>
+<h3 id="09-不把活动物料字体当-ui-字体">09 不把活动物料字体当 UI 字体</h3>
+<p><strong>Evidence</strong>：活动 Banner 的 3D 字形明显属于 Graphic Asset。   Confidence：High</p>
+<h3 id="10-未验证状态不补全">10 未验证状态不补全</h3>
+<p><strong>Evidence</strong>：当前无官网 DOM / 动画实测。   Confidence：High</p>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4：Figma / Code / Playground</h1>
+<h1 id="27-figma-architecture">27. Figma Architecture</h1>
+<pre class="code"><code>00 Foundations
+├─ Color
+├─ Type
+├─ Space
+├─ Radius
+├─ Border
+├─ Icon
+└─ Motion
+
+01 Primitives
+├─ Button
+├─ IconButton
+├─ Select
+├─ Input
+├─ TextArea
+├─ Tabs
+├─ Badge
+└─ Avatar
+
+02 Media
+├─ MediaCard
+├─ Thumbnail
+├─ ResultViewer
+└─ Artwork
+
+03 Creation
+├─ PromptComposer
+├─ GeneratorControls
+├─ StylePicker
+├─ ProjectCard
+└─ GenerationResult
+
+04 Agent
+├─ AgentMessage
+├─ UserMessage
+├─ AgentStep
+└─ AgentHandoff
+
+05 Community
+├─ WorkCard
+├─ DiscoverTabs
+├─ ActivityCard
+└─ ActivityBanner
+
+06 Overlay
+├─ PublishModal
+├─ Drawer
+├─ Tooltip
+└─ Toast
+
+07 Templates
+├─ CreationWorkspace
+├─ AgentProject
+├─ ResultDetail
+├─ Discover
+└─ Activity</code></pre>
+<hr>
+<h1 id="28-figma-component-schema">28. Figma Component Schema</h1>
+<h2 id="button-2">Button</h2>
+<pre class="code"><code>Component Set: Button
+
+Properties:
+Variant:
+- Primary
+- NeutralDark
+- Ghost
+- Activity
+
+Size:
+- S
+- M
+- L
+
+State:
+- Default
+- Hover
+- Pressed
+- Focused
+- Disabled
+- Loading
+
+LeadingIcon:
+- Boolean
+
+TrailingIcon:
+- Boolean
+
+Label:
+- Text
+
+FullWidth:
+- Boolean</code></pre>
+<blockquote><p>Hover / Pressed / Focused 的视觉值是治理建议，不代表已观察原站。</p></blockquote>
+<hr>
+<h2 id="select">Select</h2>
+<pre class="code"><code>Component Set: Select
+
+Properties:
+Theme = Dark / Light
+Size = S / M
+State = Default / Open / Selected / Disabled
+LeadingIcon = Boolean
+Label = Text
+Chevron = Boolean</code></pre>
+<hr>
+<h2 id="activitycard-2">ActivityCard</h2>
+<pre class="code"><code>Component Set: ActivityCard
+
+Properties:
+Status = Submission / Awarded / Ended
+Artwork = Instance Swap
+Title = Text
+Meta = Text
+CTA = Text
+CTA Visible = Boolean</code></pre>
+<hr>
+<h2 id="agentmessage">AgentMessage</h2>
+<pre class="code"><code>Component Set: AgentMessage
+
+Properties:
+Role = ArtDirector / IPDesigner / ProductDirector / System
+State = Default / Thinking / Generated
+Avatar = Instance Swap
+Name = Text
+Content = Text
+Action = Boolean</code></pre>
+<hr>
+<h1 id="29-figma-auto-layout">29. Figma Auto Layout</h1>
+<h2 id="button-3">Button</h2>
+<pre class="code"><code>Direction: Horizontal
+Width: Hug / Fill
+Height: Fixed
+Padding X: 12 / 16 / 20
+Padding Y: 8 / 10 / 12
+Gap: 8
+Alignment: Center
+Radius: Full</code></pre>
+<h2 id="generator-controls">Generator Controls</h2>
+<pre class="code"><code>Direction: Horizontal
+Width: Fill
+Wrap: True
+Gap: 8–12
+Alignment: Center</code></pre>
+<h2 id="activity-grid">Activity Grid</h2>
+<pre class="code"><code>Desktop: 2–3 columns
+Tablet: 2 columns
+Mobile: 1 column
+Gap: 16–24</code></pre>
+<h2 id="publish-modal">Publish Modal</h2>
+<pre class="code"><code>Desktop:
+Direction: Horizontal
+Preview: Fixed / 40%
+Form: Fill
+
+Mobile:
+Direction: Vertical
+Preview: Fill
+Form: Fill</code></pre>
+<hr>
+<h1 id="30-figma-variables-mapping">30. Figma Variables Mapping</h1>
+<h2 id="color-variables">Color Variables</h2>
+<pre class="code"><code>color/bg/canvas
+color/bg/workspace
+color/surface/default
+color/surface/raised
+color/surface/light
+
+color/text/primary
+color/text/secondary
+color/text/muted
+color/text/on-light
+
+color/border/default
+color/action/primary
+color/status/live
+color/status/success</code></pre>
+<h2 id="number-variables">Number Variables</h2>
+<pre class="code"><code>space/025 = 2
+space/050 = 4
+space/100 = 8
+space/150 = 12
+space/200 = 16
+space/250 = 20
+space/300 = 24
+space/400 = 32
+space/600 = 48
+
+radius/xs = 8
+radius/sm = 10
+radius/md = 12
+radius/lg = 16
+radius/xl = 20
+radius/full = 999</code></pre>
+<hr>
+<h1 id="31-naming-convention">31. Naming Convention</h1>
+<pre class="code"><code>Button / Primary / M
+Button / NeutralDark / M
+
+Select / Generator / Model
+Select / Generator / Ratio
+Select / Generator / Count
+
+Card / Activity / Submission
+Card / Activity / Awarded
+
+Agent / Message / ArtDirector
+Agent / Message / IPDesigner
+Agent / Message / ProductDirector
+
+Media / Result / Portrait
+Modal / Publish / Default</code></pre>
+<p>Token：</p>
+<pre class="code"><code>color/bg/canvas
+color/surface/raised
+color/action/primary
+space/200
+radius/lg
+motion/normal</code></pre>
+<hr>
+<h1 id="32-code-mapping">32. Code Mapping</h1>
+<h2 id="css-variables">CSS Variables</h2>
+<pre class="code"><code>:root {
+  --my-bg-canvas: #111113;
+  --my-bg-workspace: #171719;
+  --my-surface-default: #24212F;
+  --my-surface-raised: #302A45;
+
+  --my-text-primary: #F7F7FA;
+  --my-text-secondary: #B9B6C6;
+  --my-border: #3A3547;
+
+  --my-primary: #9A5CFF;
+  --my-primary-hover: #B86BFF;
+  --my-primary-pressed: #7A54F8;
+
+  --my-radius-sm: 10px;
+  --my-radius-md: 12px;
+  --my-radius-lg: 16px;
+  --my-radius-xl: 20px;
+  --my-radius-full: 999px;
+
+  --my-space-1: 4px;
+  --my-space-2: 8px;
+  --my-space-3: 12px;
+  --my-space-4: 16px;
+  --my-space-5: 20px;
+  --my-space-6: 24px;
+  --my-space-8: 32px;
+}</code></pre>
+<h2 id="react-props-recommended">React Props（Recommended）</h2>
+<pre class="code"><code>type ButtonProps = {
+  variant: 'primary' | 'neutralDark' | 'ghost' | 'activity';
+  size: 's' | 'm' | 'l';
+  loading?: boolean;
+  disabled?: boolean;
+  leadingIcon?: React.ReactNode;
+  trailingIcon?: React.ReactNode;
+  fullWidth?: boolean;
+  children: React.ReactNode;
+};</code></pre>
+<pre class="code"><code>type GeneratorSelectProps = {
+  kind: 'style' | 'model' | 'ratio' | 'count';
+  value: string;
+  icon?: React.ReactNode;
+  disabled?: boolean;
+};</code></pre>
+<pre class="code"><code>type ActivityCardProps = {
+  status: 'submission' | 'awarded' | 'ended';
+  title: string;
+  artwork: string;
+  meta?: string;
+  ctaLabel?: string;
+};</code></pre>
+<hr>
+<h1 id="33-tailwind-mapping-recommended">33. Tailwind Mapping（Recommended）</h1>
+<pre class="code"><code>theme: {
+  extend: {
+    colors: {
+      my: {
+        canvas: '#111113',
+        workspace: '#171719',
+        surface: '#24212F',
+        raised: '#302A45',
+        primary: '#9A5CFF',
+        text: '#F7F7FA',
+        muted: '#B9B6C6'
+      }
+    },
+    borderRadius: {
+      'my-sm': '10px',
+      'my-md': '12px',
+      'my-lg': '16px',
+      'my-xl': '20px'
+    }
+  }
+}</code></pre>
+<hr>
+<h1 id="34-component-playground">34. Component Playground</h1>
+<h2 id="playground-controls">Playground Controls</h2>
+<h3 id="button-4">Button</h3>
+<pre class="code"><code>Variant
+Size
+State
+Label
+Leading Icon
+Trailing Icon
+Full Width
+Theme</code></pre>
+<h3 id="prompt-composer">Prompt Composer</h3>
+<pre class="code"><code>Prompt Length
+Attachment Count
+Random Magic Visible
+Suggested Images Visible
+Generate Disabled
+Loading
+Language
+Width</code></pre>
+<h3 id="activity-card">Activity Card</h3>
+<pre class="code"><code>Status
+Title Length
+Countdown
+Artwork
+CTA Visible
+CTA Label
+Width</code></pre>
+<h3 id="agent-message">Agent Message</h3>
+<pre class="code"><code>Role
+Thinking
+Text Length
+Generated Media
+Action Count
+Language</code></pre>
+<hr>
+<h1 id="35-component-overview-page">35. Component Overview Page</h1>
+<p>必须平铺：</p>
+<pre class="code"><code>Button
+- All Variants
+- All Sizes
+- All States
+
+Select
+- Style / Model / Ratio / Count
+- Closed / Open / Selected / Disabled
+
+ActivityCard
+- Submission
+- Awarded
+- Ended
+
+AgentMessage
+- ArtDirector
+- IPDesigner
+- ProductDirector
+- Thinking
+- Result
+
+PromptComposer
+- Empty
+- Short Prompt
+- Long Prompt
+- With Reference
+- Loading</code></pre>
+<hr>
+<h1 id="36-stress-test">36. Stress Test</h1>
+<h2 id="必测">必测</h2>
+<pre class="code"><code>短中文
+超长中文
+英文
+中英混排
+数字 / 比例
+4:3 / 3:4 / 1:1
+
+No Icon
+Leading Icon
+Two Icons
+
+Loading
+Disabled
+Error
+
+320px
+375px
+768px
+1024px
+1280px
+1440px
+1920px</code></pre>
+<h2 id="localization">Localization</h2>
+<p>当前公开产品主要为简体中文。</p>
+<p>Recommended：</p>
+<ul><li>文本容器至少预留 30% expansion。</li><li>Button 不使用固定文字宽度。</li><li>Select Value 允许 Truncate。</li><li>Agent 名称与角色标签避免写死像素宽度。</li><li>RTL 当前无产品证据，标记 Unknown。</li></ul>
+<hr>
+<h1 id="37-accessibility-qa">37. Accessibility QA</h1>
+<h2 id="必须补足的开发规范">必须补足的开发规范</h2>
+<ol><li>所有 IconButton 必须有 <code class="ic">aria-label</code>。</li><li>深色 Surface 上次级文字对比度至少满足 WCAG AA。</li><li>紫色 CTA 上白字需验证对比度。</li><li>Keyboard Focus 不可只依赖颜色变化。</li><li>图片需要 alt；纯装饰活动插画 <code class="ic">alt=&quot;&quot;</code>。</li><li>Carousel 左右按钮至少 44×44 交互热区（Recommended）。</li><li>Modal 支持 Focus Trap 与 Escape。</li><li>生成过程必须有可读的 Loading / Progress 文本，不可只有动画。</li></ol>
+<hr>
+<h1 id="38-design-dna-10-条复刻规则">38. Design DNA — 10 条复刻规则</h1>
+<h2 id="01-color">01 Color</h2>
+<p>工作区用近黑 + 深紫灰；高饱和颜色只给主要动作、潮玩图片与活动物料。</p>
+<h2 id="02-typography">02 Typography</h2>
+<p>UI 使用中性无衬线；3D / 软糖 / 云朵字只存在于品牌图形资产，不进入 UI Type Scale。</p>
+<h2 id="03-spacing">03 Spacing</h2>
+<p>以 4 / 8pt 混合节奏组织，组件内部紧凑，模块间明显放大。</p>
+<h2 id="04-radius">04 Radius</h2>
+<p>工具控件 10–12；媒体卡 16–20；Toolbar / CTA 大量使用 Pill。</p>
+<h2 id="05-layout">05 Layout</h2>
+<p>创作页使用工作区 Fill Layout，不套传统 Landing Page 的固定窄容器。</p>
+<h2 id="06-component">06 Component</h2>
+<p>Select、Button、Media Card 必须高复用；Agent、Activity 属于业务组合组件。</p>
+<h2 id="07-interaction">07 Interaction</h2>
+<p>创作流程尽量让用户“输入一句话或点一次选择”继续推进，复杂判断交给 Agent。</p>
+<h2 id="08-motion">08 Motion</h2>
+<p>动效应服务状态变化，不应抢过生成作品；原站具体参数待实测。</p>
+<h2 id="09-content">09 Content</h2>
+<p>动作词短、友好、可理解：“随机魔法 / 生成 / 发布 / 立即参与 / 存证申请”。</p>
+<h2 id="10-brand">10 Brand</h2>
+<p>品牌感主要由潮玩作品、活动海报与社区内容建立，工具外壳保持中性专业。</p>
+<hr>
+<h1 id="39-reconstruction-sheet">39. Reconstruction Sheet</h1>
+<div class="twrap"><table><thead><tr><th>项</th><th>Recommended / Observed</th></tr></thead><tbody><tr><td>Canvas</td><td><code class="ic">#111113</code> ±</td></tr><tr><td>Workspace</td><td><code class="ic">#171719</code> ±</td></tr><tr><td>Surface</td><td><code class="ic">#24212F</code> ±</td></tr><tr><td>Raised Surface</td><td><code class="ic">#302A45</code> ±</td></tr><tr><td>Primary</td><td>Purple <code class="ic">#9A5CFF</code> ±</td></tr><tr><td>Text Primary</td><td><code class="ic">#F7F7FA</code></td></tr><tr><td>Text Secondary</td><td><code class="ic">#B9B6C6</code></td></tr><tr><td>Border</td><td><code class="ic">#3A3547</code></td></tr><tr><td>Grid</td><td>Workspace Fill</td></tr><tr><td>Base Spacing</td><td>4 / 8pt Hybrid</td></tr><tr><td>Radius Small</td><td>10px</td></tr><tr><td>Radius Medium</td><td>12px</td></tr><tr><td>Radius Large</td><td>16px</td></tr><tr><td>Radius Media</td><td>20px</td></tr><tr><td>Radius Pill</td><td>999px</td></tr><tr><td>Button Height</td><td>36–44px Recommended</td></tr><tr><td>Select Height</td><td>36–40px Visual Estimate</td></tr><tr><td>Toolbar Icon</td><td>20–24px Recommended</td></tr><tr><td>Card Gap</td><td>16–24px</td></tr><tr><td>Section Gap</td><td>32–48px</td></tr><tr><td>Body</td><td>14–16px</td></tr><tr><td>Heading</td><td>18–24px</td></tr><tr><td>Motion</td><td>120 / 180 / 260ms Recommended</td></tr><tr><td>Desktop</td><td>1280+</td></tr><tr><td>Tablet</td><td>768–1023 Recommended</td></tr><tr><td>Mobile</td><td>&lt;768 Recommended</td></tr></tbody></table></div>
+<hr>
+<h1 id="40-目标-activity-431-专项记录">40. 目标 Activity 431 专项记录</h1>
+<p>目标 URL：</p>
+<pre class="code"><code>https://www.miaoyaai.cn/activityDetail?activityId=431</code></pre>
+<p>目前确认：</p>
+<ul><li>用户提供链接从 <code class="ic">/login</code> 回跳到该详情页。</li><li>妙呀产品存在独立“活动”Tab、活动卡、活动状态、参与 CTA。</li><li>活动列表视觉使用深色页面壳 + 亮色活动卡 / Banner。</li><li>可观察状态至少包括“投稿中”“已开奖”。</li></ul>
+<p>当前 Unknown：</p>
+<pre class="code"><code>Activity 431 标题
+活动 Hero
+活动规则
+活动时间
+报名条件
+投稿字段
+奖励
+参与人数
+倒计时
+按钮状态
+已登录 / 未登录差异
+移动端布局
+Hover / Focus / Disabled</code></pre>
+<p><strong>不得</strong>将其他公开活动卡内容替代为 Activity 431 本身。</p>
+<hr>
+<h1 id="41-下一轮实测清单">41. 下一轮实测清单</h1>
+<p>如果后续浏览器能直接进入已登录的妙呀，可继续补齐：</p>
+<ol><li>登录页 DOM / CSS。</li><li>Activity 431 完整截图与 DOM。</li><li>所有控件 Computed Style。</li><li>CSS Variables / Design Token 线索。</li><li>Font Family / Font Weight。</li><li>Hover / Press / Focus / Disabled。</li><li>Skeleton / Loading / Error。</li><li>动画 Duration / Easing。</li><li>Desktop 1440 / 1280 / 1024。</li><li>Mobile 390 / 375。</li><li>社区卡 / 评论 / 关注。</li><li>Publish Modal 校验错误。</li><li>存证全流程。</li><li>空项目 / 无作品 / 网络错误。</li></ol>
+<hr>
+<h1 id="42-source-register">42. Source Register</h1>
+<blockquote><p>本文并未将第三方描述当成绝对事实；视觉与功能至少需要截图或多个来源交叉验证。</p></blockquote>
+<h2 id="primary-target">Primary Target</h2>
+<ul><li><code class="ic">https://www.miaoyaai.cn/</code></li><li>用户提供登录 → Activity 431 回跳链接。</li></ul>
+<h2 id="public-product-test-screenshots">Public Product Test / Screenshots</h2>
+<ul><li>苏米客：<code class="ic">阿里妙呀：全球首个潮玩AI设计平台内测</code><ul><li><a href="https://www.xmsumi.com/detail/3480" target="_blank" rel="noopener">https://www.xmsumi.com/detail/3480</a></li><li>覆盖：创作首页、随机魔法、最近项目、Agent、DIY、结果、发布、存证、发现。</li></ol></li><li>映技派：<code class="ic">妙呀：全球首个潮玩创作者AI设计平台</code><ul><li><a href="https://www.yjpoo.com/site/miaoyaai.html" target="_blank" rel="noopener">https://www.yjpoo.com/site/miaoyaai.html</a></li><li>覆盖：活动列表与活动卡截图。</li></ol></li></ul>
+<h2 id="public-product-description-cross-check">Public Product Description / Cross-check</h2>
+<ul><li>AI 智习室：妙呀<ul><li><a href="https://aizxs.com/tool/miaoya" target="_blank" rel="noopener">https://aizxs.com/tool/miaoya</a></li></ol></li><li>AI 工具箱：妙呀<ul><li><a href="https://ai-kit.cn/sites/17826.html" target="_blank" rel="noopener">https://ai-kit.cn/sites/17826.html</a></li></ol></li><li>OpenI：妙呀<ul><li><a href="https://openi.cn/sites/317528.html" target="_blank" rel="noopener">https://openi.cn/sites/317528.html</a></li></ol></li><li>AITOP100：妙呀<ul><li><a href="https://www.aitop100.cn/miaoyaai-cn" target="_blank" rel="noopener">https://www.aitop100.cn/miaoyaai-cn</a></li></ol></li></ul>
+<hr>
+<h1 id="43-最终结论">43. 最终结论</h1>
+<p>妙呀当前可提炼为两层设计系统：</p>
+<pre class="code"><code>A. Creative Tool Shell
+近黑画布
++ 深紫灰 Surface
++ Compact Pill Controls
++ Prompt / Agent / Media Workflow
+
+B. Toy Content &amp; Community Layer
+高饱和潮玩作品
++ 3D / 卡通活动物料
++ 白 / 彩色活动卡
++ 紫色 CTA</code></pre>
+<p>治理时不能把这两层强行压成同一种视觉：</p>
+<ul><li><strong>工具壳负责效率、聚焦与可读性。</strong></li><li><strong>潮玩内容负责品牌、情绪与吸引力。</strong></li></ul>
+<p>二者通过统一的 Radius、Spacing、Typography、Button、Select、Card Anatomy 和交互反馈机制连接起来。</p>
+<p>这比简单复制“黑色背景 + 紫色按钮”更接近妙呀真正可扩展的 Design System 结构。</p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-038.html">‹ 偷师 · AI 提示词反推工具</a>
+    <span></span>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-039","title":"妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0","palette":["#302a45","#9a5cff","#62e9f4","#ff5f86","#d9f8dd","#b86bff"],"fonts":["Inter","PingFang","Microsoft YaHei","Noto Sans"],"radii":["10px","12px","24px","18px","8px","16px","20px"],"spaces":["2px","4px","8px","12px","16px","20px","24px","32px","40px","48px"],"dark":true,"canvas":"#111113","ink":"#f7f7fa"};
+window.DSA_MD="# 妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0\n\n> 目标站点：`https://www.miaoyaai.cn/`  \n> 用户提供入口：`/login?...returnUrl=/activityDetail?activityId=431...`  \n> 分析日期：2026-10-02  \n> 输出目的：网站复刻 / Figma 建库 / 新页面扩展 / 组件生成 / 设计审查 / Code Token 映射  \n> 执行方法：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」\n\n---\n\n## 0. 证据等级与限制\n\n本文严格区分：\n\n- **Observed**：从公开页面文本、产品截图、公开产品实测中可直接确认。\n- **Inferred**：从多个页面 / 截图重复模式推导，但未获得官网 DOM / Computed Style 直接证明。\n- **Recommended**：为便于复刻、建库与开发而做的治理建议，不代表原站真实代码。\n- **Unknown**：当前证据不足，不能写成事实。\n\n### 当前最大限制\n\n1. 本次目标官网 `www.miaoyaai.cn` 在直接抓取通道出现超时 / 无法解析，无法读取其 DOM、CSS、Computed Style、伪元素、实际动画参数。\n2. 用户提供的 `activityId=431` 活动详情通过登录页回跳；当前未完成官网账号登录，因此活动 431 的详情正文、按钮状态、报名逻辑、活动规则等均标记为 **Unknown**。\n3. 公开资料显示妙呀支持 **手机号 / 支付宝** 登录；未发现可确认的 Google 登录入口，因此本次没有尝试 Google 账号授权。\n4. 本文颜色、字号、圆角、间距中凡未注明 DOM 实测者，均属于 **Visual Estimate** 或 **Recommended**，不可当成原站源码值。\n5. 不对全站组件出现次数做虚构统计；只能统计“样本是否出现”，无法做可靠的全站 Frequency Count。\n\n---\n\n# 阶段 1：采样 + Raw Data\n\n## 1. Page Inventory\n\n| Page ID | 页面 | 路由 / 来源 | 页面类型 | 证据状态 | 备注 |\n|---|---|---|---|---|---|\n| PAGE-001 | 登录页 | `/login` | Authentication | Unknown / Partial | 目标入口可确认会先经过登录；视觉未直接获取 |\n| PAGE-002 | 创作首页 | `/create` 或登录后首页 | Creation Workspace | Observed | 公开实测：进入首页即创作页，以提示词输入为核心 |\n| PAGE-003 | 最近项目 | 创作首页下方 | Project List | Observed | 项目分潮玩 Agent / 快速生成 |\n| PAGE-004 | 潮玩 Agent | 项目创作 | Conversational Workspace | Observed | 艺术总监 → IP 设计师 → 商品总监 |\n| PAGE-005 | DIY 快速生成 | 快速生成 | Generator | Observed | 提示词 + 风格 + 模型 + 比例 + 张数 |\n| PAGE-006 | 生成结果详情 | 作品详情 | Detail / Media Viewer | Observed | 顶部工具条：返回、设置、收藏、下载、发布、存证申请等 |\n| PAGE-007 | 发布作品 | 发布弹窗 | Modal / Form | Observed | 标题、内容、活动选择等字段 |\n| PAGE-008 | 发现页 | Discover | Community | Observed | 推荐 / 关注 / 活动等切换，作品社区 |\n| PAGE-009 | 活动列表 | Discover > 活动 | Event List | Observed | Banner + 活动卡；投稿中 / 已开奖等状态 |\n| PAGE-010 | 活动详情 431 | `/activityDetail?activityId=431` | Event Detail | Unknown | 目标页本身未被直接获取 |\n| PAGE-011 | 版权存证 | 作品操作流程 | Certification | Partial | 已确认存在存证入口与流程，但具体表单结构不完整 |\n| PAGE-012 | 个人主页 / 历史作品 | Profile | Profile / Asset | Partial | 公开资料确认存在个人主页、历史作品管理 |\n\n### Evidence\n- PAGE-002～009 来自 2026 年公开产品实测截图、产品介绍与活动页截图。\n- PAGE-010 仅能确认 URL 与登录回跳关系。\n- Confidence：PAGE-002～009 = **Medium / High**；PAGE-001 / PAGE-010 = **Low / Unknown**。\n\n---\n\n## 2. Product IA（Observed + Inferred）\n\n```text\nApp Shell\n├─ 创作\n│  ├─ Prompt Composer\n│  ├─ 随机魔法\n│  ├─ 上传参考图\n│  ├─ 好图推荐\n│  ├─ 最近项目\n│  │  ├─ 潮玩 Agent\n│  │  └─ DIY 快速生成\n│  ├─ Agent 项目\n│  │  ├─ 艺术总监\n│  │  ├─ IP 设计师\n│  │  └─ 商品总监\n│  └─ 生成结果\n│     ├─ 下载\n│     ├─ 发布\n│     ├─ 收藏\n│     └─ 存证申请\n├─ 发现\n│  ├─ 推荐\n│  ├─ 关注\n│  └─ 活动\n│     ├─ 活动列表\n│     └─ 活动详情\n└─ 个人 / 项目资产\n   ├─ 历史作品\n   ├─ 项目\n   └─ 存证\n```\n\n### 信息架构特征\n\n**Observed**\n- 产品不是“传统后台 + 大量菜单”，核心入口是创作。\n- 创作同时提供“对话式 Agent”与“参数式 DIY”两条路径。\n- 创作结果可以继续进入社区分发与版权存证。\n- 活动模块与社区发现强关联。\n\n**Inferred**\n- 产品 IA 是“Create → Refine → Publish → Discover → Commercialize / Certify”的闭环。\n- 产品主导航数量较少，复杂度集中在项目内部，而非一级导航。\n\nConfidence：**High**（产品结构） / **Medium**（精确导航位置）。\n\n---\n\n# 3. Design Language DNA\n\n## 3.1 核心设计语言\n\n```text\nDark Creative Studio\n+\nToy / Pop Visual Accent\n+\nMedia-first Workspace\n+\nConversational AI Collaboration\n```\n\n### 证据解释\n\n#### 1）Dark Creative Studio\n**Observed**\n- 生成器、结果详情、参数区域大面积使用深色背景与深紫 / 深灰 Surface。\n- 白色主文字与浅灰次文字形成高对比。\n- 深色容器用来托住高饱和的潮玩图片。\n\n**Inferred**\n- 这是典型的“创作工具壳层后退、内容图像前进”的策略。\n- 深色不是品牌唯一色，而是工作区的舞台底色。\n\nConfidence：**High**\n\n#### 2）Toy / Pop Visual Accent\n**Observed**\n- 活动 Banner、潮玩作品、风格缩略图使用蓝、青、紫、粉、黄等高饱和色。\n- 活动 CTA 明显偏紫色。\n- 潮玩 IP 图片本身承担大量品牌情绪表达。\n\nConfidence：**High**\n\n#### 3）Media-first Workspace\n**Observed**\n- 页面核心对象是大图、缩略图、作品卡、结果预览。\n- 生成参数围绕图片结果组织，而不是围绕文本表单组织。\n\nConfidence：**High**\n\n#### 4）Conversational AI Collaboration\n**Observed**\n- 艺术总监、IP 设计师、商品总监以多个 Agent 角色参与同一创作链路。\n- 用户通过轻量确认与自然语言反馈推进创作。\n\nConfidence：**High**\n\n---\n\n# 4. Visual Signature\n\n> 如果去掉 Logo，仍能识别妙呀的视觉特征：\n\n1. 近黑色画布 + 深紫灰 Surface。\n2. 大量胶囊型、圆角型暗色控件。\n3. 参数控件与 AI 生图缩略图混排。\n4. UI 本身克制，潮玩图像极高饱和。\n5. 创作区强调“提示词 + 图像 + 参数”三位一体。\n6. 活动 / 社区模块从深色工具壳切换到更明亮、更“玩具包装化”的卡片。\n7. 紫色承担高优先级 CTA 与选中态。\n8. 媒体卡大圆角，按钮多圆角 / Pill。\n9. 作品详情仍维持暗色沉浸背景，让大图成为视觉中心。\n10. 社区与活动承担更强的品牌化装饰，工具区承担更强的效率感。\n\n---\n\n# 5. Raw Style Database\n\n> 以下数值除明确写“Observed Text”外，视觉参数均为 **Visual Estimate**，不是 DOM 实测。\n\n## 5.1 Raw Color Samples\n\n| Raw Value | 类型 | 来源 | 分类 | 证据 |\n|---|---|---|---|---|\n| `#111113` ± | Canvas | 创作 / 结果截图 | Background | Visual Estimate |\n| `#171719` ± | Base Surface | 创作截图 | Surface | Visual Estimate |\n| `#24212F` ± | Raised Surface | 控件 / 结果工具条 | Surface | Visual Estimate |\n| `#302A45` ± | Purple Surface | 发布表单 / 暗色卡 | Surface | Visual Estimate |\n| `#F7F7FA` ± | 主文字 | 深色页面 | Text | Visual Estimate |\n| `#B9B6C6` ± | 次文字 | 深色页面 | Text | Visual Estimate |\n| `#7169FF` ～ `#C35CFF` | 紫色强调 | CTA / 活动按钮 / 强调 | Action | Visual Estimate |\n| `#37B8FF` ～ `#62E9F4` | 蓝青强调 | 活动 Banner | Decorative | Visual Estimate |\n| `#FFF2F8` ～ `#FFFFFF` | 活动卡底 | 活动列表 | Surface | Visual Estimate |\n| `#FF5F86` ± | 状态点 / 粉色 | 活动卡 | Status | Visual Estimate |\n| `#D9F8DD` ± | 已开奖浅绿块 | 活动卡 | Status Surface | Visual Estimate |\n\n### 结论\n- **Observed**：深色壳层 + 紫色动作 + 高饱和媒体资产。\n- **Unknown**：真实 CSS HEX、渐变角度、Alpha、P3 色域与暗色主题变量名。\n\n---\n\n## 5.2 Raw Typography\n\n| 属性 | 观察值 / 估计值 | 证据分类 |\n|---|---:|---|\n| 中文字体 | 无法确认；视觉接近系统无衬线 | Unknown |\n| 正文 | 14–16px | Visual Estimate |\n| 次级说明 | 12–14px | Visual Estimate |\n| 控件 Label | 14–16px | Visual Estimate |\n| 页面 / 模块标题 | 18–24px | Visual Estimate |\n| 活动 Banner 大标题 | 图片资产内字形，不应当作 UI Typography Token | Observed |\n| 字重 | 400 / 500 / 600 为主 | Visual Estimate |\n| 行高 | 1.4–1.6 倍较合理 | Recommended |\n\n### 关键规则\n- 活动主视觉中的“云朵 / 软胶 / 3D 字”属于 **Graphic Asset Language**，不可直接归入网页字体系统。\n- UI 字体应与活动物料字体分层治理。\n\n---\n\n## 5.3 Raw Spacing\n\n从截图可观察到的节奏主要聚集于：\n\n```text\n4 / 8 / 12 / 16 / 20 / 24 / 32\n```\n\n**Inferred**\n- 基础系统大概率接近 4pt / 8pt 混合网格。\n- 组件内部常用 8 / 12，卡片内部常用 16 / 20 / 24。\n- 大区块间距明显高于普通控件间距。\n\n**Unknown**\n- 实际 CSS gap / padding 值。\n\n---\n\n## 5.4 Raw Radius\n\n| 场景 | Visual Estimate |\n|---|---:|\n| 小控件 | 8–10px |\n| 输入 / Select / 小卡 | 10–12px |\n| 图片卡 / 活动卡 | 14–18px |\n| 大面板 | 16–24px |\n| Pill 按钮 | 999px / 50% |\n\n**Observed**\n- Pill 与中大圆角在妙呀中是高频视觉语法。\n\n---\n\n## 5.5 Raw Border / Shadow / Effects\n\n**Observed**\n- 深色工作区主要靠“Surface 色差”建立层级，重阴影很少。\n- 作品图片边界主要靠圆角与背景对比。\n- 活动卡可通过浅底 + 边缘 / 外框与深背景分离。\n- CTA 更依赖高饱和填充而不是重阴影。\n\n**Unknown**\n- 原始 shadow blur / spread / alpha。\n- Focus Ring 样式。\n- 选中态是否使用边框、内发光或背景色变化。\n\n---\n\n# 阶段 2：组件与 Token 聚类\n\n# 6. Component Inventory\n\n## 6.1 Navigation\n\n| ID | Component | Observed | 说明 |\n|---|---|---|---|\n| NAV-001 | App Side Navigation | Yes | 至少包含“创作 / 发现” |\n| NAV-002 | Discover Tabs | Yes | 推荐 / 关注 / 活动 |\n| NAV-003 | Result Toolbar | Yes | 返回 / 设置 / 收藏 / 下载 / 发布 / 存证申请 |\n| NAV-004 | Project Mode Switch | Yes | 潮玩 Agent / DIY 快速生成 |\n| NAV-005 | Back Control | Yes | 结果详情顶部 |\n\n---\n\n## 6.2 Action\n\n| ID | Component | Variant |\n|---|---|---|\n| BTN-001 | Primary CTA | Purple Filled |\n| BTN-002 | Dark Pill Button | Neutral / Toolbar |\n| BTN-003 | Icon Button | Dark Circle / Rounded |\n| BTN-004 | Activity CTA | Purple / Light Card |\n| BTN-005 | Generate Button | Primary Generation |\n| BTN-006 | Secondary Action | Dark Surface |\n\n---\n\n## 6.3 Input / Generator\n\n| ID | Component | 结构 |\n|---|---|---|\n| INPUT-001 | Prompt Composer | Text Area + Media + Actions |\n| INPUT-002 | Upload Reference | Icon / Trigger |\n| INPUT-003 | Random Magic | Utility Action |\n| SELECT-001 | Style Select | Pill Select |\n| SELECT-002 | Model Select | e.g. Wan 2.7 |\n| SELECT-003 | Aspect Ratio | e.g. 3:4 |\n| SELECT-004 | Count Select | e.g. 4 张 |\n| PICKER-001 | Style Thumbnail Picker | Grid of visual presets |\n| INPUT-004 | Publish Title | Text Input |\n| INPUT-005 | Publish Content | Text Area |\n| SELECT-005 | Publish Activity | Activity Selector |\n\n---\n\n## 6.4 Data Display\n\n| ID | Component | 结构 |\n|---|---|---|\n| CARD-001 | Project Card | Thumbnail + Type + Meta |\n| CARD-002 | Style Thumbnail | Image + Label + Selected State |\n| CARD-003 | Generation Result | Image + Status / Actions |\n| CARD-004 | Activity Card | Artwork + Title + Status + Time + CTA |\n| CARD-005 | Community Work Card | Media + Creator + Social Meta |\n| MEDIA-001 | Main Result Viewer | Large Media + Carousel |\n| BADGE-001 | AI Generated Badge | Overlay |\n| STATUS-001 | Activity Status | Dot / Text / State Surface |\n\n---\n\n## 6.5 Conversational Agent\n\n| ID | Component | 结构 |\n|---|---|---|\n| AGENT-001 | Agent Message | Avatar + Role + Message |\n| AGENT-002 | User Message | Message Bubble |\n| AGENT-003 | Agent Step | Role + Task + Progress + Result |\n| AGENT-004 | Agent Handoff | 艺术总监 → IP 设计师 → 商品总监 |\n| AGENT-005 | Option Response | 轻量选择 / 确认动作 |\n\n---\n\n## 6.6 Feedback / Overlay\n\n| ID | Component | 状态 |\n|---|---|---|\n| MODAL-001 | Publish Modal | Default / Validation |\n| MODAL-002 | Image / Detail Overlay | Viewer |\n| LOADING-001 | Generation Loading | Unknown Visual |\n| EMPTY-001 | Empty Project | Unknown |\n| ERROR-001 | Generation Error | Unknown |\n| TOAST-001 | Operation Feedback | Unknown |\n\n---\n\n# 7. Component Anatomy\n\n## 7.1 INPUT-001 Prompt Composer\n\n```text\nPromptComposer\n├─ TextArea\n│  └─ Placeholder / Prompt\n├─ AttachmentArea\n│  ├─ UploadReference\n│  └─ SuggestedImage\n├─ UtilityActions\n│  └─ RandomMagic\n└─ SubmitArea\n   └─ GenerateCTA\n```\n\n### Layout Constraints\n- Width: **Fill Container**（Recommended）\n- Height: **Hug / Min Height**\n- Text: Multi-line\n- Attachment: Optional\n- Suggested Image: Optional\n- Button: Fixed / Hug\n\n### Content Constraints\n- 允许自然语言长提示词。\n- 应支持中英文混排。\n- 超长 Prompt 应滚动而非无限撑高（Recommended）。\n- 不建议将模型 / 比例 / 张数全部塞入输入框内部。\n\n---\n\n## 7.2 SELECT-001～004 Generator Select\n\n```text\nGeneratorSelect\n├─ Optional Leading Icon\n├─ Label / Value\n└─ Chevron\n```\n\n**Observed**\n- 深色胶囊 / 圆角矩形。\n- 多个 Select 横向排列。\n- 模型、比例、张数使用统一交互模式。\n\n**Governance Candidate**\n- 合并成统一 `Select / Compact / Dark` 组件，通过 `Icon` 与 `Value` Property 控制。\n\n---\n\n## 7.3 CARD-004 Activity Card\n\n```text\nActivityCard\n├─ Artwork / Illustration\n├─ Title\n├─ StatusRow\n│  ├─ StatusDot\n│  └─ StatusText\n├─ Time / Result\n└─ CTA\n```\n\n### Variants\n- `Submission`\n- `Ended`\n- `Awarded`\n- `Upcoming`（Recommended，未直接观察）\n\n### Observed States\n- 投稿中 + 剩余时间\n- 已开奖 + 查看作品 / 状态信息\n\n---\n\n## 7.4 MEDIA-001 Result Viewer\n\n```text\nResultViewer\n├─ TopToolbar\n│  ├─ Back\n│  ├─ Settings\n│  ├─ Favorite\n│  ├─ Download\n│  ├─ Publish\n│  └─ Certificate\n├─ MainImage\n│  └─ AIGeneratedBadge\n├─ Prev / Next\n└─ Optional Filmstrip\n```\n\n### Interaction\n- 左右切图。\n- 作品层级高于工具条。\n- 动作分成“本地操作（下载）”“社区操作（发布）”“资产操作（存证）”。\n\n---\n\n## 7.5 MODAL-001 Publish Modal\n\n```text\nPublishModal\n├─ Preview\n├─ Form\n│  ├─ Title\n│  ├─ Content\n│  └─ ActivitySelector\n└─ Actions\n```\n\n### Governance\n- 预览与表单两栏布局适合 Desktop。\n- Mobile 推荐改为上下结构 / Bottom Sheet；原站 Mobile 尚未验证。\n\n---\n\n# 8. Variant / Size / State / Property Matrix\n\n## Button\n\n### Variant\n```text\nPrimary\nNeutral Dark\nGhost / Toolbar\nActivity\n```\n\n### Size\n```text\nS / M / L\n```\n\n### State\n```text\nDefault\nHover      = Not Measured\nPressed    = Not Measured\nFocus      = Not Measured\nDisabled   = Not Measured\nLoading    = Not Measured\n```\n\n### Properties\n```text\nLeadingIcon: Boolean\nTrailingIcon: Boolean\nLabel: String\nFullWidth: Boolean\nRound: Boolean\n```\n\n---\n\n## ActivityCard\n\n### Variant\n```text\nSubmission\nAwarded\nEnded\n```\n\n### Properties\n```text\nArtwork\nTitle\nStatus\nStatusText\nCountdown\nCTA Label\n```\n\n### States\n```text\nDefault\nHover = Not Observed\nDisabled = N/A / Unknown\n```\n\n---\n\n## StyleThumbnail\n\n### States\n```text\nDefault\nHover = Unknown\nSelected = Observed\nDisabled = Unknown\n```\n\n### Properties\n```text\nImage\nLabel\nSelected\n```\n\n---\n\n# 9. Frequency & Coverage\n\n> 因未能直接抓取全站 DOM，本节不输出虚构的组件计数。\n\n| Component | 样本覆盖 | 分类 |\n|---|---|---|\n| Dark Pill Control | 多个创作截图 | Foundation Candidate |\n| Rounded Media Card | 创作 / 结果 / 活动 | Foundation Candidate |\n| Purple CTA | 生成 / 活动 | Product Common |\n| Prompt Composer | 创作页 | Product Core |\n| Agent Message | Agent 项目 | Business Core |\n| Activity Card | 活动页 | Business Component |\n| Publish Modal | 作品发布 | Product Common |\n| Result Toolbar | 作品详情 | Product Common |\n\n---\n\n# 10. Token Candidate Clustering\n\n## 10.1 Radius\n\nObserved / Estimated:\n```text\n8 / 10 / 12 / 14 / 16 / 18 / 20+ / Pill\n```\n\nRecommended:\n```text\nradius-xs   = 8px\nradius-sm   = 10px\nradius-md   = 12px\nradius-lg   = 16px\nradius-xl   = 20px\nradius-2xl  = 24px\nradius-full = 999px\n```\n\nCluster Reason:\n- 小控件集中 8–12。\n- 媒体 / 活动卡集中 16–20。\n- Toolbar / CTA 大量 Pill。\n\nConfidence：**Medium**\n\n---\n\n## 10.2 Spacing\n\nRecommended:\n```text\nspace-025 = 2px\nspace-050 = 4px\nspace-100 = 8px\nspace-150 = 12px\nspace-200 = 16px\nspace-250 = 20px\nspace-300 = 24px\nspace-400 = 32px\nspace-500 = 40px\nspace-600 = 48px\nspace-800 = 64px\n```\n\n**Inferred Base Grid**：4pt / 8pt Hybrid  \nConfidence：**Medium**\n\n---\n\n# 阶段 3：治理 + Design System\n\n# 11. Governed Color System\n\n> 以下是 **Recommended** Token，便于复刻。不是原站 CSS 变量。\n\n## 11.1 Primitive\n\n```css\n--gray-000: #FFFFFF;\n--gray-050: #F7F7FA;\n--gray-100: #E8E7ED;\n--gray-300: #B9B6C6;\n--gray-500: #787384;\n--gray-700: #3B3746;\n--gray-800: #292531;\n--gray-850: #24212F;\n--gray-900: #171719;\n--gray-950: #111113;\n\n--purple-400: #B86BFF;\n--purple-500: #9A5CFF;\n--purple-600: #7A54F8;\n\n--cyan-400: #62E9F4;\n--blue-500: #37A9F8;\n\n--pink-500: #FF5F86;\n--green-100: #D9F8DD;\n--green-500: #47C96C;\n```\n\n---\n\n## 11.2 Semantic\n\n```css\n--color-bg-canvas: var(--gray-950);\n--color-bg-workspace: var(--gray-900);\n--color-surface-default: var(--gray-850);\n--color-surface-raised: #302A45;\n--color-surface-light: var(--gray-000);\n\n--color-text-primary: var(--gray-050);\n--color-text-secondary: var(--gray-300);\n--color-text-muted: var(--gray-500);\n--color-text-on-light: #171719;\n\n--color-border-default: #3A3547;\n--color-border-subtle: #2B2832;\n\n--color-action-primary: var(--purple-500);\n--color-action-primary-hover: var(--purple-400);\n--color-action-primary-pressed: var(--purple-600);\n\n--color-status-live: var(--pink-500);\n--color-status-success: var(--green-500);\n```\n\n---\n\n## 11.3 Component Tokens\n\n```css\n--button-primary-bg: var(--color-action-primary);\n--button-primary-text: #FFFFFF;\n\n--button-dark-bg: #24212F;\n--button-dark-text: #F7F7FA;\n\n--select-bg: #24212F;\n--select-border: #353040;\n\n--activity-card-bg: #FFFFFF;\n--activity-card-text: #171719;\n\n--modal-bg: #302A45;\n--composer-bg: #1C1A20;\n```\n\n---\n\n# 12. Typography System\n\n## Recommended Font Stack\n\n```css\nfont-family:\n  Inter,\n  \"PingFang SC\",\n  \"Microsoft YaHei\",\n  \"Noto Sans CJK SC\",\n  system-ui,\n  sans-serif;\n```\n\n> 原站精确字体：**Unknown**。\n\n## Scale\n\n| Token | Size | Weight | Line Height | Usage |\n|---|---:|---:|---:|---|\n| display-sm | 28 | 600 | 36 | 大型工作区标题 |\n| heading-lg | 24 | 600 | 32 | 页面标题 |\n| heading-md | 20 | 600 | 28 | 模块标题 |\n| heading-sm | 18 | 600 | 26 | 卡片标题 |\n| body-md | 16 | 400 | 24 | 正文 |\n| body-sm | 14 | 400 | 22 | 控件 / 内容 |\n| label-md | 14 | 500 | 20 | Button / Select |\n| caption | 12 | 400 | 18 | 状态 / Meta |\n\n### Typography Principles\n1. UI 文本保持克制，不与潮玩作品抢视觉。\n2. 作品 / 活动视觉中的装饰字体视为图片资产。\n3. 关键动作通过颜色和容器强调，不靠超大字号。\n\n---\n\n# 13. Spacing System\n\n```text\n2 / 4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 64\n```\n\n## Recommended Usage\n\n| Context | Token |\n|---|---|\n| Icon 与 Label | 8 |\n| Compact Controls | 8 / 12 |\n| Card 内部 | 16 / 20 |\n| Modal 区域 | 24 |\n| Section | 32 / 40 |\n| Major Page Region | 48 / 64 |\n\n---\n\n# 14. Radius / Border / Elevation\n\n## Radius\n\n```text\nxs 8\nsm 10\nmd 12\nlg 16\nxl 20\n2xl 24\nfull 999\n```\n\n## Border\n\n```text\nborder-width-default = 1px\nborder-width-focus   = 2px (Recommended)\n```\n\n## Elevation\n\n妙呀工作区不应依赖重阴影。\n\n```text\nelevation-0 = none\nelevation-1 = subtle border / surface shift\nelevation-2 = modal / popover only\n```\n\n---\n\n# 15. Grid & Layout\n\n## Desktop App Shell（Recommended from Observed Structure）\n\n```text\nViewport: 1280–1920\nSidebar: 64–88px compact rail 或 160–220px expanded\nMain: Fill\nRight Inspector / History: 280–360px optional\nContent Max Width: 场景决定，不建议 Landing-style 固定 1200px\n```\n\n## Workspace Pattern\n\n```text\nNavigation\n+\nCreation / Conversation\n+\nMedia Preview / Parameter Area\n```\n\n### 关键原则\n- 工具型页面优先 Fill，而不是窄内容居中。\n- 结果详情优先“媒体居中 + 工具悬浮 / 顶部工具条”。\n- 活动 / 社区可以使用更传统的 Card Grid。\n\n---\n\n# 16. Responsive System\n\n> **原站 Mobile 行为未验证**。以下全部是 Recommended。\n\n```text\n>= 1440  Desktop XL\n1280–1439 Desktop\n1024–1279 Compact Desktop\n768–1023 Tablet\n< 768 Mobile\n```\n\n### Recommended Changes\n\n#### Desktop → Tablet\n- Sidebar 收缩为 Icon Rail。\n- 右侧 Inspector 转 Drawer。\n- Select 参数支持 Wrap。\n- Result Toolbar 保持一行，低优先级动作进入 More。\n\n#### Tablet → Mobile\n- Prompt Composer 固定底部或进入单独创作页。\n- Agent 对话单列。\n- 媒体预览全宽。\n- Publish Modal → Bottom Sheet / Full-height Sheet。\n- Activity Grid → 单列。\n- 顶部 Action 保留返回 + 主动作，其余进入 overflow menu。\n\n---\n\n# 17. Icon System\n\n**Observed**\n- Toolbar 大量使用单色功能图标。\n- Icon 置于 Dark Pill / Dark Circle 中。\n- 常见语义：Back / Settings / Favorite / Download / Publish / Certify / Chevron。\n\n**Recommended**\n```text\nIcon 16 = compact inline\nIcon 20 = control default\nIcon 24 = toolbar\nIcon 32 = featured / empty\nStroke = 1.5–2px\n```\n\n图标颜色优先继承：\n```css\ncurrentColor\n```\n\n---\n\n# 18. Image / Media Language\n\n## Observed\n- 图片是核心信息，不是装饰。\n- 潮玩形象多为高完成度 3D / 2.5D / 插画。\n- Thumbnail 常使用近方形 / 3:4。\n- 大结果图使用中大圆角。\n- 活动 Banner 使用品牌化 3D 字与卡通场景。\n\n## Recommended\n```text\nmedia-square = 1:1\nmedia-portrait = 3:4\nmedia-banner = 16:5 / 16:6\n```\n\n### Rule\n不可把活动 Banner 的高饱和配色复制到所有工具面板，否则会破坏“壳层克制、内容高饱和”的信息层级。\n\n---\n\n# 19. Interaction Language\n\n## Observed\n```text\nSelect\nTab Switch\nMedia Select\nAgent Confirm / Continue\nCarousel Prev / Next\nPublish\nDownload\nFavorite\nActivity Join\n```\n\n## Inferred Principle\n\n```text\nLow-friction Actions\n+\nHigh-visibility Media Feedback\n+\nConversation-led Progression\n+\nCompact Parameter Controls\n```\n\n### Unknown\n- Hover 动画\n- Pressed 动画\n- Easing\n- Transition Duration\n- Drag interaction\n- Keyboard shortcuts\n\n---\n\n# 20. Motion System\n\n由于没有真实运行页面录像 / DOM：\n\n```text\nmotion-fast   = Unknown\nmotion-normal = Unknown\nmotion-slow   = Unknown\n```\n\n### Recommended\n```css\n--motion-fast: 120ms;\n--motion-normal: 180ms;\n--motion-slow: 260ms;\n\n--ease-standard: cubic-bezier(.2,.8,.2,1);\n```\n\n用途：\n- Hover / Press：120ms\n- Select / Tab：180ms\n- Modal / Drawer：260ms\n- 图片生成 Skeleton / Progress：独立处理\n\n---\n\n# 21. Content Design\n\n## Tone\n\n```text\nDirect\n+\nCreative\n+\nFriendly\n+\nLow-technical-barrier\n```\n\n### Observed Examples\n- “随机魔法”\n- “好图推荐”\n- “生成图片”\n- “立即参与”\n- “发布”\n- “存证申请”\n\n### Guideline\n1. 避免暴露底层模型术语过多。\n2. 将复杂设计能力包装成动作型词语。\n3. 对新手给推荐选项而非强制填写专业参数。\n4. Agent 角色应体现专业分工，但文案不要变成行业术语堆积。\n\n---\n\n# 22. Pattern Library\n\n## Pattern A：Prompt-to-Image\n\n```text\nPrompt\n+ Reference\n+ Random Magic\n+ Parameters\n+ Generate\n+ Result Grid\n```\n\n## Pattern B：Agent-guided IP Creation\n\n```text\nUser Idea\n→ Art Director\n→ Style Confirmation\n→ IP Designer\n→ Main Character\n→ Three-view\n→ Product Director\n→ Merchandise\n```\n\n## Pattern C：Work Publishing\n\n```text\nResult Detail\n→ Publish\n→ Preview + Metadata\n→ Activity Binding\n→ Submit\n```\n\n## Pattern D：Community Discovery\n\n```text\nDiscover\n→ Recommend / Follow / Activity\n→ Card Feed\n→ Detail\n→ Like / Comment / Follow\n```\n\n## Pattern E：Activity Participation\n\n```text\nActivity List\n→ Status\n→ Activity Detail\n→ Join\n→ Submit Work\n→ Countdown / Result\n```\n\n---\n\n# 23. Page Templates\n\n## Creation Workspace\n```text\nApp Nav\n+ Main Composer\n+ Parameters\n+ Recent Projects\n```\n\n## Agent Project\n```text\nProject Header\n+ Agent Conversation\n+ Generation Result\n+ Iteration Actions\n```\n\n## Result Detail\n```text\nTop Toolbar\n+ Main Media\n+ Prev / Next\n+ Optional Asset Rail\n```\n\n## Discover / Activity\n```text\nNav\n+ Category Tabs\n+ Feature Banner\n+ Card Grid\n```\n\n## Publish\n```text\nMedia Preview\n+ Metadata Form\n+ Activity Selector\n+ Primary CTA\n```\n\n---\n\n# 24. Governance Rules\n\n| Object | Action | Reason |\n|---|---|---|\n| 模型 / 比例 / 张数 Select | Merge | 结构和交互高度一致 |\n| Toolbar Dark Buttons | Merge | 图标 + 文本差异可由 Property 控制 |\n| Activity CTA / Generate CTA | Same Base + Semantic Variant | 交互都是 Primary Action，但 Surface 语境不同 |\n| Style Thumbnail / Work Thumbnail | Split | 前者为选择器，后者为内容卡 |\n| Activity Card / Work Card | Split | 信息模型与状态模型明显不同 |\n| Agent Role Messages | Same Base + Role Variant | 结构一致、角色语义不同 |\n| Work Area Surface / Activity Light Card | Do Not Merge Visual Token | 两个产品区域的语义不同 |\n| Banner Artwork Color | Do Not Tokenize as UI Color | 属于媒体资产而非系统色 |\n\n---\n\n# 25. Design System Debt / 风险\n\n> 以下主要是“复刻时的治理风险”，不是对原站源码的断言。\n\n| Issue | Risk | Action |\n|---|---|---|\n| 深灰 / 深紫可能存在大量近似值 | Token 漂移 | Normalize 成 3–4 个 Surface |\n| Pill 控件较多 | 容易出现半径漂移 | 统一 radius-full 与 compact height |\n| 活动页与工作区风格差异大 | 容易错误“强行统一” | 保留两种语境，通过 Semantic Token 统一底层 |\n| 缩略图风格多样 | 不应从内容图片取 UI 色 | Content / UI 分层 |\n| Agent / DIY 两套工作流 | 容易做成两套重复控件 | 公共 Input / Select / Media 组件复用 |\n| 状态视觉资料不足 | AI 容易脑补 Hover / Error | 所有未观察状态必须标记 Not Observed |\n\n---\n\n# 26. Design Principles\n\n### 01 内容比工具壳更亮\n**Evidence**：深色工作区承托高饱和潮玩图片。  \nConfidence：High\n\n### 02 创作入口优先，而非设置入口优先\n**Evidence**：首页直接进入创作，视觉焦点为 Prompt。  \nConfidence：High\n\n### 03 复杂专业流程通过 Agent 角色拆解\n**Evidence**：艺术总监、IP 设计师、商品总监。  \nConfidence：High\n\n### 04 参数选择应 Compact，不占据画布\n**Evidence**：模型、比例、数量等以小型 Select 横向排列。  \nConfidence：High\n\n### 05 媒体对象使用大圆角，控件使用 Pill\n**Evidence**：结果图片、活动卡、工具条截图。  \nConfidence：Medium\n\n### 06 工具区中性色，品牌感交给作品和活动\n**Evidence**：工作区深色中性；活动和作品高饱和。  \nConfidence：High\n\n### 07 社区是创作链路的一部分，不是附属信息流\n**Evidence**：作品可直接发布、活动投稿、发现互动。  \nConfidence：High\n\n### 08 结果页动作按“使用 / 分发 / 资产化”分组\n**Evidence**：下载、发布、存证同时存在。  \nConfidence：High\n\n### 09 不把活动物料字体当 UI 字体\n**Evidence**：活动 Banner 的 3D 字形明显属于 Graphic Asset。  \nConfidence：High\n\n### 10 未验证状态不补全\n**Evidence**：当前无官网 DOM / 动画实测。  \nConfidence：High\n\n---\n\n# 阶段 4：Figma / Code / Playground\n\n# 27. Figma Architecture\n\n```text\n00 Foundations\n├─ Color\n├─ Type\n├─ Space\n├─ Radius\n├─ Border\n├─ Icon\n└─ Motion\n\n01 Primitives\n├─ Button\n├─ IconButton\n├─ Select\n├─ Input\n├─ TextArea\n├─ Tabs\n├─ Badge\n└─ Avatar\n\n02 Media\n├─ MediaCard\n├─ Thumbnail\n├─ ResultViewer\n└─ Artwork\n\n03 Creation\n├─ PromptComposer\n├─ GeneratorControls\n├─ StylePicker\n├─ ProjectCard\n└─ GenerationResult\n\n04 Agent\n├─ AgentMessage\n├─ UserMessage\n├─ AgentStep\n└─ AgentHandoff\n\n05 Community\n├─ WorkCard\n├─ DiscoverTabs\n├─ ActivityCard\n└─ ActivityBanner\n\n06 Overlay\n├─ PublishModal\n├─ Drawer\n├─ Tooltip\n└─ Toast\n\n07 Templates\n├─ CreationWorkspace\n├─ AgentProject\n├─ ResultDetail\n├─ Discover\n└─ Activity\n```\n\n---\n\n# 28. Figma Component Schema\n\n## Button\n\n```text\nComponent Set: Button\n\nProperties:\nVariant:\n- Primary\n- NeutralDark\n- Ghost\n- Activity\n\nSize:\n- S\n- M\n- L\n\nState:\n- Default\n- Hover\n- Pressed\n- Focused\n- Disabled\n- Loading\n\nLeadingIcon:\n- Boolean\n\nTrailingIcon:\n- Boolean\n\nLabel:\n- Text\n\nFullWidth:\n- Boolean\n```\n\n> Hover / Pressed / Focused 的视觉值是治理建议，不代表已观察原站。\n\n---\n\n## Select\n\n```text\nComponent Set: Select\n\nProperties:\nTheme = Dark / Light\nSize = S / M\nState = Default / Open / Selected / Disabled\nLeadingIcon = Boolean\nLabel = Text\nChevron = Boolean\n```\n\n---\n\n## ActivityCard\n\n```text\nComponent Set: ActivityCard\n\nProperties:\nStatus = Submission / Awarded / Ended\nArtwork = Instance Swap\nTitle = Text\nMeta = Text\nCTA = Text\nCTA Visible = Boolean\n```\n\n---\n\n## AgentMessage\n\n```text\nComponent Set: AgentMessage\n\nProperties:\nRole = ArtDirector / IPDesigner / ProductDirector / System\nState = Default / Thinking / Generated\nAvatar = Instance Swap\nName = Text\nContent = Text\nAction = Boolean\n```\n\n---\n\n# 29. Figma Auto Layout\n\n## Button\n```text\nDirection: Horizontal\nWidth: Hug / Fill\nHeight: Fixed\nPadding X: 12 / 16 / 20\nPadding Y: 8 / 10 / 12\nGap: 8\nAlignment: Center\nRadius: Full\n```\n\n## Generator Controls\n```text\nDirection: Horizontal\nWidth: Fill\nWrap: True\nGap: 8–12\nAlignment: Center\n```\n\n## Activity Grid\n```text\nDesktop: 2–3 columns\nTablet: 2 columns\nMobile: 1 column\nGap: 16–24\n```\n\n## Publish Modal\n```text\nDesktop:\nDirection: Horizontal\nPreview: Fixed / 40%\nForm: Fill\n\nMobile:\nDirection: Vertical\nPreview: Fill\nForm: Fill\n```\n\n---\n\n# 30. Figma Variables Mapping\n\n## Color Variables\n\n```text\ncolor/bg/canvas\ncolor/bg/workspace\ncolor/surface/default\ncolor/surface/raised\ncolor/surface/light\n\ncolor/text/primary\ncolor/text/secondary\ncolor/text/muted\ncolor/text/on-light\n\ncolor/border/default\ncolor/action/primary\ncolor/status/live\ncolor/status/success\n```\n\n## Number Variables\n\n```text\nspace/025 = 2\nspace/050 = 4\nspace/100 = 8\nspace/150 = 12\nspace/200 = 16\nspace/250 = 20\nspace/300 = 24\nspace/400 = 32\nspace/600 = 48\n\nradius/xs = 8\nradius/sm = 10\nradius/md = 12\nradius/lg = 16\nradius/xl = 20\nradius/full = 999\n```\n\n---\n\n# 31. Naming Convention\n\n```text\nButton / Primary / M\nButton / NeutralDark / M\n\nSelect / Generator / Model\nSelect / Generator / Ratio\nSelect / Generator / Count\n\nCard / Activity / Submission\nCard / Activity / Awarded\n\nAgent / Message / ArtDirector\nAgent / Message / IPDesigner\nAgent / Message / ProductDirector\n\nMedia / Result / Portrait\nModal / Publish / Default\n```\n\nToken：\n\n```text\ncolor/bg/canvas\ncolor/surface/raised\ncolor/action/primary\nspace/200\nradius/lg\nmotion/normal\n```\n\n---\n\n# 32. Code Mapping\n\n## CSS Variables\n\n```css\n:root {\n  --my-bg-canvas: #111113;\n  --my-bg-workspace: #171719;\n  --my-surface-default: #24212F;\n  --my-surface-raised: #302A45;\n\n  --my-text-primary: #F7F7FA;\n  --my-text-secondary: #B9B6C6;\n  --my-border: #3A3547;\n\n  --my-primary: #9A5CFF;\n  --my-primary-hover: #B86BFF;\n  --my-primary-pressed: #7A54F8;\n\n  --my-radius-sm: 10px;\n  --my-radius-md: 12px;\n  --my-radius-lg: 16px;\n  --my-radius-xl: 20px;\n  --my-radius-full: 999px;\n\n  --my-space-1: 4px;\n  --my-space-2: 8px;\n  --my-space-3: 12px;\n  --my-space-4: 16px;\n  --my-space-5: 20px;\n  --my-space-6: 24px;\n  --my-space-8: 32px;\n}\n```\n\n## React Props（Recommended）\n\n```ts\ntype ButtonProps = {\n  variant: 'primary' | 'neutralDark' | 'ghost' | 'activity';\n  size: 's' | 'm' | 'l';\n  loading?: boolean;\n  disabled?: boolean;\n  leadingIcon?: React.ReactNode;\n  trailingIcon?: React.ReactNode;\n  fullWidth?: boolean;\n  children: React.ReactNode;\n};\n```\n\n```ts\ntype GeneratorSelectProps = {\n  kind: 'style' | 'model' | 'ratio' | 'count';\n  value: string;\n  icon?: React.ReactNode;\n  disabled?: boolean;\n};\n```\n\n```ts\ntype ActivityCardProps = {\n  status: 'submission' | 'awarded' | 'ended';\n  title: string;\n  artwork: string;\n  meta?: string;\n  ctaLabel?: string;\n};\n```\n\n---\n\n# 33. Tailwind Mapping（Recommended）\n\n```js\ntheme: {\n  extend: {\n    colors: {\n      my: {\n        canvas: '#111113',\n        workspace: '#171719',\n        surface: '#24212F',\n        raised: '#302A45',\n        primary: '#9A5CFF',\n        text: '#F7F7FA',\n        muted: '#B9B6C6'\n      }\n    },\n    borderRadius: {\n      'my-sm': '10px',\n      'my-md': '12px',\n      'my-lg': '16px',\n      'my-xl': '20px'\n    }\n  }\n}\n```\n\n---\n\n# 34. Component Playground\n\n## Playground Controls\n\n### Button\n```text\nVariant\nSize\nState\nLabel\nLeading Icon\nTrailing Icon\nFull Width\nTheme\n```\n\n### Prompt Composer\n```text\nPrompt Length\nAttachment Count\nRandom Magic Visible\nSuggested Images Visible\nGenerate Disabled\nLoading\nLanguage\nWidth\n```\n\n### Activity Card\n```text\nStatus\nTitle Length\nCountdown\nArtwork\nCTA Visible\nCTA Label\nWidth\n```\n\n### Agent Message\n```text\nRole\nThinking\nText Length\nGenerated Media\nAction Count\nLanguage\n```\n\n---\n\n# 35. Component Overview Page\n\n必须平铺：\n\n```text\nButton\n- All Variants\n- All Sizes\n- All States\n\nSelect\n- Style / Model / Ratio / Count\n- Closed / Open / Selected / Disabled\n\nActivityCard\n- Submission\n- Awarded\n- Ended\n\nAgentMessage\n- ArtDirector\n- IPDesigner\n- ProductDirector\n- Thinking\n- Result\n\nPromptComposer\n- Empty\n- Short Prompt\n- Long Prompt\n- With Reference\n- Loading\n```\n\n---\n\n# 36. Stress Test\n\n## 必测\n\n```text\n短中文\n超长中文\n英文\n中英混排\n数字 / 比例\n4:3 / 3:4 / 1:1\n\nNo Icon\nLeading Icon\nTwo Icons\n\nLoading\nDisabled\nError\n\n320px\n375px\n768px\n1024px\n1280px\n1440px\n1920px\n```\n\n## Localization\n当前公开产品主要为简体中文。\n\nRecommended：\n- 文本容器至少预留 30% expansion。\n- Button 不使用固定文字宽度。\n- Select Value 允许 Truncate。\n- Agent 名称与角色标签避免写死像素宽度。\n- RTL 当前无产品证据，标记 Unknown。\n\n---\n\n# 37. Accessibility QA\n\n## 必须补足的开发规范\n\n1. 所有 IconButton 必须有 `aria-label`。\n2. 深色 Surface 上次级文字对比度至少满足 WCAG AA。\n3. 紫色 CTA 上白字需验证对比度。\n4. Keyboard Focus 不可只依赖颜色变化。\n5. 图片需要 alt；纯装饰活动插画 `alt=\"\"`。\n6. Carousel 左右按钮至少 44×44 交互热区（Recommended）。\n7. Modal 支持 Focus Trap 与 Escape。\n8. 生成过程必须有可读的 Loading / Progress 文本，不可只有动画。\n\n---\n\n# 38. Design DNA — 10 条复刻规则\n\n## 01 Color\n工作区用近黑 + 深紫灰；高饱和颜色只给主要动作、潮玩图片与活动物料。\n\n## 02 Typography\nUI 使用中性无衬线；3D / 软糖 / 云朵字只存在于品牌图形资产，不进入 UI Type Scale。\n\n## 03 Spacing\n以 4 / 8pt 混合节奏组织，组件内部紧凑，模块间明显放大。\n\n## 04 Radius\n工具控件 10–12；媒体卡 16–20；Toolbar / CTA 大量使用 Pill。\n\n## 05 Layout\n创作页使用工作区 Fill Layout，不套传统 Landing Page 的固定窄容器。\n\n## 06 Component\nSelect、Button、Media Card 必须高复用；Agent、Activity 属于业务组合组件。\n\n## 07 Interaction\n创作流程尽量让用户“输入一句话或点一次选择”继续推进，复杂判断交给 Agent。\n\n## 08 Motion\n动效应服务状态变化，不应抢过生成作品；原站具体参数待实测。\n\n## 09 Content\n动作词短、友好、可理解：“随机魔法 / 生成 / 发布 / 立即参与 / 存证申请”。\n\n## 10 Brand\n品牌感主要由潮玩作品、活动海报与社区内容建立，工具外壳保持中性专业。\n\n---\n\n# 39. Reconstruction Sheet\n\n| 项 | Recommended / Observed |\n|---|---|\n| Canvas | `#111113` ± |\n| Workspace | `#171719` ± |\n| Surface | `#24212F` ± |\n| Raised Surface | `#302A45` ± |\n| Primary | Purple `#9A5CFF` ± |\n| Text Primary | `#F7F7FA` |\n| Text Secondary | `#B9B6C6` |\n| Border | `#3A3547` |\n| Grid | Workspace Fill |\n| Base Spacing | 4 / 8pt Hybrid |\n| Radius Small | 10px |\n| Radius Medium | 12px |\n| Radius Large | 16px |\n| Radius Media | 20px |\n| Radius Pill | 999px |\n| Button Height | 36–44px Recommended |\n| Select Height | 36–40px Visual Estimate |\n| Toolbar Icon | 20–24px Recommended |\n| Card Gap | 16–24px |\n| Section Gap | 32–48px |\n| Body | 14–16px |\n| Heading | 18–24px |\n| Motion | 120 / 180 / 260ms Recommended |\n| Desktop | 1280+ |\n| Tablet | 768–1023 Recommended |\n| Mobile | <768 Recommended |\n\n---\n\n# 40. 目标 Activity 431 专项记录\n\n目标 URL：\n\n```text\nhttps://www.miaoyaai.cn/activityDetail?activityId=431\n```\n\n目前确认：\n\n- 用户提供链接从 `/login` 回跳到该详情页。\n- 妙呀产品存在独立“活动”Tab、活动卡、活动状态、参与 CTA。\n- 活动列表视觉使用深色页面壳 + 亮色活动卡 / Banner。\n- 可观察状态至少包括“投稿中”“已开奖”。\n\n当前 Unknown：\n\n```text\nActivity 431 标题\n活动 Hero\n活动规则\n活动时间\n报名条件\n投稿字段\n奖励\n参与人数\n倒计时\n按钮状态\n已登录 / 未登录差异\n移动端布局\nHover / Focus / Disabled\n```\n\n**不得**将其他公开活动卡内容替代为 Activity 431 本身。\n\n---\n\n# 41. 下一轮实测清单\n\n如果后续浏览器能直接进入已登录的妙呀，可继续补齐：\n\n1. 登录页 DOM / CSS。\n2. Activity 431 完整截图与 DOM。\n3. 所有控件 Computed Style。\n4. CSS Variables / Design Token 线索。\n5. Font Family / Font Weight。\n6. Hover / Press / Focus / Disabled。\n7. Skeleton / Loading / Error。\n8. 动画 Duration / Easing。\n9. Desktop 1440 / 1280 / 1024。\n10. Mobile 390 / 375。\n11. 社区卡 / 评论 / 关注。\n12. Publish Modal 校验错误。\n13. 存证全流程。\n14. 空项目 / 无作品 / 网络错误。\n\n---\n\n# 42. Source Register\n\n> 本文并未将第三方描述当成绝对事实；视觉与功能至少需要截图或多个来源交叉验证。\n\n## Primary Target\n- `https://www.miaoyaai.cn/`\n- 用户提供登录 → Activity 431 回跳链接。\n\n## Public Product Test / Screenshots\n- 苏米客：`阿里妙呀：全球首个潮玩AI设计平台内测`\n  - https://www.xmsumi.com/detail/3480\n  - 覆盖：创作首页、随机魔法、最近项目、Agent、DIY、结果、发布、存证、发现。\n- 映技派：`妙呀：全球首个潮玩创作者AI设计平台`\n  - https://www.yjpoo.com/site/miaoyaai.html\n  - 覆盖：活动列表与活动卡截图。\n\n## Public Product Description / Cross-check\n- AI 智习室：妙呀\n  - https://aizxs.com/tool/miaoya\n- AI 工具箱：妙呀\n  - https://ai-kit.cn/sites/17826.html\n- OpenI：妙呀\n  - https://openi.cn/sites/317528.html\n- AITOP100：妙呀\n  - https://www.aitop100.cn/miaoyaai-cn\n\n---\n\n# 43. 最终结论\n\n妙呀当前可提炼为两层设计系统：\n\n```text\nA. Creative Tool Shell\n近黑画布\n+ 深紫灰 Surface\n+ Compact Pill Controls\n+ Prompt / Agent / Media Workflow\n\nB. Toy Content & Community Layer\n高饱和潮玩作品\n+ 3D / 卡通活动物料\n+ 白 / 彩色活动卡\n+ 紫色 CTA\n```\n\n治理时不能把这两层强行压成同一种视觉：\n\n- **工具壳负责效率、聚焦与可读性。**\n- **潮玩内容负责品牌、情绪与吸引力。**\n\n二者通过统一的 Radius、Spacing、Typography、Button、Select、Card Anatomy 和交互反馈机制连接起来。\n\n这比简单复制“黑色背景 + 紫色按钮”更接近妙呀真正可扩展的 Design System 结构。\n";
+window.DSA_NEIGH={"prev":{"id":"X-038","title":"偷师 · AI 提示词反推工具"},"next":null};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

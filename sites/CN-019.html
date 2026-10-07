@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HyperOS 系统体验参考 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>HyperOS 系统体验参考</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#ff6700"></span><span style="flex:16.666666666666668;background:#f95b06"></span><span style="flex:16.666666666666668;background:#2655ff"></span><span style="flex:16.666666666666668;background:#0d8ff9"></span><span style="flex:16.666666666666668;background:#01d5fd"></span><span style="flex:16.666666666666668;background:#0076ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#ff6700;color:#fff">Hy</span>
+      <div class="dhead-t">
+        <h1>HyperOS 系统体验参考</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 91.2</span>
+          <span class="org">小米</span>
+          <span class="chip">终端/IoT/汽车/企业软件</span>
+          <span class="kv">正文 <b>17.7k 字</b></span>
+        </div>
+        <p class="dhead-sum">- Gradients（本页最大特色，10 条 Observed）：-16deg #0d8ff9→#01d5fd、90deg #378efe→#48d4ff、90deg #092da1→#4589f1→#c1c3ff、9…</p>
+        <div class="topics"><span class="chip chip-t">HyperOS 系统体验参考<i>91.2</i></span><span class="chip chip-t">小米开发者平台<i>89.8</i></span><span class="chip chip-t">小米IoT开发者平台<i>89.1</i></span><span class="chip chip-t">小爱开放平台<i>88.4</i></span><span class="chip chip-t">小米人车家全生态参考<i>87.7</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.mi.com/global/hyperos/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-019-小米·HyperOS 系统体验参考-design-system.md</code> · 总目录编号 CN-019</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#ff6700" title="点击复制 #ff6700"><span style="background:#ff6700"></span><i>#ff6700</i></button><button class="swatch" data-hex="#f95b06" title="点击复制 #f95b06"><span style="background:#f95b06"></span><i>#f95b06</i></button><button class="swatch" data-hex="#2655ff" title="点击复制 #2655ff"><span style="background:#2655ff"></span><i>#2655ff</i></button><button class="swatch" data-hex="#0d8ff9" title="点击复制 #0d8ff9"><span style="background:#0d8ff9"></span><i>#0d8ff9</i></button><button class="swatch" data-hex="#01d5fd" title="点击复制 #01d5fd"><span style="background:#01d5fd"></span><i>#01d5fd</i></button><button class="swatch" data-hex="#0076ff" title="点击复制 #0076ff"><span style="background:#0076ff"></span><i>#0076ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#898989" title="点击复制 #898989"><span style="background:#898989;border:1px solid rgba(0,0,0,.08)"></span><i>#898989</i></button><button class="swatch sw-sm" data-hex="#191919" title="点击复制 #191919"><span style="background:#191919;border:1px solid rgba(0,0,0,.08)"></span><i>#191919</i></button><button class="swatch sw-sm" data-hex="#1d1d1f" title="点击复制 #1d1d1f"><span style="background:#1d1d1f;border:1px solid rgba(0,0,0,.08)"></span><i>#1d1d1f</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#000000"></i>#000000</b></span><span class="kv">文字 <b><i class="cdot" style="background:#898989"></i>#898989</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:26px">31px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:26px">26px</span><span class="typechip" style="font-size:21px">21px</span><span class="typechip" style="font-size:26px">37px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">MiSans</span><span class="chip">Inter</span><span class="chip">Arial</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:10px"></b><i>10px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>25px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:48px"></b><i>30px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:89.60000000000001px"></b><i>56px</i></span><span class="spacechip"><b style="width:14.4px"></b><i>9px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈42</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-019-小米-hyperos-系统体验参考-设计系统逆向提取" class="lv1">CN-019 小米·HyperOS 系统体验参考 · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-15-聚类容差-8" class="lv2">01 Raw Color（Top 15，聚类容差 8）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录-总量-267-分组-top-shadow-black-11-backgrou" class="lv2">05 站方 Token（:root 变量摘录，总量 267；分组 Top：shadow-black-11 · background-primary-10 · title-light-10 · background-base-7 · border-light-7 · title-primary-7 · content-light-6 · shadow-white-6 · background-dialog-5 · shadow-primary-5）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-核心-cta-button" class="lv2">17 Component Schema（核心：CTA Button）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-019-小米-hyperos-系统体验参考-设计系统逆向提取">CN-019 小米·HyperOS 系统体验参考 · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://www.mi.com/global/hyperos/ · <a href="https://dev.mi.com/" target="_blank" rel="noopener">https://dev.mi.com/</a> · 小米（终端/IoT/汽车/企业软件）· 中国 · 学习分值 91.2 采样：无头渲染（desktop 1440 + mobile 390 + secondary desktop dev.mi.com/xiaomihyperos）· 截图 6 张（本文引用 primary desktop/mobile hero 2 张）· 证据档案 dsx400工作区/sites/CN-019/raw/ 体系识别：<strong>小米自研营销体系（mi.com global）</strong>——MiSans/MiSans Latin 可变字体、小米橙 <code class="ic">--primary-base #ff6700</code>、深色沉浸式 Hero + 白色导航、12/24/28px 大圆角与 360px 全圆角胶囊按钮；dev 子站为 <strong>Next.js</strong> 构建（_next 静态资源路径 Observed）。Confidence: High</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://www.mi.com/global/hyperos/" target="_blank" rel="noopener">https://www.mi.com/global/hyperos/</a></td><td>200</td><td>HyperOS 3 发布页</td></tr><tr><td>primary</td><td>mobile 390</td><td>同上</td><td>200</td><td>含 Cookie 同意横幅</td></tr><tr><td>secondary</td><td>desktop 1440</td><td><a href="https://dev.mi.com/xiaomihyperos" target="_blank" rel="noopener">https://dev.mi.com/xiaomihyperos</a></td><td>200</td><td>开发者平台（Next.js）</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-15-聚类容差-8">01 Raw Color（Top 15，聚类容差 8）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>角色判读</th></tr></thead><tbody><tr><td>#000000</td><td>1</td><td>1322</td><td>44.4</td><td>页面主底（纯黑沉浸）</td></tr><tr><td>#1d1d1f</td><td>1</td><td>718</td><td>24.1</td><td>深灰墨色（正文/次级表面）</td></tr><tr><td>#ffffff</td><td>0.6</td><td>197</td><td>6.6</td><td>半透明白（浮层/遮罩上文字）</td></tr><tr><td>#757575</td><td>1</td><td>188</td><td>6.3</td><td>次级灰文本</td></tr><tr><td>#ffffff</td><td>1</td><td>146</td><td>4.9</td><td>白色表面（导航/卡片）</td></tr><tr><td>#000000</td><td>0</td><td>132</td><td>4.4</td><td>透明底（按钮探针常态）</td></tr><tr><td><strong>#2655ff</strong></td><td>1</td><td>68</td><td>2.3</td><td><strong>HyperOS 科技蓝（渐变端点/强调）</strong></td></tr><tr><td>#000000</td><td>0.6</td><td>54</td><td>1.8</td><td>黑色 scrim</td></tr><tr><td>#12151a</td><td>0.6</td><td>35</td><td>1.2</td><td>蓝黑 scrim（按钮 #12151a 实底同源）</td></tr><tr><td>#898989</td><td>1</td><td>24</td><td>0.8</td><td>次级文本（--text-secondary 同值）</td></tr><tr><td>#be7600</td><td>1</td><td>16</td><td>0.5</td><td>琥珀警示</td></tr><tr><td>#ff6900</td><td>1</td><td>9</td><td>0.3</td><td><strong>小米橙（--text-primary 同值）</strong></td></tr><tr><td>#d0d0d0</td><td>1</td><td>5</td><td>0.2</td><td>浅灰 tint（--brand-grey-40 同值）</td></tr><tr><td>#4d8df1 / #009ef8 / #598df5 / #379dfd</td><td>1</td><td>8</td><td>0.3</td><td>蓝系渐变伴生色</td></tr><tr><td>#ffffff</td><td>1</td><td>4</td><td>0.1</td><td>Cookie 卡片底</td></tr></tbody></table></div>
+<ul><li><strong>Gradients（本页最大特色，10 条 Observed）</strong>：<code class="ic">-16deg #0d8ff9→#01d5fd</code>、<code class="ic">90deg #378efe→#48d4ff</code>、<code class="ic">90deg #092da1→#4589f1→#c1c3ff</code>、<code class="ic">96.29deg #0076ff→#8477e8→#e97bee→#ff5156</code>（四色全谱）、<code class="ic">270deg #ff5155→#e97bed→#8377e7→#0075ff</code>（反向）等 —— 蓝青为主、紫粉点缀的 HyperOS 渐变语言。</li></ul>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>Families：<strong>MiSans Latin ×2388 · MiSans VF ×479</strong>（小米自有字体绝对主导）· Arial ×53 · micon ×50（图标字体）· Source Sans Pro ×5</li><li>Weights：400×2225 · <strong>330×352 · 380×112 · 450×14</strong>（MiSans 特有的细分字重档位）· 700×164 · 300×48 · 500×33 · 600×13</li><li>字号频次：16px×803（Common）· 13px×695（Common）· 14px×582 · 12px×422 · 23px×81 · 11px×71 · 17px×45 · 18px×38 · 26px×32 · 31px×30 · 22px×29 · 20px×28 · 50px×16 · 41px×8 · 48px×7 · 36px×5</li><li>行高频次：16px×716 · 21px×489 · 19px×435 · normal×405 · 18px×259 · 14px×104 · 20px×81 · 27px×78 · 24px×67 · 26px×41 · 31px×32 · 37px×30</li><li>变量（Observed）：<code class="ic">--header-font-size:16px</code>、<code class="ic">--header-font-weight:400</code>、<code class="ic">--link-font-size:12px</code>、<code class="ic">--btn-font-size:12px</code>、<code class="ic">--default-text-padding-vertical:10px</code></li><li>标题层级：本页 Headings 探针为空（标题可能为图片/装饰性 SVG 文字，截图 Observed：&quot;3&quot; 与 &quot;Xiaomi HyperOS&quot; 均为大号白色 MiSans 细字重）。Confidence: Medium</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th></th><th>簇(±2px)</th><th>n</th></tr></thead><tbody><tr><td>0</td><td>2729</td><td></td><td>0px</td><td>102</td></tr><tr><td>40px 30px 24px</td><td>41</td><td></td><td><strong>40px</strong></td><td>53</td></tr><tr><td>8px 0px</td><td>27</td><td></td><td>9px</td><td>47</td></tr><tr><td>0px 48px</td><td>15</td><td></td><td>20px</td><td>9</td></tr><tr><td>0px 6px / 12px 24px</td><td>12/9</td><td></td><td>182px</td><td>9</td></tr><tr><td>20px 0px 0px / 182px 0px</td><td>9/9</td><td></td><td>56px</td><td>6</td></tr><tr><td>10px 0px / 0 0 18px</td><td>8/7</td><td></td><td>48px</td><td>5</td></tr><tr><td>40px 32px / 100px 0px</td><td>4/4</td><td></td><td>100px</td><td>4</td></tr><tr><td>0px 140px / 56px</td><td>4/4</td><td></td><td>16px</td><td>3</td></tr></tbody></table></div>
+<ul><li><strong>Gap 簇</strong>：<strong>12px×97</strong>（绝对主导）· 20px×12 · 30px×11 · 40px×11 · 24px×10 · 56px×1</li><li>解读：卡片内衬 40/30/24px（<code class="ic">40px 30px 24px</code>×41 为新闻/公告卡标准衬垫）；区块级 100/140/182px 大留白；组件级 12px 为基准微间距。</li></ul>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th><th></th><th>簇(±3px)</th><th>n</th></tr></thead><tbody><tr><td>0</td><td>2828</td><td></td><td><strong>12px</strong></td><td>56</td></tr><tr><td>12px</td><td>50</td><td></td><td><strong>25px</strong></td><td>51</td></tr><tr><td>24px</td><td>37</td><td></td><td>2px</td><td>18</td></tr><tr><td>360.75px</td><td>18</td><td></td><td>361px</td><td>18</td></tr><tr><td>28px</td><td>10</td><td></td><td>34px</td><td>5</td></tr><tr><td>1px / 4px</td><td>10/8</td><td></td><td>56px</td><td>1</td></tr><tr><td>33.75px / 21.67px</td><td>5/3</td><td></td><td></td><td></td></tr></tbody></table></div>
+<ul><li>Borders：<code class="ic">1px solid rgba(0,0,0,.06)</code>×5 · <code class="ic">1px solid #f3f3f3</code>×2 · <strong><code class="ic">1px solid #ff6700</code>×2（橙色描边按钮）</strong> · <code class="ic">1px solid #dbdbdb/#898989/#e9eaeb</code> 各 1</li><li>Shadows：<code class="ic">rgba(25,25,25,.06) 0 6px 16px</code>×2 · <code class="ic">rgba(0,0,0,.08) 0 8px 10px 10px</code>×1 · <code class="ic">rgba(0,0,0,.16) 0 4px 20px</code>×1 —— 阴影极轻，层次靠 scrim 与渐变而非投影</li><li>变量（Observed）：<code class="ic">--btn-border-radius:8px</code>、<code class="ic">--bundle-more-icon-radius:4px</code>、shadow-black-a2~a60 十档透明度阶梯</li></ul>
+<h2 id="05-站方-token-root-变量摘录-总量-267-分组-top-shadow-black-11-backgrou">05 站方 Token（:root 变量摘录，总量 267；分组 Top：shadow-black-11 · background-primary-10 · title-light-10 · background-base-7 · border-light-7 · title-primary-7 · content-light-6 · shadow-white-6 · background-dialog-5 · shadow-primary-5）</h2>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value（原文）</th></tr></thead><tbody><tr><td>--primary-base / --background-primary</td><td><strong>#ff6700</strong></td></tr><tr><td>--background-primary-hover</td><td>#f95b06</td></tr><tr><td>--background-primary-a10 / a20</td><td>rgba(255,103,0,.1) / rgba(255,103,0,.2)</td></tr><tr><td>--text-base / --text-reverse</td><td>#191919 / #fff</td></tr><tr><td>--text-primary / --text-secondary</td><td>#ff6900 / #898989</td></tr><tr><td>--title-primary</td><td>#ff6700</td></tr><tr><td>--content-primary / --divider-primary / --border-primary</td><td>#ff6700</td></tr><tr><td>--link-primary</td><td>#666</td></tr><tr><td>--brand-grey-10 / 20 / 40</td><td>#f3f3f3 / #e7e7e7 / #d0d0d0</td></tr><tr><td>--shadow-black-a2/a5/a7/a8/a10/a15/a20/a30/a40/a50/a60</td><td>rgba(0,0,0,.02…0.6) 十一档</td></tr><tr><td>--shadow-white-a10/a20/a30/a50/a80/a90</td><td>rgba(255,255,225,.1…0.9) 六档</td></tr><tr><td>--shadow-primary-a10~a50</td><td>rgba(255,103,0,.1…0.5) 五档</td></tr><tr><td>--btn-background-primary</td><td>var(--background-primary)</td></tr><tr><td>--btn-border-radius / --btn-font-size</td><td>8px / 12px</td></tr><tr><td>--header-font-size / --header-font-weight</td><td>16px / 400</td></tr><tr><td>--default-text-padding-vertical</td><td>10px</td></tr></tbody></table></div>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-brand</td><td>#ff6700（--primary-base Observed；hover #f95b06）</td><td>#ff6700</td><td>High</td></tr><tr><td>color-hyperos-blue</td><td>#2655ff（渲染 Observed；渐变端点 #0076ff/#0d8ff9/#01d5fd）</td><td>#2655ff</td><td>High</td></tr><tr><td>color-canvas-dark</td><td>#000000（44.4%）</td><td>#000000</td><td>High</td></tr><tr><td>color-ink</td><td>#1d1d1f / #191919（--text-base）</td><td>#1d1d1f</td><td>High</td></tr><tr><td>color-text-secondary</td><td>#898989 / #757575</td><td>#898989（token 一致）</td><td>High</td></tr><tr><td>color-grey-tint</td><td>#f3f3f3/#e7e7e7/#d0d0d0</td><td>三档灰</td><td>High</td></tr><tr><td>radius-card</td><td>12px / 24px</td><td>12px（组件）/24px（大卡）</td><td>High</td></tr><tr><td>radius-button</td><td>24px/28px（CTA）、360.75px（胶囊）、8px（--btn-border-radius）</td><td>CTA 28px</td><td>High</td></tr><tr><td>space-card</td><td>40px 30px 24px</td><td>40/30/24</td><td>High</td></tr><tr><td>space-gap</td><td>12px 基准，20/24/30/40 区块</td><td>12px 基准</td><td>High</td></tr><tr><td>font-base</td><td>16px/400（header 变量）+13px/14px 正文双档</td><td>16px</td><td>High</td></tr><tr><td>font-display</td><td>50px/48px/41px 档（截图 Hero 大字）</td><td>48px+</td><td>Medium</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>Primitive</td><td>小米橙 #ff6700（hover #f95b06）、HyperOS 蓝族 #2655ff/#0076ff/#0d8ff9/#01d5fd/#4589f1/#092da1、紫粉 #8477e8/#e97bee、红 #ff5156、灰阶 #f3f3f3/#e7e7e7/#d0d0d0/#898989/#757575、墨 #000/#1d1d1f/#191919</td><td>Observed</td></tr><tr><td>Semantic</td><td>primary=橙（background/border/title/content/text-primary 五路同名指向）；text-secondary=#898989；link=#666；hover=#f95b06；透明度通道 a10/a20 用于底色、shadow-black-a2~a60 用于投影</td><td>vars Observed</td></tr><tr><td>Component</td><td>按钮：实底橙/白、描边橙（Cookie Settings）、黑底 #12151a 56px CTA、胶囊 360.75px Load More；卡片 40/30/24 衬垫；Cookie 弹窗白底圆角</td><td>Observed（探针表+截图）</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Size</th><th>Weight</th><th>LH</th><th>用途（Observed）</th></tr></thead><tbody><tr><td>Display</td><td>48-50px</td><td>300-400</td><td>37px+（Hero 大字为图形化排版）</td><td>HyperOS 大标题/数字</td></tr><tr><td>H2</td><td>31px</td><td>400</td><td>37px</td><td>区块标题（×30）</td></tr><tr><td>H3</td><td>23px / 26px</td><td>400</td><td>27/31px</td><td>卡片标题</td></tr><tr><td>Body-L</td><td>17-18px</td><td>380</td><td>24px</td><td>CTA 按钮/重要段落</td></tr><tr><td>Body</td><td>16px</td><td>400</td><td>21px</td><td>正文基准（--header-font-size 同值）</td></tr><tr><td>Body-S</td><td>13-14px</td><td>400</td><td>19/21px</td><td>描述文本（×1277 合计，重度使用）</td></tr><tr><td>Caption</td><td>11-12px</td><td>400</td><td>16px</td><td>页脚/标注（SUPPORT/ABOUT US 34px 高页脚链接 12px）</td></tr><tr><td>特殊字重</td><td>330/380/450</td><td>—</td><td>—</td><td>MiSans 细字重排版（352+112 次），克制的中性气质</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<ul><li>判断：<strong>自由栅格（非 4/8pt 严格制）</strong>。Observed 簇 9/12/16/20/24/30/32/40/48/56/68/100/140/182px，含 9px、30px、182px 等非标准值；Gap 主档 12px。Confidence: High（依据簇表）。</li></ul>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>类别</th><th>Observed 数量</th><th>形态一句话</th></tr></thead><tbody><tr><td>顶部导航</td><td>1</td><td>白底细线：左侧橙色圆角方形 MI Logo + 5 品类项（Mobile/Wearables/Xiaomi Auto/Smart Home/Lifestyle），右侧 About Us/Support/Community + 搜索/账户图标（截图）</td></tr><tr><td>沉浸 Hero</td><td>1</td><td>全屏深蓝涡流壁纸 + 居中白色 MiSans 细字重大字（&quot;3&quot;+&quot;Xiaomi HyperOS&quot;）（截图）</td></tr><tr><td>Cookie 弹层</td><td>1</td><td>白色大圆角卡片 + 正文居中 16px + &quot;Learn More&quot; 下划线链接 + 描边橙胶囊按钮 + 实底橙胶囊按钮（截图 mobile）</td></tr><tr><td>文字链按钮</td><td>19</td><td>透明底/22px 高/16px w380/radius 24px（&quot;更多公告&quot;&quot;了解详情&quot;）</td></tr><tr><td>主 CTA</td><td>9</td><td><strong>#12151a 黑底 56px 高/28px 圆角/18px w380</strong>（桌面）与 <strong>白底 56px/28px</strong>（深色区反白）各 5/4 个</td></tr><tr><td>胶囊按钮</td><td>1</td><td>纯黑底/52px/360.75px 全圆角/18px w300/padding 7px 18px（&quot;Load More&quot;）</td></tr><tr><td>描边按钮</td><td>1</td><td>白底橙描边/橙字（Cookie Settings，截图）</td></tr><tr><td>页脚链接</td><td>3</td><td>12px/400 全大写（SUPPORT/ABOUT US/XIAOMI PROJECTS）</td></tr><tr><td>输入框</td><td>2</td><td>email：34px 高/10px 圆角/透明底；text：22px/0 圆角</td></tr><tr><td>卡片</td><td>多</td><td><code class="ic">40px 30px 24px</code> 衬垫 ×41（新闻/公告/下载卡）</td></tr><tr><td>表格/标签</td><td>Not Observed</td><td>页面无表格实例</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>hover</th><th>active</th><th>disabled</th><th>备注</th></tr></thead><tbody><tr><td>主色 hover</td><td><strong>#f95b06</strong>（--background-primary-hover，vars Observed）</td><td>Unknown</td><td>Unknown</td><td>唯一有实证的状态值</td></tr><tr><td>按钮</td><td>探针 Timeout 30000ms 失败（locator 未命中可见 button/a）</td><td>Unknown</td><td>Unknown</td><td>自动化未捕获</td></tr><tr><td>链接</td><td>--link-text-decoration: underline（vars Observed）</td><td>—</td><td>—</td><td>下划线为链接主形态</td></tr><tr><td>骨架屏</td><td>--skeleton-color #eee（vars Observed）</td><td>—</td><td>—</td><td>加载态有 Token</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：单品牌色五路语义映射（--background/--border/--title/--content/--text-primary 全部 #ff6700）+ hover 派生 #f95b06，语义清晰、改版成本低。Confidence: High。</li><li><strong>Keep</strong>：shadow-black/white/primary 三系透明度阶梯（a2~a90），按&quot;底色明暗&quot;选择投影色系。Confidence: High。</li><li><strong>Normalize</strong>：radius 漂移明显——8px（btn token）/10px/12px/14px/24px/27px/28px/33.75px/21.67px/360.75px 十档并存，建议收敛为 8/12/24/28/pill 五档。Confidence: High。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>圆角十档漂移</td><td>Radius 表 0-360px 十种值</td><td>Medium</td><td>收敛五档</td></tr><tr><td>次级文本双值</td><td>#757575 ×188 vs --text-secondary #898989</td><td>Medium</td><td>统一 token</td></tr><tr><td>标题层级探针为空</td><td>Headings 节为空</td><td>Low</td><td>大标题疑似图片/SVG 文字，复刻需按截图目测</td></tr><tr><td>hover 探针失败</td><td>Timeout 30000ms</td><td>Medium</td><td>状态机仅 hover 色有实证</td></tr><tr><td>变量体系偏旧（mi.com 电商栈）</td><td>--swiper-theme-color #007aff 等第三方默认值残留</td><td>Low</td><td>清理非品牌 token</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>深色沉浸 + 品牌色点睛</strong>：黑底占 44.4%，小米橙仅在按钮/链接/Cookie 控件出现（&lt;1%），蓝紫渐变承载 HyperOS 科技叙事。Evidence: Color 表+截图。Confidence: High。</li><li><strong>渐变即品牌</strong>：10 条 Observed 渐变以蓝青为主导（#0d8ff9→#01d5fd 等），端点色相跨度最大达 4 色（蓝→紫→粉→红）。Evidence: Gradients 表。Confidence: High。</li><li><strong>超大圆角的柔和科技感</strong>：卡片 12/24px、CTA 28px、胶囊 360px，与黑底形成&quot;硬底软角&quot;对比。Evidence: Radius 表+截图 Cookie 卡。Confidence: High。</li><li><strong>细字重排版</strong>：330/380/450 特殊字重合计 478 次，标题与按钮用 w300-380，营造轻盈利落的高级感。Evidence: Typography Weights。Confidence: High。</li><li><strong>大留白营销节奏</strong>：区块间 100-182px，卡片内 40/30/24px，信息密度低、情绪化表达。Evidence: Spacing 表。Confidence: High。</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:    底 #000/#1d1d1f；品牌橙 #ff6700(hover #f95b06, a10/a20 通道)；
+          HyperOS 蓝 #2655ff + 渐变族 #0d8ff9→#01d5fd / #0076ff→#8477e8→#e97bee→#ff5156；
+          灰阶 #f3f3f3/#e7e7e7/#d0d0d0/#898989/#757575；文本墨 #191919
+Typography: MiSans / MiSans Latin；字重 300/330/380/400/450/500/700；
+          Body 16/21 与 13-14/19-21 双档；Display 48-50px 细字重；Caption 11-12px
+Spacing:  自由栅格：组件 6-12px、卡片 40/30/24px、区块 100-182px；gap 基准 12px
+Radius:   卡 12/24px、CTA 28px、按钮 token 8px、胶囊 360px、微圆 4px
+Layout:   白色顶导航（~56px 目测）+ 全屏深色 Hero；断点 720/721、1024/1025、1440/1441、
+          1920/1921 四级台阶（Observed @media 频次 450-620/档）；移动端全屏 Hero+浮层卡片
+Component: 主 CTA 56px/28px 圆角/#12151a 或白底反色/18px w380；文字链 22px/16px w380；
+          胶囊 52px/360px；描边按钮橙 1px；卡片衬垫 40/30/24
+Interaction: hover 唯一实证 #f95b06；链接下划线；骨架屏 #eee；其余 Unknown（探针失败）
+Motion:   Unknown（无 transition 成体系证据；swiper 组件存在 --swiper-theme-color）
+Content:  全球化英文界面；极短标题+全屏影像叙事；页脚 12px 全大写导航
+Brand:    橙色圆角方形 MI Logo；HyperOS 涡流壁纸 + 巨型数字 3；蓝紫渐变视觉锤</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<ul><li>Collection「xiaomi-web」：<ul><li>Color：brand #ff6700、brand-hover #f95b06、brand-a10 rgba(255,103,0,.1)、canvas-dark #000、ink #1d1d1f、text-base #191919、text-secondary #898989、grey/10 #f3f3f3、grey/20 #e7e7e7、grey/40 #d0d0d0、hyperos-blue #2655ff、grad-blue-a #0d8ff9、grad-blue-b #01d5fd</li><li>Number：space/12=12、space/24=24、space/30=30、space/40=40、space/100=100；radius/8=8、radius/12=12、radius/24=24、radius/28=28、radius/pill=999；size/ctaH=56、size/linkH=22</li><li>String：font/mi &quot;MiSans&quot;、weight-display &quot;300&quot;、weight-body &quot;400&quot;</li></ol></li></ul>
+<h2 id="17-component-schema-核心-cta-button">17 Component Schema（核心：CTA Button）</h2>
+<ul><li>Component Set：Button<ul><li>Properties：type(filled-black/filled-orange/outline-orange/ghost/pill)×size(lg 56/md 40/sm 22)×state(default/hover)</li><li>Variants：filled-black=#12151a 底/白字/28px 圆角/18px w380；filled-orange=#ff6700/白字；outline-orange=白底+1px #ff6700+橙字（Cookie Settings 实测）；ghost=透明底 16px w380；pill=360.75px 全圆角 52px</li></ol></li><li>次选：CookieBanner（白色 24px 圆角卡：居中正文+Learn More 下划线链接+描边/实底双按钮竖排）</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<ul><li>CSS 变量：<code class="ic">:root{--brand:#ff6700;--brand-hover:#f95b06;--ink:#1d1d1f;--text-2:#898989;--grey-1:#f3f3f3;--r-card:12px;--r-card-lg:24px;--r-cta:28px;--r-pill:999px;--gap:12px}</code>；渐变：<code class="ic">background:linear-gradient(90deg,#378efe,#48d4ff)</code></li><li>Tailwind：<code class="ic">colors:{brand:{DEFAULT:'#ff6700',hover:'#f95b06'},ink:'#1d1d1f',t2:'#898989',hyperblue:'#2655ff'}</code>；<code class="ic">borderRadius:{card:'12px',cardLg:'24px',cta:'28px',pill:'9999px'}</code>；<code class="ic">fontFamily:{sans:['MiSans','MiSans Latin','sans-serif']}</code>；<code class="ic">backgroundImage:{hyperos:'linear-gradient(96.29deg,#0076ff,#8477e8 44.81%,#e97bee 66.99%,#ff5156)'}</code></li></ul>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>值（全部 Observed，标目测除外）</th></tr></thead><tbody><tr><td>Canvas / 断点</td><td>Desktop 1440 · Mobile 390；断点台阶 720/1024/1440/1920（±1px 成对出现，620/530/508/474 次）</td></tr><tr><td>顶导航</td><td>白底（高 ~56px 目测）：左 MI 橙色圆角方 Logo + 5 品类链接（14-16px 黑字）；右 3 链接 + 搜索/账户图标；mobile 收纳为搜索+汉堡</td></tr><tr><td>Hero</td><td>全屏深蓝涡流图 + 居中白色细字重大字；desktop 字高 ~120px 目测、mobile ~200px 目测</td></tr><tr><td>色彩</td><td>见 15 Color 行</td></tr><tr><td>字体</td><td>MiSans；正文 16/21 与 13/19；CTA 18px w380；页脚 12px 全大写</td></tr><tr><td>间距</td><td>卡片衬垫 40px 30px 24px；gap 12px；区块 100-182px</td></tr><tr><td>圆角</td><td>卡 12/24px；CTA 28px；胶囊 360.75px；小件 4-8px</td></tr><tr><td>阴影</td><td><code class="ic">0 6px 16px rgba(25,25,25,.06)</code>（最常用）；备选 <code class="ic">0 4px 20px rgba(0,0,0,.16)</code></td></tr><tr><td>按钮</td><td>lg 56px/28px/#12151a 或 #fff/18px 380；ghost 22px/16px 380；pill 52px/360.75px/#000/7px 18px</td></tr><tr><td>Input</td><td>email 34px/10px 圆角/透明底；搜索 22px</td></tr><tr><td>渐变</td><td>主 <code class="ic">90deg #378efe→#48d4ff</code>；全谱 <code class="ic">96.29deg #0076ff→#8477e8→#e97bee→#ff5156</code></td></tr><tr><td>动效</td><td>Unknown（未取证）</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：267 个变量已截获核心（品牌橙全链路+灰阶+阴影阶梯），可复刻性<strong>高</strong>；HyperOS 蓝仅靠渲染色与渐变端点取证，官方色板未入 token（Medium 缺口）。</li><li>组件层：按钮 10 组实例含具体尺寸字重，Cookie 横幅提供完整控件态视觉；输入框仅 2 例。</li><li>风险：① 标题层级探针为空，大标题需按截图重制；② hover 探针失败，交互态除 hover 色外 Unknown；③ Hero 为大型位图，复刻需素材或重绘。</li><li>补采建议：① dev.mi.com 详情页（表单/表格组件更全）；② 重跑 hover 探针；③ 抓取 HyperOS 渐变的原始 SVG/CSS 源。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-019/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-019-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底（浅灰系）</td><td>body <code class="ic">rgb(245,245,245)</code>；根布局 <code class="ic">.xm-layout.product_v4</code> <code class="ic">rgb(250,250,250)</code>（全页 1440×26910）</td><td><code class="ic">initial.body.backgroundColor</code>、<code class="ic">initial.layers[0]</code></td></tr><tr><td>玻璃拟态 backdrop-filter</td><td>菜单遮罩 <code class="ic">.main-menu__overlay-cover</code>：<code class="ic">rgba(153,153,153,0.5)</code> + <code class="ic">backdrop-filter: blur(10px)</code>，absolute y:48 h:852（导航 48px 下方、首屏高），z:2，<code class="ic">opacity:0</code>（默认隐藏，菜单展开显示），<code class="ic">pointer-events:none</code></td><td><code class="ic">initial.layers[1]</code></td></tr><tr><td>白卡片分区</td><td><code class="ic">.div117</code>/<code class="ic">.div124</code>：<code class="ic">rgb(255,255,255)</code>，1014×421，两张纵向间隔 21px（y=7561→8003），叠在 250 灰底上</td><td><code class="ic">initial.layers[8][9]</code></td></tr><tr><td>滚动暗场遮罩</td><td><code class="ic">.div137_ai__mask</code>（1440×810, z:3）、<code class="ic">.hyper_connect_mask</code>（1440×675, z:2）：<code class="ic">rgb(0,0,0)</code>、absolute、<code class="ic">opacity:0</code>、<code class="ic">pe:none</code> —— 滚动触发时渐入压暗</td><td><code class="ic">initial.layers</code></td></tr><tr><td>深色大区</td><td><code class="ic">.section.div308</code>：<code class="ic">rgb(0,0,0)</code>，1440×5257，z:20（页面尾部整段黑底）</td><td><code class="ic">initial.layers[22]</code></td></tr><tr><td>页脚深灰</td><td><code class="ic">.site-footer__content</code>：<code class="ic">rgb(25,25,25)</code>，1440×725</td><td><code class="ic">initial.layers[23]</code></td></tr><tr><td>图片底（英雄区）</td><td>英雄为 <code class="ic">img.xm-img.section</code> <strong>位图元素</strong>（1440×788，y:48），非 CSS 背景；<code class="ic">img.xm-img.text</code> 两层 absolute z:1 叠加文字</td><td><code class="ic">initial.layers[2..5]</code></td></tr><tr><td>视频底（内容视频）</td><td>4 段 <code class="ic">autoplay + muted + loop</code> mp4：refined-animations.mp4（726×404）、Island-1/2.mp4（495×546）、ai-cinematic-lock-screen.mp4（1206×451），均 opacity 1</td><td><code class="ic">initial.videos[0..3]</code></td></tr><tr><td>线性/径向/锥形渐变、网格线、点阵</td><td>不存在（25 个图层 backgroundImage 全空）</td><td><code class="ic">initial.layers[].backgroundImage</code></td></tr><tr><td>噪点纹理</td><td>不存在</td><td>同上</td></tr><tr><td>Canvas 动画</td><td>不存在</td><td><code class="ic">initial.canvases=[]</code></td></tr><tr><td>鼠标跟随</td><td>不存在</td><td><code class="ic">reactivity.mouseLayers=[]</code>、<code class="ic">mouseSpringback:&quot;returned&quot;</code>（hero 与 bgmove 截图字节一致）</td></tr><tr><td>@keyframes</td><td>未捕获触及背景/变换/滤镜的 keyframes</td><td><code class="ic">keyframes=[]</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li><strong>滚动钉扎/触发动画（Inferred）</strong>：<code class="ic">reactivity.scrollLayers</code> 含 20 个图层（<code class="ic">div.section.div64</code>、<code class="ic">video#4ldm1tq5dm.video_self</code>、<code class="ic">div.pin-spacer</code>、<code class="ic">div.HyperAi_deep_lock</code>、<code class="ic">div.screen_wrap.lazy</code> 等）。<code class="ic">pin-spacer</code> 是 GSAP ScrollTrigger 钉扎的标志性包裹类，推断整页为滚动驱动的 pin + 渐入编排；具体触发阈值与插值曲线 <strong>Unknown</strong>（探针只记录&quot;计算样式变化&quot;，未记录差值）。</li><li>黑色遮罩（<code class="ic">_ai__mask</code>/<code class="ic">hyper_connect_mask</code>）由 opacity:0 渐入压暗为<strong>触发型</strong>推断，触发时机 Unknown。</li><li>demo 中英雄区深蓝渐变（<code class="ic">--hero-deep/--hero-mid/--hero-glow</code>）为对位图 hero 的取色近似（源文件为 img，非 CSS 参数），仅作占位。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>从底到顶：<code class="ic">body</code> #f5f5f5 → <code class="ic">.xm-layout</code> #fafafa（页面基调）→ 首屏 <code class="ic">img</code> 位图英雄（1440×788）→ 内容区白卡片（#fff）与内容视频（4 段 mp4）→ 深色大区 <code class="ic">.div308</code> #000（z:20）+ 其上黑色暗场遮罩（z:2/3，opacity 0，pe:none）→ 菜单玻璃遮罩（y:48，h:852，z:2，pe:none，默认 opacity:0）→ 页脚 #191919。内容层均高于遮罩/背景层；玻璃遮罩与暗场遮罩都 <code class="ic">pointer-events:none</code>，不拦截点击。</p>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标：无跟随、无悬停背景响应（mouseLayers 空；springback=returned，即无残留态）。</li><li>滚动：<strong>触发型</strong>（非跟随型）——20 个图层计算样式随滚动变化，含 pin 钉扎与视频/图片渐入；滚动条回顶后复原（springback returned）。</li><li>Canvas：无；视频 4 段均为自动循环播放的内容视频（非鼠标/滚动控制采样到的对象）。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<p>原站移动端背景未单独采样（Unknown）。demo 已实现：≤768px 时英雄区高度降为 60vh、数字字号 140→88px、玻璃模糊强度减半（<code class="ic">blur(5px)</code>），卡片边距收紧。</p>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-body</code></td><td><code class="ic">#f5f5f5</code></td><td>页面底色 rgb(245,245,245)</td></tr><tr><td><code class="ic">--bg-layout</code></td><td><code class="ic">#fafafa</code></td><td>根布局底色 rgb(250,250,250)</td></tr><tr><td><code class="ic">--card-bg</code></td><td><code class="ic">#ffffff</code></td><td>内容白卡片</td></tr><tr><td><code class="ic">--dark-section</code></td><td><code class="ic">#000000</code></td><td>尾部深色大区 rgb(0,0,0)</td></tr><tr><td><code class="ic">--footer-bg</code></td><td><code class="ic">#191919</code></td><td>页脚 rgb(25,25,25)</td></tr><tr><td><code class="ic">--overlay-color</code></td><td><code class="ic">rgba(153,153,153,0.5)</code></td><td>菜单玻璃遮罩底色</td></tr><tr><td><code class="ic">--overlay-blur</code></td><td><code class="ic">10px</code></td><td>菜单遮罩 backdrop-filter</td></tr><tr><td><code class="ic">--mask-color</code></td><td><code class="ic">#000000</code></td><td>滚动暗场遮罩色</td></tr><tr><td><code class="ic">--mask-opacity</code></td><td><code class="ic">0</code></td><td>遮罩默认透明度（滚动触发后渐入）</td></tr><tr><td><code class="ic">--hero-deep/--hero-mid/--hero-glow</code></td><td><code class="ic">#0b1e5b / #1636a0 / #3f6ad8</code></td><td>※英雄区渐变占位（原站为位图，取色近似）</td></tr><tr><td><code class="ic">--video-bg</code></td><td><code class="ic">#101010</code></td><td>视频区占位底（原站为 mp4 内容视频）</td></tr><tr><td><code class="ic">--duration</code></td><td><code class="ic">300ms</code></td><td>遮罩过渡时长（原站无 keyframes 实测值，Inferred）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——深蓝英雄基调、灰底页面基调与原站 hero 一致；玻璃遮罩参数（50% 灰 + blur10）渲染正常且覆盖几何（48+852px）与实测 rect 一致。移动 390×844 demo 截图正常（模糊减半、英雄 60vh）。</li><li>未验证：滚动钉扎/暗场动画的真实手感与时长（原站为 JS 滚动驱动，demo 未引入 GSAP）；原站移动端断点行为；demo 玻璃遮罩默认展示（原站默认 opacity:0 菜单收起），已在 demo 注释标明。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-019-demo-desktop.png</code>、<code class="ic">CN-019-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-018.html">‹ QMUI iOS</a>
+    <a class="pn-a pn-r" href="sites/CN-020.html">Mand Mobile ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-019","title":"HyperOS 系统体验参考","palette":["#ff6700","#f95b06","#2655ff","#0d8ff9","#01d5fd","#0076ff"],"fonts":["MiSans","Inter","Arial"],"radii":["4px","12px","8px","10px","3px","25px","24px","2px"],"spaces":["40px","24px","30px","12px","20px","56px","9px","48px","100px","2px"],"dark":true,"canvas":"#000000","ink":"#898989"};
+window.DSA_MD="# CN-019 小米·HyperOS 系统体验参考 · 设计系统逆向提取\n\n> 目标：https://www.mi.com/global/hyperos/ · https://dev.mi.com/ · 小米（终端/IoT/汽车/企业软件）· 中国 · 学习分值 91.2\n> 采样：无头渲染（desktop 1440 + mobile 390 + secondary desktop dev.mi.com/xiaomihyperos）· 截图 6 张（本文引用 primary desktop/mobile hero 2 张）· 证据档案 dsx400工作区/sites/CN-019/raw/\n> 体系识别：**小米自研营销体系（mi.com global）**——MiSans/MiSans Latin 可变字体、小米橙 `--primary-base #ff6700`、深色沉浸式 Hero + 白色导航、12/24/28px 大圆角与 360px 全圆角胶囊按钮；dev 子站为 **Next.js** 构建（_next 静态资源路径 Observed）。Confidence: High\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://www.mi.com/global/hyperos/ | 200 | HyperOS 3 发布页 |\n| primary | mobile 390 | 同上 | 200 | 含 Cookie 同意横幅 |\n| secondary | desktop 1440 | https://dev.mi.com/xiaomihyperos | 200 | 开发者平台（Next.js） |\n\n## 01 Raw Color（Top 15，聚类容差 8）\n\n| HEX | Alpha | Count | Share% | 角色判读 |\n|---|---|---|---|---|\n| #000000 | 1 | 1322 | 44.4 | 页面主底（纯黑沉浸） |\n| #1d1d1f | 1 | 718 | 24.1 | 深灰墨色（正文/次级表面） |\n| #ffffff | 0.6 | 197 | 6.6 | 半透明白（浮层/遮罩上文字） |\n| #757575 | 1 | 188 | 6.3 | 次级灰文本 |\n| #ffffff | 1 | 146 | 4.9 | 白色表面（导航/卡片） |\n| #000000 | 0 | 132 | 4.4 | 透明底（按钮探针常态） |\n| **#2655ff** | 1 | 68 | 2.3 | **HyperOS 科技蓝（渐变端点/强调）** |\n| #000000 | 0.6 | 54 | 1.8 | 黑色 scrim |\n| #12151a | 0.6 | 35 | 1.2 | 蓝黑 scrim（按钮 #12151a 实底同源） |\n| #898989 | 1 | 24 | 0.8 | 次级文本（--text-secondary 同值） |\n| #be7600 | 1 | 16 | 0.5 | 琥珀警示 |\n| #ff6900 | 1 | 9 | 0.3 | **小米橙（--text-primary 同值）** |\n| #d0d0d0 | 1 | 5 | 0.2 | 浅灰 tint（--brand-grey-40 同值） |\n| #4d8df1 / #009ef8 / #598df5 / #379dfd | 1 | 8 | 0.3 | 蓝系渐变伴生色 |\n| #ffffff | 1 | 4 | 0.1 | Cookie 卡片底 |\n\n- **Gradients（本页最大特色，10 条 Observed）**：`-16deg #0d8ff9→#01d5fd`、`90deg #378efe→#48d4ff`、`90deg #092da1→#4589f1→#c1c3ff`、`96.29deg #0076ff→#8477e8→#e97bee→#ff5156`（四色全谱）、`270deg #ff5155→#e97bed→#8377e7→#0075ff`（反向）等 —— 蓝青为主、紫粉点缀的 HyperOS 渐变语言。\n\n## 02 Raw Typography\n\n- Families：**MiSans Latin ×2388 · MiSans VF ×479**（小米自有字体绝对主导）· Arial ×53 · micon ×50（图标字体）· Source Sans Pro ×5\n- Weights：400×2225 · **330×352 · 380×112 · 450×14**（MiSans 特有的细分字重档位）· 700×164 · 300×48 · 500×33 · 600×13\n- 字号频次：16px×803（Common）· 13px×695（Common）· 14px×582 · 12px×422 · 23px×81 · 11px×71 · 17px×45 · 18px×38 · 26px×32 · 31px×30 · 22px×29 · 20px×28 · 50px×16 · 41px×8 · 48px×7 · 36px×5\n- 行高频次：16px×716 · 21px×489 · 19px×435 · normal×405 · 18px×259 · 14px×104 · 20px×81 · 27px×78 · 24px×67 · 26px×41 · 31px×32 · 37px×30\n- 变量（Observed）：`--header-font-size:16px`、`--header-font-weight:400`、`--link-font-size:12px`、`--btn-font-size:12px`、`--default-text-padding-vertical:10px`\n- 标题层级：本页 Headings 探针为空（标题可能为图片/装饰性 SVG 文字，截图 Observed：\"3\" 与 \"Xiaomi HyperOS\" 均为大号白色 MiSans 细字重）。Confidence: Medium\n\n## 03 Raw Spacing\n\n| Padding raw | Count | | 簇(±2px) | n |\n|---|---|---|---|---|\n| 0 | 2729 | | 0px | 102 |\n| 40px 30px 24px | 41 | | **40px** | 53 |\n| 8px 0px | 27 | | 9px | 47 |\n| 0px 48px | 15 | | 20px | 9 |\n| 0px 6px / 12px 24px | 12/9 | | 182px | 9 |\n| 20px 0px 0px / 182px 0px | 9/9 | | 56px | 6 |\n| 10px 0px / 0 0 18px | 8/7 | | 48px | 5 |\n| 40px 32px / 100px 0px | 4/4 | | 100px | 4 |\n| 0px 140px / 56px | 4/4 | | 16px | 3 |\n\n- **Gap 簇**：**12px×97**（绝对主导）· 20px×12 · 30px×11 · 40px×11 · 24px×10 · 56px×1\n- 解读：卡片内衬 40/30/24px（`40px 30px 24px`×41 为新闻/公告卡标准衬垫）；区块级 100/140/182px 大留白；组件级 12px 为基准微间距。\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count | | 簇(±3px) | n |\n|---|---|---|---|---|\n| 0 | 2828 | | **12px** | 56 |\n| 12px | 50 | | **25px** | 51 |\n| 24px | 37 | | 2px | 18 |\n| 360.75px | 18 | | 361px | 18 |\n| 28px | 10 | | 34px | 5 |\n| 1px / 4px | 10/8 | | 56px | 1 |\n| 33.75px / 21.67px | 5/3 | | | |\n\n- Borders：`1px solid rgba(0,0,0,.06)`×5 · `1px solid #f3f3f3`×2 · **`1px solid #ff6700`×2（橙色描边按钮）** · `1px solid #dbdbdb/#898989/#e9eaeb` 各 1\n- Shadows：`rgba(25,25,25,.06) 0 6px 16px`×2 · `rgba(0,0,0,.08) 0 8px 10px 10px`×1 · `rgba(0,0,0,.16) 0 4px 20px`×1 —— 阴影极轻，层次靠 scrim 与渐变而非投影\n- 变量（Observed）：`--btn-border-radius:8px`、`--bundle-more-icon-radius:4px`、shadow-black-a2~a60 十档透明度阶梯\n\n## 05 站方 Token（:root 变量摘录，总量 267；分组 Top：shadow-black-11 · background-primary-10 · title-light-10 · background-base-7 · border-light-7 · title-primary-7 · content-light-6 · shadow-white-6 · background-dialog-5 · shadow-primary-5）\n\n| Variable | Value（原文） |\n|---|---|\n| --primary-base / --background-primary | **#ff6700** |\n| --background-primary-hover | #f95b06 |\n| --background-primary-a10 / a20 | rgba(255,103,0,.1) / rgba(255,103,0,.2) |\n| --text-base / --text-reverse | #191919 / #fff |\n| --text-primary / --text-secondary | #ff6900 / #898989 |\n| --title-primary | #ff6700 |\n| --content-primary / --divider-primary / --border-primary | #ff6700 |\n| --link-primary | #666 |\n| --brand-grey-10 / 20 / 40 | #f3f3f3 / #e7e7e7 / #d0d0d0 |\n| --shadow-black-a2/a5/a7/a8/a10/a15/a20/a30/a40/a50/a60 | rgba(0,0,0,.02…0.6) 十一档 |\n| --shadow-white-a10/a20/a30/a50/a80/a90 | rgba(255,255,225,.1…0.9) 六档 |\n| --shadow-primary-a10~a50 | rgba(255,103,0,.1…0.5) 五档 |\n| --btn-background-primary | var(--background-primary) |\n| --btn-border-radius / --btn-font-size | 8px / 12px |\n| --header-font-size / --header-font-weight | 16px / 400 |\n| --default-text-padding-vertical | 10px |\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-brand | #ff6700（--primary-base Observed；hover #f95b06） | #ff6700 | High |\n| color-hyperos-blue | #2655ff（渲染 Observed；渐变端点 #0076ff/#0d8ff9/#01d5fd） | #2655ff | High |\n| color-canvas-dark | #000000（44.4%） | #000000 | High |\n| color-ink | #1d1d1f / #191919（--text-base） | #1d1d1f | High |\n| color-text-secondary | #898989 / #757575 | #898989（token 一致） | High |\n| color-grey-tint | #f3f3f3/#e7e7e7/#d0d0d0 | 三档灰 | High |\n| radius-card | 12px / 24px | 12px（组件）/24px（大卡） | High |\n| radius-button | 24px/28px（CTA）、360.75px（胶囊）、8px（--btn-border-radius） | CTA 28px | High |\n| space-card | 40px 30px 24px | 40/30/24 | High |\n| space-gap | 12px 基准，20/24/30/40 区块 | 12px 基准 | High |\n| font-base | 16px/400（header 变量）+13px/14px 正文双档 | 16px | High |\n| font-display | 50px/48px/41px 档（截图 Hero 大字） | 48px+ | Medium |\n\n## 07 Color System\n\n| 层 | 内容 | 依据 |\n|---|---|---|\n| Primitive | 小米橙 #ff6700（hover #f95b06）、HyperOS 蓝族 #2655ff/#0076ff/#0d8ff9/#01d5fd/#4589f1/#092da1、紫粉 #8477e8/#e97bee、红 #ff5156、灰阶 #f3f3f3/#e7e7e7/#d0d0d0/#898989/#757575、墨 #000/#1d1d1f/#191919 | Observed |\n| Semantic | primary=橙（background/border/title/content/text-primary 五路同名指向）；text-secondary=#898989；link=#666；hover=#f95b06；透明度通道 a10/a20 用于底色、shadow-black-a2~a60 用于投影 | vars Observed |\n| Component | 按钮：实底橙/白、描边橙（Cookie Settings）、黑底 #12151a 56px CTA、胶囊 360.75px Load More；卡片 40/30/24 衬垫；Cookie 弹窗白底圆角 | Observed（探针表+截图） |\n\n## 08 Typography Scale\n\n| 档位 | Size | Weight | LH | 用途（Observed） |\n|---|---|---|---|---|\n| Display | 48-50px | 300-400 | 37px+（Hero 大字为图形化排版） | HyperOS 大标题/数字 |\n| H2 | 31px | 400 | 37px | 区块标题（×30） |\n| H3 | 23px / 26px | 400 | 27/31px | 卡片标题 |\n| Body-L | 17-18px | 380 | 24px | CTA 按钮/重要段落 |\n| Body | 16px | 400 | 21px | 正文基准（--header-font-size 同值） |\n| Body-S | 13-14px | 400 | 19/21px | 描述文本（×1277 合计，重度使用） |\n| Caption | 11-12px | 400 | 16px | 页脚/标注（SUPPORT/ABOUT US 34px 高页脚链接 12px） |\n| 特殊字重 | 330/380/450 | — | — | MiSans 细字重排版（352+112 次），克制的中性气质 |\n\n## 09 Spacing System\n\n- 判断：**自由栅格（非 4/8pt 严格制）**。Observed 簇 9/12/16/20/24/30/32/40/48/56/68/100/140/182px，含 9px、30px、182px 等非标准值；Gap 主档 12px。Confidence: High（依据簇表）。\n\n## 10 Component Inventory\n\n| 类别 | Observed 数量 | 形态一句话 |\n|---|---|---|\n| 顶部导航 | 1 | 白底细线：左侧橙色圆角方形 MI Logo + 5 品类项（Mobile/Wearables/Xiaomi Auto/Smart Home/Lifestyle），右侧 About Us/Support/Community + 搜索/账户图标（截图） |\n| 沉浸 Hero | 1 | 全屏深蓝涡流壁纸 + 居中白色 MiSans 细字重大字（\"3\"+\"Xiaomi HyperOS\"）（截图） |\n| Cookie 弹层 | 1 | 白色大圆角卡片 + 正文居中 16px + \"Learn More\" 下划线链接 + 描边橙胶囊按钮 + 实底橙胶囊按钮（截图 mobile） |\n| 文字链按钮 | 19 | 透明底/22px 高/16px w380/radius 24px（\"更多公告\"\"了解详情\"） |\n| 主 CTA | 9 | **#12151a 黑底 56px 高/28px 圆角/18px w380**（桌面）与 **白底 56px/28px**（深色区反白）各 5/4 个 |\n| 胶囊按钮 | 1 | 纯黑底/52px/360.75px 全圆角/18px w300/padding 7px 18px（\"Load More\"） |\n| 描边按钮 | 1 | 白底橙描边/橙字（Cookie Settings，截图） |\n| 页脚链接 | 3 | 12px/400 全大写（SUPPORT/ABOUT US/XIAOMI PROJECTS） |\n| 输入框 | 2 | email：34px 高/10px 圆角/透明底；text：22px/0 圆角 |\n| 卡片 | 多 | `40px 30px 24px` 衬垫 ×41（新闻/公告/下载卡） |\n| 表格/标签 | Not Observed | 页面无表格实例 |\n\n## 11 状态矩阵\n\n| 组件 | hover | active | disabled | 备注 |\n|---|---|---|---|---|\n| 主色 hover | **#f95b06**（--background-primary-hover，vars Observed） | Unknown | Unknown | 唯一有实证的状态值 |\n| 按钮 | 探针 Timeout 30000ms 失败（locator 未命中可见 button/a） | Unknown | Unknown | 自动化未捕获 |\n| 链接 | --link-text-decoration: underline（vars Observed） | — | — | 下划线为链接主形态 |\n| 骨架屏 | --skeleton-color #eee（vars Observed） | — | — | 加载态有 Token |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：单品牌色五路语义映射（--background/--border/--title/--content/--text-primary 全部 #ff6700）+ hover 派生 #f95b06，语义清晰、改版成本低。Confidence: High。\n- **Keep**：shadow-black/white/primary 三系透明度阶梯（a2~a90），按\"底色明暗\"选择投影色系。Confidence: High。\n- **Normalize**：radius 漂移明显——8px（btn token）/10px/12px/14px/24px/27px/28px/33.75px/21.67px/360.75px 十档并存，建议收敛为 8/12/24/28/pill 五档。Confidence: High。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 圆角十档漂移 | Radius 表 0-360px 十种值 | Medium | 收敛五档 |\n| 次级文本双值 | #757575 ×188 vs --text-secondary #898989 | Medium | 统一 token |\n| 标题层级探针为空 | Headings 节为空 | Low | 大标题疑似图片/SVG 文字，复刻需按截图目测 |\n| hover 探针失败 | Timeout 30000ms | Medium | 状态机仅 hover 色有实证 |\n| 变量体系偏旧（mi.com 电商栈） | --swiper-theme-color #007aff 等第三方默认值残留 | Low | 清理非品牌 token |\n\n## 14 Design Principles\n\n1. **深色沉浸 + 品牌色点睛**：黑底占 44.4%，小米橙仅在按钮/链接/Cookie 控件出现（<1%），蓝紫渐变承载 HyperOS 科技叙事。Evidence: Color 表+截图。Confidence: High。\n2. **渐变即品牌**：10 条 Observed 渐变以蓝青为主导（#0d8ff9→#01d5fd 等），端点色相跨度最大达 4 色（蓝→紫→粉→红）。Evidence: Gradients 表。Confidence: High。\n3. **超大圆角的柔和科技感**：卡片 12/24px、CTA 28px、胶囊 360px，与黑底形成\"硬底软角\"对比。Evidence: Radius 表+截图 Cookie 卡。Confidence: High。\n4. **细字重排版**：330/380/450 特殊字重合计 478 次，标题与按钮用 w300-380，营造轻盈利落的高级感。Evidence: Typography Weights。Confidence: High。\n5. **大留白营销节奏**：区块间 100-182px，卡片内 40/30/24px，信息密度低、情绪化表达。Evidence: Spacing 表。Confidence: High。\n\n## 15 Design DNA\n\n```\nColor:    底 #000/#1d1d1f；品牌橙 #ff6700(hover #f95b06, a10/a20 通道)；\n          HyperOS 蓝 #2655ff + 渐变族 #0d8ff9→#01d5fd / #0076ff→#8477e8→#e97bee→#ff5156；\n          灰阶 #f3f3f3/#e7e7e7/#d0d0d0/#898989/#757575；文本墨 #191919\nTypography: MiSans / MiSans Latin；字重 300/330/380/400/450/500/700；\n          Body 16/21 与 13-14/19-21 双档；Display 48-50px 细字重；Caption 11-12px\nSpacing:  自由栅格：组件 6-12px、卡片 40/30/24px、区块 100-182px；gap 基准 12px\nRadius:   卡 12/24px、CTA 28px、按钮 token 8px、胶囊 360px、微圆 4px\nLayout:   白色顶导航（~56px 目测）+ 全屏深色 Hero；断点 720/721、1024/1025、1440/1441、\n          1920/1921 四级台阶（Observed @media 频次 450-620/档）；移动端全屏 Hero+浮层卡片\nComponent: 主 CTA 56px/28px 圆角/#12151a 或白底反色/18px w380；文字链 22px/16px w380；\n          胶囊 52px/360px；描边按钮橙 1px；卡片衬垫 40/30/24\nInteraction: hover 唯一实证 #f95b06；链接下划线；骨架屏 #eee；其余 Unknown（探针失败）\nMotion:   Unknown（无 transition 成体系证据；swiper 组件存在 --swiper-theme-color）\nContent:  全球化英文界面；极短标题+全屏影像叙事；页脚 12px 全大写导航\nBrand:    橙色圆角方形 MI Logo；HyperOS 涡流壁纸 + 巨型数字 3；蓝紫渐变视觉锤\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n- Collection「xiaomi-web」：\n  - Color：brand #ff6700、brand-hover #f95b06、brand-a10 rgba(255,103,0,.1)、canvas-dark #000、ink #1d1d1f、text-base #191919、text-secondary #898989、grey/10 #f3f3f3、grey/20 #e7e7e7、grey/40 #d0d0d0、hyperos-blue #2655ff、grad-blue-a #0d8ff9、grad-blue-b #01d5fd\n  - Number：space/12=12、space/24=24、space/30=30、space/40=40、space/100=100；radius/8=8、radius/12=12、radius/24=24、radius/28=28、radius/pill=999；size/ctaH=56、size/linkH=22\n  - String：font/mi \"MiSans\"、weight-display \"300\"、weight-body \"400\"\n\n## 17 Component Schema（核心：CTA Button）\n\n- Component Set：Button\n  - Properties：type(filled-black/filled-orange/outline-orange/ghost/pill)×size(lg 56/md 40/sm 22)×state(default/hover)\n  - Variants：filled-black=#12151a 底/白字/28px 圆角/18px w380；filled-orange=#ff6700/白字；outline-orange=白底+1px #ff6700+橙字（Cookie Settings 实测）；ghost=透明底 16px w380；pill=360.75px 全圆角 52px\n- 次选：CookieBanner（白色 24px 圆角卡：居中正文+Learn More 下划线链接+描边/实底双按钮竖排）\n\n## 18 Code Mapping\n\n- CSS 变量：`:root{--brand:#ff6700;--brand-hover:#f95b06;--ink:#1d1d1f;--text-2:#898989;--grey-1:#f3f3f3;--r-card:12px;--r-card-lg:24px;--r-cta:28px;--r-pill:999px;--gap:12px}`；渐变：`background:linear-gradient(90deg,#378efe,#48d4ff)`\n- Tailwind：`colors:{brand:{DEFAULT:'#ff6700',hover:'#f95b06'},ink:'#1d1d1f',t2:'#898989',hyperblue:'#2655ff'}`；`borderRadius:{card:'12px',cardLg:'24px',cta:'28px',pill:'9999px'}`；`fontFamily:{sans:['MiSans','MiSans Latin','sans-serif']}`；`backgroundImage:{hyperos:'linear-gradient(96.29deg,#0076ff,#8477e8 44.81%,#e97bee 66.99%,#ff5156)'}`\n\n## 19 Reconstruction Sheet\n\n| 项 | 值（全部 Observed，标目测除外） |\n|---|---|\n| Canvas / 断点 | Desktop 1440 · Mobile 390；断点台阶 720/1024/1440/1920（±1px 成对出现，620/530/508/474 次） |\n| 顶导航 | 白底（高 ~56px 目测）：左 MI 橙色圆角方 Logo + 5 品类链接（14-16px 黑字）；右 3 链接 + 搜索/账户图标；mobile 收纳为搜索+汉堡 |\n| Hero | 全屏深蓝涡流图 + 居中白色细字重大字；desktop 字高 ~120px 目测、mobile ~200px 目测 |\n| 色彩 | 见 15 Color 行 |\n| 字体 | MiSans；正文 16/21 与 13/19；CTA 18px w380；页脚 12px 全大写 |\n| 间距 | 卡片衬垫 40px 30px 24px；gap 12px；区块 100-182px |\n| 圆角 | 卡 12/24px；CTA 28px；胶囊 360.75px；小件 4-8px |\n| 阴影 | `0 6px 16px rgba(25,25,25,.06)`（最常用）；备选 `0 4px 20px rgba(0,0,0,.16)` |\n| 按钮 | lg 56px/28px/#12151a 或 #fff/18px 380；ghost 22px/16px 380；pill 52px/360.75px/#000/7px 18px |\n| Input | email 34px/10px 圆角/透明底；搜索 22px |\n| 渐变 | 主 `90deg #378efe→#48d4ff`；全谱 `96.29deg #0076ff→#8477e8→#e97bee→#ff5156` |\n| 动效 | Unknown（未取证） |\n\n## 20 QA / 复刻可行性\n\n- Token 层：267 个变量已截获核心（品牌橙全链路+灰阶+阴影阶梯），可复刻性**高**；HyperOS 蓝仅靠渲染色与渐变端点取证，官方色板未入 token（Medium 缺口）。\n- 组件层：按钮 10 组实例含具体尺寸字重，Cookie 横幅提供完整控件态视觉；输入框仅 2 例。\n- 风险：① 标题层级探针为空，大标题需按截图重制；② hover 探针失败，交互态除 hover 色外 Unknown；③ Hero 为大型位图，复刻需素材或重绘。\n- 补采建议：① dev.mi.com 详情页（表单/表格组件更全）；② 重跑 hover 探针；③ 抓取 HyperOS 渐变的原始 SVG/CSS 源。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-019/raw/bg.json` · 演示代码：`背景代码/CN-019-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n|---|---|---|\n| 纯色底（浅灰系） | body `rgb(245,245,245)`；根布局 `.xm-layout.product_v4` `rgb(250,250,250)`（全页 1440×26910） | `initial.body.backgroundColor`、`initial.layers[0]` |\n| 玻璃拟态 backdrop-filter | 菜单遮罩 `.main-menu__overlay-cover`：`rgba(153,153,153,0.5)` + `backdrop-filter: blur(10px)`，absolute y:48 h:852（导航 48px 下方、首屏高），z:2，`opacity:0`（默认隐藏，菜单展开显示），`pointer-events:none` | `initial.layers[1]` |\n| 白卡片分区 | `.div117`/`.div124`：`rgb(255,255,255)`，1014×421，两张纵向间隔 21px（y=7561→8003），叠在 250 灰底上 | `initial.layers[8][9]` |\n| 滚动暗场遮罩 | `.div137_ai__mask`（1440×810, z:3）、`.hyper_connect_mask`（1440×675, z:2）：`rgb(0,0,0)`、absolute、`opacity:0`、`pe:none` —— 滚动触发时渐入压暗 | `initial.layers` |\n| 深色大区 | `.section.div308`：`rgb(0,0,0)`，1440×5257，z:20（页面尾部整段黑底） | `initial.layers[22]` |\n| 页脚深灰 | `.site-footer__content`：`rgb(25,25,25)`，1440×725 | `initial.layers[23]` |\n| 图片底（英雄区） | 英雄为 `img.xm-img.section` **位图元素**（1440×788，y:48），非 CSS 背景；`img.xm-img.text` 两层 absolute z:1 叠加文字 | `initial.layers[2..5]` |\n| 视频底（内容视频） | 4 段 `autoplay + muted + loop` mp4：refined-animations.mp4（726×404）、Island-1/2.mp4（495×546）、ai-cinematic-lock-screen.mp4（1206×451），均 opacity 1 | `initial.videos[0..3]` |\n| 线性/径向/锥形渐变、网格线、点阵 | 不存在（25 个图层 backgroundImage 全空） | `initial.layers[].backgroundImage` |\n| 噪点纹理 | 不存在 | 同上 |\n| Canvas 动画 | 不存在 | `initial.canvases=[]` |\n| 鼠标跟随 | 不存在 | `reactivity.mouseLayers=[]`、`mouseSpringback:\"returned\"`（hero 与 bgmove 截图字节一致） |\n| @keyframes | 未捕获触及背景/变换/滤镜的 keyframes | `keyframes=[]` |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- **滚动钉扎/触发动画（Inferred）**：`reactivity.scrollLayers` 含 20 个图层（`div.section.div64`、`video#4ldm1tq5dm.video_self`、`div.pin-spacer`、`div.HyperAi_deep_lock`、`div.screen_wrap.lazy` 等）。`pin-spacer` 是 GSAP ScrollTrigger 钉扎的标志性包裹类，推断整页为滚动驱动的 pin + 渐入编排；具体触发阈值与插值曲线 **Unknown**（探针只记录\"计算样式变化\"，未记录差值）。\n- 黑色遮罩（`_ai__mask`/`hyper_connect_mask`）由 opacity:0 渐入压暗为**触发型**推断，触发时机 Unknown。\n- demo 中英雄区深蓝渐变（`--hero-deep/--hero-mid/--hero-glow`）为对位图 hero 的取色近似（源文件为 img，非 CSS 参数），仅作占位。\n\n## 5.3 图层结构\n从底到顶：`body` #f5f5f5 → `.xm-layout` #fafafa（页面基调）→ 首屏 `img` 位图英雄（1440×788）→ 内容区白卡片（#fff）与内容视频（4 段 mp4）→ 深色大区 `.div308` #000（z:20）+ 其上黑色暗场遮罩（z:2/3，opacity 0，pe:none）→ 菜单玻璃遮罩（y:48，h:852，z:2，pe:none，默认 opacity:0）→ 页脚 #191919。内容层均高于遮罩/背景层；玻璃遮罩与暗场遮罩都 `pointer-events:none`，不拦截点击。\n\n## 5.4 交互与动效规则\n- 鼠标：无跟随、无悬停背景响应（mouseLayers 空；springback=returned，即无残留态）。\n- 滚动：**触发型**（非跟随型）——20 个图层计算样式随滚动变化，含 pin 钉扎与视频/图片渐入；滚动条回顶后复原（springback returned）。\n- Canvas：无；视频 4 段均为自动循环播放的内容视频（非鼠标/滚动控制采样到的对象）。\n\n## 5.5 响应式行为\n原站移动端背景未单独采样（Unknown）。demo 已实现：≤768px 时英雄区高度降为 60vh、数字字号 140→88px、玻璃模糊强度减半（`blur(5px)`），卡片边距收紧。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n|---|---|---|\n| `--bg-body` | `#f5f5f5` | 页面底色 rgb(245,245,245) |\n| `--bg-layout` | `#fafafa` | 根布局底色 rgb(250,250,250) |\n| `--card-bg` | `#ffffff` | 内容白卡片 |\n| `--dark-section` | `#000000` | 尾部深色大区 rgb(0,0,0) |\n| `--footer-bg` | `#191919` | 页脚 rgb(25,25,25) |\n| `--overlay-color` | `rgba(153,153,153,0.5)` | 菜单玻璃遮罩底色 |\n| `--overlay-blur` | `10px` | 菜单遮罩 backdrop-filter |\n| `--mask-color` | `#000000` | 滚动暗场遮罩色 |\n| `--mask-opacity` | `0` | 遮罩默认透明度（滚动触发后渐入） |\n| `--hero-deep/--hero-mid/--hero-glow` | `#0b1e5b / #1636a0 / #3f6ad8` | ※英雄区渐变占位（原站为位图，取色近似） |\n| `--video-bg` | `#101010` | 视频区占位底（原站为 mp4 内容视频） |\n| `--duration` | `300ms` | 遮罩过渡时长（原站无 keyframes 实测值，Inferred） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照——深蓝英雄基调、灰底页面基调与原站 hero 一致；玻璃遮罩参数（50% 灰 + blur10）渲染正常且覆盖几何（48+852px）与实测 rect 一致。移动 390×844 demo 截图正常（模糊减半、英雄 60vh）。\n- 未验证：滚动钉扎/暗场动画的真实手感与时长（原站为 JS 滚动驱动，demo 未引入 GSAP）；原站移动端断点行为；demo 玻璃遮罩默认展示（原站默认 opacity:0 菜单收起），已在 demo 注释标明。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/CN-019-demo-desktop.png`、`CN-019-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-018","title":"QMUI iOS"},"next":{"id":"CN-020","title":"Mand Mobile"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

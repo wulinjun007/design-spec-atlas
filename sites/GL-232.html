@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carbon Design System · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Carbon Design System</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:25;background:#0f62fe"></span><span style="flex:25;background:#4589ff"></span><span style="flex:25;background:#78a9ff"></span><span style="flex:25;background:#a6c8ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#0f62fe;color:#fff">Ca</span>
+      <div class="dhead-t">
+        <h1>Carbon Design System</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-css">CSS级</span>
+          
+          <span class="org">IBM</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>11.4k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 字族：inherit×62 · IBM Plex Sans×53 · IBM Plex Mono×48 · IBM Plex Serif×30 · GeistMono×2 · GeistSans×2 · GeistS…</p>
+        <div class="topics"><span class="chip chip-t">Carbon Design System</span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://carbondesignsystem.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-232-Carbon Design System-design-system.md</code> · 总目录编号 GL-232</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#0f62fe" title="点击复制 #0f62fe"><span style="background:#0f62fe"></span><i>#0f62fe</i></button><button class="swatch" data-hex="#4589ff" title="点击复制 #4589ff"><span style="background:#4589ff"></span><i>#4589ff</i></button><button class="swatch" data-hex="#78a9ff" title="点击复制 #78a9ff"><span style="background:#78a9ff"></span><i>#78a9ff</i></button><button class="swatch" data-hex="#a6c8ff" title="点击复制 #a6c8ff"><span style="background:#a6c8ff"></span><i>#a6c8ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#000000"></i>#000000</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:9px">9px</span><span class="typechip" style="font-size:24px">24px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">IBM Plex</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:4.800000000000001px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">动效 <b>70ms</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-232-carbon-design-system-设计规范提取-css-级受限报告" class="lv1">GL-232 Carbon Design System · 设计规范提取（CSS 级受限报告）</a><a href="#阶段-1-css-实证-raw-data" class="lv1">阶段 1 · CSS 实证 Raw Data</a><a href="#01-站方-design-tokens-root-变量实证-共-79-个-下列为-top-60" class="lv2">01 站方 Design Tokens（:root 变量实证，共 79 个，下列为 Top 60）</a><a href="#02-色彩频次-top-20" class="lv2">02 色彩频次（Top 20）</a><a href="#03-字体" class="lv2">03 字体</a><a href="#04-字号频次" class="lv2">04 字号频次</a><a href="#05-字重-行高" class="lv2">05 字重 / 行高</a><a href="#06-圆角频次" class="lv2">06 圆角频次</a><a href="#07-间距频次-padding-margin-gap-首值" class="lv2">07 间距频次（padding/margin/gap 首值）</a><a href="#08-阴影-边框" class="lv2">08 阴影 / 边框</a><a href="#09-断点与媒体查询-top-10" class="lv2">09 断点与媒体查询（Top 10）</a><a href="#10-动效时长" class="lv2">10 动效时长</a><a href="#10b-背景效果证据-bg-protocol-css-级" class="lv2">10b 背景效果证据（BG Protocol · CSS 级）</a><a href="#阶段-2-token-candidates-仅-css-可证部分" class="lv1">阶段 2 · Token Candidates（仅 CSS 可证部分）</a><a href="#11-色彩聚类-容差-10" class="lv2">11 色彩聚类（容差 10）</a><a href="#12-圆角聚类" class="lv2">12 圆角聚类</a><a href="#13-component-inventory" class="lv2">13 Component Inventory</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#14-governance-漂移证据" class="lv2">14 Governance（漂移证据）</a><a href="#15-design-principles-仅-css-可证" class="lv2">15 Design Principles（仅 CSS 可证）</a><a href="#16-design-dna-受限版" class="lv2">16 Design DNA（受限版）</a><a href="#阶段-4-figma-code-受限" class="lv1">阶段 4 · Figma / Code（受限）</a><a href="#17-figma-variables-可建部分" class="lv2">17 Figma Variables（可建部分）</a><a href="#18-code-mapping-root-变量整表可复制" class="lv2">18 Code Mapping（:root 变量整表可复制）</a><a href="#19-qa-复刻可行性" class="lv2">19 QA / 复刻可行性</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-232-carbon-design-system-设计规范提取-css-级受限报告">GL-232 Carbon Design System · 设计规范提取（CSS 级受限报告）</h1>
+<blockquote><p>目标：<code class="ic">https://www.carbondesignsystem.com/</code> · IBM · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 0 ⚠️ <strong>采样等级：CSS 静态抓取（无渲染）</strong>——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 <strong>Unknown</strong>，按 V2.0 §3 纪律不作推断。 采样：2026-10-02 · HTTP 200 · CSS 784KB（5 个文件 + 0 个内联块）· :root 变量 79 个</p></blockquote>
+<h1 id="阶段-1-css-实证-raw-data">阶段 1 · CSS 实证 Raw Data</h1>
+<h2 id="01-站方-design-tokens-root-变量实证-共-79-个-下列为-top-60">01 站方 Design Tokens（:root 变量实证，共 79 个，下列为 Top 60）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th></tr></thead><tbody><tr><td><code class="ic">--font-sans</code></td><td><code class="ic">var(--font-geist-sans)</code></td></tr><tr><td><code class="ic">--font-mono</code></td><td><code class="ic">var(--font-geist-mono)</code></td></tr><tr><td><code class="ic">--color-red-500</code></td><td><code class="ic">oklch(63.7% .237 25.331)</code></td></tr><tr><td><code class="ic">--color-black</code></td><td><code class="ic">#000</code></td></tr><tr><td><code class="ic">--color-white</code></td><td><code class="ic">#fff</code></td></tr><tr><td><code class="ic">--spacing</code></td><td><code class="ic">.25rem</code></td></tr><tr><td><code class="ic">--breakpoint-sm</code></td><td><code class="ic">40rem</code></td></tr><tr><td><code class="ic">--breakpoint-md</code></td><td><code class="ic">48rem</code></td></tr><tr><td><code class="ic">--breakpoint-lg</code></td><td><code class="ic">64rem</code></td></tr><tr><td><code class="ic">--breakpoint-xl</code></td><td><code class="ic">80rem</code></td></tr><tr><td><code class="ic">--breakpoint-2xl</code></td><td><code class="ic">86rem</code></td></tr><tr><td><code class="ic">--text-sm</code></td><td><code class="ic">.875rem</code></td></tr><tr><td><code class="ic">--text-sm--line-height</code></td><td><code class="ic">calc(1.25 / .875)</code></td></tr><tr><td><code class="ic">--text-2xl</code></td><td><code class="ic">1.5rem</code></td></tr><tr><td><code class="ic">--text-2xl--line-height</code></td><td><code class="ic">calc(2 / 1.5)</code></td></tr><tr><td><code class="ic">--text-3xl</code></td><td><code class="ic">1.875rem</code></td></tr><tr><td><code class="ic">--text-3xl--line-height</code></td><td><code class="ic">calc(2.25 / 1.875)</code></td></tr><tr><td><code class="ic">--text-5xl</code></td><td><code class="ic">3rem</code></td></tr><tr><td><code class="ic">--text-5xl--line-height</code></td><td><code class="ic">1</code></td></tr><tr><td><code class="ic">--text-6xl</code></td><td><code class="ic">3.75rem</code></td></tr><tr><td><code class="ic">--font-weight-semibold</code></td><td><code class="ic">600</code></td></tr><tr><td><code class="ic">--font-weight-medium</code></td><td><code class="ic">500</code></td></tr><tr><td><code class="ic">--text-6xl--line-height</code></td><td><code class="ic">1</code></td></tr><tr><td><code class="ic">--tracking-tight</code></td><td><code class="ic">-.025em</code></td></tr><tr><td><code class="ic">--default-transition-duration</code></td><td><code class="ic">.15s</code></td></tr><tr><td><code class="ic">--default-transition-timing-function</code></td><td><code class="ic">cubic-bezier(.4,0,.2,1)</code></td></tr><tr><td><code class="ic">--default-font-family</code></td><td><code class="ic">var(--font-sans)</code></td></tr><tr><td><code class="ic">--default-mono-font-family</code></td><td><code class="ic">var(--font-mono)</code></td></tr><tr><td><code class="ic">--background</code></td><td><code class="ic">oklch(100% 0 0)</code></td></tr><tr><td><code class="ic">--foreground</code></td><td><code class="ic">oklch(14.5% 0 0)</code></td></tr><tr><td><code class="ic">--card</code></td><td><code class="ic">oklch(96.5% .005 265)</code></td></tr><tr><td><code class="ic">--card-foreground</code></td><td><code class="ic">oklch(14.5% 0 0)</code></td></tr><tr><td><code class="ic">--popover</code></td><td><code class="ic">oklch(100% 0 0)</code></td></tr><tr><td><code class="ic">--popover-foreground</code></td><td><code class="ic">oklch(14.5% 0 0)</code></td></tr><tr><td><code class="ic">--primary</code></td><td><code class="ic">oklch(20.5% 0 0)</code></td></tr><tr><td><code class="ic">--primary-foreground</code></td><td><code class="ic">oklch(98.5% 0 0)</code></td></tr><tr><td><code class="ic">--secondary</code></td><td><code class="ic">oklch(97% 0 0)</code></td></tr><tr><td><code class="ic">--secondary-foreground</code></td><td><code class="ic">oklch(20.5% 0 0)</code></td></tr><tr><td><code class="ic">--muted</code></td><td><code class="ic">oklch(97% 0 0)</code></td></tr><tr><td><code class="ic">--muted-foreground</code></td><td><code class="ic">oklch(55.6% 0 0)</code></td></tr><tr><td><code class="ic">--accent</code></td><td><code class="ic">oklch(97% 0 0)</code></td></tr><tr><td><code class="ic">--accent-foreground</code></td><td><code class="ic">oklch(20.5% 0 0)</code></td></tr><tr><td><code class="ic">--destructive</code></td><td><code class="ic">oklch(57.7% .245 27.325)</code></td></tr><tr><td><code class="ic">--destructive-foreground</code></td><td><code class="ic">oklch(57.7% .245 27.325)</code></td></tr><tr><td><code class="ic">--border</code></td><td><code class="ic">oklch(92.2% 0 0)</code></td></tr><tr><td><code class="ic">--input</code></td><td><code class="ic">oklch(92.2% 0 0)</code></td></tr><tr><td><code class="ic">--ring</code></td><td><code class="ic">oklch(70.8% 0 0)</code></td></tr><tr><td><code class="ic">--chart-1</code></td><td><code class="ic">oklch(64.6% .222 41.116)</code></td></tr><tr><td><code class="ic">--chart-2</code></td><td><code class="ic">oklch(60% .118 184.704)</code></td></tr><tr><td><code class="ic">--chart-3</code></td><td><code class="ic">oklch(39.8% .07 227.392)</code></td></tr><tr><td><code class="ic">--chart-4</code></td><td><code class="ic">oklch(82.8% .189 84.429)</code></td></tr><tr><td><code class="ic">--chart-5</code></td><td><code class="ic">oklch(76.9% .188 70.08)</code></td></tr><tr><td><code class="ic">--radius</code></td><td><code class="ic">.625rem</code></td></tr><tr><td><code class="ic">--sidebar</code></td><td><code class="ic">oklch(98.5% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-foreground</code></td><td><code class="ic">oklch(14.5% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-primary</code></td><td><code class="ic">oklch(20.5% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-primary-foreground</code></td><td><code class="ic">oklch(98.5% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-accent</code></td><td><code class="ic">oklch(97% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-accent-foreground</code></td><td><code class="ic">oklch(20.5% 0 0)</code></td></tr><tr><td><code class="ic">--sidebar-border</code></td><td><code class="ic">oklch(92.2% 0 0)</code></td></tr></tbody></table></div>
+<h2 id="02-色彩频次-top-20">02 色彩频次（Top 20）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">次数</th><th>明暗属性</th></tr></thead><tbody><tr><td><code class="ic">161616</code></td><td style="text-align:right">277</td><td>深底·高饱和</td></tr><tr><td><code class="ic">0F62FE</code></td><td style="text-align:right">259</td><td>深底·高饱和</td></tr><tr><td><code class="ic">FFFFFF</code></td><td style="text-align:right">219</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">C6C6C6</code></td><td style="text-align:right">140</td><td>深底·高饱和</td></tr><tr><td><code class="ic">F4F4F4</code></td><td style="text-align:right">110</td><td>深底·高饱和</td></tr><tr><td><code class="ic">E0E0E0</code></td><td style="text-align:right">101</td><td>深底·高饱和</td></tr><tr><td><code class="ic">DA1E28</code></td><td style="text-align:right">86</td><td>中性·高饱和</td></tr><tr><td><code class="ic">525252</code></td><td style="text-align:right">66</td><td>深底·高饱和</td></tr><tr><td><code class="ic">E8E8E8</code></td><td style="text-align:right">66</td><td>中性·高饱和</td></tr><tr><td><code class="ic">8D8D8D</code></td><td style="text-align:right">57</td><td>中性·高饱和</td></tr><tr><td><code class="ic">393939</code></td><td style="text-align:right">56</td><td>中性·高饱和</td></tr><tr><td><code class="ic">4589FF</code></td><td style="text-align:right">55</td><td>中性·高饱和</td></tr><tr><td><code class="ic">F1C21B</code></td><td style="text-align:right">47</td><td>深底·高饱和</td></tr><tr><td><code class="ic">0043CE</code></td><td style="text-align:right">46</td><td>深底·高饱和</td></tr><tr><td><code class="ic">D1D1D1</code></td><td style="text-align:right">39</td><td>深底·高饱和</td></tr><tr><td><code class="ic">6F6F6F</code></td><td style="text-align:right">32</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">343A3F</code></td><td style="text-align:right">32</td><td>中性·高饱和</td></tr><tr><td><code class="ic">00539A</code></td><td style="text-align:right">32</td><td>深底·高饱和</td></tr><tr><td><code class="ic">78A9FF</code></td><td style="text-align:right">30</td><td>中性·高饱和</td></tr><tr><td><code class="ic">A8A8A8</code></td><td style="text-align:right">29</td><td>中性·高饱和</td></tr></tbody></table></div>
+<h2 id="03-字体">03 字体</h2>
+<ul><li>字族：inherit×62 · IBM Plex Sans×53 · IBM Plex Mono×48 · IBM Plex Serif×30 · GeistMono×2 · GeistSans×2 · GeistSans Fallback×1</li><li>@font-face：GeistMono | w:100 900 · GeistSans | w:100 900 · GeistSans Fallback | w:? · IBM Plex Mono | w:300 · IBM Plex Mono | w:400 · IBM Plex Mono | w:600 · IBM Plex Sans | w:300 · IBM Plex Sans | w:400</li><li>var() 字族引用：var(--font-sans) · var(--font-mono) · var(--default-font-family · var(--default-mono-font-family · var(--cds-code-01-font-family · var(--cds-code-02-font-family</li></ul>
+<h2 id="04-字号频次">04 字号频次</h2>
+<p>16px×5 · 12px×3 · 20px×2 · 14px×2 · 9px×1 · 24px×1</p>
+<h2 id="05-字重-行高">05 字重 / 行高</h2>
+<ul><li>字重：100×2 · 300×32 · 400×70 · 500×3 · 600×62 · 700×3 · 800×1 · 900×1</li><li>行高：0×2 · 1×6 · 16px×5 · 1.5×1 · 1.71429×1 · 40px×1 · 1.45×1</li></ul>
+<h2 id="06-圆角频次">06 圆角频次</h2>
+<p>0×14 · 50%×8 · 1rem×3 · 100px×1 · 1.5rem×1 · 1.25rem×1 · 2px×1 · 4px×1</p>
+<h2 id="07-间距频次-padding-margin-gap-首值">07 间距频次（padding/margin/gap 首值）</h2>
+<ul><li>padding：8px×21 · 16px×17 · 4px×7 · 32px×6 · 11px×5 · 12px×4 · 3px×3 · 15px×3 · 2px×2 · 1px×2 · 7px×1 · 24px×1</li><li>margin：-1px×12 · 8px×3 · 1px×2 · 16px×1 · 24px×1 · 2px×1 · 4px×1 · -3px×1 · -2px×1</li><li>gap：16px×8 · 8px×5 · 4px×4 · 32px×3 · 12px×3 · 1px×2 · 64px×2 · 24px×2 · 2px×1 · 40px×1</li></ul>
+<h2 id="08-阴影-边框">08 阴影 / 边框</h2>
+<ul><li>边框：1px solid×49 · 2px solid×7 · 1px dashed×2</li><li>阴影 Top3：<code class="ic">0 2px 6px var(--cds-shadow,rgba(0,0,0,.3))</code>×11 · <code class="ic">inset 0 0 0 1px var(--cds-button-focus-color,var(--cds-focus,#0f62fe)),inset 0 0 0 2px var(--cds-background,#ffffff)</code>×8 · <code class="ic">inset 0 0 0 1px var(--cds-focus,#0f62fe)</code>×5</li></ul>
+<h2 id="09-断点与媒体查询-top-10">09 断点与媒体查询（Top 10）</h2>
+<p><code class="ic">screen and (prefers-contrast)</code>×89</p>
+<ul><li><code class="ic">(any-hover:hover)</code>×57</li><li><code class="ic">(forced-colors:active),screen and (-ms-high-contrast:active)</code>×52</li><li><code class="ic">(min-width:42rem)</code>×36</li><li><code class="ic">(prefers-reduced-motion:reduce)</code>×25</li><li><code class="ic">screen and (prefers-reduced-motion:reduce)</code>×22</li><li><code class="ic">(min-width:66rem)</code>×20</li><li><code class="ic">(min-width:82rem)</code>×16</li><li><code class="ic">(min-width:99rem)</code>×10</li><li><code class="ic">(max-width:41.98rem)</code>×4</li></ul>
+<h2 id="10-动效时长">10 动效时长</h2>
+<p>70ms×50 · 11s×42 · 15s×13 · 24s×8 · 25s×3 · 3s×2 · 5s×2 · 7s×1</p>
+<h2 id="10b-背景效果证据-bg-protocol-css-级">10b 背景效果证据（BG Protocol · CSS 级）</h2>
+<p><strong>背景载体分类计数</strong>（声明次数）：linear×25</p>
+<ul><li><code class="ic">background-attachment: fixed</code> ×3 —— 存在固定底/视差倾向</li><li>渐变原始值 Top 8：</li></ul>
+<pre class="code"><code>/* ×9 */ background-image: linear-gradient(0deg,var(--cds-ai-aura-start-sm,rgba(69,137,255,.16)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 100%);
+/* ×3 */ background-image: linear-gradient(to right,var(--cds-ai-aura-start-sm,rgba(69,137,255,.16)) 0,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 50%);
+/* ×2 */ background-image: linear-gradient(to top,var(--cds-layer,var(--cds-ai-popover-background,#ffffff)) 0,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%) padding-;
+/* ×1 */ background-image: linear-gradient(var(--tw-gradient-stops));
+/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-popover-background,var(--cds-ai-popover-background,#ffffff)) 0,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0;
+/* ×1 */ background-image: linear-gradient(to left,transparent,var(--cds-layer));
+/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-border-end,#78a9ff),var(--cds-ai-border-start,rgba(166,200,255,.64)));
+/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 50%);</code></pre>
+<ul><li>backdrop-filter：blur(85px)×1</li><li>@keyframes（触及背景/变换/滤镜）：fade-in(opacity) · enter(transform+opacity+filter) · exit(transform+opacity+filter) · cds--hide-feedback(opacity) · cds--show-feedback(opacity) · cds--skeleton(transform+opacity) · cds--tooltip-fade(opacity) · fp-fade-in-down(transform+opacity) · fp-slide-left(transform) · fp-slide-left-new(transform) · fp-slide-right(transform) · fp-slide-right-new(transform) 等 24 个</li><li>HTML 载体：canvas×3 · video×0 · svg pattern×0（若为动态背景层，其参数在 JS 内，<strong>Unknown</strong>）</li><li>⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 <strong>Unknown</strong>（需渲染采样，见 Playbook）。</li></ul>
+<h1 id="阶段-2-token-candidates-仅-css-可证部分">阶段 2 · Token Candidates（仅 CSS 可证部分）</h1>
+<h2 id="11-色彩聚类-容差-10">11 色彩聚类（容差 10）</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>聚合原始值</th><th style="text-align:right">总次数</th></tr></thead><tbody><tr><td><code class="ic">161616</code></td><td>161616 / 262626</td><td style="text-align:right">294</td></tr><tr><td><code class="ic">0F62FE</code></td><td>0F62FE / FF832B / FF8389</td><td style="text-align:right">277</td></tr><tr><td><code class="ic">FFFFFF</code></td><td>FFFFFF / 6F6F6F</td><td style="text-align:right">251</td></tr><tr><td><code class="ic">C6C6C6</code></td><td>C6C6C6 / 474747</td><td style="text-align:right">162</td></tr><tr><td><code class="ic">F4F4F4</code></td><td>F4F4F4</td><td style="text-align:right">110</td></tr><tr><td><code class="ic">E0E0E0</code></td><td>E0E0E0 / 0050E6</td><td style="text-align:right">111</td></tr><tr><td><code class="ic">DA1E28</code></td><td>DA1E28</td><td style="text-align:right">86</td></tr><tr><td><code class="ic">525252</code></td><td>525252 / F1C21B / D1D1D1</td><td style="text-align:right">152</td></tr><tr><td><code class="ic">E8E8E8</code></td><td>E8E8E8 / 393939 / A8A8A8</td><td style="text-align:right">151</td></tr><tr><td><code class="ic">8D8D8D</code></td><td>8D8D8D</td><td style="text-align:right">57</td></tr><tr><td><code class="ic">4589FF</code></td><td>4589FF</td><td style="text-align:right">55</td></tr><tr><td><code class="ic">0043CE</code></td><td>0043CE / 00539A</td><td style="text-align:right">78</td></tr></tbody></table></div>
+<h2 id="12-圆角聚类">12 圆角聚类</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>原始值</th><th style="text-align:right">次数</th></tr></thead><tbody><tr><td>0px</td><td>0/1rem/1.25rem/1.5rem/2px</td><td style="text-align:right">20</td></tr><tr><td>4px</td><td>4px</td><td style="text-align:right">1</td></tr><tr><td>50px</td><td>50%</td><td style="text-align:right">8</td></tr><tr><td>100px</td><td>100px</td><td style="text-align:right">1</td></tr></tbody></table></div>
+<h2 id="13-component-inventory">13 Component Inventory</h2>
+<p><strong>Unknown</strong> —— CSS 级采样无法判定组件形态。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="14-governance-漂移证据">14 Governance（漂移证据）</h2>
+<ul><li>色彩近邻档并存 8 组（如 161616/262626）→ Normalize 到单一 Token + alpha</li><li>圆角近邻值并存 → 归一到半径档位</li><li>站方 :root 变量体系已建立（79 个），复刻应直接采用其变量名</li><li>检出主题块（dark/light）→ 存在多主题机制</li></ul>
+<h2 id="15-design-principles-仅-css-可证">15 Design Principles（仅 CSS 可证）</h2>
+<ol><li>Token 工程化：:root 变量 79 个，语义层完整。Confidence: High</li><li>多主题一等公民：CSS 内建主题块切换。Confidence: High</li><li>响应式成体系：12 类视口条件查询。Confidence: High</li></ol>
+<h2 id="16-design-dna-受限版">16 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color 主底 161616（深底·高饱和，频次 294）
+02 Type 主字族 inherit
+03 Scale 主字号 16px（其余 5 档）
+04 Radius 主档 0px
+05 Theme dark/light 多主题
+06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）</code></pre>
+<h1 id="阶段-4-figma-code-受限">阶段 4 · Figma / Code（受限）</h1>
+<h2 id="17-figma-variables-可建部分">17 Figma Variables（可建部分）</h2>
+<pre class="code"><code>Collection: GL-232/css-evidence
+  color/161616=161616
+  color/0f62fe=0F62FE
+  color/ffffff=FFFFFF
+  color/c6c6c6=C6C6C6
+  color/f4f4f4=F4F4F4
+  color/e0e0e0=E0E0E0
+  color/da1e28=DA1E28
+  color/525252=525252
+  radius/1=0px
+  radius/2=50px
+  radius/3=4px
+  radius/4=100px
+  font=inherit, IBM Plex Sans, IBM Plex Mono</code></pre>
+<h2 id="18-code-mapping-root-变量整表可复制">18 Code Mapping（:root 变量整表可复制）</h2>
+<pre class="code"><code>:root{
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-red-500: oklch(63.7% .237 25.331);
+  --color-black: #000;
+  --color-white: #fff;
+  --spacing: .25rem;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 86rem;
+  --text-sm: .875rem;
+  --text-sm--line-height: calc(1.25 / .875);
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: calc(2 / 1.5);
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: calc(2.25 / 1.875);
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 1;
+  --text-6xl: 3.75rem;
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+  --text-6xl--line-height: 1;
+  --tracking-tight: -.025em;
+  --default-transition-duration: .15s;
+  --default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-mono);
+  --background: oklch(100% 0 0);
+  --foreground: oklch(14.5% 0 0);
+  --card: oklch(96.5% .005 265);
+  --card-foreground: oklch(14.5% 0 0);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(14.5% 0 0);
+  --primary: oklch(20.5% 0 0);
+  --primary-foreground: oklch(98.5% 0 0);
+  --secondary: oklch(97% 0 0);
+  --secondary-foreground: oklch(20.5% 0 0);
+  --muted: oklch(97% 0 0);
+  --muted-foreground: oklch(55.6% 0 0);
+  --accent: oklch(97% 0 0);
+  --accent-foreground: oklch(20.5% 0 0);
+  --destructive: oklch(57.7% .245 27.325);
+  --destructive-foreground: oklch(57.7% .245 27.325);
+  --border: oklch(92.2% 0 0);
+  --input: oklch(92.2% 0 0);
+  --ring: oklch(70.8% 0 0);
+  --chart-1: oklch(64.6% .222 41.116);
+  --chart-2: oklch(60% .118 184.704);
+  --chart-3: oklch(39.8% .07 227.392);
+  --chart-4: oklch(82.8% .189 84.429);
+  --chart-5: oklch(76.9% .188 70.08);
+  --radius: .625rem;
+  --sidebar: oklch(98.5% 0 0);
+  --sidebar-foreground: oklch(14.5% 0 0);
+  --sidebar-primary: oklch(20.5% 0 0);
+  --sidebar-primary-foreground: oklch(98.5% 0 0);
+  --sidebar-accent: oklch(97% 0 0);
+  --sidebar-accent-foreground: oklch(20.5% 0 0);
+  --sidebar-border: oklch(92.2% 0 0);
+}</code></pre>
+<h2 id="19-qa-复刻可行性">19 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（CSS 实证）</td><td>✅ 可用</td></tr><tr><td>组件/状态/交互层</td><td>❌ Unknown（需渲染采样）</td></tr><tr><td>升级路径</td><td>按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-232 → 按模板补写</td></tr></tbody></table></div>
+<hr>
+<p><em>证据档案：<code class="ic">~/.zcode/workspace/default/dsx400/raw-b/GL-232.json</code> · 采样时间 2026-10-02T11:54 · 目录专题：Carbon Design System</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-231.html">‹ Material Design</a>
+    <a class="pn-a pn-r" href="sites/GL-233.html">Spectrum ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-232","title":"Carbon Design System","palette":["#0f62fe","#4589ff","#78a9ff","#a6c8ff"],"fonts":["IBM Plex"],"radii":["4px","2px"],"spaces":["2px","8px","16px","4px","24px","32px","12px","3px","11px","15px"],"dark":false,"canvas":"#ffffff","ink":"#000000"};
+window.DSA_MD="# GL-232 Carbon Design System · 设计规范提取（CSS 级受限报告）\n\n> 目标：`https://www.carbondesignsystem.com/` · IBM · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 0\n> ⚠️ **采样等级：CSS 静态抓取（无渲染）**——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 **Unknown**，按 V2.0 §3 纪律不作推断。\n> 采样：2026-10-02 · HTTP 200 · CSS 784KB（5 个文件 + 0 个内联块）· :root 变量 79 个\n\n# 阶段 1 · CSS 实证 Raw Data\n\n## 01 站方 Design Tokens（:root 变量实证，共 79 个，下列为 Top 60）\n\n| 变量 | 值 |\n|---|---|\n| `--font-sans` | `var(--font-geist-sans)` |\n| `--font-mono` | `var(--font-geist-mono)` |\n| `--color-red-500` | `oklch(63.7% .237 25.331)` |\n| `--color-black` | `#000` |\n| `--color-white` | `#fff` |\n| `--spacing` | `.25rem` |\n| `--breakpoint-sm` | `40rem` |\n| `--breakpoint-md` | `48rem` |\n| `--breakpoint-lg` | `64rem` |\n| `--breakpoint-xl` | `80rem` |\n| `--breakpoint-2xl` | `86rem` |\n| `--text-sm` | `.875rem` |\n| `--text-sm--line-height` | `calc(1.25 / .875)` |\n| `--text-2xl` | `1.5rem` |\n| `--text-2xl--line-height` | `calc(2 / 1.5)` |\n| `--text-3xl` | `1.875rem` |\n| `--text-3xl--line-height` | `calc(2.25 / 1.875)` |\n| `--text-5xl` | `3rem` |\n| `--text-5xl--line-height` | `1` |\n| `--text-6xl` | `3.75rem` |\n| `--font-weight-semibold` | `600` |\n| `--font-weight-medium` | `500` |\n| `--text-6xl--line-height` | `1` |\n| `--tracking-tight` | `-.025em` |\n| `--default-transition-duration` | `.15s` |\n| `--default-transition-timing-function` | `cubic-bezier(.4,0,.2,1)` |\n| `--default-font-family` | `var(--font-sans)` |\n| `--default-mono-font-family` | `var(--font-mono)` |\n| `--background` | `oklch(100% 0 0)` |\n| `--foreground` | `oklch(14.5% 0 0)` |\n| `--card` | `oklch(96.5% .005 265)` |\n| `--card-foreground` | `oklch(14.5% 0 0)` |\n| `--popover` | `oklch(100% 0 0)` |\n| `--popover-foreground` | `oklch(14.5% 0 0)` |\n| `--primary` | `oklch(20.5% 0 0)` |\n| `--primary-foreground` | `oklch(98.5% 0 0)` |\n| `--secondary` | `oklch(97% 0 0)` |\n| `--secondary-foreground` | `oklch(20.5% 0 0)` |\n| `--muted` | `oklch(97% 0 0)` |\n| `--muted-foreground` | `oklch(55.6% 0 0)` |\n| `--accent` | `oklch(97% 0 0)` |\n| `--accent-foreground` | `oklch(20.5% 0 0)` |\n| `--destructive` | `oklch(57.7% .245 27.325)` |\n| `--destructive-foreground` | `oklch(57.7% .245 27.325)` |\n| `--border` | `oklch(92.2% 0 0)` |\n| `--input` | `oklch(92.2% 0 0)` |\n| `--ring` | `oklch(70.8% 0 0)` |\n| `--chart-1` | `oklch(64.6% .222 41.116)` |\n| `--chart-2` | `oklch(60% .118 184.704)` |\n| `--chart-3` | `oklch(39.8% .07 227.392)` |\n| `--chart-4` | `oklch(82.8% .189 84.429)` |\n| `--chart-5` | `oklch(76.9% .188 70.08)` |\n| `--radius` | `.625rem` |\n| `--sidebar` | `oklch(98.5% 0 0)` |\n| `--sidebar-foreground` | `oklch(14.5% 0 0)` |\n| `--sidebar-primary` | `oklch(20.5% 0 0)` |\n| `--sidebar-primary-foreground` | `oklch(98.5% 0 0)` |\n| `--sidebar-accent` | `oklch(97% 0 0)` |\n| `--sidebar-accent-foreground` | `oklch(20.5% 0 0)` |\n| `--sidebar-border` | `oklch(92.2% 0 0)` |\n\n## 02 色彩频次（Top 20）\n\n| HEX | 次数 | 明暗属性 |\n|---|---:|---|\n| `161616` | 277 | 深底·高饱和 |\n| `0F62FE` | 259 | 深底·高饱和 |\n| `FFFFFF` | 219 | 浅底·高饱和 |\n| `C6C6C6` | 140 | 深底·高饱和 |\n| `F4F4F4` | 110 | 深底·高饱和 |\n| `E0E0E0` | 101 | 深底·高饱和 |\n| `DA1E28` | 86 | 中性·高饱和 |\n| `525252` | 66 | 深底·高饱和 |\n| `E8E8E8` | 66 | 中性·高饱和 |\n| `8D8D8D` | 57 | 中性·高饱和 |\n| `393939` | 56 | 中性·高饱和 |\n| `4589FF` | 55 | 中性·高饱和 |\n| `F1C21B` | 47 | 深底·高饱和 |\n| `0043CE` | 46 | 深底·高饱和 |\n| `D1D1D1` | 39 | 深底·高饱和 |\n| `6F6F6F` | 32 | 浅底·高饱和 |\n| `343A3F` | 32 | 中性·高饱和 |\n| `00539A` | 32 | 深底·高饱和 |\n| `78A9FF` | 30 | 中性·高饱和 |\n| `A8A8A8` | 29 | 中性·高饱和 |\n\n## 03 字体\n\n- 字族：inherit×62 · IBM Plex Sans×53 · IBM Plex Mono×48 · IBM Plex Serif×30 · GeistMono×2 · GeistSans×2 · GeistSans Fallback×1\n- @font-face：GeistMono | w:100 900 · GeistSans | w:100 900 · GeistSans Fallback | w:? · IBM Plex Mono | w:300 · IBM Plex Mono | w:400 · IBM Plex Mono | w:600 · IBM Plex Sans | w:300 · IBM Plex Sans | w:400\n- var() 字族引用：var(--font-sans) · var(--font-mono) · var(--default-font-family · var(--default-mono-font-family · var(--cds-code-01-font-family · var(--cds-code-02-font-family\n\n## 04 字号频次\n\n16px×5 · 12px×3 · 20px×2 · 14px×2 · 9px×1 · 24px×1\n\n## 05 字重 / 行高\n\n- 字重：100×2 · 300×32 · 400×70 · 500×3 · 600×62 · 700×3 · 800×1 · 900×1\n- 行高：0×2 · 1×6 · 16px×5 · 1.5×1 · 1.71429×1 · 40px×1 · 1.45×1\n\n## 06 圆角频次\n\n0×14 · 50%×8 · 1rem×3 · 100px×1 · 1.5rem×1 · 1.25rem×1 · 2px×1 · 4px×1\n\n## 07 间距频次（padding/margin/gap 首值）\n\n- padding：8px×21 · 16px×17 · 4px×7 · 32px×6 · 11px×5 · 12px×4 · 3px×3 · 15px×3 · 2px×2 · 1px×2 · 7px×1 · 24px×1\n- margin：-1px×12 · 8px×3 · 1px×2 · 16px×1 · 24px×1 · 2px×1 · 4px×1 · -3px×1 · -2px×1\n- gap：16px×8 · 8px×5 · 4px×4 · 32px×3 · 12px×3 · 1px×2 · 64px×2 · 24px×2 · 2px×1 · 40px×1\n\n## 08 阴影 / 边框\n\n- 边框：1px solid×49 · 2px solid×7 · 1px dashed×2\n- 阴影 Top3：`0 2px 6px var(--cds-shadow,rgba(0,0,0,.3))`×11 · `inset 0 0 0 1px var(--cds-button-focus-color,var(--cds-focus,#0f62fe)),inset 0 0 0 2px var(--cds-background,#ffffff)`×8 · `inset 0 0 0 1px var(--cds-focus,#0f62fe)`×5\n\n## 09 断点与媒体查询（Top 10）\n\n`screen and (prefers-contrast)`×89\n- `(any-hover:hover)`×57\n- `(forced-colors:active),screen and (-ms-high-contrast:active)`×52\n- `(min-width:42rem)`×36\n- `(prefers-reduced-motion:reduce)`×25\n- `screen and (prefers-reduced-motion:reduce)`×22\n- `(min-width:66rem)`×20\n- `(min-width:82rem)`×16\n- `(min-width:99rem)`×10\n- `(max-width:41.98rem)`×4\n\n## 10 动效时长\n\n70ms×50 · 11s×42 · 15s×13 · 24s×8 · 25s×3 · 3s×2 · 5s×2 · 7s×1\n\n## 10b 背景效果证据（BG Protocol · CSS 级）\n\n**背景载体分类计数**（声明次数）：linear×25\n- `background-attachment: fixed` ×3 —— 存在固定底/视差倾向\n- 渐变原始值 Top 8：\n\n```css\n/* ×9 */ background-image: linear-gradient(0deg,var(--cds-ai-aura-start-sm,rgba(69,137,255,.16)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 100%);\n/* ×3 */ background-image: linear-gradient(to right,var(--cds-ai-aura-start-sm,rgba(69,137,255,.16)) 0,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 50%);\n/* ×2 */ background-image: linear-gradient(to top,var(--cds-layer,var(--cds-ai-popover-background,#ffffff)) 0,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%) padding-;\n/* ×1 */ background-image: linear-gradient(var(--tw-gradient-stops));\n/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-popover-background,var(--cds-ai-popover-background,#ffffff)) 0,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,15%,var(--cds-ai-aura-end,rgba(255,255,255,0;\n/* ×1 */ background-image: linear-gradient(to left,transparent,var(--cds-layer));\n/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-border-end,#78a9ff),var(--cds-ai-border-start,rgba(166,200,255,.64)));\n/* ×1 */ background-image: linear-gradient(to top,var(--cds-ai-aura-start,rgba(69,137,255,.1)) 0,var(--cds-ai-aura-end,rgba(255,255,255,0)) 50%,transparent 50%);\n```\n- backdrop-filter：blur(85px)×1\n- @keyframes（触及背景/变换/滤镜）：fade-in(opacity) · enter(transform+opacity+filter) · exit(transform+opacity+filter) · cds--hide-feedback(opacity) · cds--show-feedback(opacity) · cds--skeleton(transform+opacity) · cds--tooltip-fade(opacity) · fp-fade-in-down(transform+opacity) · fp-slide-left(transform) · fp-slide-left-new(transform) · fp-slide-right(transform) · fp-slide-right-new(transform) 等 24 个\n- HTML 载体：canvas×3 · video×0 · svg pattern×0（若为动态背景层，其参数在 JS 内，**Unknown**）\n- ⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 **Unknown**（需渲染采样，见 Playbook）。\n\n# 阶段 2 · Token Candidates（仅 CSS 可证部分）\n\n## 11 色彩聚类（容差 10）\n\n| Recommended | 聚合原始值 | 总次数 |\n|---|---|---:|\n| `161616` | 161616 / 262626 | 294 |\n| `0F62FE` | 0F62FE / FF832B / FF8389 | 277 |\n| `FFFFFF` | FFFFFF / 6F6F6F | 251 |\n| `C6C6C6` | C6C6C6 / 474747 | 162 |\n| `F4F4F4` | F4F4F4 | 110 |\n| `E0E0E0` | E0E0E0 / 0050E6 | 111 |\n| `DA1E28` | DA1E28 | 86 |\n| `525252` | 525252 / F1C21B / D1D1D1 | 152 |\n| `E8E8E8` | E8E8E8 / 393939 / A8A8A8 | 151 |\n| `8D8D8D` | 8D8D8D | 57 |\n| `4589FF` | 4589FF | 55 |\n| `0043CE` | 0043CE / 00539A | 78 |\n\n## 12 圆角聚类\n\n| Recommended | 原始值 | 次数 |\n|---|---|---:|\n| 0px | 0/1rem/1.25rem/1.5rem/2px | 20 |\n| 4px | 4px | 1 |\n| 50px | 50% | 8 |\n| 100px | 100px | 1 |\n\n## 13 Component Inventory\n\n**Unknown** —— CSS 级采样无法判定组件形态。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 14 Governance（漂移证据）\n\n- 色彩近邻档并存 8 组（如 161616/262626）→ Normalize 到单一 Token + alpha\n- 圆角近邻值并存 → 归一到半径档位\n- 站方 :root 变量体系已建立（79 个），复刻应直接采用其变量名\n- 检出主题块（dark/light）→ 存在多主题机制\n\n## 15 Design Principles（仅 CSS 可证）\n\n1. Token 工程化：:root 变量 79 个，语义层完整。Confidence: High\n2. 多主题一等公民：CSS 内建主题块切换。Confidence: High\n3. 响应式成体系：12 类视口条件查询。Confidence: High\n\n## 16 Design DNA（受限版）\n\n```\n01 Color 主底 161616（深底·高饱和，频次 294）\n02 Type 主字族 inherit\n03 Scale 主字号 16px（其余 5 档）\n04 Radius 主档 0px\n05 Theme dark/light 多主题\n06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）\n```\n\n# 阶段 4 · Figma / Code（受限）\n\n## 17 Figma Variables（可建部分）\n\n```\nCollection: GL-232/css-evidence\n  color/161616=161616\n  color/0f62fe=0F62FE\n  color/ffffff=FFFFFF\n  color/c6c6c6=C6C6C6\n  color/f4f4f4=F4F4F4\n  color/e0e0e0=E0E0E0\n  color/da1e28=DA1E28\n  color/525252=525252\n  radius/1=0px\n  radius/2=50px\n  radius/3=4px\n  radius/4=100px\n  font=inherit, IBM Plex Sans, IBM Plex Mono\n```\n\n## 18 Code Mapping（:root 变量整表可复制）\n\n```css\n:root{\n  --font-sans: var(--font-geist-sans);\n  --font-mono: var(--font-geist-mono);\n  --color-red-500: oklch(63.7% .237 25.331);\n  --color-black: #000;\n  --color-white: #fff;\n  --spacing: .25rem;\n  --breakpoint-sm: 40rem;\n  --breakpoint-md: 48rem;\n  --breakpoint-lg: 64rem;\n  --breakpoint-xl: 80rem;\n  --breakpoint-2xl: 86rem;\n  --text-sm: .875rem;\n  --text-sm--line-height: calc(1.25 / .875);\n  --text-2xl: 1.5rem;\n  --text-2xl--line-height: calc(2 / 1.5);\n  --text-3xl: 1.875rem;\n  --text-3xl--line-height: calc(2.25 / 1.875);\n  --text-5xl: 3rem;\n  --text-5xl--line-height: 1;\n  --text-6xl: 3.75rem;\n  --font-weight-semibold: 600;\n  --font-weight-medium: 500;\n  --text-6xl--line-height: 1;\n  --tracking-tight: -.025em;\n  --default-transition-duration: .15s;\n  --default-transition-timing-function: cubic-bezier(.4,0,.2,1);\n  --default-font-family: var(--font-sans);\n  --default-mono-font-family: var(--font-mono);\n  --background: oklch(100% 0 0);\n  --foreground: oklch(14.5% 0 0);\n  --card: oklch(96.5% .005 265);\n  --card-foreground: oklch(14.5% 0 0);\n  --popover: oklch(100% 0 0);\n  --popover-foreground: oklch(14.5% 0 0);\n  --primary: oklch(20.5% 0 0);\n  --primary-foreground: oklch(98.5% 0 0);\n  --secondary: oklch(97% 0 0);\n  --secondary-foreground: oklch(20.5% 0 0);\n  --muted: oklch(97% 0 0);\n  --muted-foreground: oklch(55.6% 0 0);\n  --accent: oklch(97% 0 0);\n  --accent-foreground: oklch(20.5% 0 0);\n  --destructive: oklch(57.7% .245 27.325);\n  --destructive-foreground: oklch(57.7% .245 27.325);\n  --border: oklch(92.2% 0 0);\n  --input: oklch(92.2% 0 0);\n  --ring: oklch(70.8% 0 0);\n  --chart-1: oklch(64.6% .222 41.116);\n  --chart-2: oklch(60% .118 184.704);\n  --chart-3: oklch(39.8% .07 227.392);\n  --chart-4: oklch(82.8% .189 84.429);\n  --chart-5: oklch(76.9% .188 70.08);\n  --radius: .625rem;\n  --sidebar: oklch(98.5% 0 0);\n  --sidebar-foreground: oklch(14.5% 0 0);\n  --sidebar-primary: oklch(20.5% 0 0);\n  --sidebar-primary-foreground: oklch(98.5% 0 0);\n  --sidebar-accent: oklch(97% 0 0);\n  --sidebar-accent-foreground: oklch(20.5% 0 0);\n  --sidebar-border: oklch(92.2% 0 0);\n}\n```\n\n## 19 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（CSS 实证） | ✅ 可用 |\n| 组件/状态/交互层 | ❌ Unknown（需渲染采样） |\n| 升级路径 | 按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-232 → 按模板补写 |\n\n---\n*证据档案：`~/.zcode/workspace/default/dsx400/raw-b/GL-232.json` · 采样时间 2026-10-02T11:54 · 目录专题：Carbon Design System*";
+window.DSA_NEIGH={"prev":{"id":"GL-231","title":"Material Design"},"next":{"id":"GL-233","title":"Spectrum"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fluent UI · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Fluent UI</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:33.333333333333336;background:#0078d4"></span><span style="flex:33.333333333333336;background:#3ac9c9"></span><span style="flex:33.333333333333336;background:#6ee7a0"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#0078d4;color:#fff">Fl</span>
+      <div class="dhead-t">
+        <h1>Fluent UI</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 94.5</span>
+          <span class="org">Microsoft</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>13.8k 字</b></span>
+        </div>
+        <p class="dhead-sum">截图补证（Inferred，未入聚类）：&quot;Fluent&quot; 白 + &quot;UI&quot; 青→绿渐变字；Microsoft 四色 logo；平台图标白描线+彩色渐变描边；Fluent 2 横幅彩色 3D 方块插画。…</p>
+        <div class="topics"><span class="chip chip-t">Fluent UI<i>94.5</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://developer.microsoft.com/en-us/fluentui" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-067-Fluent UI-design-system.md</code> · 总目录编号 GL-067</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#0078d4" title="点击复制 #0078d4"><span style="background:#0078d4"></span><i>#0078d4</i></button><button class="swatch" data-hex="#3ac9c9" title="点击复制 #3ac9c9"><span style="background:#3ac9c9"></span><i>#3ac9c9</i></button><button class="swatch" data-hex="#6ee7a0" title="点击复制 #6ee7a0"><span style="background:#6ee7a0"></span><i>#6ee7a0</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#faf9f8" title="点击复制 #faf9f8"><span style="background:#faf9f8;border:1px solid rgba(0,0,0,.08)"></span><i>#faf9f8</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#323130" title="点击复制 #323130"><span style="background:#323130;border:1px solid rgba(0,0,0,.08)"></span><i>#323130</i></button><button class="swatch sw-sm" data-hex="#616161" title="点击复制 #616161"><span style="background:#616161;border:1px solid rgba(0,0,0,.08)"></span><i>#616161</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#faf9f8"></i>#faf9f8</b></span><span class="kv">文字 <b><i class="cdot" style="background:#262626"></i>#262626</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:26px">68px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:11px">11px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:26px">95px</span><span class="typechip" style="font-size:26px">26px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Segoe UI</span><span class="chip">Inter</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:57.6px"></b><i>36px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:44.800000000000004px"></b><i>28px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈44</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-067-fluent-ui-设计系统逆向提取" class="lv1">GL-067 Fluent UI · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-8-聚类容差-8" class="lv2">01 Raw Color（Top 8，聚类容差 8）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token" class="lv2">05 站方 Token</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates-值-observed-命名-inferred" class="lv2">06 Token Candidates（值 Observed，命名 Inferred）</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory-截图-按钮表" class="lv2">10 Component Inventory（截图 + 按钮表）</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-platform-column-核心组件-1" class="lv2">17 Component Schema — Platform Column（核心组件 1）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-067-fluent-ui-设计系统逆向提取">GL-067 Fluent UI · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://developer.microsoft.com/en-us/fluentui · Microsoft · 互联网/软件/设计系统 · 学习分值 94.5 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/GL-067/raw/ 体系识别：<strong>Microsoft Fluent UI 官网（Fluent UI React v8 时代站点 + Fluent 2 过渡期营销层）</strong>。证据：按钮实例文字 &quot;Fluent UI React 8.125.6&quot;；Segoe UI + FabricMDL2Icons 图标字体（Fluent 图标体系）；页面明示 &quot;Introducing Fluent 2&quot;。Confidence: High ⚠️ 受限说明：站方 CSS 变量未捕获（总变量数 0）→ §05 记 Not Observed；Fluent 官方 <code class="ic">--*</code> Token 名不做断言，一律标 Inferred/Unknown。</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://developer.microsoft.com/en-us/fluentui#/" target="_blank" rel="noopener">https://developer.microsoft.com/en-us/fluentui#/</a></td><td>200</td><td>黑底 Hero + 平台四分栏</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://developer.microsoft.com/en-us/fluentui#/" target="_blank" rel="noopener">https://developer.microsoft.com/en-us/fluentui#/</a></td><td>200</td><td>汉堡 + 居中 logo + 纵排</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-8-聚类容差-8">01 Raw Color（Top 8，聚类容差 8）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#323130</td><td>390</td><td>46.2</td><td>正文墨色（Fluent neutralPrimary 系）</td><td>12.98/1.62</td></tr><tr><td>#ffffff</td><td>206</td><td>24.4</td><td>画布/黑底反白文字</td><td>1/21</td></tr><tr><td>#616161</td><td>162</td><td>19.2</td><td>次级文字灰（neutralSecondary 系）</td><td>6.19/3.39</td></tr><tr><td>#000000</td><td>67</td><td>7.9</td><td>Hero 全黑大底</td><td>21/1</td></tr><tr><td>#262626</td><td>10</td><td>1.2</td><td>深灰（导航文字）</td><td>15.13/1.39</td></tr><tr><td>#1b1a19</td><td>5</td><td>0.6</td><td>近黑（暗面变体）</td><td>17.38/1.21</td></tr><tr><td>#737373</td><td>2</td><td>0.2</td><td>中灰</td><td>4.74/4.43</td></tr><tr><td>#0078d4</td><td>2</td><td>0.2</td><td><strong>Microsoft 蓝（仅 2 处）</strong></td><td>4.53/4.64</td></tr></tbody></table></div>
+<p>截图补证（Inferred，未入聚类）：&quot;Fluent&quot; 白 + &quot;UI&quot; <strong>青→绿渐变字</strong>；Microsoft 四色 logo；平台图标白描线+彩色渐变描边；Fluent 2 横幅彩色 3D 方块插画。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Families</td><td>Segoe UI ×778 · FabricMDL2Icons-0 ×32 · Times ×28 · Segoe UI Mono ×4 · FabricMDL2Icons ×2</td></tr><tr><td>Weights</td><td>400×750 · 600×92 · 700×2</td></tr><tr><td>字号频次</td><td>16px×307 · <strong>11px×256</strong>（小号 UI 元字）· <strong>68px×143</strong>（展示级）· 14px×51 · 15px×43 · 32px×20 · 13px×11 · 20px×5 · 12px×4 · <strong>128px×3</strong> · 18px×1</td></tr><tr><td>行高频次</td><td>16px×222 · 22px×184 · <strong>95px×140</strong>（68px 展示行高）· 26px×120 · 20px×61 · 25px×37 · <strong>141px×3</strong>（128px h1）</td></tr></tbody></table></div>
+<p>Heading 实例：h1 &quot;Fluent UI&quot; <strong>128px/w600/lh141 #ffffff</strong>（黑底巨字）；h2/h3（平台标题）32px/w600/lh35 #ffffff（黑底）与 #000000（白区）同规格。</p>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<p>Padding 频次 Top：0×638 · <code class="ic">8px 0</code>×94（导航项竖向留白）· 28px×30（区块容器）· <code class="ic">36px 0 4px</code>×12 · <code class="ic">0 12px</code>×11 · <code class="ic">0 24px 4px 0</code>×9 · <code class="ic">6 10 0 0</code>×9 · <code class="ic">16 8 10</code>×5。 Padding clusters(±2px)：6px(n145，控件级) · 28px(n33，区块级) · 36px(n12) · 16px(n10) · 12px(n5) · 132px(n1，Hero 级)。 Gap clusters：空（本站未捕获 gap 分布；布局间距由 padding 驱动）。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius</th><th>Count</th><th>备注</th></tr></thead><tbody><tr><td>0</td><td>840</td><td>全站直角为主</td></tr><tr><td>100px</td><td>2</td><td>&quot;Experience Fluent 2&quot; 全圆胶囊</td></tr><tr><td>2px</td><td>2</td><td>Fluent v8 工程小圆角（版本按钮）</td></tr></tbody></table></div>
+<p>Borders：<code class="ic">0px none #ffffff</code>×32（描边重置）· <code class="ic">1px solid transparent</code>×9（占位描边）。 Shadows：<strong>无</strong>（零 box-shadow 实例）。</p>
+<h2 id="05-站方-token">05 站方 Token</h2>
+<p><strong>Not Observed</strong> —— 本页未捕获任何 <code class="ic">:root</code> 自定义属性（总变量数 0）。Fluent 2 官方 Token（theme gooey 系列）未在渲染层暴露；后续 Token 命名一律 Unknown，仅 Observed 值可用。唯一确证版本线索：按钮文字 &quot;Fluent UI React 8.125.6&quot;（v8 库版本）。</p>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates-值-observed-命名-inferred">06 Token Candidates（值 Observed，命名 Inferred）</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-text-default</td><td>#323130</td><td>neutral/primary</td><td>High（46.2%）</td></tr><tr><td>color-text-secondary</td><td>#616161</td><td>neutral/secondary</td><td>High</td></tr><tr><td>color-text-nav</td><td>#262626</td><td>neutral/strong</td><td>Medium</td></tr><tr><td>color-bg-hero</td><td>#000000</td><td>dark/canvas</td><td>High（截图全黑 Hero）</td></tr><tr><td>color-canvas</td><td>#ffffff / #faf9f8</td><td>neutral/light</td><td>High（渐变二分证实 #faf9f8）</td></tr><tr><td>color-accent</td><td>#0078d4</td><td>brand/blue</td><td>Low（仅 2 例；本站几乎不用品牌蓝）</td></tr><tr><td>radius-pill</td><td>100px</td><td>radius/full</td><td>High</td></tr><tr><td>radius-engineering</td><td>2px</td><td>radius/sm</td><td>High</td></tr><tr><td>padding-nav</td><td>8px 0</td><td>—</td><td>High（×94）</td></tr><tr><td>padding-section</td><td>28px</td><td>—</td><td>High（×30）</td></tr><tr><td>font-display</td><td>68px/400/95px</td><td>display</td><td>High（143 例）</td></tr><tr><td>font-hero</td><td>128px/600/141px</td><td>super-display</td><td>High（h1 实例）</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>Token</th><th>Observed/Inferred 值</th></tr></thead><tbody><tr><td>Primitive 中性</td><td>黑→白</td><td>#000000 · #1b1a19 · #262626 · #323130 · #616161 · #737373 · #faf9f8 · #ffffff（8 档实证灰阶）</td></tr><tr><td>Semantic text</td><td>onLight / onDark / secondary</td><td>#323130 / #ffffff / #616161</td></tr><tr><td>Semantic surface</td><td>light / light-alt / dark</td><td>#ffffff / #faf9f8 / #000000</td></tr><tr><td>Semantic accent</td><td>brand blue</td><td>#0078d4（微量；本站以黑/白/绿渐变替代传统蓝主导）</td></tr><tr><td>Special</td><td>字面渐变</td><td>&quot;UI&quot; 字：青 #3ac9c9 系→绿 #6ee7a0 系（截图目测，Inferred，未入聚类，精确值 Unknown）</td></tr><tr><td>Component</td><td>nav hover</td><td>透明底 → #ffffff（探针实证，反白 hover）</td></tr><tr><td>Component</td><td>banner</td><td>灰白二分渐变 <code class="ic">#fff 50% → #faf9f8 50%</code> ×4</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Size/Weight/LH</th><th>用途</th><th>证据</th></tr></thead><tbody><tr><td>Super display</td><td>128px / 600 / 141px</td><td>首屏品牌巨字（黑底）</td><td>h1 探针</td></tr><tr><td>Display</td><td>68px / 400 / 95px</td><td>营销展示行</td><td>143 例</td></tr><tr><td>H2</td><td>32px / 600 / 35px</td><td>平台/区块标题</td><td>h2/h3 探针 ×11</td></tr><tr><td>Body</td><td>15-16px / 400 / 22-26px</td><td>正文双档</td><td>频次表</td></tr><tr><td>Body-sm</td><td>14px / 400 / 20px</td><td>说明/按钮</td><td>频次表</td></tr><tr><td>Meta</td><td>11px / 400 / 16px</td><td>UI 元数据（256 例，密度极高）</td><td>频次表</td></tr><tr><td>图标字体</td><td>FabricMDL2Icons</td><td>箭头/菜单/图标</td><td>families 表 ×34</td></tr><tr><td>字重法则</td><td>400 主体 + 600 标题，700 近乎不用</td><td>—</td><td>weights 表</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>判断：<strong>非严格 4pt 的内容驱动栅格</strong> —— 控件 6/8/12/16px，区块 28/36px，Hero 呼吸 132px；导航项 <code class="ic">8px 0</code> 竖向 padding ×94 是全站最稳定的节奏单元。无 gap 体系（padding-only 布局）。Confidence: Medium。</p>
+<h2 id="10-component-inventory-截图-按钮表">10 Component Inventory（截图 + 按钮表）</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed 形态</th></tr></thead><tbody><tr><td>全局顶导航</td><td>白底：四色 Microsoft logo + 竖线分隔 + &quot;Fluent UI&quot; 灰字 + 5 链接（15px #262626）；右 &quot;All Microsoft ▾&quot; 下划线 mega-menu 触发器 h56</td></tr><tr><td>二级导航（移动）</td><td>&quot;Fluent UI ▾&quot; 下拉条</td></tr><tr><td>公告横幅</td><td>灰白二分渐变底；左 &quot;Introducing <strong>Fluent 2</strong>&quot;（20px，粗体内联强调）+ 副句；右彩色 3D 方块插画 + <strong>黑底白字全圆胶囊</strong> &quot;Experience Fluent 2&quot;</td></tr><tr><td>Hero</td><td>全黑底；左 128px 巨字 &quot;Fluent UI&quot;（UI 为青绿渐变）；右两段 15-16px 白色说明</td></tr><tr><td>平台分栏</td><td>4 列（React/Web Components/Windows/iOS）：白描线渐变描边图标 + 32px/600 白标题 + <code class="ic">→ Styles / Controls / Get started</code> 箭头链接组</td></tr><tr><td>移动导航</td><td>汉堡（h48 方钮）+ 居中 logo</td></tr><tr><td>版本徽标按钮</td><td>&quot;Fluent UI React 8.125.6&quot; h26 r2 14px（版本号直接暴露）</td></tr><tr><td>图标语言</td><td>FabricMDL2 线性图标 + 平台 logo 渐变描边（Global/Windows/iOS 徽标白线化）</td></tr><tr><td>输入/表格/Toast</td><td>Not Observed</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Rest</th><th>Hover</th><th>证据</th></tr></thead><tbody><tr><td>导航链接</td><td>透明底 / color #262626 / r0</td><td>bg → <strong>#ffffff</strong>（反白），文字不变，无阴影无变换</td><td>Hover 探针 changed:true</td></tr><tr><td>黑胶囊按钮</td><td>黑底白字 r100px</td><td>Not Observed</td><td>截图</td></tr><tr><td>箭头链接</td><td>白字 + → 图标</td><td>Not Observed</td><td>截图</td></tr><tr><td>focus/active/disabled</td><td>Not Observed（无探针数据）</td><td>—</td><td>—</td></tr><tr><td>transition</td><td>0s ease（按钮 variants 均无过渡）</td><td>—</td><td>按钮 variants</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Merge</strong>：黑阶四档 #000/#1b1a19/#262626/#323130 与灰阶 #616161/#737373 用途需归一为 Fluent neutral 语义（primary/secondary/disabled），避免页面级自由取值。证据：聚类 Top8。</li><li><strong>Normalize</strong>：圆角三档（0/2px/100px）是 v8（2px）与 Fluent 2（4-8px 胶囊）两个时代的并存——&quot;Experience Fluent 2&quot; 胶囊已是新体系，站点本体仍是 2px 直角，复刻需先选代。证据：radius 表。</li><li><strong>Var 化</strong>：无任何 CSS 变量，全部直接值；迁移 Fluent 2 官方 Token 前不要引入第三套命名。证据：vars=0。</li><li><strong>Keep</strong>：Segoe UI 字阶（128/68/32/16/15/14/11）与 400/600 双字重结构干净，可直接继承。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>v8 与 Fluent 2 双体系并存</td><td>2px 按钮 vs 100px 胶囊 + &quot;Introducing Fluent 2&quot; 横幅</td><td>Medium</td><td>明确目标代际后统一 radius</td></tr><tr><td>Token 层缺失</td><td>vars=0</td><td>Medium</td><td>接入 Fluent 2 theme 变量</td></tr><tr><td>11px 元字号过小（a11y 风险）</td><td>11px×256</td><td>Low</td><td>提升至 12px 最低线</td></tr><tr><td>无过渡动效（transition 0s）</td><td>按钮 variants</td><td>Info</td><td>营销层可补 150ms 微动效</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>黑底巨字即品牌</strong>：首屏全黑 + 128px Segoe UI 白字 + 渐变字色，与白底文档区强反差。Evidence: h1 探针 + 截图。Confidence: High</li><li><strong>渐变替代彩色</strong>：品牌色几乎退场（#0078d4 仅 0.2%），青绿渐变只点缀 &quot;UI&quot; 与图标描边。Evidence: 聚类 + 截图。Confidence: High</li><li><strong>平台矩阵叙事</strong>：React/Web Components/Windows/iOS 四等分栏，每平台统一 <code class="ic">图标+32px 标题+箭头链接</code> 结构。Evidence: desktop-hero 截图。Confidence: High</li><li><strong>箭头链接语言</strong>：全站用 <code class="ic">→</code> 前缀文字链替代按钮（FabricMDL2Icons），弱化按钮感。Evidence: families 表 + 截图。Confidence: High</li><li><strong>工程直角</strong>：v8 时代 0/2px 圆角 + 零阴影，界面气质是开发者工具而非营销页。Evidence: radius/shadow 表。Confidence: High</li><li><strong>双字重极简层级</strong>：400/600 两档 + 尺寸跳变（11→16→32→68→128）完成全部层级。Evidence: weights/sizes 表。Confidence: High</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:      Hero 纯黑 #000 · 正文墨 #323130 · 次级 #616161 · 画布 #fff/#faf9f8 · UI 字青绿渐变 · 品牌蓝 #0078d4（微量）
+Typography: Segoe UI；Hero 128/600/141 · Display 68/400/95 · H2 32/600/35 · Body 15-16/400 · Meta 11px；图标 FabricMDL2Icons
+Spacing:    导航项 8px 0（×94）· 控件 6/12px · 区块 28/36px · Hero 呼吸 132px；无 gap 体系
+Radius:     v8 直角 0/2px · Fluent 2 胶囊 100px；无中间档
+Layout:     白色双导航条 + 灰横幅 + 全黑 Hero（左右分栏 55/45）+ 黑底 4 列平台矩阵；断点 500/640/768/1024/1084/1360
+Component:  mega-menu 触发器 h56 · 黑底白字全圆胶囊 · 箭头文字链 · 版本徽标 h26 r2 · 渐变描边平台图标
+Interaction: 导航 hover 反白（透明→#ffffff）；无阴影无变换；transition 0s（即时切换）
+Motion:     Unknown（未捕获任何动效 Token；营销插画为静态）
+Content:    &quot;Introducing Fluent 2&quot; 粗体内联强调；平台句式 &quot;Build for one platform or for all&quot;；链接词统一 Styles/Controls/Get started
+Brand:      Microsoft 四色 logo 唯一彩点 + Fluent 渐变绿字 + FabricMDL2 线性图标 + 3D 方块插画（横幅）</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<div class="twrap"><table><thead><tr><th>Collection</th><th>变量（Inferred，直接可抄）</th></tr></thead><tbody><tr><td>color/neutral</td><td>ink/900 #000 · ink/800 #1b1a19 · ink/700 #262626 · ink/primary #323130 · ink/secondary #616161 · ink/tertiary #737373 · canvas #ffffff · canvas/alt #faf9f8</td></tr><tr><td>color/brand</td><td>brand/blue #0078d4（备用）；gradient/ui-start→end（截图取色，Unknown 精确值，补采项）</td></tr><tr><td>number/space</td><td>6 · 8 · 12 · 16 · 28 · 36 · 132（px）</td></tr><tr><td>number/radius</td><td>0 · 2 · 100（pill）</td></tr><tr><td>number/size</td><td>nav-item/h 26-33 · iconBtn/h 48 · megaTrigger/h 56</td></tr><tr><td>typography</td><td>display/128, display/68, h2/32, body/16, body-sm/14, meta/11（Text styles 而非变量）</td></tr><tr><td>string</td><td>libVersion &quot;8.125.6&quot;（版本徽标用）</td></tr></tbody></table></div>
+<h2 id="17-component-schema-platform-column-核心组件-1">17 Component Schema — Platform Column（核心组件 1）</h2>
+<ul><li>Component Set: <code class="ic">PlatformBlock</code>；Properties: <code class="ic">platform</code>(React/WebComponents/Windows/iOS/Android/macOS/CrossPlatform), <code class="ic">links</code>(1-3)</li><li>Structure: [渐变描边白色线稿图标 56px] → Title 32/600/35 #fff → 链接列（<code class="ic">→ Label</code> 15px 白，行距 26px）</li><li>黑底容器，4 列 grid（1440 下每列 ≈330px，Inferred）；移动纵排</li><li>States: rest / hover（链接反白或下划线，Not Observed → 建议 Inferred 下划线）</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{ /* Inferred 命名，值 Observed */
+  --fl-ink:#323130; --fl-ink-2:#616161; --fl-nav:#262626; --fl-canvas:#fff; --fl-canvas-alt:#faf9f8;
+  --fl-hero:#000; --fl-brand:#0078d4;
+  --fl-r:2px; --fl-r-pill:100px; --fl-pad-sec:28px; --fl-pad-nav:8px 0;
+}
+/* Tailwind 要点：fontFamily { sans:['Segoe UI','system-ui'] }；
+   fontSize 扩展 { hero:['128px',{lineHeight:'141px',fontWeight:600}], display:['68px',{lineHeight:'95px'}] }；
+   borderRadius { DEFAULT:2, pill:100 }；shadow 全关（shadow-none）；
+   hover 仅 bg 切换：hover:bg-white transition-none */</code></pre>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390</td></tr><tr><td>导航</td><td>主导航白底 h≈56px（&quot;All Microsoft&quot; 触发器 h56）；分隔竖线 1px；移动汉堡+居中 logo+二级下拉条</td></tr><tr><td>横幅</td><td>h≈120px（截图量测 Inferred），bg <code class="ic">#fff 0-50% → #faf9f8 50-100%</code>，右侧插画区占 ≈40%</td></tr><tr><td>Hero</td><td>全黑，上下留白 ≈132px；左巨字 128px，右说明栏 15-16px/22-26</td></tr><tr><td>平台矩阵</td><td>4 列 × (56px 图标 + 32px 标题 + 2-3 箭头链)，列距 Inferred 24px（Unknown 精确值）</td></tr><tr><td>色彩</td><td>见 Design DNA Color 行</td></tr><tr><td>字体</td><td>Segoe UI；128/68/32/20/16/15/14/13/12/11px；600 仅标题</td></tr><tr><td>间距</td><td>导航项 8 0；区块 28；控件 6/12</td></tr><tr><td>圆角</td><td>0 / 2px / 100px（胶囊）</td></tr><tr><td>阴影</td><td>无</td></tr><tr><td>按钮</td><td>黑胶囊（白字 16px）· 版本徽标 h26 r2 · mega 触发器 h56 下划线</td></tr><tr><td>Input</td><td>Not Observed</td></tr><tr><td>动效</td><td>无（transition 0s）</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：Medium —— 值全可从采样还原，但官方 Token 名需接 Fluent 2 文档核对（本页 vars=0）。</li><li>组件层：Medium —— 导航/横幅/Hero/平台矩阵证据充分；控件（复选/滑杆/表格）在文档子页，本页未采样。</li><li>断点：High —— 768/1024 主双档 + 500/640/850/1084/1360 辅档。</li><li>风险：Segoe UI 仅 Windows 原生（需字体栈回退 Segoe UI Variable/Inter）；&quot;UI&quot; 渐变与平台图标渐变精确色值未入聚类，复刻前需取色器补采；v8 与 Fluent 2 圆角代际冲突需先决策。</li><li>补采建议：/controls 下组件文档页（控件实测样式）+ Fluent 2 theme token 页 + hover/focus 全态探针。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/GL-067/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/GL-067-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>线性渐变（双色硬停分割）</td><td>html/body backgroundImage 原文：<code class="ic">linear-gradient(to right, rgb(255,255,255) 0px, rgb(255,255,255) 50%, rgb(250,249,248) 50%, rgb(250,249,248) 100%)</code> —— 左半白 #FFFFFF、右半 #FAF9F8（neutralLighter），分割点 50%，无过渡带</td><td>initial.html / initial.body（两层同值）</td></tr><tr><td>纯色底（黑，首屏区）</td><td><code class="ic">div.ms-HomePage.root-139</code> backgroundColor <code class="ic">rgb(0,0,0)</code>，整幅 1440×2823 首屏区段</td><td>initial.layers[3]</td></tr><tr><td>白色内容层</td><td><code class="ic">.body-133</code>（1440×2915 @ y=56）与 <code class="ic">siteWrapper</code> 均为 <code class="ic">rgb(255,255,255)</code></td><td>initial.layers[1]/[2]</td></tr><tr><td>径向/锥形渐变</td><td>不存在</td><td>initial.*</td></tr><tr><td>网格线 / 点阵 / 噪点纹理</td><td>不存在</td><td>initial.layers / initial.pseudo（为空）</td></tr><tr><td>光晕 glow</td><td>不存在（无 boxShadow/filter）</td><td>initial.*</td></tr><tr><td>玻璃拟态 backdrop-filter</td><td>不存在（全部 backdropFilter:&quot;&quot;）</td><td>initial.*</td></tr><tr><td>图片底 / 视频底 / Canvas 动画</td><td>CSS 背景无图片；videos[]、canvases[] 为空</td><td>initial.videos / initial.canvases</td></tr><tr><td>滚动视差 / 鼠标跟随（背景级）</td><td>不存在</td><td>reactivity.mouseLayers/scrollLayers = <code class="ic">[]</code></td></tr><tr><td>固定底 attachment:fixed</td><td>不存在（渐变随文档滚动，attachment:scroll）</td><td>initial.*.backgroundAttachment</td></tr><tr><td>@keyframes 动画</td><td>不存在（keyframes[] 为空）；platformCardsSection 仅有 <code class="ic">transitionDuration: 0.3s,0.3s</code> 的通用过渡与恒等 transform matrix(1,0,0,1,0,0)</td><td>keyframes / initial.layers[4]</td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>右半色 <code class="ic">#FAF9F8</code> 与 Fluent token neutralLighter 的对应为 Inferred（色值实测一致，token 名未直接验证）。</li><li>首屏黑色区内 &quot;Fluent UI&quot; 标题的渐变文字效果、顶部 &quot;Introducing Fluent 2&quot; 横幅右侧的彩色玻璃立方体图，均为内容级元素（文字颜色/图片），非 CSS 背景图层，未采样 → Unknown。</li><li>黑色 ms-HomePage 之上白色内容层如何局部遮挡（形成白/黑分区）的 DOM 细节未采样 → Inferred（标准文档流覆盖）。</li><li>暗色模式背景未采样 → Unknown。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>从底到顶：</p>
+<ol><li>html/body：双色分割渐变（左 #FFFFFF | 右 #FAF9F8，硬停 50%）—— 全局底。</li><li><code class="ic">.body-133</code> / <code class="ic">siteWrapper</code>：白色内容底层（1440 宽全幅）。</li><li><code class="ic">ms-HomePage.root-139</code>：纯黑 <code class="ic">#000</code> 首屏区段（整幅宽度），直接以黑色背景覆盖渐变形成首屏黑场。</li><li><code class="ic">platformCardsSection</code>（透明，z-index 2 的 inner）：内容卡片浮于黑区之上。</li><li>黑区以下内容回到白色/渐变底上。 即：全局渐变底 → 白色内容层 → 黑色首屏区压顶，无独立特效层。</li></ol>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（mouseLayers=[]）；mouseSpringback=&quot;returned&quot; —— 无跟随型亦无触发型背景变化。</li><li>滚动响应：无（scrollLayers=[]，canvasMouseChanged/canvasScrollChanged 均 false）。</li><li>Canvas：不适用（无 canvas）。</li><li>结论：背景完全静态；仅组件级 0.3s 过渡。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>探针仅采样桌面 1440×900；分割点 50% 为百分比定位，768px 下预期仍随视口折半 → Inferred。</li><li>demo 已实现：≤768px 黑色首屏区降高度（70vh→52vh）与内边距（降强度），分割渐变参数不变。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td>--split-left</td><td>#FFFFFF</td><td>分割渐变左半色（rgb(255,255,255)）</td></tr><tr><td>--split-right</td><td>#FAF9F8</td><td>分割渐变右半色（rgb(250,249,248)）</td></tr><tr><td>--split-point</td><td>50%</td><td>硬停分割点（实测 50%，无过渡）</td></tr><tr><td>--hero-dark</td><td>#000000</td><td>首屏区段背景（ms-HomePage 实测 rgb(0,0,0)）</td></tr><tr><td>--header-h</td><td>56px</td><td>顶部导航高度（body 层 rect.y=56）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照 —— demo 左白右 #FAF9F8 硬停分割与原站 hero 顶部/底部底色一致，黑色首屏区+白字大标题结构与原站一致；移动 390×844 —— 分割渐变正常收窄，黑区降高，无横向溢出。</li><li>未验证：原站黑区以下完整滚动后的分区节奏（探针仅静态采样）；鼠标交互（本站无背景交互）；其他浏览器渐变渲染差异。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/GL-067-demo-desktop.png</code> · <code class="ic">~/.zcode/workspace/default/dsx400/demos/GL-067-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-066.html">‹ Fiori</a>
+    <a class="pn-a pn-r" href="sites/GL-068.html">Base Web ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-067","title":"Fluent UI","palette":["#0078d4","#3ac9c9","#6ee7a0"],"fonts":["Segoe UI","Inter"],"radii":["2px"],"spaces":["36px","8px","28px","4px","12px","16px","24px","2px","6px"],"dark":false,"canvas":"#faf9f8","ink":"#262626"};
+window.DSA_MD="# GL-067 Fluent UI · 设计系统逆向提取\n\n> 目标：https://developer.microsoft.com/en-us/fluentui · Microsoft · 互联网/软件/设计系统 · 学习分值 94.5\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张 · 证据档案 dsx400工作区/sites/GL-067/raw/\n> 体系识别：**Microsoft Fluent UI 官网（Fluent UI React v8 时代站点 + Fluent 2 过渡期营销层）**。证据：按钮实例文字 \"Fluent UI React 8.125.6\"；Segoe UI + FabricMDL2Icons 图标字体（Fluent 图标体系）；页面明示 \"Introducing Fluent 2\"。Confidence: High\n> ⚠️ 受限说明：站方 CSS 变量未捕获（总变量数 0）→ §05 记 Not Observed；Fluent 官方 `--*` Token 名不做断言，一律标 Inferred/Unknown。\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://developer.microsoft.com/en-us/fluentui#/ | 200 | 黑底 Hero + 平台四分栏 |\n| primary | mobile 390 | https://developer.microsoft.com/en-us/fluentui#/ | 200 | 汉堡 + 居中 logo + 纵排 |\n\n## 01 Raw Color（Top 8，聚类容差 8）\n\n| HEX | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|\n| #323130 | 390 | 46.2 | 正文墨色（Fluent neutralPrimary 系） | 12.98/1.62 |\n| #ffffff | 206 | 24.4 | 画布/黑底反白文字 | 1/21 |\n| #616161 | 162 | 19.2 | 次级文字灰（neutralSecondary 系） | 6.19/3.39 |\n| #000000 | 67 | 7.9 | Hero 全黑大底 | 21/1 |\n| #262626 | 10 | 1.2 | 深灰（导航文字） | 15.13/1.39 |\n| #1b1a19 | 5 | 0.6 | 近黑（暗面变体） | 17.38/1.21 |\n| #737373 | 2 | 0.2 | 中灰 | 4.74/4.43 |\n| #0078d4 | 2 | 0.2 | **Microsoft 蓝（仅 2 处）** | 4.53/4.64 |\n\n截图补证（Inferred，未入聚类）：\"Fluent\" 白 + \"UI\" **青→绿渐变字**；Microsoft 四色 logo；平台图标白描线+彩色渐变描边；Fluent 2 横幅彩色 3D 方块插画。\n\n## 02 Raw Typography\n\n| 项 | Observed |\n|---|---|\n| Families | Segoe UI ×778 · FabricMDL2Icons-0 ×32 · Times ×28 · Segoe UI Mono ×4 · FabricMDL2Icons ×2 |\n| Weights | 400×750 · 600×92 · 700×2 |\n| 字号频次 | 16px×307 · **11px×256**（小号 UI 元字）· **68px×143**（展示级）· 14px×51 · 15px×43 · 32px×20 · 13px×11 · 20px×5 · 12px×4 · **128px×3** · 18px×1 |\n| 行高频次 | 16px×222 · 22px×184 · **95px×140**（68px 展示行高）· 26px×120 · 20px×61 · 25px×37 · **141px×3**（128px h1） |\n\nHeading 实例：h1 \"Fluent UI\" **128px/w600/lh141 #ffffff**（黑底巨字）；h2/h3（平台标题）32px/w600/lh35 #ffffff（黑底）与 #000000（白区）同规格。\n\n## 03 Raw Spacing\n\nPadding 频次 Top：0×638 · `8px 0`×94（导航项竖向留白）· 28px×30（区块容器）· `36px 0 4px`×12 · `0 12px`×11 · `0 24px 4px 0`×9 · `6 10 0 0`×9 · `16 8 10`×5。\nPadding clusters(±2px)：6px(n145，控件级) · 28px(n33，区块级) · 36px(n12) · 16px(n10) · 12px(n5) · 132px(n1，Hero 级)。\nGap clusters：空（本站未捕获 gap 分布；布局间距由 padding 驱动）。\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius | Count | 备注 |\n|---|---|---|\n| 0 | 840 | 全站直角为主 |\n| 100px | 2 | \"Experience Fluent 2\" 全圆胶囊 |\n| 2px | 2 | Fluent v8 工程小圆角（版本按钮） |\n\nBorders：`0px none #ffffff`×32（描边重置）· `1px solid transparent`×9（占位描边）。\nShadows：**无**（零 box-shadow 实例）。\n\n## 05 站方 Token\n\n**Not Observed** —— 本页未捕获任何 `:root` 自定义属性（总变量数 0）。Fluent 2 官方 Token（theme gooey 系列）未在渲染层暴露；后续 Token 命名一律 Unknown，仅 Observed 值可用。唯一确证版本线索：按钮文字 \"Fluent UI React 8.125.6\"（v8 库版本）。\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates（值 Observed，命名 Inferred）\n\n| Token | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-text-default | #323130 | neutral/primary | High（46.2%） |\n| color-text-secondary | #616161 | neutral/secondary | High |\n| color-text-nav | #262626 | neutral/strong | Medium |\n| color-bg-hero | #000000 | dark/canvas | High（截图全黑 Hero） |\n| color-canvas | #ffffff / #faf9f8 | neutral/light | High（渐变二分证实 #faf9f8） |\n| color-accent | #0078d4 | brand/blue | Low（仅 2 例；本站几乎不用品牌蓝） |\n| radius-pill | 100px | radius/full | High |\n| radius-engineering | 2px | radius/sm | High |\n| padding-nav | 8px 0 | — | High（×94） |\n| padding-section | 28px | — | High（×30） |\n| font-display | 68px/400/95px | display | High（143 例） |\n| font-hero | 128px/600/141px | super-display | High（h1 实例） |\n\n## 07 Color System\n\n| 层 | Token | Observed/Inferred 值 |\n|---|---|---|\n| Primitive 中性 | 黑→白 | #000000 · #1b1a19 · #262626 · #323130 · #616161 · #737373 · #faf9f8 · #ffffff（8 档实证灰阶） |\n| Semantic text | onLight / onDark / secondary | #323130 / #ffffff / #616161 |\n| Semantic surface | light / light-alt / dark | #ffffff / #faf9f8 / #000000 |\n| Semantic accent | brand blue | #0078d4（微量；本站以黑/白/绿渐变替代传统蓝主导） |\n| Special | 字面渐变 | \"UI\" 字：青 #3ac9c9 系→绿 #6ee7a0 系（截图目测，Inferred，未入聚类，精确值 Unknown） |\n| Component | nav hover | 透明底 → #ffffff（探针实证，反白 hover） |\n| Component | banner | 灰白二分渐变 `#fff 50% → #faf9f8 50%` ×4 |\n\n## 08 Typography Scale\n\n| 档位 | Size/Weight/LH | 用途 | 证据 |\n|---|---|---|---|\n| Super display | 128px / 600 / 141px | 首屏品牌巨字（黑底） | h1 探针 |\n| Display | 68px / 400 / 95px | 营销展示行 | 143 例 |\n| H2 | 32px / 600 / 35px | 平台/区块标题 | h2/h3 探针 ×11 |\n| Body | 15-16px / 400 / 22-26px | 正文双档 | 频次表 |\n| Body-sm | 14px / 400 / 20px | 说明/按钮 | 频次表 |\n| Meta | 11px / 400 / 16px | UI 元数据（256 例，密度极高） | 频次表 |\n| 图标字体 | FabricMDL2Icons | 箭头/菜单/图标 | families 表 ×34 |\n| 字重法则 | 400 主体 + 600 标题，700 近乎不用 | — | weights 表 |\n\n## 09 Spacing System\n\n判断：**非严格 4pt 的内容驱动栅格** —— 控件 6/8/12/16px，区块 28/36px，Hero 呼吸 132px；导航项 `8px 0` 竖向 padding ×94 是全站最稳定的节奏单元。无 gap 体系（padding-only 布局）。Confidence: Medium。\n\n## 10 Component Inventory（截图 + 按钮表）\n\n| 组件 | Observed 形态 |\n|---|---|\n| 全局顶导航 | 白底：四色 Microsoft logo + 竖线分隔 + \"Fluent UI\" 灰字 + 5 链接（15px #262626）；右 \"All Microsoft ▾\" 下划线 mega-menu 触发器 h56 |\n| 二级导航（移动） | \"Fluent UI ▾\" 下拉条 |\n| 公告横幅 | 灰白二分渐变底；左 \"Introducing **Fluent 2**\"（20px，粗体内联强调）+ 副句；右彩色 3D 方块插画 + **黑底白字全圆胶囊** \"Experience Fluent 2\" |\n| Hero | 全黑底；左 128px 巨字 \"Fluent UI\"（UI 为青绿渐变）；右两段 15-16px 白色说明 |\n| 平台分栏 | 4 列（React/Web Components/Windows/iOS）：白描线渐变描边图标 + 32px/600 白标题 + `→ Styles / Controls / Get started` 箭头链接组 |\n| 移动导航 | 汉堡（h48 方钮）+ 居中 logo |\n| 版本徽标按钮 | \"Fluent UI React 8.125.6\" h26 r2 14px（版本号直接暴露） |\n| 图标语言 | FabricMDL2 线性图标 + 平台 logo 渐变描边（Global/Windows/iOS 徽标白线化） |\n| 输入/表格/Toast | Not Observed |\n\n## 11 状态矩阵\n\n| 组件 | Rest | Hover | 证据 |\n|---|---|---|---|\n| 导航链接 | 透明底 / color #262626 / r0 | bg → **#ffffff**（反白），文字不变，无阴影无变换 | Hover 探针 changed:true |\n| 黑胶囊按钮 | 黑底白字 r100px | Not Observed | 截图 |\n| 箭头链接 | 白字 + → 图标 | Not Observed | 截图 |\n| focus/active/disabled | Not Observed（无探针数据） | — | — |\n| transition | 0s ease（按钮 variants 均无过渡） | — | 按钮 variants |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Merge**：黑阶四档 #000/#1b1a19/#262626/#323130 与灰阶 #616161/#737373 用途需归一为 Fluent neutral 语义（primary/secondary/disabled），避免页面级自由取值。证据：聚类 Top8。\n- **Normalize**：圆角三档（0/2px/100px）是 v8（2px）与 Fluent 2（4-8px 胶囊）两个时代的并存——\"Experience Fluent 2\" 胶囊已是新体系，站点本体仍是 2px 直角，复刻需先选代。证据：radius 表。\n- **Var 化**：无任何 CSS 变量，全部直接值；迁移 Fluent 2 官方 Token 前不要引入第三套命名。证据：vars=0。\n- **Keep**：Segoe UI 字阶（128/68/32/16/15/14/11）与 400/600 双字重结构干净，可直接继承。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| v8 与 Fluent 2 双体系并存 | 2px 按钮 vs 100px 胶囊 + \"Introducing Fluent 2\" 横幅 | Medium | 明确目标代际后统一 radius |\n| Token 层缺失 | vars=0 | Medium | 接入 Fluent 2 theme 变量 |\n| 11px 元字号过小（a11y 风险） | 11px×256 | Low | 提升至 12px 最低线 |\n| 无过渡动效（transition 0s） | 按钮 variants | Info | 营销层可补 150ms 微动效 |\n\n## 14 Design Principles\n\n1. **黑底巨字即品牌**：首屏全黑 + 128px Segoe UI 白字 + 渐变字色，与白底文档区强反差。Evidence: h1 探针 + 截图。Confidence: High\n2. **渐变替代彩色**：品牌色几乎退场（#0078d4 仅 0.2%），青绿渐变只点缀 \"UI\" 与图标描边。Evidence: 聚类 + 截图。Confidence: High\n3. **平台矩阵叙事**：React/Web Components/Windows/iOS 四等分栏，每平台统一 `图标+32px 标题+箭头链接` 结构。Evidence: desktop-hero 截图。Confidence: High\n4. **箭头链接语言**：全站用 `→` 前缀文字链替代按钮（FabricMDL2Icons），弱化按钮感。Evidence: families 表 + 截图。Confidence: High\n5. **工程直角**：v8 时代 0/2px 圆角 + 零阴影，界面气质是开发者工具而非营销页。Evidence: radius/shadow 表。Confidence: High\n6. **双字重极简层级**：400/600 两档 + 尺寸跳变（11→16→32→68→128）完成全部层级。Evidence: weights/sizes 表。Confidence: High\n\n## 15 Design DNA\n\n```\nColor:      Hero 纯黑 #000 · 正文墨 #323130 · 次级 #616161 · 画布 #fff/#faf9f8 · UI 字青绿渐变 · 品牌蓝 #0078d4（微量）\nTypography: Segoe UI；Hero 128/600/141 · Display 68/400/95 · H2 32/600/35 · Body 15-16/400 · Meta 11px；图标 FabricMDL2Icons\nSpacing:    导航项 8px 0（×94）· 控件 6/12px · 区块 28/36px · Hero 呼吸 132px；无 gap 体系\nRadius:     v8 直角 0/2px · Fluent 2 胶囊 100px；无中间档\nLayout:     白色双导航条 + 灰横幅 + 全黑 Hero（左右分栏 55/45）+ 黑底 4 列平台矩阵；断点 500/640/768/1024/1084/1360\nComponent:  mega-menu 触发器 h56 · 黑底白字全圆胶囊 · 箭头文字链 · 版本徽标 h26 r2 · 渐变描边平台图标\nInteraction: 导航 hover 反白（透明→#ffffff）；无阴影无变换；transition 0s（即时切换）\nMotion:     Unknown（未捕获任何动效 Token；营销插画为静态）\nContent:    \"Introducing Fluent 2\" 粗体内联强调；平台句式 \"Build for one platform or for all\"；链接词统一 Styles/Controls/Get started\nBrand:      Microsoft 四色 logo 唯一彩点 + Fluent 渐变绿字 + FabricMDL2 线性图标 + 3D 方块插画（横幅）\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n| Collection | 变量（Inferred，直接可抄） |\n|---|---|\n| color/neutral | ink/900 #000 · ink/800 #1b1a19 · ink/700 #262626 · ink/primary #323130 · ink/secondary #616161 · ink/tertiary #737373 · canvas #ffffff · canvas/alt #faf9f8 |\n| color/brand | brand/blue #0078d4（备用）；gradient/ui-start→end（截图取色，Unknown 精确值，补采项） |\n| number/space | 6 · 8 · 12 · 16 · 28 · 36 · 132（px） |\n| number/radius | 0 · 2 · 100（pill） |\n| number/size | nav-item/h 26-33 · iconBtn/h 48 · megaTrigger/h 56 |\n| typography | display/128, display/68, h2/32, body/16, body-sm/14, meta/11（Text styles 而非变量） |\n| string | libVersion \"8.125.6\"（版本徽标用） |\n\n## 17 Component Schema — Platform Column（核心组件 1）\n\n- Component Set: `PlatformBlock`；Properties: `platform`(React/WebComponents/Windows/iOS/Android/macOS/CrossPlatform), `links`(1-3)\n- Structure: [渐变描边白色线稿图标 56px] → Title 32/600/35 #fff → 链接列（`→ Label` 15px 白，行距 26px）\n- 黑底容器，4 列 grid（1440 下每列 ≈330px，Inferred）；移动纵排\n- States: rest / hover（链接反白或下划线，Not Observed → 建议 Inferred 下划线）\n\n## 18 Code Mapping\n\n```css\n:root{ /* Inferred 命名，值 Observed */\n  --fl-ink:#323130; --fl-ink-2:#616161; --fl-nav:#262626; --fl-canvas:#fff; --fl-canvas-alt:#faf9f8;\n  --fl-hero:#000; --fl-brand:#0078d4;\n  --fl-r:2px; --fl-r-pill:100px; --fl-pad-sec:28px; --fl-pad-nav:8px 0;\n}\n/* Tailwind 要点：fontFamily { sans:['Segoe UI','system-ui'] }；\n   fontSize 扩展 { hero:['128px',{lineHeight:'141px',fontWeight:600}], display:['68px',{lineHeight:'95px'}] }；\n   borderRadius { DEFAULT:2, pill:100 }；shadow 全关（shadow-none）；\n   hover 仅 bg 切换：hover:bg-white transition-none */\n```\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390 |\n| 导航 | 主导航白底 h≈56px（\"All Microsoft\" 触发器 h56）；分隔竖线 1px；移动汉堡+居中 logo+二级下拉条 |\n| 横幅 | h≈120px（截图量测 Inferred），bg `#fff 0-50% → #faf9f8 50-100%`，右侧插画区占 ≈40% |\n| Hero | 全黑，上下留白 ≈132px；左巨字 128px，右说明栏 15-16px/22-26 |\n| 平台矩阵 | 4 列 × (56px 图标 + 32px 标题 + 2-3 箭头链)，列距 Inferred 24px（Unknown 精确值） |\n| 色彩 | 见 Design DNA Color 行 |\n| 字体 | Segoe UI；128/68/32/20/16/15/14/13/12/11px；600 仅标题 |\n| 间距 | 导航项 8 0；区块 28；控件 6/12 |\n| 圆角 | 0 / 2px / 100px（胶囊） |\n| 阴影 | 无 |\n| 按钮 | 黑胶囊（白字 16px）· 版本徽标 h26 r2 · mega 触发器 h56 下划线 |\n| Input | Not Observed |\n| 动效 | 无（transition 0s） |\n\n## 20 QA / 复刻可行性\n\n- Token 层：Medium —— 值全可从采样还原，但官方 Token 名需接 Fluent 2 文档核对（本页 vars=0）。\n- 组件层：Medium —— 导航/横幅/Hero/平台矩阵证据充分；控件（复选/滑杆/表格）在文档子页，本页未采样。\n- 断点：High —— 768/1024 主双档 + 500/640/850/1084/1360 辅档。\n- 风险：Segoe UI 仅 Windows 原生（需字体栈回退 Segoe UI Variable/Inter）；\"UI\" 渐变与平台图标渐变精确色值未入聚类，复刻前需取色器补采；v8 与 Fluent 2 圆角代际冲突需先决策。\n- 补采建议：/controls 下组件文档页（控件实测样式）+ Fluent 2 theme token 页 + hover/focus 全态探针。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/GL-067/raw/bg.json` · 演示代码：`背景代码/GL-067-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n|---|---|---|\n| 线性渐变（双色硬停分割） | html/body backgroundImage 原文：`linear-gradient(to right, rgb(255,255,255) 0px, rgb(255,255,255) 50%, rgb(250,249,248) 50%, rgb(250,249,248) 100%)` —— 左半白 #FFFFFF、右半 #FAF9F8（neutralLighter），分割点 50%，无过渡带 | initial.html / initial.body（两层同值） |\n| 纯色底（黑，首屏区） | `div.ms-HomePage.root-139` backgroundColor `rgb(0,0,0)`，整幅 1440×2823 首屏区段 | initial.layers[3] |\n| 白色内容层 | `.body-133`（1440×2915 @ y=56）与 `siteWrapper` 均为 `rgb(255,255,255)` | initial.layers[1]/[2] |\n| 径向/锥形渐变 | 不存在 | initial.* |\n| 网格线 / 点阵 / 噪点纹理 | 不存在 | initial.layers / initial.pseudo（为空） |\n| 光晕 glow | 不存在（无 boxShadow/filter） | initial.* |\n| 玻璃拟态 backdrop-filter | 不存在（全部 backdropFilter:\"\"） | initial.* |\n| 图片底 / 视频底 / Canvas 动画 | CSS 背景无图片；videos[]、canvases[] 为空 | initial.videos / initial.canvases |\n| 滚动视差 / 鼠标跟随（背景级） | 不存在 | reactivity.mouseLayers/scrollLayers = `[]` |\n| 固定底 attachment:fixed | 不存在（渐变随文档滚动，attachment:scroll） | initial.*.backgroundAttachment |\n| @keyframes 动画 | 不存在（keyframes[] 为空）；platformCardsSection 仅有 `transitionDuration: 0.3s,0.3s` 的通用过渡与恒等 transform matrix(1,0,0,1,0,0) | keyframes / initial.layers[4] |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- 右半色 `#FAF9F8` 与 Fluent token neutralLighter 的对应为 Inferred（色值实测一致，token 名未直接验证）。\n- 首屏黑色区内 \"Fluent UI\" 标题的渐变文字效果、顶部 \"Introducing Fluent 2\" 横幅右侧的彩色玻璃立方体图，均为内容级元素（文字颜色/图片），非 CSS 背景图层，未采样 → Unknown。\n- 黑色 ms-HomePage 之上白色内容层如何局部遮挡（形成白/黑分区）的 DOM 细节未采样 → Inferred（标准文档流覆盖）。\n- 暗色模式背景未采样 → Unknown。\n\n## 5.3 图层结构\n从底到顶：\n1. html/body：双色分割渐变（左 #FFFFFF | 右 #FAF9F8，硬停 50%）—— 全局底。\n2. `.body-133` / `siteWrapper`：白色内容底层（1440 宽全幅）。\n3. `ms-HomePage.root-139`：纯黑 `#000` 首屏区段（整幅宽度），直接以黑色背景覆盖渐变形成首屏黑场。\n4. `platformCardsSection`（透明，z-index 2 的 inner）：内容卡片浮于黑区之上。\n5. 黑区以下内容回到白色/渐变底上。\n即：全局渐变底 → 白色内容层 → 黑色首屏区压顶，无独立特效层。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无（mouseLayers=[]）；mouseSpringback=\"returned\" —— 无跟随型亦无触发型背景变化。\n- 滚动响应：无（scrollLayers=[]，canvasMouseChanged/canvasScrollChanged 均 false）。\n- Canvas：不适用（无 canvas）。\n- 结论：背景完全静态；仅组件级 0.3s 过渡。\n\n## 5.5 响应式行为\n- 探针仅采样桌面 1440×900；分割点 50% 为百分比定位，768px 下预期仍随视口折半 → Inferred。\n- demo 已实现：≤768px 黑色首屏区降高度（70vh→52vh）与内边距（降强度），分割渐变参数不变。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n|---|---|---|\n| --split-left | #FFFFFF | 分割渐变左半色（rgb(255,255,255)） |\n| --split-right | #FAF9F8 | 分割渐变右半色（rgb(250,249,248)） |\n| --split-point | 50% | 硬停分割点（实测 50%，无过渡） |\n| --hero-dark | #000000 | 首屏区段背景（ms-HomePage 实测 rgb(0,0,0)） |\n| --header-h | 56px | 顶部导航高度（body 层 rect.y=56） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照 —— demo 左白右 #FAF9F8 硬停分割与原站 hero 顶部/底部底色一致，黑色首屏区+白字大标题结构与原站一致；移动 390×844 —— 分割渐变正常收窄，黑区降高，无横向溢出。\n- 未验证：原站黑区以下完整滚动后的分区节奏（探针仅静态采样）；鼠标交互（本站无背景交互）；其他浏览器渐变渲染差异。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/GL-067-demo-desktop.png` · `~/.zcode/workspace/default/dsx400/demos/GL-067-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"GL-066","title":"Fiori"},"next":{"id":"GL-068","title":"Base Web"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

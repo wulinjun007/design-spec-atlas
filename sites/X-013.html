@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini（11站精编） · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Gemini（11站精编）</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:50;background:#c2e7ff"></span><span style="flex:50;background:#004a77"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#c2e7ff;color:#1a1a1a">Ge</span>
+      <div class="dhead-t">
+        <h1>Gemini（11站精编）</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-ref">精编</span>
+          
+          
+          
+          <span class="kv">正文 <b>7.2k 字</b></span>
+        </div>
+        <p class="dhead-sum">DOM 516 元素 / 5 svg / 3 img —— 超薄 Shell，一切等待 JS 水合（396 处 Times 默认衬线 = 未水合文本的字体现证）。…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://gemini.google.com/app`（未登录" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>设计系统提取文档_11站_2026-10/09-Gemini/design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#c2e7ff" title="点击复制 #c2e7ff"><span style="background:#c2e7ff"></span><i>#c2e7ff</i></button><button class="swatch" data-hex="#004a77" title="点击复制 #004a77"><span style="background:#004a77"></span><i>#004a77</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#444746" title="点击复制 #444746"><span style="background:#444746;border:1px solid rgba(0,0,0,.08)"></span><i>#444746</i></button><button class="swatch sw-sm" data-hex="#faf9f9" title="点击复制 #faf9f9"><span style="background:#faf9f9;border:1px solid rgba(0,0,0,.08)"></span><i>#faf9f9</i></button><button class="swatch sw-sm" data-hex="#1f1f1f" title="点击复制 #1f1f1f"><span style="background:#1f1f1f;border:1px solid rgba(0,0,0,.08)"></span><i>#1f1f1f</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#f2f0f0" title="点击复制 #f2f0f0"><span style="background:#f2f0f0;border:1px solid rgba(0,0,0,.08)"></span><i>#f2f0f0</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#faf9f9"></i>#faf9f9</b></span><span class="kv">文字 <b><i class="cdot" style="background:#004a77"></i>#004a77</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:16px">16px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Google Sans</span><span class="chip">Arial</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>32px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span></div></div>
+    
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈7</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#09-google-gemini-设计系统逆向提取" class="lv1">09 Google Gemini · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-001-页面清单" class="lv2">PAGE-001 页面清单</a><a href="#01-raw-color" class="lv2">01 Raw Color</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-radius-shadow-断点" class="lv2">03 Raw Radius / Shadow / 断点</a><a href="#阶段-2-聚类" class="lv1">阶段 2 · 聚类</a><a href="#04-token-candidates" class="lv2">04 Token Candidates</a><a href="#05-component-inventory" class="lv2">05 Component Inventory</a><a href="#06-状态矩阵" class="lv2">06 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#07-governance" class="lv2">07 Governance</a><a href="#08-design-debt" class="lv2">08 Design Debt</a><a href="#09-patterns-templates" class="lv2">09 Patterns &amp; Templates</a><a href="#10-design-principles" class="lv2">10 Design Principles</a><a href="#11-design-dna-10-条" class="lv2">11 Design DNA（10 条）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#12-figma-variables" class="lv2">12 Figma Variables</a><a href="#13-component-schema" class="lv2">13 Component Schema</a><a href="#14-code-mapping" class="lv2">14 Code Mapping</a><a href="#15-playground-stress-qa" class="lv2">15 Playground / Stress / QA</a><a href="#16-reconstruction-sheet" class="lv2">16 Reconstruction Sheet</a></nav></aside>
+    <article class="mdoc"><h1 id="09-google-gemini-设计系统逆向提取">09 Google Gemini · 设计系统逆向提取</h1>
+<blockquote><p>采样对象：<code class="ic">https://gemini.google.com/app</code>（未登录 App Shell，桌面+移动；<code class="ic">gemini.google.com/</code> 营销页同样重定向至此） 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色主题 技术栈识别：**Material Design 3（Material You）+ Material Web（mat-<em> 组件）<strong>：<code class="ic">mat-button</code>(48)/<code class="ic">mat-menu</code>(14)/<code class="ic">mat-list</code>(14)/<code class="ic">mat-icon</code>(12)/<code class="ic">mat-badge</code>(8)/<code class="ic">mat-focus</code>(6) + </strong><code class="ic">bard-color</code> ×212</em>*（Gemini 前身 Bard 的内部命名残留）+ <code class="ic">gds-type</code>（Google 设计字阶）。Confidence: High</p></blockquote>
+<hr>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-001-页面清单">PAGE-001 页面清单</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Label</th><th>URL</th><th>视口</th><th>状态</th></tr></thead><tbody><tr><td>PAGE-001</td><td>app</td><td>gemini.google.com/app</td><td>Desktop</td><td>200 ✅（未登录 Shell + 营销 hero 混合）</td></tr><tr><td>PAGE-002/003</td><td>marketing</td><td>重定向 → /app</td><td>Desktop/Mobile</td><td>200 ✅</td></tr></tbody></table></div>
+<p>DOM 516 元素 / 5 svg / 3 img —— <strong>超薄 Shell，一切等待 JS 水合</strong>（396 处 Times 默认衬线 = 未水合文本的字体现证）。</p>
+<p>页面结构（Observed desktop）：</p>
+<ol><li>左侧栏：Gemini 星芒 logo +「Gemini」· 发起新对话/图片/实验室 · 登录提示行 · 底部：关于/获取应用/企业版/价格 + 登录钮 + 设置</li><li>主区：<strong>巨大柔和蓝色径向渐变洗底</strong> + 居中 36px/<strong>320 细字重</strong>「认识 Gemini：你的私人 AI 助理」</li><li><strong>白色胶囊输入栏</strong>（r9999）：+ 按钮 ·「问问 Gemini」placeholder · <strong>模型选择器「Flash-Lite ▾」</strong> · 麦克风图标</li><li>右上角 <strong>#C2E7FF 浅蓝色调胶囊「登录」</strong>（#004A77 深蓝文字）</li><li>页脚免责声明（链接下划线）</li></ol>
+<h2 id="01-raw-color">01 Raw Color</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">Share</th><th>Material 3 角色映射</th></tr></thead><tbody><tr><td>#1F1F1F</td><td style="text-align:right">55%</td><td>on-surface（正文主墨）</td></tr><tr><td>#000000</td><td style="text-align:right">31%</td><td>图标/强墨</td></tr><tr><td>#444746</td><td style="text-align:right">6%</td><td>on-surface-variant（次级）</td></tr><tr><td><strong>#004A77</strong></td><td style="text-align:right">3%</td><td><strong>on-tertiary-container</strong>（浅蓝钮上的深蓝字）</td></tr><tr><td>#5F6368</td><td style="text-align:right">2%</td><td>Google 经典灰（旧版残留）</td></tr><tr><td><strong>#C2E7FF</strong></td><td style="text-align:right">—</td><td><strong>tertiary-container</strong>（登录胶囊底）Observed ×1</td></tr><tr><td>#FAF9F9 / #F2F0F0</td><td style="text-align:right">—</td><td>surface / surface-container（暖白微差双底）</td></tr><tr><td>color(srgb 0.98 0.976 0.976 / 0.9)</td><td style="text-align:right">—</td><td>surface 半透明（glass 语境）</td></tr></tbody></table></div>
+<ul><li>M3 色彩角色完整可辨：<strong>tonal button</strong>（容器色+对色文字）是 Material 签名，与各站的「灰阶+accent」路线完全不同。Confidence: High。</li></ul>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Family</td><td><strong>Google Sans Flex ×143</strong>（可变字重，见 320）+ Arial ×39 + Times ×396（未水合回退）</td></tr><tr><td>Display</td><td><strong>36px / w320</strong>「认识 Gemini」（<strong>超细字重</strong>——M3 Expressive 大标题语言）</td></tr><tr><td>App 标题</td><td>h1 32px/w700「与 Gemini 对话」（另一语境的粗档并存）</td></tr><tr><td>正文</td><td>16px ×385 主导 · 24 ×81（大号引导）· 14 ×52 · 13 ×44</td></tr><tr><td>Weight</td><td>400 ×524 / 500 ×52 / <strong>320 ×25</strong> / 300 ×6 / 700 ×3</td></tr></tbody></table></div>
+<h2 id="03-raw-radius-shadow-断点">03 Raw Radius / Shadow / 断点</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Radius</td><td><strong>9999px 胶囊 ×82（绝对主导）</strong> · 32px ×2 · <strong>有机 blob 形变半径 ×5</strong>（见下）</td></tr><tr><td>Blob</td><td><code class="ic">39.59% 57.11% 42.07% 66.17% / 55.36% 36.66% 60.15% 43.05%</code> 等 5 组八元值 —— <strong>Gemini 星芒/blob 的 morph 动画中间态被计算样式捕获</strong>（动画帧证据）。Confidence: High</td></tr><tr><td>Shadow</td><td><code class="ic">0 2px 8px -2px rgba(0,0,0,.16)</code>（M3 elevation-1）+ srgb 微影</td></tr><tr><td>断点</td><td>959.98/960 主对（Material 手机/桌面分界）· 768 · 600（M3 window size classes）</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-2-聚类">阶段 2 · 聚类</h1>
+<h2 id="04-token-candidates">04 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>M3 语义</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">md-sys-color-surface</code></td><td>#FAF9F9</td><td>surface</td><td>High</td></tr><tr><td><code class="ic">md-sys-color-surface-container</code></td><td>#F2F0F0</td><td>容器面</td><td>High</td></tr><tr><td><code class="ic">md-sys-color-on-surface</code></td><td>#1F1F1F</td><td>主墨</td><td>High</td></tr><tr><td><code class="ic">md-sys-color-on-surface-variant</code></td><td>#444746</td><td>次级</td><td>High</td></tr><tr><td><code class="ic">md-sys-color-tertiary-container</code></td><td>#C2E7FF</td><td>色调钮底</td><td>High</td></tr><tr><td><code class="ic">md-sys-color-on-tertiary-container</code></td><td>#004A77</td><td>色调钮字</td><td>High</td></tr><tr><td><code class="ic">md-sys-shape-corner-full</code></td><td>9999px</td><td>胶囊默认</td><td>High</td></tr><tr><td><code class="ic">md-sys-elevation-1</code></td><td>0 2px 8px -2px 16%</td><td>层级影</td><td>High</td></tr><tr><td><code class="ic">type-display</code></td><td>36/320</td><td>大标题（细）</td><td>High</td></tr><tr><td><code class="ic">type-body</code></td><td>16/400</td><td>正文</td><td>High</td></tr></tbody></table></div>
+<h2 id="05-component-inventory">05 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>组件</th><th>证据</th><th>参数</th></tr></thead><tbody><tr><td>INPUT-001</td><td>胶囊输入栏</td><td>1</td><td>白底 r9999 · H≈64（视觉）· 阴影 elevation-1 · 左 + · 右模型选择器+麦克风</td></tr><tr><td>BTN-001</td><td>Tonal 胶囊钮</td><td>2</td><td>#C2E7FF 底 + #004A77 字 · 14–16/w500 · H40 · r9999</td></tr><tr><td>NAV-001</td><td>侧栏 rail</td><td>1</td><td>折叠钮 + 图标行（20px icon + 14px label）· 分组留白 · 底部锚定组</td></tr><tr><td>BLOB-001</td><td>星芒/blob 动画</td><td>1</td><td>border-radius 八元 morph（5 帧中间态捕获）</td></tr><tr><td>FOOT-001</td><td>免责声明行</td><td>1</td><td>13px 灰 + 下划线链接</td></tr></tbody></table></div>
+<h2 id="06-状态矩阵">06 状态矩阵</h2>
+<p>未登录 Shell 限制：Hover/Pressed <strong>Not Observed</strong>。mat-focus token 存在证明 focus ring 体系就绪（页面未触发）。</p>
+<hr>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="07-governance">07 Governance</h2>
+<div class="twrap"><table><thead><tr><th>对象</th><th>现状</th><th>Action</th></tr></thead><tbody><tr><td>#5F6368 旧 Google 灰</td><td>14 处残留</td><td><strong>Replace → #444746</strong>（M3 on-surface-variant）</td></tr><tr><td>双 display 档（36/320 vs 32/700）</td><td>两语境</td><td><strong>Keep</strong>（营销细体 / 产品粗体分工）</td></tr><tr><td>bard-* 命名</td><td>历史代号</td><td><strong>Keep 内部 / Figma 层用 md-sys 规范名</strong></td></tr></tbody></table></div>
+<h2 id="08-design-debt">08 Design Debt</h2>
+<ul><li>396 处 Times 回退文本（水合前）——SSR 字体策略债务（用户可见闪烁风险）。</li></ul>
+<h2 id="09-patterns-templates">09 Patterns &amp; Templates</h2>
+<div class="twrap"><table><thead><tr><th>Pattern</th><th>公式</th></tr></thead><tbody><tr><td><code class="ic">Prompt-Pill-Shell</code></td><td>渐变洗底 + 细 display + 白胶囊输入栏（AI 产品原生 UI 的 M3 表达）</td></tr><tr><td><code class="ic">Tonal-Pill-CTA</code></td><td>容器色底 + 对色字（非实色填充）</td></tr><tr><td><code class="ic">Nav-Rail</code></td><td>图标+文字窄栏 + 底部锚定</td></tr><tr><td><code class="ic">Blob-Morph</code></td><td>有机形变动画（品牌星芒）</td></tr></tbody></table></div>
+<h2 id="10-design-principles">10 Design Principles</h2>
+<ol><li><strong>形状语言=胶囊+有机 blob</strong>：一切交互件圆到极致，品牌件用不定形。Confidence: High</li><li><strong>细字重 display</strong>（320）——M3 Expressive 的「大而轻」。Confidence: High</li><li>色彩克制但角色严格：底色近白，唯一彩色是 tonal button 的浅蓝容器对。Confidence: High</li><li>渐变是氛围（大面积低饱和蓝晕），不做功能载体。Confidence: High</li></ol>
+<h2 id="11-design-dna-10-条">11 Design DNA（10 条）</h2>
+<pre class="code"><code>01 Color    #FAF9F9 底 · #1F1F1F 墨 · #444746 次级 · #C2E7FF+#004A77 tonal 对 · 蓝色柔光渐变
+02 Shape    r9999 胶囊默认 · blob morph 品牌动画 · 32px 大圆角
+03 Type     Google Sans Flex · 36/320 display · 32/700 app 标题 · 16/400 正文
+04 Elevation 0 2px 8px -2px rgba(0,0,0,.16)（仅输入栏）
+05 Surface  暖白双底 surface/container · 半透明 srgb 面
+06 Spacing  M3 4pt · 侧栏分组留白 · 输入栏 H64
+07 Layout   Nav rail(280px 视觉) + 居中主区 · 600/768/960 window classes
+08 Motion   blob morph（多帧实证）· 其余 Not Observed
+09 Icon     M3 线性 20px · 图标+文字行
+10 Brand    Gemini 四色星芒 logo · &quot;认识 Gemini&quot; 人格式文案 · 免责声明常驻</code></pre>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="12-figma-variables">12 Figma Variables</h2>
+<pre class="code"><code>Collection: gemini/md3 (Material 3 直映射)
+  md-sys-color/surface=#FAF9F9 · /surface-container=#F2F0F0 · /on-surface=#1F1F1F
+  /on-surface-variant=#444746 · /tertiary-container=#C2E7FF · /on-tertiary-container=#004A77
+  md-sys-shape/corner-full=9999 · /corner-lg=32
+  md-sys-elevation/level1=0 2px 8px -2px rgba(0,0,0,.16)
+  type/display-lg=36/320(Google Sans Flex) · /headline=32/700 · /body-lg=16/400
+Boolean: input/mic=true · input/attach=true · input/modelSelector=true</code></pre>
+<h2 id="13-component-schema">13 Component Schema</h2>
+<pre class="code"><code>InputBar/Prompt-Pill   Property: placeholder · leadingIcon(+) · modelSelector(string) · trailingIcon(mic)
+Button/Tonal-Pill      Variant: tertiary-container · Property: label
+Nav/Rail               Property: items[](icon+label) · footerItems[] · collapsible
+Logo/Blob              Property: morphFrames[5](border-radius 八元关键帧)
+Footer/Disclaimer      Property: links[]</code></pre>
+<h2 id="14-code-mapping">14 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --md-surface:#faf9f9; --md-surface-c:#f2f0f0; --md-on-surface:#1f1f1f; --md-on-var:#444746;
+  --md-tert-c:#c2e7ff; --md-on-tert-c:#004a77;
+  --md-elev1:0 2px 8px -2px rgba(0,0,0,.16);
+  --md-font:&quot;Google Sans Flex&quot;,Arial,sans-serif;
+}
+.blob{border-radius:39.6% 57.1% 42.1% 66.2%/55.4% 36.7% 60.1% 43%; animation: morph 8s infinite}</code></pre>
+<p>M3 断点：<code class="ic">window classes compact(&lt;600)/medium(600-904)/expanded(≥960)</code>；本站 959.98/960 分界即此。</p>
+<h2 id="15-playground-stress-qa">15 Playground / Stress / QA</h2>
+<ul><li>Playground：Prompt-Pill（模型选择器×placeholder 语言）· Tonal-Pill（label 长度）· Rail（折叠态）</li><li>Stress：「问问 Gemini」5 字 placeholder 安全；英文 &quot;Ask Gemini&quot; 同栏 ✅；36/320 中文细体在低分屏发虚 <strong>Risk</strong>（建议 ≥300 字重下限）；blob 动画 prefers-reduced-motion 降级 Unknown。</li><li>QA：#004A77/#C2E7FF = 6.5:1 ✅；#444746/#FAF9F9 = 7.7:1 ✅；胶囊输入栏 H64 触控 ✅；水合字体闪烁 ⚠️（债）。</li></ul>
+<h2 id="16-reconstruction-sheet">16 Reconstruction Sheet</h2>
+<pre class="code"><code>Canvas 1440 · Surface #FAF9F9(+大面积蓝色柔光 radial) · OnSurface #1F1F1F · Variant #444746
+Tonal: #C2E7FF 底 #004A77 字 · 胶囊 r9999 · 输入栏 H64 白底 elev1
+Type: Google Sans Flex 36/320 display · 32/700 headline · 16/400 body
+Rail: 280 视觉 · 20px icon+14px label · 底部锚定
+Blob: 八元 border-radius morph 8s loop
+断点: 600/768/960(M3 window classes)</code></pre>
+<hr>
+<p><em>证据：<code class="ic">DATA.md</code> · <code class="ic">analysis.json</code> · <code class="ic">raw/app-desktop*.png</code> · bard-</em>/mat-<em> 变量组 Observed</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-012.html">‹ Grok受限采样（11站精编）</a>
+    <a class="pn-a pn-r" href="sites/X-014.html">MuseMeta（11站精编） ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-013","title":"Gemini（11站精编）","palette":["#c2e7ff","#004a77"],"fonts":["Google Sans","Arial"],"radii":["2px","32px","8px"],"spaces":[],"dark":false,"canvas":"#faf9f9","ink":"#004a77"};
+window.DSA_MD="# 09 Google Gemini · 设计系统逆向提取\n\n> 采样对象：`https://gemini.google.com/app`（未登录 App Shell，桌面+移动；`gemini.google.com/` 营销页同样重定向至此）\n> 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色主题\n> 技术栈识别：**Material Design 3（Material You）+ Material Web（mat-* 组件）**：`mat-button`(48)/`mat-menu`(14)/`mat-list`(14)/`mat-icon`(12)/`mat-badge`(8)/`mat-focus`(6) + **`bard-color` ×212**（Gemini 前身 Bard 的内部命名残留）+ `gds-type`（Google 设计字阶）。Confidence: High\n\n---\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE-001 页面清单\n\n| Page ID | Label | URL | 视口 | 状态 |\n|---|---|---|---|---|\n| PAGE-001 | app | gemini.google.com/app | Desktop | 200 ✅（未登录 Shell + 营销 hero 混合）|\n| PAGE-002/003 | marketing | 重定向 → /app | Desktop/Mobile | 200 ✅ |\n\nDOM 516 元素 / 5 svg / 3 img —— **超薄 Shell，一切等待 JS 水合**（396 处 Times 默认衬线 = 未水合文本的字体现证）。\n\n页面结构（Observed desktop）：\n1. 左侧栏：Gemini 星芒 logo +「Gemini」· 发起新对话/图片/实验室 · 登录提示行 · 底部：关于/获取应用/企业版/价格 + 登录钮 + 设置\n2. 主区：**巨大柔和蓝色径向渐变洗底** + 居中 36px/**320 细字重**「认识 Gemini：你的私人 AI 助理」\n3. **白色胶囊输入栏**（r9999）：+ 按钮 ·「问问 Gemini」placeholder · **模型选择器「Flash-Lite ▾」** · 麦克风图标\n4. 右上角 **#C2E7FF 浅蓝色调胶囊「登录」**（#004A77 深蓝文字）\n5. 页脚免责声明（链接下划线）\n\n## 01 Raw Color\n\n| HEX | Share | Material 3 角色映射 |\n|---|---:|---|\n| #1F1F1F | 55% | on-surface（正文主墨）|\n| #000000 | 31% | 图标/强墨 |\n| #444746 | 6% | on-surface-variant（次级）|\n| **#004A77** | 3% | **on-tertiary-container**（浅蓝钮上的深蓝字）|\n| #5F6368 | 2% | Google 经典灰（旧版残留）|\n| **#C2E7FF** | — | **tertiary-container**（登录胶囊底）Observed ×1 |\n| #FAF9F9 / #F2F0F0 | — | surface / surface-container（暖白微差双底）|\n| color(srgb 0.98 0.976 0.976 / 0.9) | — | surface 半透明（glass 语境）|\n\n- M3 色彩角色完整可辨：**tonal button**（容器色+对色文字）是 Material 签名，与各站的「灰阶+accent」路线完全不同。Confidence: High。\n\n## 02 Raw Typography\n\n| 项 | Observed |\n|---|---|\n| Family | **Google Sans Flex ×143**（可变字重，见 320）+ Arial ×39 + Times ×396（未水合回退）|\n| Display | **36px / w320**「认识 Gemini」（**超细字重**——M3 Expressive 大标题语言）|\n| App 标题 | h1 32px/w700「与 Gemini 对话」（另一语境的粗档并存）|\n| 正文 | 16px ×385 主导 · 24 ×81（大号引导）· 14 ×52 · 13 ×44 |\n| Weight | 400 ×524 / 500 ×52 / **320 ×25** / 300 ×6 / 700 ×3 |\n\n## 03 Raw Radius / Shadow / 断点\n\n| 项 | Observed |\n|---|---|\n| Radius | **9999px 胶囊 ×82（绝对主导）** · 32px ×2 · **有机 blob 形变半径 ×5**（见下）|\n| Blob | `39.59% 57.11% 42.07% 66.17% / 55.36% 36.66% 60.15% 43.05%` 等 5 组八元值 —— **Gemini 星芒/blob 的 morph 动画中间态被计算样式捕获**（动画帧证据）。Confidence: High |\n| Shadow | `0 2px 8px -2px rgba(0,0,0,.16)`（M3 elevation-1）+ srgb 微影 |\n| 断点 | 959.98/960 主对（Material 手机/桌面分界）· 768 · 600（M3 window size classes）|\n\n---\n\n# 阶段 2 · 聚类\n\n## 04 Token Candidates\n\n| Token | Raw | M3 语义 | Confidence |\n|---|---|---|---|\n| `md-sys-color-surface` | #FAF9F9 | surface | High |\n| `md-sys-color-surface-container` | #F2F0F0 | 容器面 | High |\n| `md-sys-color-on-surface` | #1F1F1F | 主墨 | High |\n| `md-sys-color-on-surface-variant` | #444746 | 次级 | High |\n| `md-sys-color-tertiary-container` | #C2E7FF | 色调钮底 | High |\n| `md-sys-color-on-tertiary-container` | #004A77 | 色调钮字 | High |\n| `md-sys-shape-corner-full` | 9999px | 胶囊默认 | High |\n| `md-sys-elevation-1` | 0 2px 8px -2px 16% | 层级影 | High |\n| `type-display` | 36/320 | 大标题（细）| High |\n| `type-body` | 16/400 | 正文 | High |\n\n## 05 Component Inventory\n\n| ID | 组件 | 证据 | 参数 |\n|---|---|---|---|\n| INPUT-001 | 胶囊输入栏 | 1 | 白底 r9999 · H≈64（视觉）· 阴影 elevation-1 · 左 + · 右模型选择器+麦克风 |\n| BTN-001 | Tonal 胶囊钮 | 2 | #C2E7FF 底 + #004A77 字 · 14–16/w500 · H40 · r9999 |\n| NAV-001 | 侧栏 rail | 1 | 折叠钮 + 图标行（20px icon + 14px label）· 分组留白 · 底部锚定组 |\n| BLOB-001 | 星芒/blob 动画 | 1 | border-radius 八元 morph（5 帧中间态捕获）|\n| FOOT-001 | 免责声明行 | 1 | 13px 灰 + 下划线链接 |\n\n## 06 状态矩阵\n未登录 Shell 限制：Hover/Pressed **Not Observed**。mat-focus token 存在证明 focus ring 体系就绪（页面未触发）。\n\n---\n\n# 阶段 3 · 治理与 Design System\n\n## 07 Governance\n\n| 对象 | 现状 | Action |\n|---|---|---|\n| #5F6368 旧 Google 灰 | 14 处残留 | **Replace → #444746**（M3 on-surface-variant）|\n| 双 display 档（36/320 vs 32/700）| 两语境 | **Keep**（营销细体 / 产品粗体分工）|\n| bard-* 命名 | 历史代号 | **Keep 内部 / Figma 层用 md-sys 规范名** |\n\n## 08 Design Debt\n- 396 处 Times 回退文本（水合前）——SSR 字体策略债务（用户可见闪烁风险）。\n\n## 09 Patterns & Templates\n\n| Pattern | 公式 |\n|---|---|\n| `Prompt-Pill-Shell` | 渐变洗底 + 细 display + 白胶囊输入栏（AI 产品原生 UI 的 M3 表达）|\n| `Tonal-Pill-CTA` | 容器色底 + 对色字（非实色填充）|\n| `Nav-Rail` | 图标+文字窄栏 + 底部锚定 |\n| `Blob-Morph` | 有机形变动画（品牌星芒）|\n\n## 10 Design Principles\n\n1. **形状语言=胶囊+有机 blob**：一切交互件圆到极致，品牌件用不定形。Confidence: High\n2. **细字重 display**（320）——M3 Expressive 的「大而轻」。Confidence: High\n3. 色彩克制但角色严格：底色近白，唯一彩色是 tonal button 的浅蓝容器对。Confidence: High\n4. 渐变是氛围（大面积低饱和蓝晕），不做功能载体。Confidence: High\n\n## 11 Design DNA（10 条）\n\n```\n01 Color    #FAF9F9 底 · #1F1F1F 墨 · #444746 次级 · #C2E7FF+#004A77 tonal 对 · 蓝色柔光渐变\n02 Shape    r9999 胶囊默认 · blob morph 品牌动画 · 32px 大圆角\n03 Type     Google Sans Flex · 36/320 display · 32/700 app 标题 · 16/400 正文\n04 Elevation 0 2px 8px -2px rgba(0,0,0,.16)（仅输入栏）\n05 Surface  暖白双底 surface/container · 半透明 srgb 面\n06 Spacing  M3 4pt · 侧栏分组留白 · 输入栏 H64\n07 Layout   Nav rail(280px 视觉) + 居中主区 · 600/768/960 window classes\n08 Motion   blob morph（多帧实证）· 其余 Not Observed\n09 Icon     M3 线性 20px · 图标+文字行\n10 Brand    Gemini 四色星芒 logo · \"认识 Gemini\" 人格式文案 · 免责声明常驻\n```\n\n---\n\n# 阶段 4 · Figma / Code / Playground\n\n## 12 Figma Variables\n\n```\nCollection: gemini/md3 (Material 3 直映射)\n  md-sys-color/surface=#FAF9F9 · /surface-container=#F2F0F0 · /on-surface=#1F1F1F\n  /on-surface-variant=#444746 · /tertiary-container=#C2E7FF · /on-tertiary-container=#004A77\n  md-sys-shape/corner-full=9999 · /corner-lg=32\n  md-sys-elevation/level1=0 2px 8px -2px rgba(0,0,0,.16)\n  type/display-lg=36/320(Google Sans Flex) · /headline=32/700 · /body-lg=16/400\nBoolean: input/mic=true · input/attach=true · input/modelSelector=true\n```\n\n## 13 Component Schema\n\n```\nInputBar/Prompt-Pill   Property: placeholder · leadingIcon(+) · modelSelector(string) · trailingIcon(mic)\nButton/Tonal-Pill      Variant: tertiary-container · Property: label\nNav/Rail               Property: items[](icon+label) · footerItems[] · collapsible\nLogo/Blob              Property: morphFrames[5](border-radius 八元关键帧)\nFooter/Disclaimer      Property: links[]\n```\n\n## 14 Code Mapping\n\n```css\n:root{\n  --md-surface:#faf9f9; --md-surface-c:#f2f0f0; --md-on-surface:#1f1f1f; --md-on-var:#444746;\n  --md-tert-c:#c2e7ff; --md-on-tert-c:#004a77;\n  --md-elev1:0 2px 8px -2px rgba(0,0,0,.16);\n  --md-font:\"Google Sans Flex\",Arial,sans-serif;\n}\n.blob{border-radius:39.6% 57.1% 42.1% 66.2%/55.4% 36.7% 60.1% 43%; animation: morph 8s infinite}\n```\nM3 断点：`window classes compact(<600)/medium(600-904)/expanded(≥960)`；本站 959.98/960 分界即此。\n\n## 15 Playground / Stress / QA\n\n- Playground：Prompt-Pill（模型选择器×placeholder 语言）· Tonal-Pill（label 长度）· Rail（折叠态）\n- Stress：「问问 Gemini」5 字 placeholder 安全；英文 \"Ask Gemini\" 同栏 ✅；36/320 中文细体在低分屏发虚 **Risk**（建议 ≥300 字重下限）；blob 动画 prefers-reduced-motion 降级 Unknown。\n- QA：#004A77/#C2E7FF = 6.5:1 ✅；#444746/#FAF9F9 = 7.7:1 ✅；胶囊输入栏 H64 触控 ✅；水合字体闪烁 ⚠️（债）。\n\n## 16 Reconstruction Sheet\n\n```\nCanvas 1440 · Surface #FAF9F9(+大面积蓝色柔光 radial) · OnSurface #1F1F1F · Variant #444746\nTonal: #C2E7FF 底 #004A77 字 · 胶囊 r9999 · 输入栏 H64 白底 elev1\nType: Google Sans Flex 36/320 display · 32/700 headline · 16/400 body\nRail: 280 视觉 · 20px icon+14px label · 底部锚定\nBlob: 八元 border-radius morph 8s loop\n断点: 600/768/960(M3 window classes)\n```\n\n---\n*证据：`DATA.md` · `analysis.json` · `raw/app-desktop*.png` · bard-*/mat-* 变量组 Observed*\n";
+window.DSA_NEIGH={"prev":{"id":"X-012","title":"Grok受限采样（11站精编）"},"next":{"id":"X-014","title":"MuseMeta（11站精编）"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixVerse R2 网站设计规范提取 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>PixVerse R2 网站设计规范提取</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:33.333333333333336;background:#ff5a5f"></span><span style="flex:33.333333333333336;background:#54d17a"></span><span style="flex:33.333333333333336;background:#ffc857"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#ff5a5f;color:#fff">Pi</span>
+      <div class="dhead-t">
+        <h1>PixVerse R2 网站设计规范提取</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>24.7k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 目标站点：https://world.pixverse.video/home/?ref=www.faxianai.com…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://world.pixverse.video/home/?ref=www.faxianai.com`" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>PixVerse_R2_Design_System_Master.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#ff5a5f" title="点击复制 #ff5a5f"><span style="background:#ff5a5f"></span><i>#ff5a5f</i></button><button class="swatch" data-hex="#54d17a" title="点击复制 #54d17a"><span style="background:#54d17a"></span><i>#54d17a</i></button><button class="swatch" data-hex="#ffc857" title="点击复制 #ffc857"><span style="background:#ffc857"></span><i>#ffc857</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#050505" title="点击复制 #050505"><span style="background:#050505;border:1px solid rgba(0,0,0,.08)"></span><i>#050505</i></button><button class="swatch sw-sm" data-hex="#141414" title="点击复制 #141414"><span style="background:#141414;border:1px solid rgba(0,0,0,.08)"></span><i>#141414</i></button><button class="swatch sw-sm" data-hex="#0a0a0a" title="点击复制 #0a0a0a"><span style="background:#0a0a0a;border:1px solid rgba(0,0,0,.08)"></span><i>#0a0a0a</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#050505"></i>#050505</b></span><span class="kv">文字 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:26px">80px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span></div></div>
+    
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>320px</b></span><span class="kv">动效 <b>120ms / 180ms / 280ms / 420ms</b></span><span class="kv">组件条目 <b>≈29</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#pixverse-r2-网站设计规范提取" class="lv1">PixVerse R2 网站设计规范提取</a><a href="#证据范围与限制" class="lv2">证据范围与限制</a><a href="#公开来源" class="lv2">公开来源</a><a href="#01-阶段-1-采样-raw-data" class="lv1">01 — 阶段 1：采样 + Raw Data</a><a href="#1-1-采样地图" class="lv2">1.1 采样地图</a><a href="#1-2-home-页面信息架构-raw-data" class="lv2">1.2 Home 页面信息架构 Raw Data</a><a href="#1-3-discover-r2-gallery-raw-data" class="lv2">1.3 Discover / R2 Gallery Raw Data</a><a href="#1-4-generate-raw-data" class="lv2">1.4 Generate Raw Data</a><a href="#1-5-end-session-raw-data" class="lv2">1.5 End Session Raw Data</a><a href="#1-6-live-experience-raw-data" class="lv2">1.6 Live Experience Raw Data</a><a href="#1-7-原始视觉语言" class="lv2">1.7 原始视觉语言</a><a href="#1-8-交互与动效-raw-data" class="lv2">1.8 交互与动效 Raw Data</a><a href="#1-9-响应式-raw-data" class="lv2">1.9 响应式 Raw Data</a><a href="#1-10-可访问性-raw-data" class="lv2">1.10 可访问性 Raw Data</a><a href="#02-阶段-2-组件与-token-聚类" class="lv1">02 — 阶段 2：组件与 Token 聚类</a><a href="#2-1-聚类目标" class="lv2">2.1 聚类目标</a><a href="#2-2-color-token" class="lv2">2.2 Color Token</a><a href="#2-3-spacing-token" class="lv2">2.3 Spacing Token</a><a href="#2-4-radius-token" class="lv2">2.4 Radius Token</a><a href="#2-5-border-token" class="lv2">2.5 Border Token</a><a href="#2-6-typography-token" class="lv2">2.6 Typography Token</a><a href="#2-7-motion-token" class="lv2">2.7 Motion Token</a><a href="#2-8-z-index-token" class="lv2">2.8 Z-index Token</a><a href="#2-9-size-token" class="lv2">2.9 Size Token</a><a href="#2-10-component-families" class="lv2">2.10 Component Families</a><a href="#2-11-worldcard-聚类" class="lv2">2.11 WorldCard 聚类</a><a href="#2-12-button-聚类" class="lv2">2.12 Button 聚类</a><a href="#2-13-categorytabs-聚类" class="lv2">2.13 CategoryTabs 聚类</a><a href="#2-14-feedback-状态聚类" class="lv2">2.14 Feedback 状态聚类</a><a href="#03-阶段-3-治理-design-system" class="lv1">03 — 阶段 3：治理 + Design System</a><a href="#3-1-design-principles" class="lv2">3.1 Design Principles</a><a href="#3-2-token-治理规则" class="lv2">3.2 Token 治理规则</a><a href="#3-3-component-governance" class="lv2">3.3 Component Governance</a><a href="#3-4-live-session-状态机" class="lv2">3.4 Live Session 状态机</a><a href="#3-5-页面模板治理" class="lv2">3.5 页面模板治理</a><a href="#3-6-文案系统" class="lv2">3.6 文案系统</a><a href="#3-7-多语言与文本溢出" class="lv2">3.7 多语言与文本溢出</a><a href="#3-8-responsive-governance" class="lv2">3.8 Responsive Governance</a><a href="#3-9-accessibility-governance" class="lv2">3.9 Accessibility Governance</a><a href="#3-10-反例清单" class="lv2">3.10 反例清单</a><a href="#3-11-验收基线" class="lv2">3.11 验收基线</a><a href="#04-阶段-4-figma-code-playground" class="lv1">04 — 阶段 4：Figma / Code / Playground</a><a href="#4-1-figma-文件结构" class="lv2">4.1 Figma 文件结构</a><a href="#4-2-figma-variables-collections" class="lv2">4.2 Figma Variables Collections</a><a href="#4-3-figma-component-properties" class="lv2">4.3 Figma Component Properties</a><a href="#4-4-css-variables-建议" class="lv2">4.4 CSS Variables 建议</a><a href="#4-5-fluid-type" class="lv2">4.5 Fluid Type</a><a href="#4-6-react-component-api-建议" class="lv2">4.6 React Component API 建议</a><a href="#4-7-推荐目录结构" class="lv2">4.7 推荐目录结构</a><a href="#4-8-tailwind-映射-可选" class="lv2">4.8 Tailwind 映射（可选）</a><a href="#4-9-playground-storybook-结构" class="lv2">4.9 Playground / Storybook 结构</a><a href="#4-10-playground-必测-cases" class="lv2">4.10 Playground 必测 Cases</a><a href="#4-11-视觉回归策略" class="lv2">4.11 视觉回归策略</a><a href="#4-12-从-figma-到代码的交付标准" class="lv2">4.12 从 Figma 到代码的交付标准</a><a href="#4-13-下一轮直接采样时的覆盖清单" class="lv2">4.13 下一轮直接采样时的覆盖清单</a></nav></aside>
+    <article class="mdoc"><h1 id="pixverse-r2-网站设计规范提取">PixVerse R2 网站设计规范提取</h1>
+<ul><li>目标站点：<code class="ic">https://world.pixverse.video/home/?ref=www.faxianai.com</code></li><li>提取日期：2026-10-02</li><li>输出目的：后续网站开发、Figma 组件化、Design Token、Playground/Storybook 建设</li><li>方法：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」</li><li>登录策略：<strong>不强制登录</strong>。本轮以公开页面为主，未把登录作为完成条件。</li></ul>
+<blockquote><p>重要：本文严格区分三类信息：</p>
+<ul><li><strong>[OBSERVED] 实际观察/公开页面可核实</strong>：页面结构、文案、路由、错误态、公开截图中可见界面。</li><li><strong>[APPROX] 视觉近似值</strong>：根据当前公开截图/页面视觉估计出的尺寸或色值，不视为官方 CSS。</li><li><strong>[GOVERNED] 治理推荐值</strong>：为了后续开发/Figma 复用，将近似值归并后的推荐系统值，不代表 PixVerse 官方内部规范。</li></ul></blockquote>
+<h2 id="证据范围与限制">证据范围与限制</h2>
+<p>本轮核实到的公开路由与状态包括：</p>
+<ul><li><code class="ic">/</code>、<code class="ic">/home/</code>：营销首页与体验入口。</li><li><code class="ic">/discover/</code>：R2 Gallery，含 <code class="ic">All / Games / Stories / Characters / Live</code> 分类，以及 <code class="ic">Create / Mine</code> 导航。</li><li><code class="ic">/generate/</code>：公开抓取时出现通用错误态（Something went wrong / Try Again / Home）。</li><li><code class="ic">/end/</code>：体验结束页（Thank You for Experiencing）。</li><li>公共产品资料与截图：可确认浏览器内实时世界体验以深色沉浸式容器承载，WASD 为核心操作提示之一；产品公开说明也确认 WASD、提示词实时修改世界、会话连续性。</li></ul>
+<p>本轮没有拿到站点的官方 Design Token、Figma 源文件或完整 computed CSS。因此<strong>所有精确数值型样式必须以 [APPROX] 或 [GOVERNED] 标记</strong>；后续如能直接读取浏览器 computed style，可继续覆盖为 [OBSERVED]。</p>
+<h2 id="公开来源">公开来源</h2>
+<ul><li><a href="https://world.pixverse.video/" target="_blank" rel="noopener">https://world.pixverse.video/</a></li><li><a href="https://world.pixverse.video/discover/" target="_blank" rel="noopener">https://world.pixverse.video/discover/</a></li><li><a href="https://world.pixverse.video/generate/" target="_blank" rel="noopener">https://world.pixverse.video/generate/</a></li><li><a href="https://world.pixverse.video/end/" target="_blank" rel="noopener">https://world.pixverse.video/end/</a></li><li><a href="https://pixverse.ai/zh/model/pixverse-r2" target="_blank" rel="noopener">https://pixverse.ai/zh/model/pixverse-r2</a></li><li><a href="https://www.producthunt.com/products/pixverse-r2?launch=pixverse-r2-2" target="_blank" rel="noopener">https://www.producthunt.com/products/pixverse-r2?launch=pixverse-r2-2</a></li></ul>
+<hr>
+<h1 id="01-阶段-1-采样-raw-data">01 — 阶段 1：采样 + Raw Data</h1>
+<h2 id="1-1-采样地图">1.1 采样地图</h2>
+<div class="twrap"><table><thead><tr><th>页面/状态</th><th>主要职责</th><th>已核实内容</th><th>可信度</th></tr></thead><tbody><tr><td>Home</td><td>品牌叙事 + 引导进入体验</td><td>Hero、Play Now、技术价值主张、世界/角色内容分区、More Experiences、Footer</td><td>高</td></tr><tr><td>Discover / R2 Gallery</td><td>浏览世界</td><td>R2 Gallery、Create、Mine、All/Games/Stories/Characters/Live、Retry 错误态</td><td>高</td></tr><tr><td>Generate</td><td>创建入口/生成相关</td><td>当前公开抓取可见通用错误态，含 Try Again、Home</td><td>高（错误态）</td></tr><tr><td>Live Experience</td><td>实时世界体验</td><td>WASD 导航、会话中提示词改变世界、浏览器内持续生成；公开截图显示深色 HUD + 大视频视窗</td><td>中-高</td></tr><tr><td>End</td><td>会话结束</td><td>Thank You、session finished、反馈导向</td><td>高</td></tr><tr><td>Error / Fetch Failure</td><td>恢复链路</td><td>Failed to load content / Failed to fetch / Retry</td><td>高</td></tr></tbody></table></div>
+<h2 id="1-2-home-页面信息架构-raw-data">1.2 Home 页面信息架构 Raw Data</h2>
+<h3 id="a-hero">A. Hero</h3>
+<ul><li>[OBSERVED] H1：<code class="ic">Step Into Worlds You Can Shape</code>。</li><li>[OBSERVED] 副标题强调 R2、实时响应的角色/场景/故事。</li><li>[OBSERVED] 主 CTA：<code class="ic">Play Now</code>。</li><li>[OBSERVED] 首屏职责不是解释复杂生成参数，而是把用户快速送入“可进入的世界”。</li><li>[GOVERNED] 对后续复刻应保持：Hero CTA 只有一个最高优先级动作，避免在首屏同时堆“登录 / 定价 / API / 下载 / 社区”等竞争 CTA。</li></ul>
+<h3 id="b-technology-statement">B. Technology Statement</h3>
+<ul><li>[OBSERVED] 区块标题：<code class="ic">Advancing Interactive World Models</code>。</li><li>[OBSERVED] 说明中突出 multimodal understanding、long-horizon context、responsive audiovisual generation。</li><li>[OBSERVED] 抓取文本呈现明显“字间拉开”的视觉特征，说明此段很可能使用较大的 tracking、逐字动效或滚动强调。</li><li>[APPROX] 可视为 Display Statement 组件，而非普通正文。</li></ul>
+<h3 id="c-experience-showcase">C. Experience Showcase</h3>
+<ul><li>[OBSERVED] 区块标题：<code class="ic">Worlds That Keep Unfolding</code>。</li><li>[OBSERVED] 二级分类：<code class="ic">Evolving Worlds</code>、<code class="ic">Lifelike Characters</code>。</li><li>[OBSERVED] 首页公开展示的内容包括：Chef of the Midnight Hearth、Your Mafia Husband、NYC Bilingual Japanese Teacher、ECHOES OF ABERRATION、ZERO MARK。</li><li>[OBSERVED] 单卡动作使用 <code class="ic">Explore</code>。</li><li>[GOVERNED] 组件应抽象为 WorldCard，不为 Games/Stories/Characters 单独造 3 套卡片。</li></ul>
+<h3 id="d-more-experiences">D. More Experiences</h3>
+<ul><li>[OBSERVED] 标题：<code class="ic">More Experiences</code> / <code class="ic">Find Your Next Experience</code>。</li><li>[OBSERVED] CTA：<code class="ic">Go to Gallery</code>。</li><li>[GOVERNED] 该区块应视为“从首页推荐池 → 全量 Gallery”的漏斗出口。</li></ul>
+<h3 id="e-footer">E. Footer</h3>
+<ul><li>[OBSERVED] 分组至少包含 Explore、Resources、Support。</li><li>[OBSERVED] Explore：PixVerse、PixVerse Game。</li><li>[OBSERVED] Resources：Tech Report。</li><li>[OBSERVED] Support：R Series 官方邮箱、反馈入口。</li></ul>
+<h2 id="1-3-discover-r2-gallery-raw-data">1.3 Discover / R2 Gallery Raw Data</h2>
+<h3 id="顶部结构">顶部结构</h3>
+<ul><li>[OBSERVED] 页面名称：<code class="ic">R2 Gallery</code>。</li><li>[OBSERVED] 一级操作：<code class="ic">Create</code>、<code class="ic">Mine</code>。</li><li>[OBSERVED] 分类 Tab：<code class="ic">All / Games / Stories / Characters / Live</code>。</li></ul>
+<h3 id="内容区域">内容区域</h3>
+<ul><li>[OBSERVED] 当前公开抓取出现 <code class="ic">Failed to load content</code>、<code class="ic">Failed to fetch</code>、<code class="ic">Retry</code>。</li><li>[GOVERNED] 这意味着 Gallery 不能只设计“正常瀑布流”，必须把 <code class="ic">loading / partial / empty / error / retrying / success</code> 作为一等状态。</li></ul>
+<h3 id="推荐状态矩阵">推荐状态矩阵</h3>
+<div class="twrap"><table><thead><tr><th>状态</th><th>触发</th><th>必备视觉</th><th>必备动作</th></tr></thead><tbody><tr><td>loading</td><td>首次请求</td><td>Skeleton / 占位卡，不要只放 Spinner</td><td>无或 Cancel（若必要）</td></tr><tr><td>partial</td><td>一部分卡片成功</td><td>正常卡片 + 局部错误提示</td><td>Retry failed group</td></tr><tr><td>empty</td><td>分类无内容</td><td>空态标题 + 描述</td><td>切换分类 / Create</td></tr><tr><td>error</td><td>首次请求失败</td><td>错误标题 + 原因摘要</td><td>Retry</td></tr><tr><td>retrying</td><td>点击 Retry</td><td>原位 loading</td><td>禁止重复点击</td></tr><tr><td>success</td><td>请求成功</td><td>Grid / Masonry</td><td>Explore</td></tr></tbody></table></div>
+<h2 id="1-4-generate-raw-data">1.4 Generate Raw Data</h2>
+<ul><li>[OBSERVED] 当前抓取为通用错误页：<code class="ic">Something went wrong</code>。</li><li>[OBSERVED] 描述为“发生意外错误，请重试或返回首页”。</li><li>[OBSERVED] 动作：<code class="ic">Try Again</code>、<code class="ic">Home</code>。</li><li>[GOVERNED] 这是标准 Fatal Error Pattern：主按钮重试，次按钮逃生。</li><li>[GOVERNED] 后续任何创建页都应该复用 <code class="ic">ErrorPanel</code>，而不是页面级手写错误文案。</li></ul>
+<h2 id="1-5-end-session-raw-data">1.5 End Session Raw Data</h2>
+<ul><li>[OBSERVED] 标题：<code class="ic">Thank You for Experiencing!</code>。</li><li>[OBSERVED] 说明：live session 已结束，并邀请用户表达感受/建议。</li><li>[GOVERNED] End 页承担三件事：告知结束、保留情绪、导向反馈/再体验。</li><li>[GOVERNED] 建议统一为 <code class="ic">SessionEndPanel</code>：<code class="ic">reason + summary + primary next action + optional feedback</code>。</li></ul>
+<h2 id="1-6-live-experience-raw-data">1.6 Live Experience Raw Data</h2>
+<p>公开产品资料可确认：</p>
+<ul><li>[OBSERVED] 使用 WASD 移动。</li><li>[OBSERVED] 镜头方向可参与体验。</li><li>[OBSERVED] 会话进行中可通过 Prompt 改变世界，变化延续到后续生成。</li><li>[OBSERVED] 体验是浏览器内持续运行，而非“提交 Prompt → 等完整视频 → 播放结果”。</li><li>[OBSERVED] 公开截图显示：大面积实时视频区域 + 深色壳层 + HUD/控制提示，内容画面处于绝对主角位置。</li></ul>
+<h3 id="live-页面应该采样的对象清单">Live 页面应该采样的对象清单</h3>
+<ol><li>Video/Canvas viewport</li><li>Loading / buffering / reconnecting overlay</li><li>WASD HUD</li><li>Camera hint</li><li>Prompt composer</li><li>Submit / interrupt / clear</li><li>Session status</li><li>Audio/mic state（若有）</li><li>Fullscreen</li><li>End/Exit</li><li>Error toast / connection state</li><li>Mobile touch controls（待直接设备采样）</li></ol>
+<h2 id="1-7-原始视觉语言">1.7 原始视觉语言</h2>
+<h3 id="背景与内容层级">背景与内容层级</h3>
+<ul><li>[OBSERVED] 产品公开截图为极深色/黑色应用壳层。</li><li>[APPROX] Canvas：<code class="ic">#050505 ~ #000000</code>。</li><li>[APPROX] Raised surface：<code class="ic">#0B0B0B ~ #141414</code>。</li><li>[APPROX] 分隔线/边框：白色 8%~16% alpha。</li><li>[OBSERVED] 媒体画面远比 chrome 更醒目，UI 主动退后。</li></ul>
+<h3 id="字体与排版">字体与排版</h3>
+<ul><li>[OBSERVED] 全站使用现代无衬线方向。</li><li>[OBSERVED] 营销页 Display 标题极强、短句化。</li><li>[OBSERVED] Technology Statement 存在明显的 tracking/逐字强调感。</li><li>[APPROX] 界面正文偏 14–16px；卡片标题偏 16–20px；Display 依视口使用 48–80px 区间。</li></ul>
+<h3 id="色彩">色彩</h3>
+<ul><li>[OBSERVED] 核心 UI 以黑/白中性色为主，让 AI 生成内容本身承担高彩度。</li><li>[GOVERNED] 不建议从具体视频画面中“吸色”做全局品牌色；品牌层和内容层要分离。</li></ul>
+<h3 id="圆角">圆角</h3>
+<ul><li>[APPROX] HUD/按钮/Tab 使用中等圆角，避免游戏 HUD 过度拟物。</li><li>[GOVERNED] 推荐只保留 <code class="ic">8 / 12 / 16 / pill</code> 四档，减少任意值。</li></ul>
+<h3 id="描边与阴影">描边与阴影</h3>
+<ul><li>[APPROX] 深色 UI 更依赖 <code class="ic">1px translucent border + background elevation</code>，而非大面积 box-shadow。</li><li>[GOVERNED] 沉浸式播放器内避免强阴影，以免污染视频内容。</li></ul>
+<h2 id="1-8-交互与动效-raw-data">1.8 交互与动效 Raw Data</h2>
+<ul><li>[OBSERVED] 产品核心价值是“持续变化、即时响应”，因此状态反馈比传统视频生成器更重要。</li><li>[GOVERNED] 所有世界状态切换应优先使用 opacity/transform 小动效，避免阻断式页面跳转。</li><li>[GOVERNED] 错误 / 重连 / buffer 的 UI 必须留在当前世界上下文中，不应轻易把用户踢到新页面。</li></ul>
+<h2 id="1-9-响应式-raw-data">1.9 响应式 Raw Data</h2>
+<ul><li>[OBSERVED] 当前公开文本可确认是浏览器产品，但本轮没有直接拿到移动端页面 computed layout。</li><li>[GOVERNED] 后续移动端应重点验证：Gallery 卡片列数、Live 视窗比例、Prompt 输入高度、虚拟移动控制、底部安全区。</li><li>[GOVERNED] WASD 只属于桌面输入提示，触屏设备必须切成 Touch Control 变体。</li></ul>
+<h2 id="1-10-可访问性-raw-data">1.10 可访问性 Raw Data</h2>
+<p>需要直接检查/补齐的关键点：</p>
+<ul><li>键盘焦点必须清晰，不能因为深色风格而隐藏 focus ring。</li><li>输入框聚焦时，W/A/S/D 不得继续驱动角色。</li><li><code class="ic">Retry / Play / Explore</code> 必须有可读 label，而不是只有图标。</li><li>Live 状态不能只靠红/绿颜色表达。</li><li>Video 背景上的 HUD 必须有稳定 contrast layer。</li><li>支持 <code class="ic">prefers-reduced-motion</code>，尤其是营销页大面积滚动/逐字动效。</li></ul>
+<hr>
+<h1 id="02-阶段-2-组件与-token-聚类">02 — 阶段 2：组件与 Token 聚类</h1>
+<h2 id="2-1-聚类目标">2.1 聚类目标</h2>
+<p>将 Raw Data 中的“一次性视觉值”归并为可复用体系，避免开发时重新猜值。以下 Token 是 <strong>[GOVERNED] 建议基线</strong>，不是官方源码抄录。</p>
+<h2 id="2-2-color-token">2.2 Color Token</h2>
+<h3 id="primitive">Primitive</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">推荐值</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">black.1000</code></td><td style="text-align:right"><code class="ic">#000000</code></td><td>纯黑、视频外框</td></tr><tr><td><code class="ic">neutral.975</code></td><td style="text-align:right"><code class="ic">#050505</code></td><td>App Canvas</td></tr><tr><td><code class="ic">neutral.950</code></td><td style="text-align:right"><code class="ic">#0A0A0A</code></td><td>Section / Shell</td></tr><tr><td><code class="ic">neutral.900</code></td><td style="text-align:right"><code class="ic">#111111</code></td><td>Raised Surface</td></tr><tr><td><code class="ic">neutral.850</code></td><td style="text-align:right"><code class="ic">#171717</code></td><td>Hover Surface</td></tr><tr><td><code class="ic">white.1000</code></td><td style="text-align:right"><code class="ic">#FFFFFF</code></td><td>主文本</td></tr></tbody></table></div>
+<h3 id="alpha-white">Alpha White</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">推荐值</th></tr></thead><tbody><tr><td><code class="ic">white.a92</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.92)</code></td></tr><tr><td><code class="ic">white.a72</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.72)</code></td></tr><tr><td><code class="ic">white.a56</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.56)</code></td></tr><tr><td><code class="ic">white.a40</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.40)</code></td></tr><tr><td><code class="ic">white.a20</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.20)</code></td></tr><tr><td><code class="ic">white.a12</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.12)</code></td></tr><tr><td><code class="ic">white.a08</code></td><td style="text-align:right"><code class="ic">rgba(255,255,255,.08)</code></td></tr></tbody></table></div>
+<h3 id="semantic">Semantic</h3>
+<pre class="code"><code>color.bg.canvas        -&gt; neutral.975
+color.bg.surface       -&gt; neutral.950
+color.bg.raised        -&gt; neutral.900
+color.bg.hover         -&gt; neutral.850
+color.text.primary     -&gt; white.a92
+color.text.secondary   -&gt; white.a72
+color.text.muted       -&gt; white.a56
+color.text.disabled    -&gt; white.a40
+color.border.default   -&gt; white.a12
+color.border.subtle    -&gt; white.a08
+color.overlay.scrim    -&gt; rgba(0,0,0,.56)
+color.focus            -&gt; #FFFFFF
+color.error            -&gt; #FF5A5F   [GOVERNED]
+color.success          -&gt; #54D17A   [GOVERNED]
+color.warning          -&gt; #FFC857   [GOVERNED]</code></pre>
+<blockquote><p>规则：内容视频中的颜色不能晋升为系统 Token。系统 chrome 默认保持中性。</p></blockquote>
+<h2 id="2-3-spacing-token">2.3 Spacing Token</h2>
+<p>采用 4px 基础单位，但不追求“所有数值必须 4 的倍数”的教条；先覆盖绝大多数组件。</p>
+<pre class="code"><code>space.0  = 0
+space.1  = 4
+space.2  = 8
+space.3  = 12
+space.4  = 16
+space.5  = 20
+space.6  = 24
+space.8  = 32
+space.10 = 40
+space.12 = 48
+space.16 = 64
+space.20 = 80
+space.24 = 96
+space.32 = 128</code></pre>
+<h3 id="聚类规则">聚类规则</h3>
+<ul><li>组件内部：<code class="ic">8 / 12 / 16 / 24</code></li><li>卡片间：<code class="ic">16 / 24 / 32</code></li><li>Section 间：<code class="ic">64 / 80 / 96 / 128</code></li><li>不新增 <code class="ic">18 / 22 / 30 / 36 / 44 / 52</code> 等零散值，除非 direct measurement 连续出现 3 次以上。</li></ul>
+<h2 id="2-4-radius-token">2.4 Radius Token</h2>
+<pre class="code"><code>radius.sm   = 8
+radius.md   = 12
+radius.lg   = 16
+radius.xl   = 20
+radius.full = 999</code></pre>
+<p>治理建议：</p>
+<ul><li>Button：md/full</li><li>Tab：full</li><li>Card：lg</li><li>HUD Panel：md/lg</li><li>Dialog：lg/xl</li><li>Video viewport：不强制圆角；沉浸模式可为 0，Gallery Preview 才用 lg。</li></ul>
+<h2 id="2-5-border-token">2.5 Border Token</h2>
+<pre class="code"><code>border.hairline = 1px solid color.border.subtle
+border.default  = 1px solid color.border.default
+border.focus    = 2px solid color.focus</code></pre>
+<p>不建议引入 3px、4px 普通边框；强调应通过背景/焦点 ring 完成。</p>
+<h2 id="2-6-typography-token">2.6 Typography Token</h2>
+<p>字体家族尚未直接读取官方 CSS，因此只定义角色，不冒充官方 Font Family。</p>
+<pre class="code"><code>font.family.ui      = Inter, ui-sans-serif, system-ui, sans-serif   [GOVERNED fallback]
+font.family.display = Inter, ui-sans-serif, system-ui, sans-serif   [GOVERNED fallback]</code></pre>
+<h3 id="type-scale">Type Scale</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Desktop</th><th>Mobile</th><th>Weight</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">display.hero</code></td><td>72/76</td><td>44/48</td><td>600</td><td>Hero H1</td></tr><tr><td><code class="ic">display.statement</code></td><td>48/60</td><td>32/40</td><td>500</td><td>技术宣言</td></tr><tr><td><code class="ic">heading.1</code></td><td>48/56</td><td>36/44</td><td>600</td><td>Section H2</td></tr><tr><td><code class="ic">heading.2</code></td><td>32/40</td><td>28/36</td><td>600</td><td>模块标题</td></tr><tr><td><code class="ic">heading.3</code></td><td>24/32</td><td>22/30</td><td>600</td><td>卡片组标题</td></tr><tr><td><code class="ic">body.lg</code></td><td>18/28</td><td>17/26</td><td>400</td><td>Lead</td></tr><tr><td><code class="ic">body.md</code></td><td>16/24</td><td>16/24</td><td>400</td><td>正文</td></tr><tr><td><code class="ic">body.sm</code></td><td>14/20</td><td>14/20</td><td>400</td><td>辅助</td></tr><tr><td><code class="ic">label.md</code></td><td>14/20</td><td>14/20</td><td>500</td><td>Button/Tab</td></tr><tr><td><code class="ic">label.sm</code></td><td>12/16</td><td>12/16</td><td>500</td><td>HUD</td></tr></tbody></table></div>
+<h3 id="tracking">Tracking</h3>
+<ul><li>普通 UI：<code class="ic">0 ~ -0.01em</code></li><li>大标题：<code class="ic">-0.02em ~ -0.04em</code></li><li>Technology Statement 特殊强调：允许 <code class="ic">0.08em ~ 0.22em</code> 或逐字动画，但必须封装为独立 <code class="ic">KineticStatement</code> 组件。</li></ul>
+<h2 id="2-7-motion-token">2.7 Motion Token</h2>
+<pre class="code"><code>motion.fast      = 120ms
+motion.normal    = 180ms
+motion.slow      = 280ms
+motion.scene     = 420ms
+motion.ease.out  = cubic-bezier(.16,1,.3,1)
+motion.ease.inout= cubic-bezier(.65,0,.35,1)</code></pre>
+<h3 id="motion-语义">Motion 语义</h3>
+<ul><li>hover/press：fast</li><li>Tab selection：normal</li><li>Card media reveal：normal/slow</li><li>HUD enter/exit：normal</li><li>Section reveal：slow/scene</li><li>Live reconnect：不做“漂亮但慢”的过场，优先即时状态反馈。</li></ul>
+<h2 id="2-8-z-index-token">2.8 Z-index Token</h2>
+<pre class="code"><code>z.base      = 0
+z.media     = 10
+z.chrome    = 20
+z.hud       = 30
+z.popover   = 40
+z.toast     = 50
+z.dialog    = 60
+z.system    = 70</code></pre>
+<p>Live viewport 内严禁随意写 <code class="ic">z-index: 9999</code>。</p>
+<h2 id="2-9-size-token">2.9 Size Token</h2>
+<pre class="code"><code>control.h.sm = 32
+control.h.md = 40
+control.h.lg = 48
+icon.sm      = 16
+icon.md      = 20
+icon.lg      = 24
+icon.xl      = 32
+nav.h        = 64   [GOVERNED]</code></pre>
+<h2 id="2-10-component-families">2.10 Component Families</h2>
+<h3 id="navigation">Navigation</h3>
+<ul><li><code class="ic">GlobalNav</code></li><li><code class="ic">GalleryNav</code></li><li><code class="ic">CategoryTabs</code></li><li><code class="ic">FooterLinkGroup</code></li></ul>
+<h3 id="action">Action</h3>
+<ul><li><code class="ic">Button</code><ul><li>primary</li><li>secondary</li><li>ghost</li><li>danger</li><li>icon</li></ol></li><li><code class="ic">TextLink</code></li><li><code class="ic">RetryAction</code></li></ul>
+<h3 id="content">Content</h3>
+<ul><li><code class="ic">WorldCard</code><ul><li>landscape</li><li>portrait/character</li><li>featured</li><li>compact</li></ol></li><li><code class="ic">MediaPreview</code></li><li><code class="ic">SectionHeading</code></li><li><code class="ic">KineticStatement</code></li><li><code class="ic">StatusBadge</code></li></ul>
+<h3 id="live-world">Live World</h3>
+<ul><li><code class="ic">LiveViewport</code></li><li><code class="ic">WASDHint</code></li><li><code class="ic">CameraHint</code></li><li><code class="ic">PromptComposer</code></li><li><code class="ic">SessionStatus</code></li><li><code class="ic">ConnectionBanner</code></li><li><code class="ic">LiveToolbar</code></li></ul>
+<h3 id="feedback">Feedback</h3>
+<ul><li><code class="ic">Skeleton</code></li><li><code class="ic">EmptyState</code></li><li><code class="ic">ErrorState</code></li><li><code class="ic">RetryState</code></li><li><code class="ic">Toast</code></li><li><code class="ic">SessionEndPanel</code></li></ul>
+<h2 id="2-11-worldcard-聚类">2.11 WorldCard 聚类</h2>
+<p>统一数据模型：</p>
+<pre class="code"><code>type WorldKind = 'game' | 'story' | 'character' | 'live';
+
+type WorldCardModel = {
+  id: string;
+  title: string;
+  kind: WorldKind;
+  coverUrl: string;
+  videoPreviewUrl?: string;
+  creator?: string;
+  status?: 'default' | 'live' | 'new';
+  href: string;
+};</code></pre>
+<p>统一状态：</p>
+<pre class="code"><code>default / hover / focus / pressed / loading / unavailable</code></pre>
+<p>禁止：</p>
+<ul><li><code class="ic">GameCard.tsx</code>、<code class="ic">StoryCard.tsx</code>、<code class="ic">CharacterCard.tsx</code> 各自复制 80% 相同代码。</li><li>每个内容分类单独造一套 radius、标题字号、hover 动画。</li></ul>
+<h2 id="2-12-button-聚类">2.12 Button 聚类</h2>
+<p>建议合并为一个 Button：</p>
+<div class="twrap"><table><thead><tr><th>Variant</th><th>背景</th><th>文字</th><th>Border</th><th>场景</th></tr></thead><tbody><tr><td>primary</td><td>白</td><td>黑</td><td>无</td><td>Play Now / Retry</td></tr><tr><td>secondary</td><td>white.a08</td><td>白</td><td>white.a12</td><td>次操作</td></tr><tr><td>ghost</td><td>transparent</td><td>white.a72</td><td>无</td><td>Explore / 导航</td></tr><tr><td>danger</td><td>error low-alpha</td><td>error</td><td>error alpha</td><td>End Session</td></tr></tbody></table></div>
+<p>Size：sm 32 / md 40 / lg 48。</p>
+<h2 id="2-13-categorytabs-聚类">2.13 CategoryTabs 聚类</h2>
+<p><code class="ic">All / Games / Stories / Characters / Live</code> 使用同一 <code class="ic">Tabs</code> 组件：</p>
+<pre class="code"><code>default / hover / selected / focus / disabled</code></pre>
+<ul><li>选中态不能只变字重，至少再有背景或下划线信号。</li><li>Tab label 不折行；小屏改横向滚动。</li><li><code class="ic">Live</code> 如果附带动态状态，Badge 与 label 分层，不把红点硬编码到文字。</li></ul>
+<h2 id="2-14-feedback-状态聚类">2.14 Feedback 状态聚类</h2>
+<p>将 <code class="ic">/discover/</code> 和 <code class="ic">/generate/</code> 的错误表现合并为：</p>
+<pre class="code"><code>type FeedbackState = {
+  kind: 'empty' | 'error' | 'offline' | 'permission' | 'ended';
+  title: string;
+  description?: string;
+  primaryAction?: Action;
+  secondaryAction?: Action;
+};</code></pre>
+<p>这样可以覆盖：</p>
+<ul><li>Failed to fetch → retry</li><li>Something went wrong → retry/home</li><li>Session ended → replay/gallery/feedback</li></ul>
+<hr>
+<h1 id="03-阶段-3-治理-design-system">03 — 阶段 3：治理 + Design System</h1>
+<h2 id="3-1-design-principles">3.1 Design Principles</h2>
+<h3 id="p1-content-is-the-protagonist">P1. Content Is the Protagonist</h3>
+<p>AI 世界画面是第一视觉层级，UI chrome 要退后。深色壳层、中性色 Token、弱边框都是为内容让位。</p>
+<h3 id="p2-enter-first-explain-later">P2. Enter First, Explain Later</h3>
+<p>首页首屏只解决“这是什么 + 现在进入”，更深技术信息放在下方和 Tech Report。</p>
+<h3 id="p3-continuity-over-page-switching">P3. Continuity Over Page Switching</h3>
+<p>产品价值来自持续世界，因此 Live 体验中的错误、Prompt、状态切换尽量原地发生，不要频繁整页导航。</p>
+<h3 id="p4-controls-appear-at-the-moment-of-intent">P4. Controls Appear at the Moment of Intent</h3>
+<p>HUD 默认低干扰；鼠标移动、键盘操作、输入聚焦时再强化。</p>
+<h3 id="p5-state-is-a-first-class-design-object">P5. State Is a First-Class Design Object</h3>
+<p>loading、buffering、reconnecting、ended、fetch error 都属于核心体验，不是“上线再补”。</p>
+<h3 id="p6-one-component-many-contexts">P6. One Component, Many Contexts</h3>
+<p>Games/Stories/Characters/Live 通过内容和属性区分，不通过复制组件区分。</p>
+<h2 id="3-2-token-治理规则">3.2 Token 治理规则</h2>
+<h3 id="层级">层级</h3>
+<pre class="code"><code>Primitive → Semantic → Component</code></pre>
+<p>示例：</p>
+<pre class="code"><code>white.a12
+  ↓
+color.border.default
+  ↓
+card.border.default</code></pre>
+<h3 id="新增-token-的门槛">新增 Token 的门槛</h3>
+<p>只有满足以下任一条件才新增：</p>
+<ol><li>至少 3 个独立组件重复出现；</li><li>有明确语义（error/focus/success）；</li><li>主题/模式切换必须独立控制；</li><li>组件无法用现有 Token 在 ±4px / 合理 alpha 内表达。</li></ol>
+<h3 id="禁止">禁止</h3>
+<ul><li><code class="ic">#121212 / #131313 / #141414 / #151515</code> 各自成为 Token。</li><li><code class="ic">padding: 18px</code> 只因为某张截图看起来接近 18。</li><li>业务名作为颜色名，例如 <code class="ic">zeroMarkPurple</code>。</li></ul>
+<h2 id="3-3-component-governance">3.3 Component Governance</h2>
+<h3 id="button">Button</h3>
+<p>必须由：<code class="ic">variant × size × state × iconPosition</code> 组成。</p>
+<p>禁止：</p>
+<ul><li><code class="ic">PlayNowButton</code>、<code class="ic">RetryButton</code>、<code class="ic">ExploreButton</code> 三套视觉组件。</li><li>Button 内写页面级 margin。</li></ul>
+<h3 id="worldcard">WorldCard</h3>
+<p>必须把画面比例、文本、状态拆开：</p>
+<pre class="code"><code>WorldCard
+ ├─ Media
+ │   ├─ Poster
+ │   ├─ Preview Video (optional)
+ │   └─ Status Badge
+ ├─ Meta
+ │   ├─ Title
+ │   └─ Creator/Type (optional)
+ └─ Action/Overlay</code></pre>
+<h3 id="liveviewport">LiveViewport</h3>
+<p>必须是独立“系统级组件”，不能把 HUD、Prompt、连接状态散落在页面 DOM。</p>
+<pre class="code"><code>LiveViewport
+ ├─ StreamSurface
+ ├─ TopChrome
+ ├─ InteractionHUD
+ │   ├─ WASDHint
+ │   ├─ CameraHint
+ │   └─ SessionStatus
+ ├─ PromptComposer
+ ├─ ConnectionLayer
+ └─ SystemFeedbackLayer</code></pre>
+<h2 id="3-4-live-session-状态机">3.4 Live Session 状态机</h2>
+<p>推荐统一状态：</p>
+<pre class="code"><code>idle
+  → preparing
+  → connecting
+  → ready
+  → interacting
+  ↔ buffering
+  ↔ reconnecting
+  → ended
+
+any state → fatal_error</code></pre>
+<h3 id="设计约束">设计约束</h3>
+<ul><li><code class="ic">buffering</code>：保留上一帧/弱化输入，避免黑屏。</li><li><code class="ic">reconnecting</code>：显示连接状态，但不要立即销毁会话上下文。</li><li><code class="ic">fatal_error</code>：提供 Retry + Exit。</li><li><code class="ic">ended</code>：明确结束原因（time limit / user exit / server / completed）。</li></ul>
+<h2 id="3-5-页面模板治理">3.5 页面模板治理</h2>
+<h3 id="marketing-home-template">Marketing Home Template</h3>
+<pre class="code"><code>GlobalNav
+Hero
+TechnologyStatement
+ExperienceSection × N
+GalleryCTA
+Footer</code></pre>
+<h3 id="gallery-template">Gallery Template</h3>
+<pre class="code"><code>GalleryHeader
+PrimaryActions(Create/Mine)
+CategoryTabs
+ContentGrid
+Pagination/InfiniteLoader
+FeedbackLayer</code></pre>
+<h3 id="live-template">Live Template</h3>
+<pre class="code"><code>LiveShell
+LiveViewport
+PromptComposer
+HUD
+Session/Network State
+Exit/End</code></pre>
+<h3 id="system-feedback-template">System Feedback Template</h3>
+<pre class="code"><code>CenteredFeedback
+Icon (optional)
+Title
+Description
+Primary Action
+Secondary Action</code></pre>
+<h2 id="3-6-文案系统">3.6 文案系统</h2>
+<h3 id="cta-规则">CTA 规则</h3>
+<ul><li>进入：Play / Explore</li><li>创建：Create</li><li>恢复：Retry / Try Again</li><li>逃生：Home / Back to Gallery</li><li>结束：End / Exit</li></ul>
+<p>不要同时出现多种同义词：<code class="ic">Start / Begin / Enter / Launch / Play Now</code> 应按场景治理。</p>
+<h3 id="错误文案">错误文案</h3>
+<p>结构统一：</p>
+<pre class="code"><code>发生了什么（Title）
+对用户意味着什么（Description）
+现在可以做什么（Primary Action）
+还有什么退路（Secondary Action）</code></pre>
+<p>不要展示原始网络异常栈给普通用户。</p>
+<h2 id="3-7-多语言与文本溢出">3.7 多语言与文本溢出</h2>
+<h3 id="navigation-tabs">Navigation / Tabs</h3>
+<ul><li>一行。</li><li>不缩到 12px 以下。</li><li>空间不足时横向滚动，而不是三行折叠。</li></ul>
+<h3 id="worldcard-title">WorldCard Title</h3>
+<ul><li>Desktop：最多 2 行。</li><li>Compact：最多 1 行。</li><li>使用 CSS <code class="ic">line-clamp</code>，并保留完整 title/aria-label。</li></ul>
+<h3 id="hero">Hero</h3>
+<ul><li>不用固定宽度硬切英文断句。</li><li>中文/日文/韩文不要沿用英文夸张 tracking。</li></ul>
+<h3 id="promptcomposer">PromptComposer</h3>
+<ul><li>用户输入允许多行增长，建议 1–5 行。</li><li>达到上限后内部滚动，不无限推高 Live 视窗。</li></ul>
+<h2 id="3-8-responsive-governance">3.8 Responsive Governance</h2>
+<h3 id="breakpoints-治理推荐">Breakpoints（治理推荐）</h3>
+<pre class="code"><code>xs  0–479
+sm  480–767
+md  768–1023
+lg  1024–1439
+xl  1440+</code></pre>
+<h3 id="home">Home</h3>
+<ul><li><code class="ic">xl/lg</code>：Hero 大标题、宽媒体、2–3 列展示。</li><li><code class="ic">md</code>：标题缩小，卡片 2 列。</li><li><code class="ic">sm/xs</code>：单列，Section spacing 收缩，CTA 保持 ≥44px 触控高度。</li></ul>
+<h3 id="gallery">Gallery</h3>
+<ul><li>xl：4–5 列（取决于卡片比例）</li><li>lg：3–4 列</li><li>md：2–3 列</li><li>sm/xs：1–2 列</li><li>不固定“必须 4 列”，以最小卡宽 <code class="ic">240–280px</code> 为约束。</li></ul>
+<h3 id="live">Live</h3>
+<ul><li>Desktop：WASD + keyboard camera hint。</li><li>Touch：替换为虚拟 joystick / gesture hint。</li><li>PromptComposer 固定在安全区上方。</li><li>Landscape mobile 优先最大化 viewport，次级工具收进 Drawer。</li></ul>
+<h2 id="3-9-accessibility-governance">3.9 Accessibility Governance</h2>
+<h3 id="keyboard">Keyboard</h3>
+<ul><li>全部 CTA 可 Tab 到达。</li><li>Focus ring 最少 2px 且不被 overflow 裁切。</li><li>输入框 focus 时冻结 WASD 世界移动。</li><li>Escape 的行为必须稳定：关闭 popover &gt; 取消输入焦点 &gt; 再次 Escape 才提出 Exit，避免误退。</li></ul>
+<h3 id="contrast">Contrast</h3>
+<ul><li>主正文对背景 ≥ 4.5:1。</li><li>大字号 ≥ 3:1。</li><li>视频上的 HUD 必须自带 scrim/backdrop，不能依赖视频刚好偏暗。</li></ul>
+<h3 id="motion">Motion</h3>
+<ul><li>尊重 <code class="ic">prefers-reduced-motion</code>。</li><li>关闭非必要逐字动画、parallax、自动放大。</li><li>实时世界本身无法“减少运动”时，要提供静态 UI 层与暂停/退出能力（若产品能力允许）。</li></ul>
+<h3 id="screen-reader">Screen Reader</h3>
+<ul><li>Gallery 用语义 <code class="ic">list/grid</code>。</li><li>Tabs 使用 <code class="ic">role=tablist/tab/tabpanel</code>。</li><li>连接/错误状态使用适当 <code class="ic">aria-live</code>，但避免每帧更新导致读屏轰炸。</li></ul>
+<h2 id="3-10-反例清单">3.10 反例清单</h2>
+<ol><li>把每张世界封面主色吸出来生成按钮主题色。</li><li>错误态只显示 “Failed” 没有 Retry。</li><li>Skeleton 与最终卡片尺寸完全不同，导致加载后大面积 Layout Shift。</li><li>WASD 在 Prompt 输入时仍响应。</li><li><code class="ic">Live</code> 红点是唯一状态信号。</li><li>手机端仍显示 WASD 键帽。</li><li>为每个世界定制不同卡片结构。</li><li>Hero 自动播放高运动视频却无 reduced-motion 降级。</li><li>页面 CSS 使用大量 <code class="ic">z-index:9999</code>。</li><li>Figma 里手工复制 20 个相似 WorldCard，而不是 Variant + properties。</li></ol>
+<h2 id="3-11-验收基线">3.11 验收基线</h2>
+<h3 id="visual">Visual</h3>
+<ul><li>Token 覆盖率 ≥ 95%，禁止大面积 hard-coded 色值/间距。</li><li>同类 Button 尺寸一致。</li><li>Card Grid 无明显 baseline 漂移。</li></ul>
+<h3 id="interaction">Interaction</h3>
+<ul><li>所有交互控件都有 hover/focus/pressed/disabled/loading（适用时）。</li><li>Retry 不重复并发请求。</li><li>Live reconnect 不丢失已显示上下文（后端允许范围内）。</li></ul>
+<h3 id="responsive">Responsive</h3>
+<ul><li>320px 不出现横向页面溢出（Tabs 自身滚动除外）。</li><li>触控目标 ≥44×44 CSS px（主要动作）。</li><li>输入法弹出后 PromptComposer 仍可用。</li></ul>
+<h3 id="accessibility">Accessibility</h3>
+<ul><li>核心路径全键盘可完成。</li><li>Focus 可见。</li><li>错误提示可被读屏感知。</li></ul>
+<hr>
+<h1 id="04-阶段-4-figma-code-playground">04 — 阶段 4：Figma / Code / Playground</h1>
+<h2 id="4-1-figma-文件结构">4.1 Figma 文件结构</h2>
+<pre class="code"><code>00_Cover
+01_Foundations
+  ├─ Color
+  ├─ Type
+  ├─ Spacing
+  ├─ Radius
+  ├─ Border
+  ├─ Elevation
+  ├─ Motion
+  └─ Grid
+02_Components
+  ├─ Actions
+  ├─ Navigation
+  ├─ Cards
+  ├─ Feedback
+  └─ Live World
+03_Patterns
+  ├─ Home Sections
+  ├─ Gallery
+  ├─ Live Session
+  └─ Error/End
+04_Templates
+05_Playground
+99_Archive</code></pre>
+<h2 id="4-2-figma-variables-collections">4.2 Figma Variables Collections</h2>
+<h3 id="collection-primitives">Collection: Primitives</h3>
+<ul><li><code class="ic">color/black/1000</code></li><li><code class="ic">color/neutral/975</code></li><li><code class="ic">color/neutral/950</code></li><li><code class="ic">color/neutral/900</code></li><li><code class="ic">color/neutral/850</code></li><li><code class="ic">color/white/1000</code></li><li><code class="ic">color/white/a92 ... a08</code></li><li><code class="ic">space/1 ... 32</code></li><li><code class="ic">radius/sm ... full</code></li></ul>
+<h3 id="collection-semantics">Collection: Semantics</h3>
+<ul><li><code class="ic">bg/canvas</code></li><li><code class="ic">bg/surface</code></li><li><code class="ic">bg/raised</code></li><li><code class="ic">text/primary</code></li><li><code class="ic">text/secondary</code></li><li><code class="ic">text/muted</code></li><li><code class="ic">border/default</code></li><li><code class="ic">border/subtle</code></li><li><code class="ic">feedback/error</code></li><li><code class="ic">feedback/success</code></li><li><code class="ic">feedback/warning</code></li><li><code class="ic">focus/ring</code></li></ul>
+<h3 id="collection-component">Collection: Component</h3>
+<p>只在确有必要时增加：</p>
+<ul><li><code class="ic">button/primary/bg</code></li><li><code class="ic">button/primary/text</code></li><li><code class="ic">card/border/default</code></li><li><code class="ic">hud/bg</code></li><li><code class="ic">composer/bg</code></li></ul>
+<p>不要一开始就把每个组件每个属性都做成变量。</p>
+<h2 id="4-3-figma-component-properties">4.3 Figma Component Properties</h2>
+<h3 id="button-2">Button</h3>
+<pre class="code"><code>Variant: Primary / Secondary / Ghost / Danger
+Size: Sm / Md / Lg
+State: Default / Hover / Pressed / Focus / Disabled / Loading
+Leading Icon: Boolean + Instance Swap
+Trailing Icon: Boolean + Instance Swap
+Label: Text</code></pre>
+<h3 id="worldcard-2">WorldCard</h3>
+<pre class="code"><code>Layout: Landscape / Portrait / Featured / Compact
+Kind: Game / Story / Character / Live
+State: Default / Hover / Loading / Unavailable
+Badge: None / Live / New
+Preview: Image / Video
+Meta: On / Off</code></pre>
+<h3 id="categorytabs">CategoryTabs</h3>
+<pre class="code"><code>Selected: Boolean
+State: Default / Hover / Focus / Disabled
+Badge: None / Dot / Count</code></pre>
+<h3 id="feedbackstate">FeedbackState</h3>
+<pre class="code"><code>Kind: Empty / Error / Offline / Permission / Ended
+Primary Action: On / Off
+Secondary Action: On / Off
+Icon: Instance Swap</code></pre>
+<h3 id="liveviewport-2">LiveViewport</h3>
+<pre class="code"><code>Session: Preparing / Connecting / Ready / Buffering / Reconnecting / Ended / Error
+Input Mode: Keyboard / Touch
+Prompt: Collapsed / Expanded / Sending
+HUD: Visible / Dimmed / Hidden
+Fullscreen: Boolean</code></pre>
+<h2 id="4-4-css-variables-建议">4.4 CSS Variables 建议</h2>
+<pre class="code"><code>:root {
+  --pv-black: #000000;
+  --pv-neutral-975: #050505;
+  --pv-neutral-950: #0a0a0a;
+  --pv-neutral-900: #111111;
+  --pv-neutral-850: #171717;
+
+  --pv-white-a92: rgba(255,255,255,.92);
+  --pv-white-a72: rgba(255,255,255,.72);
+  --pv-white-a56: rgba(255,255,255,.56);
+  --pv-white-a40: rgba(255,255,255,.40);
+  --pv-white-a20: rgba(255,255,255,.20);
+  --pv-white-a12: rgba(255,255,255,.12);
+  --pv-white-a08: rgba(255,255,255,.08);
+
+  --pv-bg-canvas: var(--pv-neutral-975);
+  --pv-bg-surface: var(--pv-neutral-950);
+  --pv-bg-raised: var(--pv-neutral-900);
+  --pv-text-primary: var(--pv-white-a92);
+  --pv-text-secondary: var(--pv-white-a72);
+  --pv-text-muted: var(--pv-white-a56);
+  --pv-border-default: var(--pv-white-a12);
+
+  --pv-error: #ff5a5f;
+  --pv-success: #54d17a;
+  --pv-warning: #ffc857;
+
+  --pv-space-1: 4px;
+  --pv-space-2: 8px;
+  --pv-space-3: 12px;
+  --pv-space-4: 16px;
+  --pv-space-6: 24px;
+  --pv-space-8: 32px;
+  --pv-space-12: 48px;
+  --pv-space-16: 64px;
+  --pv-space-24: 96px;
+
+  --pv-radius-sm: 8px;
+  --pv-radius-md: 12px;
+  --pv-radius-lg: 16px;
+  --pv-radius-xl: 20px;
+  --pv-radius-full: 999px;
+
+  --pv-control-sm: 32px;
+  --pv-control-md: 40px;
+  --pv-control-lg: 48px;
+
+  --pv-motion-fast: 120ms;
+  --pv-motion-normal: 180ms;
+  --pv-motion-slow: 280ms;
+  --pv-ease-out: cubic-bezier(.16,1,.3,1);
+}</code></pre>
+<h2 id="4-5-fluid-type">4.5 Fluid Type</h2>
+<pre class="code"><code>.hero-title {
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}</code></pre>
+<h2 id="4-6-react-component-api-建议">4.6 React Component API 建议</h2>
+<pre class="code"><code>&lt;Button variant=&quot;primary&quot; size=&quot;lg&quot;&gt;Play Now&lt;/Button&gt;
+
+&lt;CategoryTabs
+  value={category}
+  items={['all','games','stories','characters','live']}
+  onValueChange={setCategory}
+/&gt;
+
+&lt;WorldCard
+  layout=&quot;landscape&quot;
+  kind=&quot;game&quot;
+  title=&quot;ZERO MARK&quot;
+  coverUrl={cover}
+  href={href}
+/&gt;
+
+&lt;FeedbackState
+  kind=&quot;error&quot;
+  title=&quot;Failed to load content&quot;
+  description=&quot;Failed to fetch&quot;
+  primaryAction={{ label: 'Retry', onClick: retry }}
+/&gt;
+
+&lt;LiveViewport
+  sessionState=&quot;ready&quot;
+  inputMode=&quot;keyboard&quot;
+  hud=&quot;visible&quot;
+  onPromptSubmit={sendPrompt}
+/&gt;</code></pre>
+<h2 id="4-7-推荐目录结构">4.7 推荐目录结构</h2>
+<pre class="code"><code>src/
+  app/
+    home/
+    discover/
+    generate/
+    world/[id]/
+    end/
+  components/
+    actions/
+    navigation/
+    cards/
+    feedback/
+    live/
+  patterns/
+    gallery/
+    session/
+  styles/
+    tokens.css
+    typography.css
+    globals.css
+  lib/
+    session-machine/
+    media/
+    analytics/
+  stories/</code></pre>
+<h2 id="4-8-tailwind-映射-可选">4.8 Tailwind 映射（可选）</h2>
+<p>若项目使用 Tailwind，不要重新发明另一套 token。让 Tailwind 读取同一 CSS variable：</p>
+<pre class="code"><code>// tailwind.config.ts (示意)
+export default {
+  theme: {
+    extend: {
+      colors: {
+        canvas: 'var(--pv-bg-canvas)',
+        surface: 'var(--pv-bg-surface)',
+        primary: 'var(--pv-text-primary)',
+        secondary: 'var(--pv-text-secondary)',
+        line: 'var(--pv-border-default)',
+      },
+      borderRadius: {
+        pv: 'var(--pv-radius-md)',
+        'pv-lg': 'var(--pv-radius-lg)',
+      }
+    }
+  }
+}</code></pre>
+<h2 id="4-9-playground-storybook-结构">4.9 Playground / Storybook 结构</h2>
+<pre class="code"><code>Playground
+├─ Foundations
+│  ├─ Colors
+│  ├─ Typography
+│  ├─ Spacing
+│  ├─ Radius
+│  └─ Motion
+├─ Actions
+│  ├─ Button Matrix
+│  └─ Focus/Keyboard
+├─ Navigation
+│  ├─ Tabs
+│  └─ Header/Footer
+├─ Cards
+│  ├─ WorldCard Matrix
+│  ├─ Long Titles
+│  └─ Missing Media
+├─ Feedback
+│  ├─ Loading
+│  ├─ Empty
+│  ├─ Error
+│  ├─ Offline
+│  └─ Ended
+├─ Live
+│  ├─ Preparing
+│  ├─ Connecting
+│  ├─ Ready
+│  ├─ Buffering
+│  ├─ Reconnecting
+│  ├─ Error
+│  └─ Touch Mode
+└─ Responsive
+   ├─ 390
+   ├─ 768
+   ├─ 1024
+   └─ 1440</code></pre>
+<h2 id="4-10-playground-必测-cases">4.10 Playground 必测 Cases</h2>
+<h3 id="worldcard-3">WorldCard</h3>
+<ul><li>5 字短标题</li><li>40+ 字长标题</li><li>无 creator</li><li>图片加载失败</li><li>视频 preview 不可播放</li><li>Live badge</li><li>键盘 focus</li></ul>
+<h3 id="gallery-2">Gallery</h3>
+<ul><li>0 items</li><li>1 item</li><li>7 items</li><li>50 items</li><li>API 500</li><li>Timeout</li><li>Retry success</li><li>Filter 快速切换造成竞态</li></ul>
+<h3 id="promptcomposer-2">PromptComposer</h3>
+<ul><li>空输入</li><li>单行</li><li>5 行</li><li>超长 1000+ chars</li><li>IME 中文输入中 Enter</li><li>Sending</li><li>Server rejected</li><li>Offline/reconnect</li></ul>
+<h3 id="liveviewport-3">LiveViewport</h3>
+<ul><li>首次连接慢</li><li>Buffer 0.5s / 3s / 10s</li><li>Reconnect</li><li>Session ended</li><li>Fatal error</li><li>Fullscreen</li><li>键盘切到输入框后的 WASD 冲突</li></ul>
+<h2 id="4-11-视觉回归策略">4.11 视觉回归策略</h2>
+<ul><li>Playwright/Chromatic 对 Foundation + Components 做固定快照。</li><li>Live 视频本身不做像素级回归；对 HUD/Chrome 使用 mock poster + 固定 session state。</li><li>每个 breakpoint 至少保留：390 / 768 / 1024 / 1440。</li><li>WorldCard 用稳定本地 fixture，不直接依赖线上随机封面。</li></ul>
+<h2 id="4-12-从-figma-到代码的交付标准">4.12 从 Figma 到代码的交付标准</h2>
+<p>每个组件必须具备：</p>
+<ol><li>Figma 主组件 + Variants。</li><li>Variables 绑定。</li><li>最小/最大尺寸说明。</li><li>文本溢出说明。</li><li>状态矩阵。</li><li>Keyboard/Focus 行为。</li><li>Responsive 行为。</li><li>Code prop mapping。</li><li>Playground/Storybook story。</li><li>QA 验收项。</li></ol>
+<h2 id="4-13-下一轮直接采样时的覆盖清单">4.13 下一轮直接采样时的覆盖清单</h2>
+<p>若后续能直接在浏览器开发者环境读取站点，应覆盖并替换 [APPROX]：</p>
+<ul><li><code class="ic">document.fonts</code>：真实字体文件/weight。</li><li>全局 CSS variable。</li><li>Hero/Section/Card 的 computed font-size / line-height / letter-spacing。</li><li>所有 Button 高度、padding、radius。</li><li>Grid <code class="ic">gap</code> / <code class="ic">minmax</code> / max-width。</li><li>Header 高度。</li><li>WorldCard aspect-ratio。</li><li>Hover transform / transition-duration。</li><li>Footer spacing。</li><li>Desktop 1440、Laptop 1280、Tablet 768、Mobile 390 四个 viewport。</li><li>Live HUD 的绝对定位、安全区、PromptComposer max-width。</li><li><code class="ic">prefers-reduced-motion</code> 是否存在。</li><li>Focus-visible 是否存在。</li><li>Error/Toast aria-live。</li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-026.html">‹ Notion AI</a>
+    <a class="pn-a pn-r" href="sites/X-028.html">Storytailor Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-027","title":"PixVerse R2 网站设计规范提取","palette":["#ff5a5f","#54d17a","#ffc857"],"fonts":["Inter"],"radii":[],"spaces":["4px"],"dark":true,"canvas":"#050505","ink":"#ffffff"};
+window.DSA_MD="# PixVerse R2 网站设计规范提取\n\n- 目标站点：`https://world.pixverse.video/home/?ref=www.faxianai.com`\n- 提取日期：2026-10-02\n- 输出目的：后续网站开发、Figma 组件化、Design Token、Playground/Storybook 建设\n- 方法：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」\n- 登录策略：**不强制登录**。本轮以公开页面为主，未把登录作为完成条件。\n\n> 重要：本文严格区分三类信息：\n> - **[OBSERVED] 实际观察/公开页面可核实**：页面结构、文案、路由、错误态、公开截图中可见界面。\n> - **[APPROX] 视觉近似值**：根据当前公开截图/页面视觉估计出的尺寸或色值，不视为官方 CSS。\n> - **[GOVERNED] 治理推荐值**：为了后续开发/Figma 复用，将近似值归并后的推荐系统值，不代表 PixVerse 官方内部规范。\n\n## 证据范围与限制\n\n本轮核实到的公开路由与状态包括：\n\n- `/`、`/home/`：营销首页与体验入口。\n- `/discover/`：R2 Gallery，含 `All / Games / Stories / Characters / Live` 分类，以及 `Create / Mine` 导航。\n- `/generate/`：公开抓取时出现通用错误态（Something went wrong / Try Again / Home）。\n- `/end/`：体验结束页（Thank You for Experiencing）。\n- 公共产品资料与截图：可确认浏览器内实时世界体验以深色沉浸式容器承载，WASD 为核心操作提示之一；产品公开说明也确认 WASD、提示词实时修改世界、会话连续性。\n\n本轮没有拿到站点的官方 Design Token、Figma 源文件或完整 computed CSS。因此**所有精确数值型样式必须以 [APPROX] 或 [GOVERNED] 标记**；后续如能直接读取浏览器 computed style，可继续覆盖为 [OBSERVED]。\n\n## 公开来源\n\n- https://world.pixverse.video/\n- https://world.pixverse.video/discover/\n- https://world.pixverse.video/generate/\n- https://world.pixverse.video/end/\n- https://pixverse.ai/zh/model/pixverse-r2\n- https://www.producthunt.com/products/pixverse-r2?launch=pixverse-r2-2\n\n\n---\n\n# 01 — 阶段 1：采样 + Raw Data\n\n## 1.1 采样地图\n\n| 页面/状态 | 主要职责 | 已核实内容 | 可信度 |\n|---|---|---|---|\n| Home | 品牌叙事 + 引导进入体验 | Hero、Play Now、技术价值主张、世界/角色内容分区、More Experiences、Footer | 高 |\n| Discover / R2 Gallery | 浏览世界 | R2 Gallery、Create、Mine、All/Games/Stories/Characters/Live、Retry 错误态 | 高 |\n| Generate | 创建入口/生成相关 | 当前公开抓取可见通用错误态，含 Try Again、Home | 高（错误态） |\n| Live Experience | 实时世界体验 | WASD 导航、会话中提示词改变世界、浏览器内持续生成；公开截图显示深色 HUD + 大视频视窗 | 中-高 |\n| End | 会话结束 | Thank You、session finished、反馈导向 | 高 |\n| Error / Fetch Failure | 恢复链路 | Failed to load content / Failed to fetch / Retry | 高 |\n\n## 1.2 Home 页面信息架构 Raw Data\n\n### A. Hero\n- [OBSERVED] H1：`Step Into Worlds You Can Shape`。\n- [OBSERVED] 副标题强调 R2、实时响应的角色/场景/故事。\n- [OBSERVED] 主 CTA：`Play Now`。\n- [OBSERVED] 首屏职责不是解释复杂生成参数，而是把用户快速送入“可进入的世界”。\n- [GOVERNED] 对后续复刻应保持：Hero CTA 只有一个最高优先级动作，避免在首屏同时堆“登录 / 定价 / API / 下载 / 社区”等竞争 CTA。\n\n### B. Technology Statement\n- [OBSERVED] 区块标题：`Advancing Interactive World Models`。\n- [OBSERVED] 说明中突出 multimodal understanding、long-horizon context、responsive audiovisual generation。\n- [OBSERVED] 抓取文本呈现明显“字间拉开”的视觉特征，说明此段很可能使用较大的 tracking、逐字动效或滚动强调。\n- [APPROX] 可视为 Display Statement 组件，而非普通正文。\n\n### C. Experience Showcase\n- [OBSERVED] 区块标题：`Worlds That Keep Unfolding`。\n- [OBSERVED] 二级分类：`Evolving Worlds`、`Lifelike Characters`。\n- [OBSERVED] 首页公开展示的内容包括：Chef of the Midnight Hearth、Your Mafia Husband、NYC Bilingual Japanese Teacher、ECHOES OF ABERRATION、ZERO MARK。\n- [OBSERVED] 单卡动作使用 `Explore`。\n- [GOVERNED] 组件应抽象为 WorldCard，不为 Games/Stories/Characters 单独造 3 套卡片。\n\n### D. More Experiences\n- [OBSERVED] 标题：`More Experiences` / `Find Your Next Experience`。\n- [OBSERVED] CTA：`Go to Gallery`。\n- [GOVERNED] 该区块应视为“从首页推荐池 → 全量 Gallery”的漏斗出口。\n\n### E. Footer\n- [OBSERVED] 分组至少包含 Explore、Resources、Support。\n- [OBSERVED] Explore：PixVerse、PixVerse Game。\n- [OBSERVED] Resources：Tech Report。\n- [OBSERVED] Support：R Series 官方邮箱、反馈入口。\n\n## 1.3 Discover / R2 Gallery Raw Data\n\n### 顶部结构\n- [OBSERVED] 页面名称：`R2 Gallery`。\n- [OBSERVED] 一级操作：`Create`、`Mine`。\n- [OBSERVED] 分类 Tab：`All / Games / Stories / Characters / Live`。\n\n### 内容区域\n- [OBSERVED] 当前公开抓取出现 `Failed to load content`、`Failed to fetch`、`Retry`。\n- [GOVERNED] 这意味着 Gallery 不能只设计“正常瀑布流”，必须把 `loading / partial / empty / error / retrying / success` 作为一等状态。\n\n### 推荐状态矩阵\n\n| 状态 | 触发 | 必备视觉 | 必备动作 |\n|---|---|---|---|\n| loading | 首次请求 | Skeleton / 占位卡，不要只放 Spinner | 无或 Cancel（若必要） |\n| partial | 一部分卡片成功 | 正常卡片 + 局部错误提示 | Retry failed group |\n| empty | 分类无内容 | 空态标题 + 描述 | 切换分类 / Create |\n| error | 首次请求失败 | 错误标题 + 原因摘要 | Retry |\n| retrying | 点击 Retry | 原位 loading | 禁止重复点击 |\n| success | 请求成功 | Grid / Masonry | Explore |\n\n## 1.4 Generate Raw Data\n\n- [OBSERVED] 当前抓取为通用错误页：`Something went wrong`。\n- [OBSERVED] 描述为“发生意外错误，请重试或返回首页”。\n- [OBSERVED] 动作：`Try Again`、`Home`。\n- [GOVERNED] 这是标准 Fatal Error Pattern：主按钮重试，次按钮逃生。\n- [GOVERNED] 后续任何创建页都应该复用 `ErrorPanel`，而不是页面级手写错误文案。\n\n## 1.5 End Session Raw Data\n\n- [OBSERVED] 标题：`Thank You for Experiencing!`。\n- [OBSERVED] 说明：live session 已结束，并邀请用户表达感受/建议。\n- [GOVERNED] End 页承担三件事：告知结束、保留情绪、导向反馈/再体验。\n- [GOVERNED] 建议统一为 `SessionEndPanel`：`reason + summary + primary next action + optional feedback`。\n\n## 1.6 Live Experience Raw Data\n\n公开产品资料可确认：\n\n- [OBSERVED] 使用 WASD 移动。\n- [OBSERVED] 镜头方向可参与体验。\n- [OBSERVED] 会话进行中可通过 Prompt 改变世界，变化延续到后续生成。\n- [OBSERVED] 体验是浏览器内持续运行，而非“提交 Prompt → 等完整视频 → 播放结果”。\n- [OBSERVED] 公开截图显示：大面积实时视频区域 + 深色壳层 + HUD/控制提示，内容画面处于绝对主角位置。\n\n### Live 页面应该采样的对象清单\n\n1. Video/Canvas viewport\n2. Loading / buffering / reconnecting overlay\n3. WASD HUD\n4. Camera hint\n5. Prompt composer\n6. Submit / interrupt / clear\n7. Session status\n8. Audio/mic state（若有）\n9. Fullscreen\n10. End/Exit\n11. Error toast / connection state\n12. Mobile touch controls（待直接设备采样）\n\n## 1.7 原始视觉语言\n\n### 背景与内容层级\n- [OBSERVED] 产品公开截图为极深色/黑色应用壳层。\n- [APPROX] Canvas：`#050505 ~ #000000`。\n- [APPROX] Raised surface：`#0B0B0B ~ #141414`。\n- [APPROX] 分隔线/边框：白色 8%~16% alpha。\n- [OBSERVED] 媒体画面远比 chrome 更醒目，UI 主动退后。\n\n### 字体与排版\n- [OBSERVED] 全站使用现代无衬线方向。\n- [OBSERVED] 营销页 Display 标题极强、短句化。\n- [OBSERVED] Technology Statement 存在明显的 tracking/逐字强调感。\n- [APPROX] 界面正文偏 14–16px；卡片标题偏 16–20px；Display 依视口使用 48–80px 区间。\n\n### 色彩\n- [OBSERVED] 核心 UI 以黑/白中性色为主，让 AI 生成内容本身承担高彩度。\n- [GOVERNED] 不建议从具体视频画面中“吸色”做全局品牌色；品牌层和内容层要分离。\n\n### 圆角\n- [APPROX] HUD/按钮/Tab 使用中等圆角，避免游戏 HUD 过度拟物。\n- [GOVERNED] 推荐只保留 `8 / 12 / 16 / pill` 四档，减少任意值。\n\n### 描边与阴影\n- [APPROX] 深色 UI 更依赖 `1px translucent border + background elevation`，而非大面积 box-shadow。\n- [GOVERNED] 沉浸式播放器内避免强阴影，以免污染视频内容。\n\n## 1.8 交互与动效 Raw Data\n\n- [OBSERVED] 产品核心价值是“持续变化、即时响应”，因此状态反馈比传统视频生成器更重要。\n- [GOVERNED] 所有世界状态切换应优先使用 opacity/transform 小动效，避免阻断式页面跳转。\n- [GOVERNED] 错误 / 重连 / buffer 的 UI 必须留在当前世界上下文中，不应轻易把用户踢到新页面。\n\n## 1.9 响应式 Raw Data\n\n- [OBSERVED] 当前公开文本可确认是浏览器产品，但本轮没有直接拿到移动端页面 computed layout。\n- [GOVERNED] 后续移动端应重点验证：Gallery 卡片列数、Live 视窗比例、Prompt 输入高度、虚拟移动控制、底部安全区。\n- [GOVERNED] WASD 只属于桌面输入提示，触屏设备必须切成 Touch Control 变体。\n\n## 1.10 可访问性 Raw Data\n\n需要直接检查/补齐的关键点：\n\n- 键盘焦点必须清晰，不能因为深色风格而隐藏 focus ring。\n- 输入框聚焦时，W/A/S/D 不得继续驱动角色。\n- `Retry / Play / Explore` 必须有可读 label，而不是只有图标。\n- Live 状态不能只靠红/绿颜色表达。\n- Video 背景上的 HUD 必须有稳定 contrast layer。\n- 支持 `prefers-reduced-motion`，尤其是营销页大面积滚动/逐字动效。\n\n\n---\n\n# 02 — 阶段 2：组件与 Token 聚类\n\n## 2.1 聚类目标\n\n将 Raw Data 中的“一次性视觉值”归并为可复用体系，避免开发时重新猜值。以下 Token 是 **[GOVERNED] 建议基线**，不是官方源码抄录。\n\n## 2.2 Color Token\n\n### Primitive\n\n| Token | 推荐值 | 用途 |\n|---|---:|---|\n| `black.1000` | `#000000` | 纯黑、视频外框 |\n| `neutral.975` | `#050505` | App Canvas |\n| `neutral.950` | `#0A0A0A` | Section / Shell |\n| `neutral.900` | `#111111` | Raised Surface |\n| `neutral.850` | `#171717` | Hover Surface |\n| `white.1000` | `#FFFFFF` | 主文本 |\n\n### Alpha White\n\n| Token | 推荐值 |\n|---|---:|\n| `white.a92` | `rgba(255,255,255,.92)` |\n| `white.a72` | `rgba(255,255,255,.72)` |\n| `white.a56` | `rgba(255,255,255,.56)` |\n| `white.a40` | `rgba(255,255,255,.40)` |\n| `white.a20` | `rgba(255,255,255,.20)` |\n| `white.a12` | `rgba(255,255,255,.12)` |\n| `white.a08` | `rgba(255,255,255,.08)` |\n\n### Semantic\n\n```text\ncolor.bg.canvas        -> neutral.975\ncolor.bg.surface       -> neutral.950\ncolor.bg.raised        -> neutral.900\ncolor.bg.hover         -> neutral.850\ncolor.text.primary     -> white.a92\ncolor.text.secondary   -> white.a72\ncolor.text.muted       -> white.a56\ncolor.text.disabled    -> white.a40\ncolor.border.default   -> white.a12\ncolor.border.subtle    -> white.a08\ncolor.overlay.scrim    -> rgba(0,0,0,.56)\ncolor.focus            -> #FFFFFF\ncolor.error            -> #FF5A5F   [GOVERNED]\ncolor.success          -> #54D17A   [GOVERNED]\ncolor.warning          -> #FFC857   [GOVERNED]\n```\n\n> 规则：内容视频中的颜色不能晋升为系统 Token。系统 chrome 默认保持中性。\n\n## 2.3 Spacing Token\n\n采用 4px 基础单位，但不追求“所有数值必须 4 的倍数”的教条；先覆盖绝大多数组件。\n\n```text\nspace.0  = 0\nspace.1  = 4\nspace.2  = 8\nspace.3  = 12\nspace.4  = 16\nspace.5  = 20\nspace.6  = 24\nspace.8  = 32\nspace.10 = 40\nspace.12 = 48\nspace.16 = 64\nspace.20 = 80\nspace.24 = 96\nspace.32 = 128\n```\n\n### 聚类规则\n- 组件内部：`8 / 12 / 16 / 24`\n- 卡片间：`16 / 24 / 32`\n- Section 间：`64 / 80 / 96 / 128`\n- 不新增 `18 / 22 / 30 / 36 / 44 / 52` 等零散值，除非 direct measurement 连续出现 3 次以上。\n\n## 2.4 Radius Token\n\n```text\nradius.sm   = 8\nradius.md   = 12\nradius.lg   = 16\nradius.xl   = 20\nradius.full = 999\n```\n\n治理建议：\n- Button：md/full\n- Tab：full\n- Card：lg\n- HUD Panel：md/lg\n- Dialog：lg/xl\n- Video viewport：不强制圆角；沉浸模式可为 0，Gallery Preview 才用 lg。\n\n## 2.5 Border Token\n\n```text\nborder.hairline = 1px solid color.border.subtle\nborder.default  = 1px solid color.border.default\nborder.focus    = 2px solid color.focus\n```\n\n不建议引入 3px、4px 普通边框；强调应通过背景/焦点 ring 完成。\n\n## 2.6 Typography Token\n\n字体家族尚未直接读取官方 CSS，因此只定义角色，不冒充官方 Font Family。\n\n```text\nfont.family.ui      = Inter, ui-sans-serif, system-ui, sans-serif   [GOVERNED fallback]\nfont.family.display = Inter, ui-sans-serif, system-ui, sans-serif   [GOVERNED fallback]\n```\n\n### Type Scale\n\n| Token | Desktop | Mobile | Weight | 用途 |\n|---|---|---|---|---|\n| `display.hero` | 72/76 | 44/48 | 600 | Hero H1 |\n| `display.statement` | 48/60 | 32/40 | 500 | 技术宣言 |\n| `heading.1` | 48/56 | 36/44 | 600 | Section H2 |\n| `heading.2` | 32/40 | 28/36 | 600 | 模块标题 |\n| `heading.3` | 24/32 | 22/30 | 600 | 卡片组标题 |\n| `body.lg` | 18/28 | 17/26 | 400 | Lead |\n| `body.md` | 16/24 | 16/24 | 400 | 正文 |\n| `body.sm` | 14/20 | 14/20 | 400 | 辅助 |\n| `label.md` | 14/20 | 14/20 | 500 | Button/Tab |\n| `label.sm` | 12/16 | 12/16 | 500 | HUD |\n\n### Tracking\n- 普通 UI：`0 ~ -0.01em`\n- 大标题：`-0.02em ~ -0.04em`\n- Technology Statement 特殊强调：允许 `0.08em ~ 0.22em` 或逐字动画，但必须封装为独立 `KineticStatement` 组件。\n\n## 2.7 Motion Token\n\n```text\nmotion.fast      = 120ms\nmotion.normal    = 180ms\nmotion.slow      = 280ms\nmotion.scene     = 420ms\nmotion.ease.out  = cubic-bezier(.16,1,.3,1)\nmotion.ease.inout= cubic-bezier(.65,0,.35,1)\n```\n\n### Motion 语义\n- hover/press：fast\n- Tab selection：normal\n- Card media reveal：normal/slow\n- HUD enter/exit：normal\n- Section reveal：slow/scene\n- Live reconnect：不做“漂亮但慢”的过场，优先即时状态反馈。\n\n## 2.8 Z-index Token\n\n```text\nz.base      = 0\nz.media     = 10\nz.chrome    = 20\nz.hud       = 30\nz.popover   = 40\nz.toast     = 50\nz.dialog    = 60\nz.system    = 70\n```\n\nLive viewport 内严禁随意写 `z-index: 9999`。\n\n## 2.9 Size Token\n\n```text\ncontrol.h.sm = 32\ncontrol.h.md = 40\ncontrol.h.lg = 48\nicon.sm      = 16\nicon.md      = 20\nicon.lg      = 24\nicon.xl      = 32\nnav.h        = 64   [GOVERNED]\n```\n\n## 2.10 Component Families\n\n### Navigation\n- `GlobalNav`\n- `GalleryNav`\n- `CategoryTabs`\n- `FooterLinkGroup`\n\n### Action\n- `Button`\n  - primary\n  - secondary\n  - ghost\n  - danger\n  - icon\n- `TextLink`\n- `RetryAction`\n\n### Content\n- `WorldCard`\n  - landscape\n  - portrait/character\n  - featured\n  - compact\n- `MediaPreview`\n- `SectionHeading`\n- `KineticStatement`\n- `StatusBadge`\n\n### Live World\n- `LiveViewport`\n- `WASDHint`\n- `CameraHint`\n- `PromptComposer`\n- `SessionStatus`\n- `ConnectionBanner`\n- `LiveToolbar`\n\n### Feedback\n- `Skeleton`\n- `EmptyState`\n- `ErrorState`\n- `RetryState`\n- `Toast`\n- `SessionEndPanel`\n\n## 2.11 WorldCard 聚类\n\n统一数据模型：\n\n```ts\ntype WorldKind = 'game' | 'story' | 'character' | 'live';\n\ntype WorldCardModel = {\n  id: string;\n  title: string;\n  kind: WorldKind;\n  coverUrl: string;\n  videoPreviewUrl?: string;\n  creator?: string;\n  status?: 'default' | 'live' | 'new';\n  href: string;\n};\n```\n\n统一状态：\n\n```text\ndefault / hover / focus / pressed / loading / unavailable\n```\n\n禁止：\n- `GameCard.tsx`、`StoryCard.tsx`、`CharacterCard.tsx` 各自复制 80% 相同代码。\n- 每个内容分类单独造一套 radius、标题字号、hover 动画。\n\n## 2.12 Button 聚类\n\n建议合并为一个 Button：\n\n| Variant | 背景 | 文字 | Border | 场景 |\n|---|---|---|---|---|\n| primary | 白 | 黑 | 无 | Play Now / Retry |\n| secondary | white.a08 | 白 | white.a12 | 次操作 |\n| ghost | transparent | white.a72 | 无 | Explore / 导航 |\n| danger | error low-alpha | error | error alpha | End Session |\n\nSize：sm 32 / md 40 / lg 48。\n\n## 2.13 CategoryTabs 聚类\n\n`All / Games / Stories / Characters / Live` 使用同一 `Tabs` 组件：\n\n```text\ndefault / hover / selected / focus / disabled\n```\n\n- 选中态不能只变字重，至少再有背景或下划线信号。\n- Tab label 不折行；小屏改横向滚动。\n- `Live` 如果附带动态状态，Badge 与 label 分层，不把红点硬编码到文字。\n\n## 2.14 Feedback 状态聚类\n\n将 `/discover/` 和 `/generate/` 的错误表现合并为：\n\n```ts\ntype FeedbackState = {\n  kind: 'empty' | 'error' | 'offline' | 'permission' | 'ended';\n  title: string;\n  description?: string;\n  primaryAction?: Action;\n  secondaryAction?: Action;\n};\n```\n\n这样可以覆盖：\n- Failed to fetch → retry\n- Something went wrong → retry/home\n- Session ended → replay/gallery/feedback\n\n\n---\n\n# 03 — 阶段 3：治理 + Design System\n\n## 3.1 Design Principles\n\n### P1. Content Is the Protagonist\nAI 世界画面是第一视觉层级，UI chrome 要退后。深色壳层、中性色 Token、弱边框都是为内容让位。\n\n### P2. Enter First, Explain Later\n首页首屏只解决“这是什么 + 现在进入”，更深技术信息放在下方和 Tech Report。\n\n### P3. Continuity Over Page Switching\n产品价值来自持续世界，因此 Live 体验中的错误、Prompt、状态切换尽量原地发生，不要频繁整页导航。\n\n### P4. Controls Appear at the Moment of Intent\nHUD 默认低干扰；鼠标移动、键盘操作、输入聚焦时再强化。\n\n### P5. State Is a First-Class Design Object\nloading、buffering、reconnecting、ended、fetch error 都属于核心体验，不是“上线再补”。\n\n### P6. One Component, Many Contexts\nGames/Stories/Characters/Live 通过内容和属性区分，不通过复制组件区分。\n\n## 3.2 Token 治理规则\n\n### 层级\n\n```text\nPrimitive → Semantic → Component\n```\n\n示例：\n\n```text\nwhite.a12\n  ↓\ncolor.border.default\n  ↓\ncard.border.default\n```\n\n### 新增 Token 的门槛\n只有满足以下任一条件才新增：\n1. 至少 3 个独立组件重复出现；\n2. 有明确语义（error/focus/success）；\n3. 主题/模式切换必须独立控制；\n4. 组件无法用现有 Token 在 ±4px / 合理 alpha 内表达。\n\n### 禁止\n- `#121212 / #131313 / #141414 / #151515` 各自成为 Token。\n- `padding: 18px` 只因为某张截图看起来接近 18。\n- 业务名作为颜色名，例如 `zeroMarkPurple`。\n\n## 3.3 Component Governance\n\n### Button\n必须由：`variant × size × state × iconPosition` 组成。\n\n禁止：\n- `PlayNowButton`、`RetryButton`、`ExploreButton` 三套视觉组件。\n- Button 内写页面级 margin。\n\n### WorldCard\n必须把画面比例、文本、状态拆开：\n\n```text\nWorldCard\n ├─ Media\n │   ├─ Poster\n │   ├─ Preview Video (optional)\n │   └─ Status Badge\n ├─ Meta\n │   ├─ Title\n │   └─ Creator/Type (optional)\n └─ Action/Overlay\n```\n\n### LiveViewport\n必须是独立“系统级组件”，不能把 HUD、Prompt、连接状态散落在页面 DOM。\n\n```text\nLiveViewport\n ├─ StreamSurface\n ├─ TopChrome\n ├─ InteractionHUD\n │   ├─ WASDHint\n │   ├─ CameraHint\n │   └─ SessionStatus\n ├─ PromptComposer\n ├─ ConnectionLayer\n └─ SystemFeedbackLayer\n```\n\n## 3.4 Live Session 状态机\n\n推荐统一状态：\n\n```text\nidle\n  → preparing\n  → connecting\n  → ready\n  → interacting\n  ↔ buffering\n  ↔ reconnecting\n  → ended\n\nany state → fatal_error\n```\n\n### 设计约束\n- `buffering`：保留上一帧/弱化输入，避免黑屏。\n- `reconnecting`：显示连接状态，但不要立即销毁会话上下文。\n- `fatal_error`：提供 Retry + Exit。\n- `ended`：明确结束原因（time limit / user exit / server / completed）。\n\n## 3.5 页面模板治理\n\n### Marketing Home Template\n\n```text\nGlobalNav\nHero\nTechnologyStatement\nExperienceSection × N\nGalleryCTA\nFooter\n```\n\n### Gallery Template\n\n```text\nGalleryHeader\nPrimaryActions(Create/Mine)\nCategoryTabs\nContentGrid\nPagination/InfiniteLoader\nFeedbackLayer\n```\n\n### Live Template\n\n```text\nLiveShell\nLiveViewport\nPromptComposer\nHUD\nSession/Network State\nExit/End\n```\n\n### System Feedback Template\n\n```text\nCenteredFeedback\nIcon (optional)\nTitle\nDescription\nPrimary Action\nSecondary Action\n```\n\n## 3.6 文案系统\n\n### CTA 规则\n- 进入：Play / Explore\n- 创建：Create\n- 恢复：Retry / Try Again\n- 逃生：Home / Back to Gallery\n- 结束：End / Exit\n\n不要同时出现多种同义词：`Start / Begin / Enter / Launch / Play Now` 应按场景治理。\n\n### 错误文案\n结构统一：\n\n```text\n发生了什么（Title）\n对用户意味着什么（Description）\n现在可以做什么（Primary Action）\n还有什么退路（Secondary Action）\n```\n\n不要展示原始网络异常栈给普通用户。\n\n## 3.7 多语言与文本溢出\n\n### Navigation / Tabs\n- 一行。\n- 不缩到 12px 以下。\n- 空间不足时横向滚动，而不是三行折叠。\n\n### WorldCard Title\n- Desktop：最多 2 行。\n- Compact：最多 1 行。\n- 使用 CSS `line-clamp`，并保留完整 title/aria-label。\n\n### Hero\n- 不用固定宽度硬切英文断句。\n- 中文/日文/韩文不要沿用英文夸张 tracking。\n\n### PromptComposer\n- 用户输入允许多行增长，建议 1–5 行。\n- 达到上限后内部滚动，不无限推高 Live 视窗。\n\n## 3.8 Responsive Governance\n\n### Breakpoints（治理推荐）\n\n```text\nxs  0–479\nsm  480–767\nmd  768–1023\nlg  1024–1439\nxl  1440+\n```\n\n### Home\n- `xl/lg`：Hero 大标题、宽媒体、2–3 列展示。\n- `md`：标题缩小，卡片 2 列。\n- `sm/xs`：单列，Section spacing 收缩，CTA 保持 ≥44px 触控高度。\n\n### Gallery\n- xl：4–5 列（取决于卡片比例）\n- lg：3–4 列\n- md：2–3 列\n- sm/xs：1–2 列\n- 不固定“必须 4 列”，以最小卡宽 `240–280px` 为约束。\n\n### Live\n- Desktop：WASD + keyboard camera hint。\n- Touch：替换为虚拟 joystick / gesture hint。\n- PromptComposer 固定在安全区上方。\n- Landscape mobile 优先最大化 viewport，次级工具收进 Drawer。\n\n## 3.9 Accessibility Governance\n\n### Keyboard\n- 全部 CTA 可 Tab 到达。\n- Focus ring 最少 2px 且不被 overflow 裁切。\n- 输入框 focus 时冻结 WASD 世界移动。\n- Escape 的行为必须稳定：关闭 popover > 取消输入焦点 > 再次 Escape 才提出 Exit，避免误退。\n\n### Contrast\n- 主正文对背景 ≥ 4.5:1。\n- 大字号 ≥ 3:1。\n- 视频上的 HUD 必须自带 scrim/backdrop，不能依赖视频刚好偏暗。\n\n### Motion\n- 尊重 `prefers-reduced-motion`。\n- 关闭非必要逐字动画、parallax、自动放大。\n- 实时世界本身无法“减少运动”时，要提供静态 UI 层与暂停/退出能力（若产品能力允许）。\n\n### Screen Reader\n- Gallery 用语义 `list/grid`。\n- Tabs 使用 `role=tablist/tab/tabpanel`。\n- 连接/错误状态使用适当 `aria-live`，但避免每帧更新导致读屏轰炸。\n\n## 3.10 反例清单\n\n1. 把每张世界封面主色吸出来生成按钮主题色。\n2. 错误态只显示 “Failed” 没有 Retry。\n3. Skeleton 与最终卡片尺寸完全不同，导致加载后大面积 Layout Shift。\n4. WASD 在 Prompt 输入时仍响应。\n5. `Live` 红点是唯一状态信号。\n6. 手机端仍显示 WASD 键帽。\n7. 为每个世界定制不同卡片结构。\n8. Hero 自动播放高运动视频却无 reduced-motion 降级。\n9. 页面 CSS 使用大量 `z-index:9999`。\n10. Figma 里手工复制 20 个相似 WorldCard，而不是 Variant + properties。\n\n## 3.11 验收基线\n\n### Visual\n- Token 覆盖率 ≥ 95%，禁止大面积 hard-coded 色值/间距。\n- 同类 Button 尺寸一致。\n- Card Grid 无明显 baseline 漂移。\n\n### Interaction\n- 所有交互控件都有 hover/focus/pressed/disabled/loading（适用时）。\n- Retry 不重复并发请求。\n- Live reconnect 不丢失已显示上下文（后端允许范围内）。\n\n### Responsive\n- 320px 不出现横向页面溢出（Tabs 自身滚动除外）。\n- 触控目标 ≥44×44 CSS px（主要动作）。\n- 输入法弹出后 PromptComposer 仍可用。\n\n### Accessibility\n- 核心路径全键盘可完成。\n- Focus 可见。\n- 错误提示可被读屏感知。\n\n\n---\n\n# 04 — 阶段 4：Figma / Code / Playground\n\n## 4.1 Figma 文件结构\n\n```text\n00_Cover\n01_Foundations\n  ├─ Color\n  ├─ Type\n  ├─ Spacing\n  ├─ Radius\n  ├─ Border\n  ├─ Elevation\n  ├─ Motion\n  └─ Grid\n02_Components\n  ├─ Actions\n  ├─ Navigation\n  ├─ Cards\n  ├─ Feedback\n  └─ Live World\n03_Patterns\n  ├─ Home Sections\n  ├─ Gallery\n  ├─ Live Session\n  └─ Error/End\n04_Templates\n05_Playground\n99_Archive\n```\n\n## 4.2 Figma Variables Collections\n\n### Collection: Primitives\n- `color/black/1000`\n- `color/neutral/975`\n- `color/neutral/950`\n- `color/neutral/900`\n- `color/neutral/850`\n- `color/white/1000`\n- `color/white/a92 ... a08`\n- `space/1 ... 32`\n- `radius/sm ... full`\n\n### Collection: Semantics\n- `bg/canvas`\n- `bg/surface`\n- `bg/raised`\n- `text/primary`\n- `text/secondary`\n- `text/muted`\n- `border/default`\n- `border/subtle`\n- `feedback/error`\n- `feedback/success`\n- `feedback/warning`\n- `focus/ring`\n\n### Collection: Component\n只在确有必要时增加：\n- `button/primary/bg`\n- `button/primary/text`\n- `card/border/default`\n- `hud/bg`\n- `composer/bg`\n\n不要一开始就把每个组件每个属性都做成变量。\n\n## 4.3 Figma Component Properties\n\n### Button\n\n```text\nVariant: Primary / Secondary / Ghost / Danger\nSize: Sm / Md / Lg\nState: Default / Hover / Pressed / Focus / Disabled / Loading\nLeading Icon: Boolean + Instance Swap\nTrailing Icon: Boolean + Instance Swap\nLabel: Text\n```\n\n### WorldCard\n\n```text\nLayout: Landscape / Portrait / Featured / Compact\nKind: Game / Story / Character / Live\nState: Default / Hover / Loading / Unavailable\nBadge: None / Live / New\nPreview: Image / Video\nMeta: On / Off\n```\n\n### CategoryTabs\n\n```text\nSelected: Boolean\nState: Default / Hover / Focus / Disabled\nBadge: None / Dot / Count\n```\n\n### FeedbackState\n\n```text\nKind: Empty / Error / Offline / Permission / Ended\nPrimary Action: On / Off\nSecondary Action: On / Off\nIcon: Instance Swap\n```\n\n### LiveViewport\n\n```text\nSession: Preparing / Connecting / Ready / Buffering / Reconnecting / Ended / Error\nInput Mode: Keyboard / Touch\nPrompt: Collapsed / Expanded / Sending\nHUD: Visible / Dimmed / Hidden\nFullscreen: Boolean\n```\n\n## 4.4 CSS Variables 建议\n\n```css\n:root {\n  --pv-black: #000000;\n  --pv-neutral-975: #050505;\n  --pv-neutral-950: #0a0a0a;\n  --pv-neutral-900: #111111;\n  --pv-neutral-850: #171717;\n\n  --pv-white-a92: rgba(255,255,255,.92);\n  --pv-white-a72: rgba(255,255,255,.72);\n  --pv-white-a56: rgba(255,255,255,.56);\n  --pv-white-a40: rgba(255,255,255,.40);\n  --pv-white-a20: rgba(255,255,255,.20);\n  --pv-white-a12: rgba(255,255,255,.12);\n  --pv-white-a08: rgba(255,255,255,.08);\n\n  --pv-bg-canvas: var(--pv-neutral-975);\n  --pv-bg-surface: var(--pv-neutral-950);\n  --pv-bg-raised: var(--pv-neutral-900);\n  --pv-text-primary: var(--pv-white-a92);\n  --pv-text-secondary: var(--pv-white-a72);\n  --pv-text-muted: var(--pv-white-a56);\n  --pv-border-default: var(--pv-white-a12);\n\n  --pv-error: #ff5a5f;\n  --pv-success: #54d17a;\n  --pv-warning: #ffc857;\n\n  --pv-space-1: 4px;\n  --pv-space-2: 8px;\n  --pv-space-3: 12px;\n  --pv-space-4: 16px;\n  --pv-space-6: 24px;\n  --pv-space-8: 32px;\n  --pv-space-12: 48px;\n  --pv-space-16: 64px;\n  --pv-space-24: 96px;\n\n  --pv-radius-sm: 8px;\n  --pv-radius-md: 12px;\n  --pv-radius-lg: 16px;\n  --pv-radius-xl: 20px;\n  --pv-radius-full: 999px;\n\n  --pv-control-sm: 32px;\n  --pv-control-md: 40px;\n  --pv-control-lg: 48px;\n\n  --pv-motion-fast: 120ms;\n  --pv-motion-normal: 180ms;\n  --pv-motion-slow: 280ms;\n  --pv-ease-out: cubic-bezier(.16,1,.3,1);\n}\n```\n\n## 4.5 Fluid Type\n\n```css\n.hero-title {\n  font-size: clamp(2.75rem, 6vw, 4.5rem);\n  line-height: 1.05;\n  letter-spacing: -0.035em;\n  font-weight: 600;\n}\n\n.section-title {\n  font-size: clamp(2rem, 4vw, 3rem);\n  line-height: 1.15;\n  letter-spacing: -0.025em;\n  font-weight: 600;\n}\n```\n\n## 4.6 React Component API 建议\n\n```tsx\n<Button variant=\"primary\" size=\"lg\">Play Now</Button>\n\n<CategoryTabs\n  value={category}\n  items={['all','games','stories','characters','live']}\n  onValueChange={setCategory}\n/>\n\n<WorldCard\n  layout=\"landscape\"\n  kind=\"game\"\n  title=\"ZERO MARK\"\n  coverUrl={cover}\n  href={href}\n/>\n\n<FeedbackState\n  kind=\"error\"\n  title=\"Failed to load content\"\n  description=\"Failed to fetch\"\n  primaryAction={{ label: 'Retry', onClick: retry }}\n/>\n\n<LiveViewport\n  sessionState=\"ready\"\n  inputMode=\"keyboard\"\n  hud=\"visible\"\n  onPromptSubmit={sendPrompt}\n/>\n```\n\n## 4.7 推荐目录结构\n\n```text\nsrc/\n  app/\n    home/\n    discover/\n    generate/\n    world/[id]/\n    end/\n  components/\n    actions/\n    navigation/\n    cards/\n    feedback/\n    live/\n  patterns/\n    gallery/\n    session/\n  styles/\n    tokens.css\n    typography.css\n    globals.css\n  lib/\n    session-machine/\n    media/\n    analytics/\n  stories/\n```\n\n## 4.8 Tailwind 映射（可选）\n\n若项目使用 Tailwind，不要重新发明另一套 token。让 Tailwind 读取同一 CSS variable：\n\n```ts\n// tailwind.config.ts (示意)\nexport default {\n  theme: {\n    extend: {\n      colors: {\n        canvas: 'var(--pv-bg-canvas)',\n        surface: 'var(--pv-bg-surface)',\n        primary: 'var(--pv-text-primary)',\n        secondary: 'var(--pv-text-secondary)',\n        line: 'var(--pv-border-default)',\n      },\n      borderRadius: {\n        pv: 'var(--pv-radius-md)',\n        'pv-lg': 'var(--pv-radius-lg)',\n      }\n    }\n  }\n}\n```\n\n## 4.9 Playground / Storybook 结构\n\n```text\nPlayground\n├─ Foundations\n│  ├─ Colors\n│  ├─ Typography\n│  ├─ Spacing\n│  ├─ Radius\n│  └─ Motion\n├─ Actions\n│  ├─ Button Matrix\n│  └─ Focus/Keyboard\n├─ Navigation\n│  ├─ Tabs\n│  └─ Header/Footer\n├─ Cards\n│  ├─ WorldCard Matrix\n│  ├─ Long Titles\n│  └─ Missing Media\n├─ Feedback\n│  ├─ Loading\n│  ├─ Empty\n│  ├─ Error\n│  ├─ Offline\n│  └─ Ended\n├─ Live\n│  ├─ Preparing\n│  ├─ Connecting\n│  ├─ Ready\n│  ├─ Buffering\n│  ├─ Reconnecting\n│  ├─ Error\n│  └─ Touch Mode\n└─ Responsive\n   ├─ 390\n   ├─ 768\n   ├─ 1024\n   └─ 1440\n```\n\n## 4.10 Playground 必测 Cases\n\n### WorldCard\n- 5 字短标题\n- 40+ 字长标题\n- 无 creator\n- 图片加载失败\n- 视频 preview 不可播放\n- Live badge\n- 键盘 focus\n\n### Gallery\n- 0 items\n- 1 item\n- 7 items\n- 50 items\n- API 500\n- Timeout\n- Retry success\n- Filter 快速切换造成竞态\n\n### PromptComposer\n- 空输入\n- 单行\n- 5 行\n- 超长 1000+ chars\n- IME 中文输入中 Enter\n- Sending\n- Server rejected\n- Offline/reconnect\n\n### LiveViewport\n- 首次连接慢\n- Buffer 0.5s / 3s / 10s\n- Reconnect\n- Session ended\n- Fatal error\n- Fullscreen\n- 键盘切到输入框后的 WASD 冲突\n\n## 4.11 视觉回归策略\n\n- Playwright/Chromatic 对 Foundation + Components 做固定快照。\n- Live 视频本身不做像素级回归；对 HUD/Chrome 使用 mock poster + 固定 session state。\n- 每个 breakpoint 至少保留：390 / 768 / 1024 / 1440。\n- WorldCard 用稳定本地 fixture，不直接依赖线上随机封面。\n\n## 4.12 从 Figma 到代码的交付标准\n\n每个组件必须具备：\n\n1. Figma 主组件 + Variants。\n2. Variables 绑定。\n3. 最小/最大尺寸说明。\n4. 文本溢出说明。\n5. 状态矩阵。\n6. Keyboard/Focus 行为。\n7. Responsive 行为。\n8. Code prop mapping。\n9. Playground/Storybook story。\n10. QA 验收项。\n\n## 4.13 下一轮直接采样时的覆盖清单\n\n若后续能直接在浏览器开发者环境读取站点，应覆盖并替换 [APPROX]：\n\n- `document.fonts`：真实字体文件/weight。\n- 全局 CSS variable。\n- Hero/Section/Card 的 computed font-size / line-height / letter-spacing。\n- 所有 Button 高度、padding、radius。\n- Grid `gap` / `minmax` / max-width。\n- Header 高度。\n- WorldCard aspect-ratio。\n- Hover transform / transition-duration。\n- Footer spacing。\n- Desktop 1440、Laptop 1280、Tablet 768、Mobile 390 四个 viewport。\n- Live HUD 的绝对定位、安全区、PromptComposer max-width。\n- `prefers-reduced-motion` 是否存在。\n- Focus-visible 是否存在。\n- Error/Toast aria-live。\n";
+window.DSA_NEIGH={"prev":{"id":"X-026","title":"Notion AI"},"next":{"id":"X-028","title":"Storytailor Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

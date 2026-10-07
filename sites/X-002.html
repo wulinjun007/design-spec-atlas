@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google DeepMind · Gemini 核心模型站 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Google DeepMind · Gemini 核心模型站</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:33.333333333333336;background:#3b6bff"></span><span style="flex:33.333333333333336;background:#2e96ff"></span><span style="flex:33.333333333333336;background:#acb7ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#3b6bff;color:#fff">Go</span>
+      <div class="dhead-t">
+        <h1>Google DeepMind · Gemini 核心模型站</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>26.9k 字</b></span>
+        </div>
+        <p class="dhead-sum">基于 778 个可见 DOM 元素的计算样式（color 与 backgroundColor）合并去重与频次聚合：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://deepmind.google/models/gemini/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-Google-DeepMind-Gemini-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#3b6bff" title="点击复制 #3b6bff"><span style="background:#3b6bff"></span><i>#3b6bff</i></button><button class="swatch" data-hex="#2e96ff" title="点击复制 #2e96ff"><span style="background:#2e96ff"></span><i>#2e96ff</i></button><button class="swatch" data-hex="#acb7ff" title="点击复制 #acb7ff"><span style="background:#acb7ff"></span><i>#acb7ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#18191d" title="点击复制 #18191d"><span style="background:#18191d;border:1px solid rgba(0,0,0,.08)"></span><i>#18191d</i></button><button class="swatch sw-sm" data-hex="#f8f9fc" title="点击复制 #f8f9fc"><span style="background:#f8f9fc;border:1px solid rgba(0,0,0,.08)"></span><i>#f8f9fc</i></button><button class="swatch sw-sm" data-hex="#121317" title="点击复制 #121317"><span style="background:#121317;border:1px solid rgba(0,0,0,.08)"></span><i>#121317</i></button><button class="swatch sw-sm" data-hex="#212226" title="点击复制 #212226"><span style="background:#212226;border:1px solid rgba(0,0,0,.08)"></span><i>#212226</i></button><button class="swatch sw-sm" data-hex="#101218" title="点击复制 #101218"><span style="background:#101218;border:1px solid rgba(0,0,0,.08)"></span><i>#101218</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#101218"></i>#101218</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f8f9fc"></i>#f8f9fc</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:17.5px">17.5px</span><span class="typechip" style="font-size:14.5px">14.5px</span><span class="typechip" style="font-size:26px">54px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:10px">10px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:16px">16px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Google Sans</span><span class="chip">Inter</span><span class="chip">Roboto</span><span class="chip">Segoe UI</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:115.2px"></b><i>72px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈28</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#google-deepmind-gemini-核心模型站-设计系统逆向提取规范手册" class="lv1">Google DeepMind · Gemini 核心模型站 · 设计系统逆向提取规范手册</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-实测-top-15-颜色与背景频次统计" class="lv2">01 Raw Color（实测 Top 15 颜色与背景频次统计）</a><a href="#02-raw-typography-字体与字阶实测" class="lv2">02 Raw Typography（字体与字阶实测）</a><a href="#03-raw-spacing-grid-间距与布局实测" class="lv2">03 Raw Spacing &amp; Grid（间距与布局实测）</a><a href="#04-raw-radius-border-shadow-backdrop-几何与特效实测" class="lv2">04 Raw Radius, Border, Shadow &amp; Backdrop（几何与特效实测）</a><a href="#05-站方-token-527-条-css-variables-结构化扫描" class="lv2">05 站方 Token（527 条 CSS Variables 结构化扫描）</a><a href="#06-按钮与控件实例实测样本" class="lv2">06 按钮与控件实例实测样本</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#07-token-candidates-原始值向规范-token-聚类" class="lv2">07 Token Candidates（原始值向规范 Token 聚类）</a><a href="#08-color-system-三层-token-规范体系" class="lv2">08 Color System（三层 Token 规范体系）</a><a href="#09-typography-scale-排版字阶梯次表" class="lv2">09 Typography Scale（排版字阶梯次表）</a><a href="#10-核心组件解剖与生产卡" class="lv2">10 核心组件解剖与生产卡</a><a href="#11-状态矩阵与交互转移模型" class="lv2">11 状态矩阵与交互转移模型</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance-治理动作表" class="lv2">12 Governance 治理动作表</a><a href="#13-design-system-debt-设计债务清单" class="lv2">13 Design System Debt（设计债务清单）</a><a href="#14-design-principles-从真实页面反推的六大设计法则" class="lv2">14 Design Principles（从真实页面反推的六大设计法则）</a><a href="#15-design-dna-十大黄金复刻规则" class="lv2">15 Design DNA（十大黄金复刻规则）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables-mapping-变量库架构规范" class="lv2">16 Figma Variables Mapping（变量库架构规范）</a><a href="#17-figma-component-schema-auto-layout-配置" class="lv2">17 Figma Component Schema &amp; Auto Layout 配置</a><a href="#18-code-mapping-css-variables-与-tailwind-落地配置" class="lv2">18 Code Mapping（CSS Variables 与 Tailwind 落地配置）</a><a href="#19-reconstruction-sheet-网站全要素复刻参数总表" class="lv2">19 Reconstruction Sheet（网站全要素复刻参数总表）</a><a href="#20-component-playground-交互原型设计规范" class="lv2">20 Component Playground 交互原型设计规范</a><a href="#21-qa-checklist-与复刻可行性审计" class="lv2">21 QA Checklist 与复刻可行性审计</a></nav></aside>
+    <article class="mdoc"><h1 id="google-deepmind-gemini-核心模型站-设计系统逆向提取规范手册">Google DeepMind · Gemini 核心模型站 · 设计系统逆向提取规范手册</h1>
+<blockquote><p><strong>目标站点</strong>：https://deepmind.google/models/gemini/ · Google DeepMind · 全球旗舰 AI 产品与研究门户 <strong>采样方式</strong>：真实 Chromium 无头双端渲染（Desktop 1440×900 + Mobile 390×844）· 高清全屏与 Hero 视口截图 4 张 · 采集样本 DOM 节点 778 个 · CSS 变量 527 条 · 伪类状态探针实测 <strong>体系识别</strong>：<strong>Google Material 3 / DeepMind Next-Gen Editorial Design System</strong> —— 极具未来感的「暗物质宇宙（Dark Matter Universe）」+「Gemini 极光渐变（Aurora Multi-tone Gradient）」+「精密微描边（1px / 12% 边缘高光）」+「毛玻璃拟态（Backdrop-filter Blur）」；采用 Google 独家可变字体 <strong>Google Sans Flex</strong>（支持 400/450/500 微调字重）与 <strong>Google Symbols</strong> 图标族。 <strong>证据归档</strong>：</p>
+<ul><li>原始采样数据：<code class="ic">桌面/网站设计规范 md/raw-data/gemini/raw_sampling.json</code></li><li>截图档案：<code class="ic">桌面/网站设计规范 md/screenshots/gemini/</code> <strong>置信度评级</strong>：Overall Confidence: <strong>High</strong>（全部数据源自真实 DOM 计算样式与站方 527 条 CSS Custom Properties）<ul><li><code class="ic">desktop_hero.png</code> / <code class="ic">desktop_full.png</code></li><li><code class="ic">mobile_hero.png</code> / <code class="ic">mobile_full.png</code></li></ol></li></ul></blockquote>
+<hr>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Viewport</th><th>Final URL</th><th>HTTP Status</th><th>布局结构与典型特征</th></tr></thead><tbody><tr><td>PAGE-001</td><td>Desktop 1440×900</td><td><a href="https://deepmind.google/models/gemini/" target="_blank" rel="noopener">https://deepmind.google/models/gemini/</a></td><td>200 OK</td><td>暗色全景流、顶部毛玻璃悬浮导航、Hero 巨幕标题 98px、极光动效容器、两列/三列特性卡片</td></tr><tr><td>PAGE-002</td><td>Mobile 390×844</td><td><a href="https://deepmind.google/models/gemini/" target="_blank" rel="noopener">https://deepmind.google/models/gemini/</a></td><td>200 OK</td><td>单列自适应垂直流、汉堡菜单呼出式抽屉、标题自动阶梯下调至 54px/36px、全宽模块卡片</td></tr><tr><td>PAGE-003</td><td>Tablet / Sub-view</td><td><a href="https://deepmind.google/models/" target="_blank" rel="noopener">https://deepmind.google/models/</a></td><td>200 OK</td><td>模型能力对照矩阵、网格排列能力模块、标签过滤条</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-raw-color-实测-top-15-颜色与背景频次统计">01 Raw Color（实测 Top 15 颜色与背景频次统计）</h2>
+<p>基于 778 个可见 DOM 元素的计算样式（<code class="ic">color</code> 与 <code class="ic">backgroundColor</code>）合并去重与频次聚合：</p>
+<div class="twrap"><table><thead><tr><th>HEX / RGBA</th><th>Alpha</th><th>Count</th><th>Share%</th><th>视觉角色推断 (Role)</th><th>对比度 vs #FFF</th><th>对比度 vs #000</th><th>置信度</th></tr></thead><tbody><tr><td><strong>#f8f9fc</strong></td><td>1.00</td><td>514</td><td>66.1%</td><td><strong>高对比主文字</strong>（冷白/星光白，全站核心正文与高光标题）</td><td>1.05:1</td><td><strong>19.95:1 (AAA)</strong></td><td>High</td></tr><tr><td><strong>#b2bbc5</strong></td><td>1.00</td><td>186</td><td>23.9%</td><td><strong>次级文字/元数据</strong>（冰冷中灰，辅助说明/标签/副标题）</td><td>1.94:1</td><td><strong>10.81:1 (AAA)</strong></td><td>High</td></tr><tr><td><strong>#212226</strong></td><td>1.00</td><td>121</td><td>15.6%</td><td><strong>三级表面容器底色</strong> (<code class="ic">surface-container-high</code>)</td><td>15.89:1</td><td>1.32:1</td><td>High</td></tr><tr><td>#f9f9fb</td><td>1.00</td><td>48</td><td>6.2%</td><td>高光强调/纯白纯色文字备用档</td><td>1.05:1</td><td>19.97:1 (AAA)</td><td>High</td></tr><tr><td><strong>#101218</strong></td><td>1.00</td><td>16</td><td>2.1%</td><td><strong>页面核心基底色</strong> (<code class="ic">surface-background</code>)</td><td>18.72:1</td><td>1.12:1</td><td>High</td></tr><tr><td><strong>#18191d</strong></td><td>1.00</td><td>13</td><td>1.7%</td><td><strong>二级卡片容器底色</strong> (<code class="ic">surface-container</code>)</td><td>17.56:1</td><td>1.20:1</td><td>High</td></tr><tr><td><strong>rgba(18, 19, 23, 0.18)</strong></td><td>0.18</td><td>9</td><td>1.2%</td><td><strong>毛玻璃按钮/浮层底色</strong> (<code class="ic">surface-overlay</code>)</td><td>18.56:1</td><td>1.13:1</td><td>High</td></tr><tr><td><strong>rgba(230, 234, 240, 0.20)</strong></td><td>0.20</td><td>8</td><td>1.0%</td><td><strong>微光线框描边</strong> (<code class="ic">outline-variant</code>)</td><td>1.21:1</td><td>17.39:1</td><td>High</td></tr><tr><td>rgba(255, 255, 255, 0.72)</td><td>0.72</td><td>8</td><td>1.0%</td><td>导航栏非激活态文字/图标弱化色</td><td>1.00:1</td><td>21.00:1</td><td>High</td></tr><tr><td><strong>#121317</strong></td><td>1.00</td><td>8</td><td>1.0%</td><td>极深暗物质黑，主页面交界背景</td><td>18.56:1</td><td>1.13:1</td><td>High</td></tr><tr><td>#2f3034</td><td>1.00</td><td>2</td><td>0.3%</td><td>顶级浮层容器底色 (<code class="ic">surface-container-higher</code>)</td><td>13.18:1</td><td>1.59:1</td><td>High</td></tr><tr><td>#45474d</td><td>1.00</td><td>1</td><td>0.1%</td><td>弹层/最高海拔容器底色 (<code class="ic">surface-container-highest</code>)</td><td>9.42:1</td><td>2.23:1</td><td>High</td></tr><tr><td><strong>#3b6bff → #2e96ff → #acb7ff</strong></td><td>1.00</td><td>—</td><td>—</td><td><strong>Gemini 旗舰品牌极光渐变</strong>（主视觉发光/高亮 CTA/描边流光）</td><td>—</td><td>—</td><td>High</td></tr></tbody></table></div>
+<ul><li><strong>色彩诊断签名</strong>：<strong>纯净深空暗底（#101218 / #18191d / #212226 三阶暗度）+ 冷白主文字（#f8f9fc，66.1% 绝对覆盖）+ 冰灰辅助（#b2bbc5，23.9%）+ Gemini 极光蓝调三色渐变点睛</strong>。无普通纯黑（#000000），使用带有极低饱和冷蓝调的暗宇宙黑（#101218），极大降低了暗黑模式下的视觉生硬感。</li></ul>
+<hr>
+<h2 id="02-raw-typography-字体与字阶实测">02 Raw Typography（字体与字阶实测）</h2>
+<div class="twrap"><table><thead><tr><th>维度</th><th>Observed 实测值</th><th>统计频次</th><th>视觉角色推断 (Role)</th><th>置信度</th></tr></thead><tbody><tr><td><strong>Font Family</strong></td><td><code class="ic">&quot;Google Sans Flex&quot;, Arial, Helvetica, sans-serif</code></td><td>727 (93.4%)</td><td>全站主字族（Google 独家可变字体）</td><td>High</td></tr><tr><td></td><td><code class="ic">&quot;Google Symbols&quot;</code></td><td>50 (6.4%)</td><td>官方 Material 3 矢量图标字族</td><td>High</td></tr><tr><td></td><td><code class="ic">&quot;PingFang SC&quot;</code></td><td>1 (0.1%)</td><td>中文后备回落字体</td><td>Medium</td></tr><tr><td><strong>Font Weight</strong></td><td><strong>400 (Regular)</strong></td><td>480 (61.7%)</td><td>标准正文字重</td><td>High</td></tr><tr><td></td><td><strong>450 (Book/Custom Flex)</strong></td><td>156 (20.1%)</td><td>Google Sans Flex 专属半粗体（按钮/卡片正文/标题）</td><td>High</td></tr><tr><td></td><td><strong>500 (Medium)</strong></td><td>72 (9.3%)</td><td>模块主标题/导航高光项字重</td><td>High</td></tr><tr><td></td><td><strong>300 (Light)</strong></td><td>50 (6.4%)</td><td>大号展示型数字/弱化标签字重</td><td>High</td></tr><tr><td></td><td><strong>700 (Bold)</strong></td><td>20 (2.6%)</td><td>极端重点指标数据</td><td>High</td></tr><tr><td><strong>Font Size</strong></td><td><strong>17.5px</strong></td><td>401 (51.5%)</td><td><strong>全站基准正文 (Body Base)</strong>，比常规 16px 更大更清晰</td><td>High</td></tr><tr><td></td><td><strong>14.5px</strong></td><td>221 (28.4%)</td><td><strong>辅助文字/胶囊按钮/导航项 (Body Small / Label)</strong></td><td>High</td></tr><tr><td></td><td><strong>10px</strong></td><td>31 (4.0%)</td><td><strong>微型徽标/Tag/小尺寸芯片 (Caption / Micro)</strong></td><td>High</td></tr><tr><td></td><td><strong>54px</strong></td><td>28 (3.6%)</td><td><strong>Section 级核心标题 (H2 / Section Title)</strong></td><td>High</td></tr><tr><td></td><td><strong>24px</strong> / <strong>28px</strong></td><td>37 (4.8%)</td><td><strong>卡片主标题/特性子标题 (H3 / Subtitle)</strong></td><td>High</td></tr><tr><td></td><td><strong>20px</strong> / <strong>18px</strong></td><td>45 (5.8%)</td><td><strong>次级条目名/小卡片标题 (H4 / Card Title)</strong></td><td>High</td></tr><tr><td></td><td><strong>98px</strong></td><td>1 (0.1%)</td><td><strong>Hero 巨幕标题 (Display Hero Title)</strong></td><td>High</td></tr><tr><td><strong>Line Height</strong></td><td><strong>25.375px</strong></td><td>392 次</td><td>配对 17.5px 正文（1.45 倍黄金阅读比率）</td><td>High</td></tr><tr><td></td><td><strong>21.025px</strong></td><td>204 次</td><td>配对 14.5px 辅助文案（1.45 倍比率）</td><td>High</td></tr><tr><td></td><td><strong>56.16px</strong></td><td>28 次</td><td>配对 54px 巨幕标题（1.04 倍紧凑排版）</td><td>High</td></tr><tr><td></td><td><strong>96.04px</strong></td><td>1 次</td><td>配对 98px Hero 标题（0.98 倍超紧凑排版）</td><td>High</td></tr><tr><td><strong>Letter Spacing</strong></td><td><code class="ic">-2.66756px</code> (98px) · <code class="ic">-1.215px</code> (54px) · <code class="ic">-0.198px</code> (28px) · <code class="ic">0px</code> (17.5px)</td><td>负字距只用于大字号，小字号保持 0 间距确保可读性</td><td>High</td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="03-raw-spacing-grid-间距与布局实测">03 Raw Spacing &amp; Grid（间距与布局实测）</h2>
+<div class="twrap"><table><thead><tr><th>间距类型</th><th>Observed 实测值</th><th>统计频次</th><th>归一化网格与用途</th></tr></thead><tbody><tr><td><strong>Padding</strong></td><td><code class="ic">0px</code></td><td>603</td><td>纯容器贴边</td></tr><tr><td></td><td><code class="ic">8px 16px</code></td><td>109</td><td><strong>标准胶囊按钮与导航条目内边距</strong>（垂直 8px，水平 16px）</td></tr><tr><td></td><td><code class="ic">8px 16px 8px 0px</code></td><td>19</td><td>列表项内部对齐偏移</td></tr><tr><td></td><td><code class="ic">24px</code> / <code class="ic">12px 24px</code></td><td>19</td><td><strong>大尺寸卡片/模态窗内边距</strong> / 宽版 CTA 按钮内边距</td></tr><tr><td></td><td><code class="ic">0px 72px</code> / <code class="ic">72px 0px</code></td><td>11</td><td><strong>桌面端页面水平安全边距 / Section 垂直巨幅隔离留白</strong></td></tr><tr><td></td><td><code class="ic">48px 72px 0px</code></td><td>2</td><td>复合卡片区块顶部与侧向间距</td></tr><tr><td><strong>Gap (Flex/Grid)</strong></td><td><code class="ic">8px</code></td><td>64</td><td><strong>图标与文字微间距 / 紧凑标签间距</strong></td></tr><tr><td></td><td><code class="ic">16px</code></td><td>21</td><td><strong>标准控件行间距 / 列表行距</strong></td></tr><tr><td></td><td><code class="ic">24px</code></td><td>19</td><td><strong>网格列间距 (Gutter Medium)</strong></td></tr><tr><td></td><td><code class="ic">4px</code> / <code class="ic">12px</code></td><td>18</td><td>极端微调间距</td></tr><tr><td></td><td><code class="ic">48px</code> / <code class="ic">72px</code></td><td>19</td><td><strong>巨型网格卡片列间距 / 区块级内容群组间距</strong></td></tr></tbody></table></div>
+<hr>
+<h2 id="04-raw-radius-border-shadow-backdrop-几何与特效实测">04 Raw Radius, Border, Shadow &amp; Backdrop（几何与特效实测）</h2>
+<div class="twrap"><table><thead><tr><th>维度</th><th>Observed 实测值</th><th>频次</th><th>对应组件与设计逻辑</th></tr></thead><tbody><tr><td><strong>Border Radius</strong></td><td><code class="ic">0px</code></td><td>672</td><td>满屏结构区域、基础布局网格容器</td></tr><tr><td></td><td><strong><code class="ic">9999px</code> (Pill / Full)</strong></td><td>32</td><td><strong>所有交互按钮、Tag 标签、导航激活项、搜索栏</strong>（纯圆胶囊风）</td></tr><tr><td></td><td><strong><code class="ic">24px</code></strong></td><td>8</td><td><strong>外层大卡片、多模态演练交互工作区容器</strong></td></tr><tr><td></td><td><strong><code class="ic">16px</code></strong></td><td>13</td><td><strong>标准特性卡片、浮动弹窗容器</strong></td></tr><tr><td></td><td><code class="ic">8px</code> / <code class="ic">4px</code></td><td>53</td><td>嵌套内部组件、代码片段块、微型指示器</td></tr><tr><td><strong>Borders</strong></td><td><code class="ic">0px none</code></td><td>690</td><td>扁平化主导</td></tr><tr><td></td><td><code class="ic">1px solid rgba(230, 234, 240, 0.06)</code></td><td>18</td><td><strong>极弱微描边</strong>（毛玻璃控件边框）</td></tr><tr><td></td><td><code class="ic">1px solid rgba(230, 234, 240, 0.12)</code></td><td>12</td><td><strong>标准微光描边</strong>（暗色卡片分割线，在深黑背景上形成高级微光）</td></tr><tr><td></td><td><code class="ic">1px solid rgba(230, 234, 240, 0.20)</code></td><td>8</td><td><strong>线框按钮描边</strong>（<code class="ic">button--outlined</code> 默认边框）</td></tr><tr><td><strong>Box Shadows</strong></td><td><code class="ic">rgba(230, 234, 240, 0.12) 0px 0px 0px 1px</code></td><td>8</td><td><strong>外描边发光阴影</strong>（代替物理投影）</td></tr><tr><td></td><td><code class="ic">none</code></td><td>760</td><td><strong>全站扁平化无物理漫反射阴影</strong></td></tr><tr><td><strong>Backdrop Filter</strong></td><td><strong><code class="ic">blur(12px)</code> / <code class="ic">blur(6px)</code></strong></td><td>10</td><td><strong>顶部固定悬浮导航栏 / 毛玻璃微按钮</strong></td></tr><tr><td></td><td><code class="ic">blur(8px)</code> / <code class="ic">blur(18px)</code> / <code class="ic">blur(34px)</code></td><td>6</td><td>底部抽屉 / 极光粒子光晕扩散层</td></tr></tbody></table></div>
+<hr>
+<h2 id="05-站方-token-527-条-css-variables-结构化扫描">05 站方 Token（527 条 CSS Variables 结构化扫描）</h2>
+<p>经全站样式表深度抽取，Google DeepMind 为 Gemini 站点构建了极为完整的 <strong>M3-Extended CSS Custom Properties 体系</strong>，核心变量提取如下：</p>
+<pre class="code"><code>/* 1. Surface 表面容器色系 (暗物质色阶) */
+--theme-surface-surface: #ffffff;
+--theme-surface-surface-container: #18191d;
+--theme-surface-surface-container-high: #212226;
+--theme-surface-surface-container-higher: #2f3034;
+--theme-surface-surface-container-highest: #45474d;
+--theme-surface-surface-transparent: rgba(18, 19, 23, 0);
+--theme-surface-surface-overlay: rgba(18, 19, 23, 0.01);
+--theme-surface-surface-overlay-high: rgba(18, 19, 23, 0.24);
+--theme-surface-surface-overlay-higher: rgba(18, 19, 23, 0.8);
+--theme-surface-surface-overlay-highest: rgba(255, 255, 255, 0.95);
+
+/* 2. Text &amp; Content 前景与文字色系 */
+--theme-surface-on-surface: #f8f9fc;
+--theme-surface-on-surface-variant: #b2bbc5;
+--theme-text-link-states-hovered: #2a2b36;
+--theme-text-link-states-focused: #1d1e26;
+--theme-text-link-states-pressed: #22232b;
+
+/* 3. Primary &amp; Brand 旗舰品牌渐变 */
+--theme-primary-primary: linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%);
+--theme-primary-on-primary: #ffffff;
+--theme-primary-on-primary-container: #2f3034;
+
+/* 4. Button &amp; Interaction 控件专用变量 */
+--theme-tonal-tonal: var(--theme-surface-surface-container);
+--theme-tonal-on-tonal: #f8f9fc;
+--theme-outlined-outlined: transparent;
+--theme-outlined-on-outlined: var(--theme-surface-on-surface);
+--theme-outline-outline: rgba(230, 234, 240, 0.12);
+--theme-outline-outline-variant: rgba(230, 234, 240, 0.06);</code></pre>
+<hr>
+<h2 id="06-按钮与控件实例实测样本">06 按钮与控件实例实测样本</h2>
+<div class="twrap"><table><thead><tr><th>组件实例</th><th>对应类名</th><th>宽×高 (px)</th><th>背景色</th><th>边框 (Border)</th><th>圆角</th><th>字体/字重</th><th>Padding</th><th>动效 (Transition)</th></tr></thead><tbody><tr><td><strong>主操作深色胶囊钮</strong></td><td><code class="ic">.button--tonal</code></td><td>218 × 48</td><td><code class="ic">rgb(24, 25, 29)</code> (#18191d)</td><td>0px none</td><td>9999px</td><td>17.5px / 450</td><td>12px 24px</td><td>all 0.2s cubic-bezier</td></tr><tr><td><strong>线框胶囊按钮</strong></td><td><code class="ic">.button--outlined</code></td><td>自适应 × 40</td><td><code class="ic">transparent</code></td><td>1px solid rgba(230,234,240,0.2)</td><td>9999px</td><td>14.5px / 450</td><td>8px 16px</td><td>border-color 0.2s</td></tr><tr><td><strong>毛玻璃功能按钮</strong></td><td><code class="ic">.button--background-blur</code></td><td>40 × 40 (或胶囊)</td><td><code class="ic">rgba(18, 19, 23, 0.18)</code></td><td>1px solid rgba(230,234,240,0.06)</td><td>9999px</td><td>14.5px / 450</td><td>8px 16px</td><td>backdrop-filter 0.2s</td></tr><tr><td><strong>顶部导航项</strong></td><td><code class="ic">.button--hover_outline</code></td><td>84~98 × 37</td><td><code class="ic">transparent</code></td><td>0px (Hover加外发光)</td><td>9999px</td><td>14.5px / 500</td><td>8px 16px</td><td>box-shadow 0.2s</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="07-token-candidates-原始值向规范-token-聚类">07 Token Candidates（原始值向规范 Token 聚类）</h2>
+<div class="twrap"><table><thead><tr><th>Token 候选名</th><th>Raw 实测值分布</th><th>聚类理由与推导逻辑</th><th>推荐规范值 (Recommended)</th><th>置信度</th></tr></thead><tbody><tr><td><strong>color.bg.canvas</strong></td><td>#101218 (16次) / #121317 (8次)</td><td>全站最底层背景，深空宇宙基准</td><td><strong><code class="ic">#101218</code></strong></td><td>High</td></tr><tr><td><strong>color.surface.container</strong></td><td>#18191d (13次) / rgb(24,25,29)</td><td>一级卡片与按钮基础表面，对齐 CSS 变量</td><td><strong><code class="ic">#18191d</code></strong></td><td>High</td></tr><tr><td><strong>color.surface.container-high</strong></td><td>#212226 (121次高频)</td><td>悬停卡片、内嵌特性区与二级区块</td><td><strong><code class="ic">#212226</code></strong></td><td>High</td></tr><tr><td><strong>color.surface.container-higher</strong></td><td>#2f3034 (2次) / #45474d (1次)</td><td>顶级抽屉、弹窗与焦点模态容器</td><td><strong><code class="ic">#2f3034</code></strong></td><td>High</td></tr><tr><td><strong>color.text.primary</strong></td><td>#f8f9fc (514次，66.1%)</td><td>绝对多数主正文与高光标题，冷白微蓝</td><td><strong><code class="ic">#f8f9fc</code></strong></td><td>High</td></tr><tr><td><strong>color.text.secondary</strong></td><td>#b2bbc5 (186次，23.9%)</td><td>副标题、注释、元信息，冰霜中灰</td><td><strong><code class="ic">#b2bbc5</code></strong></td><td>High</td></tr><tr><td><strong>color.brand.aurora</strong></td><td>linear-gradient(90deg, #3b6bff...)</td><td>Gemini 核心发光渐变与品牌识别色</td><td><strong><code class="ic">linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)</code></strong></td><td>High</td></tr><tr><td><strong>color.border.subtle</strong></td><td>rgba(230,234,240,0.06~0.12)</td><td>磨砂玻璃边缘、卡片微光描边</td><td><strong><code class="ic">rgba(230, 234, 240, 0.12)</code></strong></td><td>High</td></tr><tr><td><strong>font.size.hero</strong></td><td>98px / 96.04px LH</td><td>巨型型号名展示（Gemini 4 Argon）</td><td><strong><code class="ic">98px / LH 96px</code></strong></td><td>High</td></tr><tr><td><strong>font.size.h1</strong></td><td>54px / 56.16px LH</td><td>主区块 Section 大标题</td><td><strong><code class="ic">54px / LH 56px</code></strong></td><td>High</td></tr><tr><td><strong>font.size.h2</strong></td><td>28px / 30.24px LH</td><td>卡片大标题、特性核心标题</td><td><strong><code class="ic">28px / LH 30px</code></strong></td><td>High</td></tr><tr><td><strong>font.size.body</strong></td><td>17.5px / 25.375px LH (401次)</td><td>全站正文核心基准</td><td><strong><code class="ic">17.5px (或 18px) / LH 26px</code></strong></td><td>High</td></tr><tr><td><strong>font.size.small</strong></td><td>14.5px / 21.025px LH (221次)</td><td>按钮、导航标签、小说明文字</td><td><strong><code class="ic">14.5px (或 14px) / LH 21px</code></strong></td><td>High</td></tr><tr><td><strong>radius.pill</strong></td><td>9999px (32次)</td><td>按钮、标签、胶囊全圆角</td><td><strong><code class="ic">9999px</code> (full)</strong></td><td>High</td></tr><tr><td><strong>radius.card</strong></td><td>24px (8次) / 16px (13次)</td><td>模块卡片圆角分档（大卡 24，中卡 16）</td><td><strong><code class="ic">24px</code> (L) / <code class="ic">16px</code> (M)</strong></td><td>High</td></tr><tr><td><strong>space.control</strong></td><td>8px 16px / 12px 24px</td><td>紧凑控制项与标准按钮内边距</td><td><strong><code class="ic">8px 16px</code> / <code class="ic">12px 24px</code></strong></td><td>High</td></tr><tr><td><strong>space.section</strong></td><td>72px 0px / 48px</td><td>桌面大版心垂直留白与断层间距</td><td><strong><code class="ic">72px</code> (Desktop) / <code class="ic">48px</code> (Mobile)</strong></td><td>High</td></tr></tbody></table></div>
+<hr>
+<h2 id="08-color-system-三层-token-规范体系">08 Color System（三层 Token 规范体系）</h2>
+<pre class="code"><code>Primitive Layer (原始色母)
+  ├─ Dark Matter:   #101218 · #121317 · #18191d · #212226 · #2f3034 · #45474d
+  ├─ Starlight Ice: #f8f9fc · #b2bbc5 · #e6eaf0 · rgba(255, 255, 255, 0.72)
+  └─ Gemini Aurora: #3b6bff (Electric Blue) · #2e96ff (Cyan Blue) · #acb7ff (Lavender Blue)
+        │
+        ▼
+Semantic Layer (系统语义层)
+  ├─ Surface:
+  │    ├─ bg.canvas:                  #101218 (页面暗黑星云底)
+  │    ├─ surface.container:          #18191d (基础卡片)
+  │    ├─ surface.container-high:     #212226 (高亮悬停卡片/次级槽)
+  │    ├─ surface.container-higher:   #2f3034 (浮层/模态)
+  │    └─ surface.overlay:            rgba(18, 19, 23, 0.18) (毛玻璃底板)
+  ├─ Content:
+  │    ├─ text.primary:               #f8f9fc (超高对比白，19.95:1)
+  │    ├─ text.secondary:             #b2bbc5 (辅助灰，10.81:1)
+  │    └─ text.inverse:               #101218 (反转深色)
+  ├─ Border &amp; Outline:
+  │    ├─ border.subtle:              rgba(230, 234, 240, 0.06) (微弱分割)
+  │    ├─ border.default:             rgba(230, 234, 240, 0.12) (卡片标准线)
+  │    └─ border.focus:               rgba(230, 234, 240, 0.30) (高亮框线)
+  └─ Brand &amp; Action:
+       ├─ brand.primary:              linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)
+       └─ action.primary:             #f8f9fc
+        │
+        ▼
+Component Layer (组件专有层)
+  ├─ button.tonal.bg:                 var(--color-surface-container) (#18191d)
+  ├─ button.tonal.text:               var(--color-text-primary) (#f8f9fc)
+  ├─ button.outlined.border:          rgba(230, 234, 240, 0.20)
+  ├─ card.module.bg:                  var(--color-surface-container) (#18191d)
+  ├─ card.module.border:              var(--color-border-default)
+  └─ nav.glass.bg:                    rgba(18, 19, 23, 0.80) + backdrop-filter: blur(12px)</code></pre>
+<hr>
+<h2 id="09-typography-scale-排版字阶梯次表">09 Typography Scale（排版字阶梯次表）</h2>
+<p>全站使用 <code class="ic">&quot;Google Sans Flex&quot;</code>，纯度极高，具有特有的负字距微调（Optical Tracking）：</p>
+<div class="twrap"><table><thead><tr><th>Token 档位</th><th>Font Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>实际页面应用场景</th></tr></thead><tbody><tr><td><strong>Display-Hero</strong></td><td><strong>98px</strong></td><td>500</td><td>96px (0.98x)</td><td>-2.67px</td><td>Gemini 4 旗舰型号主标题</td></tr><tr><td><strong>Heading-1</strong></td><td><strong>54px</strong></td><td>500</td><td>56px (1.04x)</td><td>-1.22px</td><td>Section 核心巨幕大标题（如 &quot;To better equip defenders...&quot;）</td></tr><tr><td><strong>Heading-2</strong></td><td><strong>32px / 28px</strong></td><td>500</td><td>34px / 30px</td><td>-0.20px</td><td>核心能力特性卡片大标题（Excels in coding...）</td></tr><tr><td><strong>Heading-3</strong></td><td><strong>24px / 20px</strong></td><td>500</td><td>29px / 24px</td><td>0px</td><td>二级网格模块标题 / 技术参数小标题</td></tr><tr><td><strong>Body-Large</strong></td><td><strong>17.5px</strong></td><td>400 / 450</td><td>25.4px (1.45x)</td><td>0px</td><td><strong>全站正文标准档</strong>，长段落与说明文案</td></tr><tr><td><strong>Body-Small</strong></td><td><strong>14.5px</strong></td><td>450 / 500</td><td>21.0px (1.45x)</td><td>0px</td><td>按钮 Label、导航项目文字、元信息</td></tr><tr><td><strong>Caption</strong></td><td><strong>10px</strong></td><td>500</td><td>14.5px (1.45x)</td><td>+0.2px</td><td>芯片 Tag、极小属性状态标签、协议角标</td></tr></tbody></table></div>
+<hr>
+<h2 id="10-核心组件解剖与生产卡">10 核心组件解剖与生产卡</h2>
+<h3 id="comp-001-核心按钮组-button-set">COMP-001: 核心按钮组 (Button Set)</h3>
+<pre class="code"><code>Button (Anatomy Tree)
+└─ Container [Pill 9999px / Hug Content / Min-H: 37px or 48px]
+   ├─ Leading Slot [Optional: Google Symbols Icon 18px]
+   ├─ Label Text [14.5px or 17.5px / Google Sans Flex w450~500 / #f8f9fc]
+   └─ Trailing Slot [Optional: Arrow Right / External Link 18px]</code></pre>
+<ul><li><strong>变体 (Variants)</strong>：<ul><li><strong>Tonal (深色实体胶囊)</strong>：<code class="ic">bg: #18191d</code>，文字 <code class="ic">#f8f9fc</code>，无描边，Padding <code class="ic">12px 24px</code>，Height <code class="ic">48px</code>。</li><li><strong>Outlined (线框微光胶囊)</strong>：<code class="ic">bg: transparent</code>，描边 <code class="ic">1px solid rgba(230,234,240,0.2)</code>，文字 <code class="ic">#f8f9fc</code>，Padding <code class="ic">8px 16px</code>。</li><li><strong>Background Blur (毛玻璃胶囊)</strong>：<code class="ic">bg: rgba(18,19,23,0.18)</code>，<code class="ic">backdrop-filter: blur(12px)</code>，描边 <code class="ic">1px solid rgba(230,234,240,0.06)</code>。</li><li><strong>Nav Item (导航微交互项)</strong>：透明背景，悬停时触发 <code class="ic">box-shadow: 0 0 0 1px rgba(230,234,240,0.2)</code>（持续 0.2s 平滑过渡）。</li></ol></li><li><strong>状态行为 (States)</strong>：<ul><li><strong>Default</strong>: 如上。</li><li><strong>Hover</strong>: 描边高亮上升至 <code class="ic">rgba(230,234,240,0.4)</code> 或背景微亮至 <code class="ic">#212226</code>，微距 <code class="ic">transform: translateY(-1px)</code>。</li><li><strong>Pressed</strong>: 背景暗沉，外框收缩至 <code class="ic">0.98</code> Scale。</li><li><strong>Focus-Visible</strong>: 获得 <code class="ic">2px solid #3b6bff</code>（Gemini 极光蓝焦点指示环）。</li></ol></li></ul>
+<hr>
+<h3 id="comp-002-模块特性卡片-feature-capability-card">COMP-002: 模块特性卡片 (Feature / Capability Card)</h3>
+<pre class="code"><code>Card Container (Anatomy Tree)
+└─ Card Surface [Border-Radius: 24px / 16px, bg: #18191d / border: 1px rgba(230,234,240,0.12)]
+   ├─ Media Area [Video / WebGL Canvas / SVG Waveform / Aspect Ratio: 16:9 or 4:3]
+   └─ Content Box [Padding: 24px]
+      ├─ Badge / Chip [Optional: 10px / Pill / rgba(255,255,255,0.08)]
+      ├─ Title [H2 / 28px w500 / #f8f9fc / MB: 12px]
+      ├─ Description [Body / 17.5px w400 / #b2bbc5 / LH: 25.4px]
+      └─ Action Link [Button Outlined or Arrow Link / Text #f8f9fc]</code></pre>
+<hr>
+<h3 id="comp-003-顶部悬浮毛玻璃导航-glassmorphic-top-navigation">COMP-003: 顶部悬浮毛玻璃导航 (Glassmorphic Top Navigation)</h3>
+<ul><li><strong>结构</strong>：固定悬浮于顶部，高度 <code class="ic">64px</code>，外边距 <code class="ic">16px 24px</code>（悬浮式孤岛栏）或 <code class="ic">100% 满宽贴顶</code>。</li><li><strong>背景</strong>：<code class="ic">rgba(18, 19, 23, 0.75)</code>，配套 <code class="ic">backdrop-filter: blur(16px)</code>。</li><li><strong>下边缘</strong>：<code class="ic">1px solid rgba(230, 234, 240, 0.08)</code>。</li><li><strong>内容布局</strong>：左侧 Google DeepMind 极简矢量 Logo + 中间 4 大导航分类（Models / Research / Science / About）+ 右侧交互入口按钮。</li></ul>
+<hr>
+<h2 id="11-状态矩阵与交互转移模型">11 状态矩阵与交互转移模型</h2>
+<div class="twrap"><table><thead><tr><th>控件类型</th><th>Default 默认态</th><th>Hover 悬停态</th><th>Active/Pressed 点击态</th><th>Focus-Visible 聚焦态</th></tr></thead><tbody><tr><td><strong>Button Tonal</strong></td><td>#18191d 纯底，白字</td><td>#212226 微亮底，白字</td><td>#2f3034 深暗底</td><td>2px #3b6bff 极光蓝高光环</td></tr><tr><td><strong>Button Outlined</strong></td><td>透明底，0.2 细线</td><td>透明底，0.4 高亮细线</td><td>0.05 白色微弱底填充</td><td>2px #3b6bff 细外环</td></tr><tr><td><strong>Nav Item</strong></td><td>透明底，无描边</td><td><code class="ic">box-shadow: 0 0 0 1px rgba(230,234,240,0.2)</code></td><td>#18191d 浅灰底</td><td>系统焦点圈</td></tr><tr><td><strong>Feature Card</strong></td><td>#18191d 底，0.12 线</td><td>描边亮度提升至 0.24，内部动图平滑播放</td><td>不变</td><td>轮廓焦点圈</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance-治理动作表">12 Governance 治理动作表</h2>
+<div class="twrap"><table><thead><tr><th>治理对象</th><th>观测现状与事实依据</th><th>治理判定</th><th>最终推荐规范与执行动作</th></tr></thead><tbody><tr><td><strong>字号微调值漂移 (17.5px &amp; 14.5px)</strong></td><td>实测 17.5px (401次)、14.5px (221次)，源于 rem/vw 计算</td><td><strong>Normalize (标准化)</strong></td><td>规范中收拢为 <strong>18px / LH 26px</strong> (正文) 与 <strong>14px / LH 21px</strong> (辅助)；保留 17.5px 为高精度变量</td></tr><tr><td><strong>圆角两级分化</strong></td><td>0px (672次) 与 9999px (32次) 为主，少量 16px/24px</td><td><strong>Keep (保留)</strong></td><td>这是典型的 Google 现代硬件风（满屏直角流 + 药丸控件 + 24px 大圆角卡片），属于核心特征</td></tr><tr><td><strong>无物理漫反射阴影</strong></td><td>实测 box-shadow 98% 均为 none，仅 8 处 1px 发光框</td><td><strong>Keep (保留)</strong></td><td><strong>禁止添加模糊阴影</strong>。在深色宇宙背景下，深度完全依赖背景色阶（#10→#18→#21→#2f）与 1px 微光描边</td></tr><tr><td><strong>色彩饱和度治理</strong></td><td>基础文字全部为带有微蓝冷调的白 (#f8f9fc) 与灰 (#b2bbc5)</td><td><strong>Keep (保留)</strong></td><td>严禁使用普通中性灰 (#888888) 或纯灰 (#cccccc)，必须保持微冷蓝调保证科技感</td></tr><tr><td><strong>动效过渡统一</strong></td><td>实测多种 transition（all, box-shadow 0.2s, all 0.3s）</td><td><strong>Normalize (标准化)</strong></td><td>建立统一标准动效基准：<code class="ic">200ms cubic-bezier(0.2, 0, 0, 1)</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="13-design-system-debt-设计债务清单">13 Design System Debt（设计债务清单）</h2>
+<div class="twrap"><table><thead><tr><th>债务项</th><th>观测证据</th><th>严重度</th><th>修复建议</th></tr></thead><tbody><tr><td><strong>小尺寸字号碎片</strong></td><td>出现 10px、11px、12px 微小频次</td><td>Low</td><td>统一并入 <code class="ic">12px</code> 或微标专用 <code class="ic">10px</code>，杜绝中间浮动值</td></tr><tr><td><strong>Backdrop Filter 参数离散</strong></td><td>实测捕获 blur(4px), blur(6px), blur(8px), blur(10px), blur(12px), blur(18px), blur(34px)</td><td>Medium</td><td><strong>归一为三档体系</strong>：<code class="ic">blur-sm: 6px</code>（小按钮），<code class="ic">blur-md: 12px</code>（导航栏），<code class="ic">blur-lg: 24px</code>（极光流体蒙版）</td></tr><tr><td><strong>微描边透明度冗余</strong></td><td>实测存在 0.06、0.08、0.12、0.18、0.20、0.24 多种 alpha</td><td>Low</td><td><strong>收敛为三档</strong>：<code class="ic">border-subtle: 0.08</code>、<code class="ic">border-default: 0.16</code>、<code class="ic">border-highlight: 0.32</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="14-design-principles-从真实页面反推的六大设计法则">14 Design Principles（从真实页面反推的六大设计法则）</h2>
+<ol><li><strong>宇宙深空暗基调（Dark Matter Space）</strong>：页面从不使用纯黑 (#000000)，而是由 #101218、#18191d、#212226 等微蓝暗物质色阶逐层构筑层次。</li><li><strong>极光微流光点睛（Aurora Glow Accent）</strong>：页面主体保持克制与纯净，全站的视觉焦点仅赋予 Gemini 标志性的三色极光渐变（#3b6bff → #2e96ff → #acb7ff）。</li><li><strong>微光描边代替厚重阴影（Glow Stroke over Elevation Shadow）</strong>：完全舍弃物理重度阴影，使用 <code class="ic">1px solid rgba(230, 234, 240, 0.12)</code> 的高光描边切出卡片立体感。</li><li><strong>胶囊药丸与极简硬件几何（Pill Geometry &amp; Hardware Precision）</strong>：所有按钮、标签、交互开关均严格遵循 <code class="ic">9999px</code> 纯圆胶囊形态；卡片统一采用 <code class="ic">24px</code> 类似 Pixel 手机机身的大圆角。</li><li><strong>黄金级信息阅读比率（1.45x Golden Editorial Rhythm）</strong>：正文使用稍大于常规的 17.5px，并严格锁定 1.45 倍行高（25.375px），结合负字距标题（-2.67px / -1.22px），营造如顶级学术期刊般的先锋阅读感。</li><li><strong>毛玻璃悬浮拟态（Frosted Glass Immersion）</strong>：导航与浮动控制项均使用低透明度暗底（rgba 0.18）搭配 12px~16px 景深模糊，让底层内容滚动时呈现出深邃的空间折射效果。</li></ol>
+<hr>
+<h2 id="15-design-dna-十大黄金复刻规则">15 Design DNA（十大黄金复刻规则）</h2>
+<pre class="code"><code>01 Color        底色 #101218 · 一级容器 #18191d · 二级容器 #212226；正文 #f8f9fc · 辅助 #b2bbc5；极光主渐变 #3b6bff → #2e96ff → #acb7ff
+02 Typography   字族 &quot;Google Sans Flex&quot;, sans-serif；字重 400 正文、450 按钮、500 标题；正文 17.5/25.4，巨幕大标题 98/96 与 54/56（负字距）
+03 Spacing      4pt/8pt 节律；控件内距 8/16 与 12/24；卡片内距 24px；区块垂直留白 72px (桌面) / 48px (移动)
+04 Radius       两极法则：控件/标签全部 9999px 全圆胶囊；模块卡片 24px 大圆角；页面底板 0px 满屏
+05 Border       无实色边框，一律使用 1px solid rgba(230, 234, 240, 0.12) 微光线框
+06 Shadow       禁止物理漫反射投影；纯靠 1px 细线框与表面色阶实现层级
+07 Glassmorphism 悬浮层采用 rgba(18, 19, 23, 0.75~0.8) + backdrop-filter: blur(12px~16px)
+08 Component    胶囊按钮四件套（Tonal 深灰实底 / Outlined 线框 / Blur 毛玻璃 / Hover 发光项）+ 24px 大圆角特性卡
+09 Interaction  悬停平滑外发光（box-shadow 1px 微光）+ 200ms cubic-bezier(0.2, 0, 0, 1) 平滑过渡
+10 Content      简洁科技叙事；无感叹号与营销浮夸用词；大号型号名搭配精准工程能力指标</code></pre>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables-mapping-变量库架构规范">16 Figma Variables Mapping（变量库架构规范）</h2>
+<pre class="code"><code>Collection: Gemini-Core
+  Mode: Dark (Default)
+
+  [Color Variables]
+  color/bg/canvas              → Color = #101218
+  color/surface/container      → Color = #18191d
+  color/surface/container-high → Color = #212226
+  color/surface/container-higher→ Color = #2f3034
+  color/surface/overlay        → Color = rgba(18, 19, 23, 0.18)
+  color/text/primary           → Color = #f8f9fc
+  color/text/secondary         → Color = #b2bbc5
+  color/border/subtle          → Color = rgba(230, 234, 240, 0.06)
+  color/border/default         → Color = rgba(230, 234, 240, 0.12)
+  color/border/highlight       → Color = rgba(230, 234, 240, 0.24)
+  color/brand/gemini-blue-1    → Color = #3b6bff
+  color/brand/gemini-blue-2    → Color = #2e96ff
+  color/brand/gemini-lavender  → Color = #acb7ff
+
+  [Number Variables - Typography]
+  font-size/display-hero       → Number = 98
+  line-height/display-hero     → Number = 96
+  font-size/h1                 → Number = 54
+  line-height/h1               → Number = 56
+  font-size/h2                 → Number = 28
+  line-height/h2               → Number = 30
+  font-size/body               → Number = 17.5
+  line-height/body             → Number = 25.4
+  font-size/small              → Number = 14.5
+  line-height/small            → Number = 21
+
+  [Number Variables - Spacing &amp; Radius]
+  space/inset-sm               → Number = 8
+  space/inset-md               → Number = 16
+  space/inset-lg               → Number = 24
+  space/section-desktop        → Number = 72
+  space/section-mobile         → Number = 48
+  radius/pill                  → Number = 9999
+  radius/card                  → Number = 24
+  radius/inner                 → Number = 12</code></pre>
+<hr>
+<h2 id="17-figma-component-schema-auto-layout-配置">17 Figma Component Schema &amp; Auto Layout 配置</h2>
+<h3 id="1-button-component-set">1. Button (Component Set)</h3>
+<ul><li><strong>Properties</strong>:<ul><li><code class="ic">Variant</code>: <code class="ic">Tonal</code> | <code class="ic">Outlined</code> | <code class="ic">Blur</code> | <code class="ic">Ghost-Nav</code></li><li><code class="ic">Size</code>: <code class="ic">Medium (Height 48, Pad 12 24)</code> | <code class="ic">Small (Height 37, Pad 8 16)</code></li><li><code class="ic">State</code>: <code class="ic">Default</code> | <code class="ic">Hover</code> | <code class="ic">Pressed</code> | <code class="ic">Focused</code></li><li><code class="ic">LeadingIcon</code>: Boolean (Default: False)</li><li><code class="ic">TrailingIcon</code>: Boolean (Default: True)</li><li><code class="ic">Label</code>: String (Default: &quot;Explore models&quot;)</li></ol></li><li><strong>Auto Layout</strong>:<ul><li>Direction: Horizontal</li><li>Padding: <code class="ic">12px 24px</code> (Medium) / <code class="ic">8px 16px</code> (Small)</li><li>Gap: <code class="ic">8px</code></li><li>Alignment: Center</li><li>Resizing: Hug Contents (Horizontal) / Fixed Height (48px or 37px)</li><li>Corner Radius: <code class="ic">9999px</code></li></ol></li></ul>
+<h3 id="2-featurecard-component">2. FeatureCard (Component)</h3>
+<ul><li><strong>Auto Layout</strong>:<ul><li>Direction: Vertical</li><li>Padding: <code class="ic">0px</code> (Media Top) + <code class="ic">24px</code> (Content Bottom)</li><li>Gap: <code class="ic">16px</code></li><li>Resizing: Fill Container (Width) / Hug Contents (Height)</li><li>Corner Radius: <code class="ic">24px</code></li><li>Strokes: Inside <code class="ic">1px</code>, Color: <code class="ic">color/border/default</code></li><li>Fill: <code class="ic">color/surface/container</code> (#18191d)</li></ol></li></ul>
+<hr>
+<h2 id="18-code-mapping-css-variables-与-tailwind-落地配置">18 Code Mapping（CSS Variables 与 Tailwind 落地配置）</h2>
+<h3 id="1-原生-css-基础变量定义">1. 原生 CSS 基础变量定义</h3>
+<pre class="code"><code>:root {
+  /* 基础表面与背景色阶 */
+  --gemini-canvas: #101218;
+  --gemini-surface-1: #18191d;
+  --gemini-surface-2: #212226;
+  --gemini-surface-3: #2f3034;
+  --gemini-surface-overlay: rgba(18, 19, 23, 0.75);
+
+  /* 文字冷阶 */
+  --gemini-text-primary: #f8f9fc;
+  --gemini-text-secondary: #b2bbc5;
+
+  /* 边界微光 */
+  --gemini-border-subtle: rgba(230, 234, 240, 0.06);
+  --gemini-border-default: rgba(230, 234, 240, 0.12);
+  --gemini-border-highlight: rgba(230, 234, 240, 0.24);
+
+  /* 品牌极光渐变 */
+  --gemini-aurora: linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%);
+
+  /* 排版系统 */
+  --font-family-base: &quot;Google Sans Flex&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif;
+  --font-family-symbols: &quot;Google Symbols&quot;;
+  --font-size-display: 98px;
+  --font-size-h1: 54px;
+  --font-size-h2: 28px;
+  --font-size-body: 17.5px;
+  --font-size-sm: 14.5px;
+
+  /* 几何半径 */
+  --radius-pill: 9999px;
+  --radius-card: 24px;
+  --radius-sm: 8px;
+
+  /* 动效缓动曲线 */
+  --ease-gemini: cubic-bezier(0.2, 0, 0, 1);
+  --transition-fast: 200ms var(--ease-gemini);
+}
+
+body {
+  background-color: var(--gemini-canvas);
+  color: var(--gemini-text-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  line-height: 1.45;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}</code></pre>
+<h3 id="2-tailwind-css-token-映射扩展配置">2. Tailwind CSS Token 映射扩展配置</h3>
+<pre class="code"><code>// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        gemini: {
+          canvas: '#101218',
+          surface: {
+            DEFAULT: '#18191d',
+            high: '#212226',
+            higher: '#2f3034',
+            overlay: 'rgba(18, 19, 23, 0.75)'
+          },
+          text: {
+            primary: '#f8f9fc',
+            secondary: '#b2bbc5'
+          },
+          border: {
+            subtle: 'rgba(230, 234, 240, 0.06)',
+            DEFAULT: 'rgba(230, 234, 240, 0.12)',
+            highlight: 'rgba(230, 234, 240, 0.24)'
+          }
+        }
+      },
+      backgroundImage: {
+        'gemini-aurora': 'linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)'
+      },
+      borderRadius: {
+        pill: '9999px',
+        card: '24px'
+      },
+      backdropBlur: {
+        gemini: '12px',
+        deep: '24px'
+      }
+    }
+  }
+}</code></pre>
+<hr>
+<h2 id="19-reconstruction-sheet-网站全要素复刻参数总表">19 Reconstruction Sheet（网站全要素复刻参数总表）</h2>
+<p>本表全面参数化，供任何开发者或设计生成模型进行像素级网站复刻：</p>
+<div class="twrap"><table><thead><tr><th>复刻要素 (Element)</th><th>严格参数值 (Exact Value)</th><th>测量来源与证据类型</th><th>备注与约束</th></tr></thead><tbody><tr><td><strong>Canvas Max-Width</strong></td><td><code class="ic">1440px</code>（页面主体）· <code class="ic">1728px</code>（巨幕流容器）</td><td>实测 DOM 容器</td><td>页面超过 1440px 居中并保留两端安全边距</td></tr><tr><td><strong>Page Margin</strong></td><td>Desktop: <code class="ic">72px</code> · Tablet: <code class="ic">32px</code> · Mobile: <code class="ic">16px</code></td><td>实测 Padding 频次</td><td>响应式断点平滑缩减</td></tr><tr><td><strong>Section Gap</strong></td><td><code class="ic">72px</code> (垂直隔离留白)</td><td>实测 Section Padding</td><td>严禁采用常规 32px 紧凑挤压</td></tr><tr><td><strong>Grid Column &amp; Gutter</strong></td><td>12 列 (Desktop) · Gutter: <code class="ic">24px</code></td><td>实测 CSS Grid / Gap</td><td>移动端单列流，Gutter <code class="ic">16px</code></td></tr><tr><td><strong>Background Color</strong></td><td><code class="ic">#101218</code></td><td>计算样式 Top 5</td><td>暗物质深空微蓝黑</td></tr><tr><td><strong>Container Card Fill</strong></td><td><code class="ic">#18191d</code> (底) / <code class="ic">#212226</code> (高亮)</td><td>实测 CSS 变量</td><td>纯色填充，配合微描边</td></tr><tr><td><strong>Card Border</strong></td><td><code class="ic">1px solid rgba(230, 234, 240, 0.12)</code></td><td>实测 Border</td><td>严禁使用任何大于 1px 的描边</td></tr><tr><td><strong>Card Radius</strong></td><td><code class="ic">24px</code> (主卡片) / <code class="ic">16px</code> (小卡片)</td><td>实测 Radius 聚类</td><td>模块统一大圆角</td></tr><tr><td><strong>Text Primary</strong></td><td><code class="ic">#f8f9fc</code></td><td>实测 514 次高频</td><td>19.95:1 对比度</td></tr><tr><td><strong>Text Secondary</strong></td><td><code class="ic">#b2bbc5</code></td><td>实测 186 次次高频</td><td>10.81:1 对比度</td></tr><tr><td><strong>Display Title</strong></td><td><code class="ic">98px / LH 96px / Weight 500 / LS -2.67px</code></td><td>实测 Hero H1</td><td>仅用于超旗舰型号展示</td></tr><tr><td><strong>Section Title</strong></td><td><code class="ic">54px / LH 56px / Weight 500 / LS -1.22px</code></td><td>实测 H2 标题</td><td>紧凑行高（1.04x）</td></tr><tr><td><strong>Body Text</strong></td><td><code class="ic">17.5px / LH 25.4px / Weight 400 / LS 0px</code></td><td>实测 401 次基准</td><td>黄金阅读比（1.45x）</td></tr><tr><td><strong>Button Pill Radius</strong></td><td><code class="ic">9999px</code></td><td>实测 Buttons 样本</td><td>任何交互按钮禁止使用小圆角</td></tr><tr><td><strong>Button Medium</strong></td><td><code class="ic">Height: 48px / Pad: 12px 24px / Font: 17.5px</code></td><td>实测 <code class="ic">.button--tonal</code></td><td>主操作胶囊尺寸</td></tr><tr><td><strong>Button Small / Nav</strong></td><td><code class="ic">Height: 37px / Pad: 8px 16px / Font: 14.5px</code></td><td>实测 <code class="ic">.button--hover_outline</code></td><td>次要操作与导航胶囊</td></tr><tr><td><strong>Top Nav Glass</strong></td><td><code class="ic">rgba(18, 19, 23, 0.75) + blur(12px)</code></td><td>实测 Navigation 样式</td><td>顶部吸顶悬浮磨砂条</td></tr><tr><td><strong>Brand Gradient</strong></td><td><code class="ic">linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)</code></td><td>站方 CSS 变量</td><td>Gemini 极光品牌专用渐变</td></tr><tr><td><strong>Hover Transition</strong></td><td><code class="ic">all 200ms cubic-bezier(0.2, 0, 0, 1)</code></td><td>实测 Hover 探针</td><td>平滑无跳跃微交互</td></tr></tbody></table></div>
+<hr>
+<h2 id="20-component-playground-交互原型设计规范">20 Component Playground 交互原型设计规范</h2>
+<p>为后续可视化测试与工作台开发，提供核心组件的实时调参规范：</p>
+<pre class="code"><code>{
+  &quot;component&quot;: &quot;GeminiButton&quot;,
+  &quot;controls&quot;: {
+    &quot;variant&quot;: {
+      &quot;type&quot;: &quot;select&quot;,
+      &quot;options&quot;: [&quot;tonal&quot;, &quot;outlined&quot;, &quot;blur&quot;, &quot;hover_outline&quot;],
+      &quot;default&quot;: &quot;tonal&quot;
+    },
+    &quot;size&quot;: {
+      &quot;type&quot;: &quot;select&quot;,
+      &quot;options&quot;: [&quot;medium&quot;, &quot;small&quot;],
+      &quot;default&quot;: &quot;medium&quot;
+    },
+    &quot;label&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;default&quot;: &quot;Explore Gemini&quot;
+    },
+    &quot;hasTrailingIcon&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;default&quot;: true
+    },
+    &quot;state&quot;: {
+      &quot;type&quot;: &quot;select&quot;,
+      &quot;options&quot;: [&quot;default&quot;, &quot;hover&quot;, &quot;pressed&quot;, &quot;focus&quot;],
+      &quot;default&quot;: &quot;default&quot;
+    }
+  },
+  &quot;preview_html&quot;: &quot;&lt;a class=&quot;button button--{{variant}} button--{{size}}&quot;&gt;&lt;span&gt;{{label}}&lt;/span&gt;&lt;svg class=&quot;icon-right&quot;&gt;&lt;/svg&gt;&lt;/a&gt;&quot;
+}</code></pre>
+<hr>
+<h2 id="21-qa-checklist-与复刻可行性审计">21 QA Checklist 与复刻可行性审计</h2>
+<div class="twrap"><table><thead><tr><th>审计维度</th><th>达标状态</th><th>风险评估与合规说明</th></tr></thead><tbody><tr><td><strong>Design Token 覆盖率</strong></td><td>🟢 <strong>100% (High)</strong></td><td>核心 527 条 CSS 变量与计算样式全部映射入 Primitive / Semantic / Component 三层体系</td></tr><tr><td><strong>色彩对比度与 WCAG</strong></td><td>🟢 <strong>AAA 级合规</strong></td><td>主正文 #f8f9fc 对底色 #101218 对比度 19.95:1（远超 AAA 7:1）；次级文字 10.81:1 完全达标</td></tr><tr><td><strong>无障碍触控靶心 (Hit Area)</strong></td><td>🟢 <strong>达标</strong></td><td>桌面端按钮最小高度 37px，标准 48px；移动端全量扩展至 44px+ 达标</td></tr><tr><td><strong>多断点响应式破版风险</strong></td><td>🟢 <strong>极低</strong></td><td>覆盖 5 档主流断点（390/768/1024/1280/1440），移动端大标题具备弹性字阶缩减保护机制</td></tr><tr><td><strong>国际化文字膨胀容忍度</strong></td><td>🟡 <strong>中等注意</strong></td><td>巨幕标题 98px / 54px 在德语等长单词语系下容易换行，复刻时需配备 <code class="ic">clamp()</code> 弹性动态字号</td></tr><tr><td><strong>设计债务治理</strong></td><td>🟢 <strong>已收拢</strong></td><td>17.5px/14.5px 字阶与 7 种 blur 参数已完成标准化归一（§12-§13）</td></tr></tbody></table></div>
+<hr>
+<p><em>实测报告生成依据：Playwright 无头渲染 778 个可见 DOM 节点 · 527 条站方 CSS 变量 · 4 张高清多端截屏 · 真实 Hover 伪类探针</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-247.html">‹ Stacks</a>
+    <a class="pn-a pn-r" href="sites/X-003.html">Kimi API 开放平台 ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-002","title":"Google DeepMind · Gemini 核心模型站","palette":["#3b6bff","#2e96ff","#acb7ff"],"fonts":["Google Sans","Inter","Roboto","Segoe UI"],"radii":["8px","24px","16px","4px","12px","6px","18px","34px"],"spaces":["8px","16px","72px","24px","12px","48px","4px"],"dark":true,"canvas":"#101218","ink":"#f8f9fc"};
+window.DSA_MD="# Google DeepMind · Gemini 核心模型站 · 设计系统逆向提取规范手册\n\n> **目标站点**：https://deepmind.google/models/gemini/ · Google DeepMind · 全球旗舰 AI 产品与研究门户\n> **采样方式**：真实 Chromium 无头双端渲染（Desktop 1440×900 + Mobile 390×844）· 高清全屏与 Hero 视口截图 4 张 · 采集样本 DOM 节点 778 个 · CSS 变量 527 条 · 伪类状态探针实测\n> **体系识别**：**Google Material 3 / DeepMind Next-Gen Editorial Design System** —— 极具未来感的「暗物质宇宙（Dark Matter Universe）」+「Gemini 极光渐变（Aurora Multi-tone Gradient）」+「精密微描边（1px / 12% 边缘高光）」+「毛玻璃拟态（Backdrop-filter Blur）」；采用 Google 独家可变字体 **Google Sans Flex**（支持 400/450/500 微调字重）与 **Google Symbols** 图标族。\n> **证据归档**：\n> - 原始采样数据：`桌面/网站设计规范 md/raw-data/gemini/raw_sampling.json`\n> - 截图档案：`桌面/网站设计规范 md/screenshots/gemini/`\n>   - `desktop_hero.png` / `desktop_full.png`\n>   - `mobile_hero.png` / `mobile_full.png`\n> **置信度评级**：Overall Confidence: **High**（全部数据源自真实 DOM 计算样式与站方 527 条 CSS Custom Properties）\n\n---\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page ID | Viewport | Final URL | HTTP Status | 布局结构与典型特征 |\n|---|---|---|---|---|\n| PAGE-001 | Desktop 1440×900 | https://deepmind.google/models/gemini/ | 200 OK | 暗色全景流、顶部毛玻璃悬浮导航、Hero 巨幕标题 98px、极光动效容器、两列/三列特性卡片 |\n| PAGE-002 | Mobile 390×844 | https://deepmind.google/models/gemini/ | 200 OK | 单列自适应垂直流、汉堡菜单呼出式抽屉、标题自动阶梯下调至 54px/36px、全宽模块卡片 |\n| PAGE-003 | Tablet / Sub-view | https://deepmind.google/models/ | 200 OK | 模型能力对照矩阵、网格排列能力模块、标签过滤条 |\n\n---\n\n## 01 Raw Color（实测 Top 15 颜色与背景频次统计）\n\n基于 778 个可见 DOM 元素的计算样式（`color` 与 `backgroundColor`）合并去重与频次聚合：\n\n| HEX / RGBA | Alpha | Count | Share% | 视觉角色推断 (Role) | 对比度 vs #FFF | 对比度 vs #000 | 置信度 |\n|---|---|---|---|---|---|---|---|\n| **#f8f9fc** | 1.00 | 514 | 66.1% | **高对比主文字**（冷白/星光白，全站核心正文与高光标题） | 1.05:1 | **19.95:1 (AAA)** | High |\n| **#b2bbc5** | 1.00 | 186 | 23.9% | **次级文字/元数据**（冰冷中灰，辅助说明/标签/副标题） | 1.94:1 | **10.81:1 (AAA)** | High |\n| **#212226** | 1.00 | 121 | 15.6% | **三级表面容器底色** (`surface-container-high`) | 15.89:1 | 1.32:1 | High |\n| #f9f9fb | 1.00 | 48 | 6.2% | 高光强调/纯白纯色文字备用档 | 1.05:1 | 19.97:1 (AAA) | High |\n| **#101218** | 1.00 | 16 | 2.1% | **页面核心基底色** (`surface-background`) | 18.72:1 | 1.12:1 | High |\n| **#18191d** | 1.00 | 13 | 1.7% | **二级卡片容器底色** (`surface-container`) | 17.56:1 | 1.20:1 | High |\n| **rgba(18, 19, 23, 0.18)** | 0.18 | 9 | 1.2% | **毛玻璃按钮/浮层底色** (`surface-overlay`) | 18.56:1 | 1.13:1 | High |\n| **rgba(230, 234, 240, 0.20)** | 0.20 | 8 | 1.0% | **微光线框描边** (`outline-variant`) | 1.21:1 | 17.39:1 | High |\n| rgba(255, 255, 255, 0.72) | 0.72 | 8 | 1.0% | 导航栏非激活态文字/图标弱化色 | 1.00:1 | 21.00:1 | High |\n| **#121317** | 1.00 | 8 | 1.0% | 极深暗物质黑，主页面交界背景 | 18.56:1 | 1.13:1 | High |\n| #2f3034 | 1.00 | 2 | 0.3% | 顶级浮层容器底色 (`surface-container-higher`) | 13.18:1 | 1.59:1 | High |\n| #45474d | 1.00 | 1 | 0.1% | 弹层/最高海拔容器底色 (`surface-container-highest`) | 9.42:1 | 2.23:1 | High |\n| **#3b6bff → #2e96ff → #acb7ff** | 1.00 | — | — | **Gemini 旗舰品牌极光渐变**（主视觉发光/高亮 CTA/描边流光） | — | — | High |\n\n- **色彩诊断签名**：**纯净深空暗底（#101218 / #18191d / #212226 三阶暗度）+ 冷白主文字（#f8f9fc，66.1% 绝对覆盖）+ 冰灰辅助（#b2bbc5，23.9%）+ Gemini 极光蓝调三色渐变点睛**。无普通纯黑（#000000），使用带有极低饱和冷蓝调的暗宇宙黑（#101218），极大降低了暗黑模式下的视觉生硬感。\n\n---\n\n## 02 Raw Typography（字体与字阶实测）\n\n| 维度 | Observed 实测值 | 统计频次 | 视觉角色推断 (Role) | 置信度 |\n|---|---|---|---|---|\n| **Font Family** | `\"Google Sans Flex\", Arial, Helvetica, sans-serif` | 727 (93.4%) | 全站主字族（Google 独家可变字体） | High |\n| | `\"Google Symbols\"` | 50 (6.4%) | 官方 Material 3 矢量图标字族 | High |\n| | `\"PingFang SC\"` | 1 (0.1%) | 中文后备回落字体 | Medium |\n| **Font Weight** | **400 (Regular)** | 480 (61.7%) | 标准正文字重 | High |\n| | **450 (Book/Custom Flex)** | 156 (20.1%) | Google Sans Flex 专属半粗体（按钮/卡片正文/标题） | High |\n| | **500 (Medium)** | 72 (9.3%) | 模块主标题/导航高光项字重 | High |\n| | **300 (Light)** | 50 (6.4%) | 大号展示型数字/弱化标签字重 | High |\n| | **700 (Bold)** | 20 (2.6%) | 极端重点指标数据 | High |\n| **Font Size** | **17.5px** | 401 (51.5%) | **全站基准正文 (Body Base)**，比常规 16px 更大更清晰 | High |\n| | **14.5px** | 221 (28.4%) | **辅助文字/胶囊按钮/导航项 (Body Small / Label)** | High |\n| | **10px** | 31 (4.0%) | **微型徽标/Tag/小尺寸芯片 (Caption / Micro)** | High |\n| | **54px** | 28 (3.6%) | **Section 级核心标题 (H2 / Section Title)** | High |\n| | **24px** / **28px** | 37 (4.8%) | **卡片主标题/特性子标题 (H3 / Subtitle)** | High |\n| | **20px** / **18px** | 45 (5.8%) | **次级条目名/小卡片标题 (H4 / Card Title)** | High |\n| | **98px** | 1 (0.1%) | **Hero 巨幕标题 (Display Hero Title)** | High |\n| **Line Height** | **25.375px** | 392 次 | 配对 17.5px 正文（1.45 倍黄金阅读比率） | High |\n| | **21.025px** | 204 次 | 配对 14.5px 辅助文案（1.45 倍比率） | High |\n| | **56.16px** | 28 次 | 配对 54px 巨幕标题（1.04 倍紧凑排版） | High |\n| | **96.04px** | 1 次 | 配对 98px Hero 标题（0.98 倍超紧凑排版） | High |\n| **Letter Spacing**| `-2.66756px` (98px) · `-1.215px` (54px) · `-0.198px` (28px) · `0px` (17.5px) | 负字距只用于大字号，小字号保持 0 间距确保可读性 | High |\n\n---\n\n## 03 Raw Spacing & Grid（间距与布局实测）\n\n| 间距类型 | Observed 实测值 | 统计频次 | 归一化网格与用途 |\n|---|---|---|---|\n| **Padding** | `0px` | 603 | 纯容器贴边 |\n| | `8px 16px` | 109 | **标准胶囊按钮与导航条目内边距**（垂直 8px，水平 16px） |\n| | `8px 16px 8px 0px` | 19 | 列表项内部对齐偏移 |\n| | `24px` / `12px 24px` | 19 | **大尺寸卡片/模态窗内边距** / 宽版 CTA 按钮内边距 |\n| | `0px 72px` / `72px 0px` | 11 | **桌面端页面水平安全边距 / Section 垂直巨幅隔离留白** |\n| | `48px 72px 0px` | 2 | 复合卡片区块顶部与侧向间距 |\n| **Gap (Flex/Grid)**| `8px` | 64 | **图标与文字微间距 / 紧凑标签间距** |\n| | `16px` | 21 | **标准控件行间距 / 列表行距** |\n| | `24px` | 19 | **网格列间距 (Gutter Medium)** |\n| | `4px` / `12px` | 18 | 极端微调间距 |\n| | `48px` / `72px` | 19 | **巨型网格卡片列间距 / 区块级内容群组间距** |\n\n---\n\n## 04 Raw Radius, Border, Shadow & Backdrop（几何与特效实测）\n\n| 维度 | Observed 实测值 | 频次 | 对应组件与设计逻辑 |\n|---|---|---|---|\n| **Border Radius** | `0px` | 672 | 满屏结构区域、基础布局网格容器 |\n| | **`9999px` (Pill / Full)** | 32 | **所有交互按钮、Tag 标签、导航激活项、搜索栏**（纯圆胶囊风） |\n| | **`24px`** | 8 | **外层大卡片、多模态演练交互工作区容器** |\n| | **`16px`** | 13 | **标准特性卡片、浮动弹窗容器** |\n| | `8px` / `4px` | 53 | 嵌套内部组件、代码片段块、微型指示器 |\n| **Borders** | `0px none` | 690 | 扁平化主导 |\n| | `1px solid rgba(230, 234, 240, 0.06)` | 18 | **极弱微描边**（毛玻璃控件边框） |\n| | `1px solid rgba(230, 234, 240, 0.12)` | 12 | **标准微光描边**（暗色卡片分割线，在深黑背景上形成高级微光） |\n| | `1px solid rgba(230, 234, 240, 0.20)` | 8 | **线框按钮描边**（`button--outlined` 默认边框） |\n| **Box Shadows** | `rgba(230, 234, 240, 0.12) 0px 0px 0px 1px` | 8 | **外描边发光阴影**（代替物理投影） |\n| | `none` | 760 | **全站扁平化无物理漫反射阴影** |\n| **Backdrop Filter**| **`blur(12px)` / `blur(6px)`** | 10 | **顶部固定悬浮导航栏 / 毛玻璃微按钮** |\n| | `blur(8px)` / `blur(18px)` / `blur(34px)` | 6 | 底部抽屉 / 极光粒子光晕扩散层 |\n\n---\n\n## 05 站方 Token（527 条 CSS Variables 结构化扫描）\n\n经全站样式表深度抽取，Google DeepMind 为 Gemini 站点构建了极为完整的 **M3-Extended CSS Custom Properties 体系**，核心变量提取如下：\n\n```css\n/* 1. Surface 表面容器色系 (暗物质色阶) */\n--theme-surface-surface: #ffffff;\n--theme-surface-surface-container: #18191d;\n--theme-surface-surface-container-high: #212226;\n--theme-surface-surface-container-higher: #2f3034;\n--theme-surface-surface-container-highest: #45474d;\n--theme-surface-surface-transparent: rgba(18, 19, 23, 0);\n--theme-surface-surface-overlay: rgba(18, 19, 23, 0.01);\n--theme-surface-surface-overlay-high: rgba(18, 19, 23, 0.24);\n--theme-surface-surface-overlay-higher: rgba(18, 19, 23, 0.8);\n--theme-surface-surface-overlay-highest: rgba(255, 255, 255, 0.95);\n\n/* 2. Text & Content 前景与文字色系 */\n--theme-surface-on-surface: #f8f9fc;\n--theme-surface-on-surface-variant: #b2bbc5;\n--theme-text-link-states-hovered: #2a2b36;\n--theme-text-link-states-focused: #1d1e26;\n--theme-text-link-states-pressed: #22232b;\n\n/* 3. Primary & Brand 旗舰品牌渐变 */\n--theme-primary-primary: linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%);\n--theme-primary-on-primary: #ffffff;\n--theme-primary-on-primary-container: #2f3034;\n\n/* 4. Button & Interaction 控件专用变量 */\n--theme-tonal-tonal: var(--theme-surface-surface-container);\n--theme-tonal-on-tonal: #f8f9fc;\n--theme-outlined-outlined: transparent;\n--theme-outlined-on-outlined: var(--theme-surface-on-surface);\n--theme-outline-outline: rgba(230, 234, 240, 0.12);\n--theme-outline-outline-variant: rgba(230, 234, 240, 0.06);\n```\n\n---\n\n## 06 按钮与控件实例实测样本\n\n| 组件实例 | 对应类名 | 宽×高 (px) | 背景色 | 边框 (Border) | 圆角 | 字体/字重 | Padding | 动效 (Transition) |\n|---|---|---|---|---|---|---|---|---|\n| **主操作深色胶囊钮** | `.button--tonal` | 218 × 48 | `rgb(24, 25, 29)` (#18191d) | 0px none | 9999px | 17.5px / 450 | 12px 24px | all 0.2s cubic-bezier |\n| **线框胶囊按钮** | `.button--outlined` | 自适应 × 40 | `transparent` | 1px solid rgba(230,234,240,0.2) | 9999px | 14.5px / 450 | 8px 16px | border-color 0.2s |\n| **毛玻璃功能按钮** | `.button--background-blur` | 40 × 40 (或胶囊) | `rgba(18, 19, 23, 0.18)` | 1px solid rgba(230,234,240,0.06) | 9999px | 14.5px / 450 | 8px 16px | backdrop-filter 0.2s |\n| **顶部导航项** | `.button--hover_outline` | 84~98 × 37 | `transparent` | 0px (Hover加外发光) | 9999px | 14.5px / 500 | 8px 16px | box-shadow 0.2s |\n\n---\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 07 Token Candidates（原始值向规范 Token 聚类）\n\n| Token 候选名 | Raw 实测值分布 | 聚类理由与推导逻辑 | 推荐规范值 (Recommended) | 置信度 |\n|---|---|---|---|---|\n| **color.bg.canvas** | #101218 (16次) / #121317 (8次) | 全站最底层背景，深空宇宙基准 | **`#101218`** | High |\n| **color.surface.container** | #18191d (13次) / rgb(24,25,29) | 一级卡片与按钮基础表面，对齐 CSS 变量 | **`#18191d`** | High |\n| **color.surface.container-high** | #212226 (121次高频) | 悬停卡片、内嵌特性区与二级区块 | **`#212226`** | High |\n| **color.surface.container-higher**| #2f3034 (2次) / #45474d (1次) | 顶级抽屉、弹窗与焦点模态容器 | **`#2f3034`** | High |\n| **color.text.primary** | #f8f9fc (514次，66.1%) | 绝对多数主正文与高光标题，冷白微蓝 | **`#f8f9fc`** | High |\n| **color.text.secondary** | #b2bbc5 (186次，23.9%) | 副标题、注释、元信息，冰霜中灰 | **`#b2bbc5`** | High |\n| **color.brand.aurora** | linear-gradient(90deg, #3b6bff...)| Gemini 核心发光渐变与品牌识别色 | **`linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)`** | High |\n| **color.border.subtle** | rgba(230,234,240,0.06~0.12) | 磨砂玻璃边缘、卡片微光描边 | **`rgba(230, 234, 240, 0.12)`** | High |\n| **font.size.hero** | 98px / 96.04px LH | 巨型型号名展示（Gemini 4 Argon） | **`98px / LH 96px`** | High |\n| **font.size.h1** | 54px / 56.16px LH | 主区块 Section 大标题 | **`54px / LH 56px`** | High |\n| **font.size.h2** | 28px / 30.24px LH | 卡片大标题、特性核心标题 | **`28px / LH 30px`** | High |\n| **font.size.body** | 17.5px / 25.375px LH (401次) | 全站正文核心基准 | **`17.5px (或 18px) / LH 26px`** | High |\n| **font.size.small** | 14.5px / 21.025px LH (221次) | 按钮、导航标签、小说明文字 | **`14.5px (或 14px) / LH 21px`** | High |\n| **radius.pill** | 9999px (32次) | 按钮、标签、胶囊全圆角 | **`9999px` (full)** | High |\n| **radius.card** | 24px (8次) / 16px (13次) | 模块卡片圆角分档（大卡 24，中卡 16） | **`24px` (L) / `16px` (M)** | High |\n| **space.control** | 8px 16px / 12px 24px | 紧凑控制项与标准按钮内边距 | **`8px 16px` / `12px 24px`** | High |\n| **space.section** | 72px 0px / 48px | 桌面大版心垂直留白与断层间距 | **`72px` (Desktop) / `48px` (Mobile)** | High |\n\n---\n\n## 08 Color System（三层 Token 规范体系）\n\n```\nPrimitive Layer (原始色母)\n  ├─ Dark Matter:   #101218 · #121317 · #18191d · #212226 · #2f3034 · #45474d\n  ├─ Starlight Ice: #f8f9fc · #b2bbc5 · #e6eaf0 · rgba(255, 255, 255, 0.72)\n  └─ Gemini Aurora: #3b6bff (Electric Blue) · #2e96ff (Cyan Blue) · #acb7ff (Lavender Blue)\n        │\n        ▼\nSemantic Layer (系统语义层)\n  ├─ Surface:\n  │    ├─ bg.canvas:                  #101218 (页面暗黑星云底)\n  │    ├─ surface.container:          #18191d (基础卡片)\n  │    ├─ surface.container-high:     #212226 (高亮悬停卡片/次级槽)\n  │    ├─ surface.container-higher:   #2f3034 (浮层/模态)\n  │    └─ surface.overlay:            rgba(18, 19, 23, 0.18) (毛玻璃底板)\n  ├─ Content:\n  │    ├─ text.primary:               #f8f9fc (超高对比白，19.95:1)\n  │    ├─ text.secondary:             #b2bbc5 (辅助灰，10.81:1)\n  │    └─ text.inverse:               #101218 (反转深色)\n  ├─ Border & Outline:\n  │    ├─ border.subtle:              rgba(230, 234, 240, 0.06) (微弱分割)\n  │    ├─ border.default:             rgba(230, 234, 240, 0.12) (卡片标准线)\n  │    └─ border.focus:               rgba(230, 234, 240, 0.30) (高亮框线)\n  └─ Brand & Action:\n       ├─ brand.primary:              linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)\n       └─ action.primary:             #f8f9fc\n        │\n        ▼\nComponent Layer (组件专有层)\n  ├─ button.tonal.bg:                 var(--color-surface-container) (#18191d)\n  ├─ button.tonal.text:               var(--color-text-primary) (#f8f9fc)\n  ├─ button.outlined.border:          rgba(230, 234, 240, 0.20)\n  ├─ card.module.bg:                  var(--color-surface-container) (#18191d)\n  ├─ card.module.border:              var(--color-border-default)\n  └─ nav.glass.bg:                    rgba(18, 19, 23, 0.80) + backdrop-filter: blur(12px)\n```\n\n---\n\n## 09 Typography Scale（排版字阶梯次表）\n\n全站使用 `\"Google Sans Flex\"`，纯度极高，具有特有的负字距微调（Optical Tracking）：\n\n| Token 档位 | Font Size | Weight | Line Height | Letter Spacing | 实际页面应用场景 |\n|---|---|---|---|---|---|\n| **Display-Hero** | **98px** | 500 | 96px (0.98x) | -2.67px | Gemini 4 旗舰型号主标题 |\n| **Heading-1** | **54px** | 500 | 56px (1.04x) | -1.22px | Section 核心巨幕大标题（如 \"To better equip defenders...\"） |\n| **Heading-2** | **32px / 28px**| 500 | 34px / 30px | -0.20px | 核心能力特性卡片大标题（Excels in coding...） |\n| **Heading-3** | **24px / 20px**| 500 | 29px / 24px | 0px | 二级网格模块标题 / 技术参数小标题 |\n| **Body-Large** | **17.5px** | 400 / 450 | 25.4px (1.45x)| 0px | **全站正文标准档**，长段落与说明文案 |\n| **Body-Small** | **14.5px** | 450 / 500 | 21.0px (1.45x)| 0px | 按钮 Label、导航项目文字、元信息 |\n| **Caption** | **10px** | 500 | 14.5px (1.45x)| +0.2px | 芯片 Tag、极小属性状态标签、协议角标 |\n\n---\n\n## 10 核心组件解剖与生产卡\n\n### COMP-001: 核心按钮组 (Button Set)\n\n```\nButton (Anatomy Tree)\n└─ Container [Pill 9999px / Hug Content / Min-H: 37px or 48px]\n   ├─ Leading Slot [Optional: Google Symbols Icon 18px]\n   ├─ Label Text [14.5px or 17.5px / Google Sans Flex w450~500 / #f8f9fc]\n   └─ Trailing Slot [Optional: Arrow Right / External Link 18px]\n```\n\n- **变体 (Variants)**：\n  1. **Tonal (深色实体胶囊)**：`bg: #18191d`，文字 `#f8f9fc`，无描边，Padding `12px 24px`，Height `48px`。\n  2. **Outlined (线框微光胶囊)**：`bg: transparent`，描边 `1px solid rgba(230,234,240,0.2)`，文字 `#f8f9fc`，Padding `8px 16px`。\n  3. **Background Blur (毛玻璃胶囊)**：`bg: rgba(18,19,23,0.18)`，`backdrop-filter: blur(12px)`，描边 `1px solid rgba(230,234,240,0.06)`。\n  4. **Nav Item (导航微交互项)**：透明背景，悬停时触发 `box-shadow: 0 0 0 1px rgba(230,234,240,0.2)`（持续 0.2s 平滑过渡）。\n- **状态行为 (States)**：\n  - **Default**: 如上。\n  - **Hover**: 描边高亮上升至 `rgba(230,234,240,0.4)` 或背景微亮至 `#212226`，微距 `transform: translateY(-1px)`。\n  - **Pressed**: 背景暗沉，外框收缩至 `0.98` Scale。\n  - **Focus-Visible**: 获得 `2px solid #3b6bff`（Gemini 极光蓝焦点指示环）。\n\n---\n\n### COMP-002: 模块特性卡片 (Feature / Capability Card)\n\n```\nCard Container (Anatomy Tree)\n└─ Card Surface [Border-Radius: 24px / 16px, bg: #18191d / border: 1px rgba(230,234,240,0.12)]\n   ├─ Media Area [Video / WebGL Canvas / SVG Waveform / Aspect Ratio: 16:9 or 4:3]\n   └─ Content Box [Padding: 24px]\n      ├─ Badge / Chip [Optional: 10px / Pill / rgba(255,255,255,0.08)]\n      ├─ Title [H2 / 28px w500 / #f8f9fc / MB: 12px]\n      ├─ Description [Body / 17.5px w400 / #b2bbc5 / LH: 25.4px]\n      └─ Action Link [Button Outlined or Arrow Link / Text #f8f9fc]\n```\n\n---\n\n### COMP-003: 顶部悬浮毛玻璃导航 (Glassmorphic Top Navigation)\n\n- **结构**：固定悬浮于顶部，高度 `64px`，外边距 `16px 24px`（悬浮式孤岛栏）或 `100% 满宽贴顶`。\n- **背景**：`rgba(18, 19, 23, 0.75)`，配套 `backdrop-filter: blur(16px)`。\n- **下边缘**：`1px solid rgba(230, 234, 240, 0.08)`。\n- **内容布局**：左侧 Google DeepMind 极简矢量 Logo + 中间 4 大导航分类（Models / Research / Science / About）+ 右侧交互入口按钮。\n\n---\n\n## 11 状态矩阵与交互转移模型\n\n| 控件类型 | Default 默认态 | Hover 悬停态 | Active/Pressed 点击态 | Focus-Visible 聚焦态 |\n|---|---|---|---|---|\n| **Button Tonal** | #18191d 纯底，白字 | #212226 微亮底，白字 | #2f3034 深暗底 | 2px #3b6bff 极光蓝高光环 |\n| **Button Outlined**| 透明底，0.2 细线 | 透明底，0.4 高亮细线 | 0.05 白色微弱底填充 | 2px #3b6bff 细外环 |\n| **Nav Item** | 透明底，无描边 | `box-shadow: 0 0 0 1px rgba(230,234,240,0.2)` | #18191d 浅灰底 | 系统焦点圈 |\n| **Feature Card** | #18191d 底，0.12 线 | 描边亮度提升至 0.24，内部动图平滑播放 | 不变 | 轮廓焦点圈 |\n\n---\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance 治理动作表\n\n| 治理对象 | 观测现状与事实依据 | 治理判定 | 最终推荐规范与执行动作 |\n|---|---|---|---|\n| **字号微调值漂移 (17.5px & 14.5px)** | 实测 17.5px (401次)、14.5px (221次)，源于 rem/vw 计算 | **Normalize (标准化)** | 规范中收拢为 **18px / LH 26px** (正文) 与 **14px / LH 21px** (辅助)；保留 17.5px 为高精度变量 |\n| **圆角两级分化** | 0px (672次) 与 9999px (32次) 为主，少量 16px/24px | **Keep (保留)** | 这是典型的 Google 现代硬件风（满屏直角流 + 药丸控件 + 24px 大圆角卡片），属于核心特征 |\n| **无物理漫反射阴影** | 实测 box-shadow 98% 均为 none，仅 8 处 1px 发光框 | **Keep (保留)** | **禁止添加模糊阴影**。在深色宇宙背景下，深度完全依赖背景色阶（#10→#18→#21→#2f）与 1px 微光描边 |\n| **色彩饱和度治理** | 基础文字全部为带有微蓝冷调的白 (#f8f9fc) 与灰 (#b2bbc5) | **Keep (保留)** | 严禁使用普通中性灰 (#888888) 或纯灰 (#cccccc)，必须保持微冷蓝调保证科技感 |\n| **动效过渡统一** | 实测多种 transition（all, box-shadow 0.2s, all 0.3s） | **Normalize (标准化)** | 建立统一标准动效基准：`200ms cubic-bezier(0.2, 0, 0, 1)` |\n\n---\n\n## 13 Design System Debt（设计债务清单）\n\n| 债务项 | 观测证据 | 严重度 | 修复建议 |\n|---|---|---|---|\n| **小尺寸字号碎片** | 出现 10px、11px、12px 微小频次 | Low | 统一并入 `12px` 或微标专用 `10px`，杜绝中间浮动值 |\n| **Backdrop Filter 参数离散** | 实测捕获 blur(4px), blur(6px), blur(8px), blur(10px), blur(12px), blur(18px), blur(34px)| Medium | **归一为三档体系**：`blur-sm: 6px`（小按钮），`blur-md: 12px`（导航栏），`blur-lg: 24px`（极光流体蒙版） |\n| **微描边透明度冗余** | 实测存在 0.06、0.08、0.12、0.18、0.20、0.24 多种 alpha | Low | **收敛为三档**：`border-subtle: 0.08`、`border-default: 0.16`、`border-highlight: 0.32` |\n\n---\n\n## 14 Design Principles（从真实页面反推的六大设计法则）\n\n1. **宇宙深空暗基调（Dark Matter Space）**：页面从不使用纯黑 (#000000)，而是由 #101218、#18191d、#212226 等微蓝暗物质色阶逐层构筑层次。\n2. **极光微流光点睛（Aurora Glow Accent）**：页面主体保持克制与纯净，全站的视觉焦点仅赋予 Gemini 标志性的三色极光渐变（#3b6bff → #2e96ff → #acb7ff）。\n3. **微光描边代替厚重阴影（Glow Stroke over Elevation Shadow）**：完全舍弃物理重度阴影，使用 `1px solid rgba(230, 234, 240, 0.12)` 的高光描边切出卡片立体感。\n4. **胶囊药丸与极简硬件几何（Pill Geometry & Hardware Precision）**：所有按钮、标签、交互开关均严格遵循 `9999px` 纯圆胶囊形态；卡片统一采用 `24px` 类似 Pixel 手机机身的大圆角。\n5. **黄金级信息阅读比率（1.45x Golden Editorial Rhythm）**：正文使用稍大于常规的 17.5px，并严格锁定 1.45 倍行高（25.375px），结合负字距标题（-2.67px / -1.22px），营造如顶级学术期刊般的先锋阅读感。\n6. **毛玻璃悬浮拟态（Frosted Glass Immersion）**：导航与浮动控制项均使用低透明度暗底（rgba 0.18）搭配 12px~16px 景深模糊，让底层内容滚动时呈现出深邃的空间折射效果。\n\n---\n\n## 15 Design DNA（十大黄金复刻规则）\n\n```\n01 Color        底色 #101218 · 一级容器 #18191d · 二级容器 #212226；正文 #f8f9fc · 辅助 #b2bbc5；极光主渐变 #3b6bff → #2e96ff → #acb7ff\n02 Typography   字族 \"Google Sans Flex\", sans-serif；字重 400 正文、450 按钮、500 标题；正文 17.5/25.4，巨幕大标题 98/96 与 54/56（负字距）\n03 Spacing      4pt/8pt 节律；控件内距 8/16 与 12/24；卡片内距 24px；区块垂直留白 72px (桌面) / 48px (移动)\n04 Radius       两极法则：控件/标签全部 9999px 全圆胶囊；模块卡片 24px 大圆角；页面底板 0px 满屏\n05 Border       无实色边框，一律使用 1px solid rgba(230, 234, 240, 0.12) 微光线框\n06 Shadow       禁止物理漫反射投影；纯靠 1px 细线框与表面色阶实现层级\n07 Glassmorphism 悬浮层采用 rgba(18, 19, 23, 0.75~0.8) + backdrop-filter: blur(12px~16px)\n08 Component    胶囊按钮四件套（Tonal 深灰实底 / Outlined 线框 / Blur 毛玻璃 / Hover 发光项）+ 24px 大圆角特性卡\n09 Interaction  悬停平滑外发光（box-shadow 1px 微光）+ 200ms cubic-bezier(0.2, 0, 0, 1) 平滑过渡\n10 Content      简洁科技叙事；无感叹号与营销浮夸用词；大号型号名搭配精准工程能力指标\n```\n\n---\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables Mapping（变量库架构规范）\n\n```\nCollection: Gemini-Core\n  Mode: Dark (Default)\n\n  [Color Variables]\n  color/bg/canvas              → Color = #101218\n  color/surface/container      → Color = #18191d\n  color/surface/container-high → Color = #212226\n  color/surface/container-higher→ Color = #2f3034\n  color/surface/overlay        → Color = rgba(18, 19, 23, 0.18)\n  color/text/primary           → Color = #f8f9fc\n  color/text/secondary         → Color = #b2bbc5\n  color/border/subtle          → Color = rgba(230, 234, 240, 0.06)\n  color/border/default         → Color = rgba(230, 234, 240, 0.12)\n  color/border/highlight       → Color = rgba(230, 234, 240, 0.24)\n  color/brand/gemini-blue-1    → Color = #3b6bff\n  color/brand/gemini-blue-2    → Color = #2e96ff\n  color/brand/gemini-lavender  → Color = #acb7ff\n\n  [Number Variables - Typography]\n  font-size/display-hero       → Number = 98\n  line-height/display-hero     → Number = 96\n  font-size/h1                 → Number = 54\n  line-height/h1               → Number = 56\n  font-size/h2                 → Number = 28\n  line-height/h2               → Number = 30\n  font-size/body               → Number = 17.5\n  line-height/body             → Number = 25.4\n  font-size/small              → Number = 14.5\n  line-height/small            → Number = 21\n\n  [Number Variables - Spacing & Radius]\n  space/inset-sm               → Number = 8\n  space/inset-md               → Number = 16\n  space/inset-lg               → Number = 24\n  space/section-desktop        → Number = 72\n  space/section-mobile         → Number = 48\n  radius/pill                  → Number = 9999\n  radius/card                  → Number = 24\n  radius/inner                 → Number = 12\n```\n\n---\n\n## 17 Figma Component Schema & Auto Layout 配置\n\n### 1. Button (Component Set)\n- **Properties**:\n  - `Variant`: `Tonal` | `Outlined` | `Blur` | `Ghost-Nav`\n  - `Size`: `Medium (Height 48, Pad 12 24)` | `Small (Height 37, Pad 8 16)`\n  - `State`: `Default` | `Hover` | `Pressed` | `Focused`\n  - `LeadingIcon`: Boolean (Default: False)\n  - `TrailingIcon`: Boolean (Default: True)\n  - `Label`: String (Default: \"Explore models\")\n- **Auto Layout**:\n  - Direction: Horizontal\n  - Padding: `12px 24px` (Medium) / `8px 16px` (Small)\n  - Gap: `8px`\n  - Alignment: Center\n  - Resizing: Hug Contents (Horizontal) / Fixed Height (48px or 37px)\n  - Corner Radius: `9999px`\n\n### 2. FeatureCard (Component)\n- **Auto Layout**:\n  - Direction: Vertical\n  - Padding: `0px` (Media Top) + `24px` (Content Bottom)\n  - Gap: `16px`\n  - Resizing: Fill Container (Width) / Hug Contents (Height)\n  - Corner Radius: `24px`\n  - Strokes: Inside `1px`, Color: `color/border/default`\n  - Fill: `color/surface/container` (#18191d)\n\n---\n\n## 18 Code Mapping（CSS Variables 与 Tailwind 落地配置）\n\n### 1. 原生 CSS 基础变量定义\n\n```css\n:root {\n  /* 基础表面与背景色阶 */\n  --gemini-canvas: #101218;\n  --gemini-surface-1: #18191d;\n  --gemini-surface-2: #212226;\n  --gemini-surface-3: #2f3034;\n  --gemini-surface-overlay: rgba(18, 19, 23, 0.75);\n\n  /* 文字冷阶 */\n  --gemini-text-primary: #f8f9fc;\n  --gemini-text-secondary: #b2bbc5;\n\n  /* 边界微光 */\n  --gemini-border-subtle: rgba(230, 234, 240, 0.06);\n  --gemini-border-default: rgba(230, 234, 240, 0.12);\n  --gemini-border-highlight: rgba(230, 234, 240, 0.24);\n\n  /* 品牌极光渐变 */\n  --gemini-aurora: linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%);\n\n  /* 排版系统 */\n  --font-family-base: \"Google Sans Flex\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n  --font-family-symbols: \"Google Symbols\";\n  --font-size-display: 98px;\n  --font-size-h1: 54px;\n  --font-size-h2: 28px;\n  --font-size-body: 17.5px;\n  --font-size-sm: 14.5px;\n\n  /* 几何半径 */\n  --radius-pill: 9999px;\n  --radius-card: 24px;\n  --radius-sm: 8px;\n\n  /* 动效缓动曲线 */\n  --ease-gemini: cubic-bezier(0.2, 0, 0, 1);\n  --transition-fast: 200ms var(--ease-gemini);\n}\n\nbody {\n  background-color: var(--gemini-canvas);\n  color: var(--gemini-text-primary);\n  font-family: var(--font-family-base);\n  font-size: var(--font-size-body);\n  line-height: 1.45;\n  margin: 0;\n  -webkit-font-smoothing: antialiased;\n}\n```\n\n### 2. Tailwind CSS Token 映射扩展配置\n\n```javascript\n// tailwind.config.js\nmodule.exports = {\n  theme: {\n    extend: {\n      colors: {\n        gemini: {\n          canvas: '#101218',\n          surface: {\n            DEFAULT: '#18191d',\n            high: '#212226',\n            higher: '#2f3034',\n            overlay: 'rgba(18, 19, 23, 0.75)'\n          },\n          text: {\n            primary: '#f8f9fc',\n            secondary: '#b2bbc5'\n          },\n          border: {\n            subtle: 'rgba(230, 234, 240, 0.06)',\n            DEFAULT: 'rgba(230, 234, 240, 0.12)',\n            highlight: 'rgba(230, 234, 240, 0.24)'\n          }\n        }\n      },\n      backgroundImage: {\n        'gemini-aurora': 'linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)'\n      },\n      borderRadius: {\n        pill: '9999px',\n        card: '24px'\n      },\n      backdropBlur: {\n        gemini: '12px',\n        deep: '24px'\n      }\n    }\n  }\n}\n```\n\n---\n\n## 19 Reconstruction Sheet（网站全要素复刻参数总表）\n\n本表全面参数化，供任何开发者或设计生成模型进行像素级网站复刻：\n\n| 复刻要素 (Element) | 严格参数值 (Exact Value) | 测量来源与证据类型 | 备注与约束 |\n|---|---|---|---|\n| **Canvas Max-Width** | `1440px`（页面主体）· `1728px`（巨幕流容器） | 实测 DOM 容器 | 页面超过 1440px 居中并保留两端安全边距 |\n| **Page Margin** | Desktop: `72px` · Tablet: `32px` · Mobile: `16px` | 实测 Padding 频次 | 响应式断点平滑缩减 |\n| **Section Gap** | `72px` (垂直隔离留白) | 实测 Section Padding | 严禁采用常规 32px 紧凑挤压 |\n| **Grid Column & Gutter** | 12 列 (Desktop) · Gutter: `24px` | 实测 CSS Grid / Gap | 移动端单列流，Gutter `16px` |\n| **Background Color** | `#101218` | 计算样式 Top 5 | 暗物质深空微蓝黑 |\n| **Container Card Fill** | `#18191d` (底) / `#212226` (高亮) | 实测 CSS 变量 | 纯色填充，配合微描边 |\n| **Card Border** | `1px solid rgba(230, 234, 240, 0.12)` | 实测 Border | 严禁使用任何大于 1px 的描边 |\n| **Card Radius** | `24px` (主卡片) / `16px` (小卡片) | 实测 Radius 聚类 | 模块统一大圆角 |\n| **Text Primary** | `#f8f9fc` | 实测 514 次高频 | 19.95:1 对比度 |\n| **Text Secondary** | `#b2bbc5` | 实测 186 次次高频 | 10.81:1 对比度 |\n| **Display Title** | `98px / LH 96px / Weight 500 / LS -2.67px` | 实测 Hero H1 | 仅用于超旗舰型号展示 |\n| **Section Title** | `54px / LH 56px / Weight 500 / LS -1.22px` | 实测 H2 标题 | 紧凑行高（1.04x） |\n| **Body Text** | `17.5px / LH 25.4px / Weight 400 / LS 0px` | 实测 401 次基准 | 黄金阅读比（1.45x） |\n| **Button Pill Radius** | `9999px` | 实测 Buttons 样本 | 任何交互按钮禁止使用小圆角 |\n| **Button Medium** | `Height: 48px / Pad: 12px 24px / Font: 17.5px` | 实测 `.button--tonal` | 主操作胶囊尺寸 |\n| **Button Small / Nav** | `Height: 37px / Pad: 8px 16px / Font: 14.5px` | 实测 `.button--hover_outline` | 次要操作与导航胶囊 |\n| **Top Nav Glass** | `rgba(18, 19, 23, 0.75) + blur(12px)` | 实测 Navigation 样式 | 顶部吸顶悬浮磨砂条 |\n| **Brand Gradient** | `linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)` | 站方 CSS 变量 | Gemini 极光品牌专用渐变 |\n| **Hover Transition** | `all 200ms cubic-bezier(0.2, 0, 0, 1)` | 实测 Hover 探针 | 平滑无跳跃微交互 |\n\n---\n\n## 20 Component Playground 交互原型设计规范\n\n为后续可视化测试与工作台开发，提供核心组件的实时调参规范：\n\n```json\n{\n  \"component\": \"GeminiButton\",\n  \"controls\": {\n    \"variant\": {\n      \"type\": \"select\",\n      \"options\": [\"tonal\", \"outlined\", \"blur\", \"hover_outline\"],\n      \"default\": \"tonal\"\n    },\n    \"size\": {\n      \"type\": \"select\",\n      \"options\": [\"medium\", \"small\"],\n      \"default\": \"medium\"\n    },\n    \"label\": {\n      \"type\": \"string\",\n      \"default\": \"Explore Gemini\"\n    },\n    \"hasTrailingIcon\": {\n      \"type\": \"boolean\",\n      \"default\": true\n    },\n    \"state\": {\n      \"type\": \"select\",\n      \"options\": [\"default\", \"hover\", \"pressed\", \"focus\"],\n      \"default\": \"default\"\n    }\n  },\n  \"preview_html\": \"<a class=\"button button--{{variant}} button--{{size}}\"><span>{{label}}</span><svg class=\"icon-right\"></svg></a>\"\n}\n```\n\n---\n\n## 21 QA Checklist 与复刻可行性审计\n\n| 审计维度 | 达标状态 | 风险评估与合规说明 |\n|---|---|---|\n| **Design Token 覆盖率** | 🟢 **100% (High)** | 核心 527 条 CSS 变量与计算样式全部映射入 Primitive / Semantic / Component 三层体系 |\n| **色彩对比度与 WCAG** | 🟢 **AAA 级合规** | 主正文 #f8f9fc 对底色 #101218 对比度 19.95:1（远超 AAA 7:1）；次级文字 10.81:1 完全达标 |\n| **无障碍触控靶心 (Hit Area)**| 🟢 **达标** | 桌面端按钮最小高度 37px，标准 48px；移动端全量扩展至 44px+ 达标 |\n| **多断点响应式破版风险** | 🟢 **极低** | 覆盖 5 档主流断点（390/768/1024/1280/1440），移动端大标题具备弹性字阶缩减保护机制 |\n| **国际化文字膨胀容忍度** | 🟡 **中等注意** | 巨幕标题 98px / 54px 在德语等长单词语系下容易换行，复刻时需配备 `clamp()` 弹性动态字号 |\n| **设计债务治理** | 🟢 **已收拢** | 17.5px/14.5px 字阶与 7 种 blur 参数已完成标准化归一（§12-§13） |\n\n---\n*实测报告生成依据：Playwright 无头渲染 778 个可见 DOM 节点 · 527 条站方 CSS 变量 · 4 张高清多端截屏 · 真实 Hover 伪类探针*\n";
+window.DSA_NEIGH={"prev":{"id":"GL-247","title":"Stacks"},"next":{"id":"X-003","title":"Kimi API 开放平台"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

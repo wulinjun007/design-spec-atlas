@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LightVela（11站精编） · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>LightVela（11站精编）</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:20;background:#211a2a"></span><span style="flex:20;background:#2c2a2e"></span><span style="flex:20;background:#1c2415"></span><span style="flex:20;background:#f7f5fa"></span><span style="flex:20;background:#ffffff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#211a2a;color:#fff">Li</span>
+      <div class="dhead-t">
+        <h1>LightVela（11站精编）</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-ref">精编</span>
+          
+          
+          
+          <span class="kv">正文 <b>8.7k 字</b></span>
+        </div>
+        <p class="dhead-sum">页面结构（Observed desktop 1440）：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://lightvela.com/#session_token=65bb…58cd4`（**登录态" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>设计系统提取文档_11站_2026-10/07-LightVela/design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#211a2a" title="点击复制 #211a2a"><span style="background:#211a2a"></span><i>#211a2a</i></button><button class="swatch" data-hex="#2c2a2e" title="点击复制 #2c2a2e"><span style="background:#2c2a2e"></span><i>#2c2a2e</i></button><button class="swatch" data-hex="#1c2415" title="点击复制 #1c2415"><span style="background:#1c2415"></span><i>#1c2415</i></button><button class="swatch" data-hex="#f7f5fa" title="点击复制 #f7f5fa"><span style="background:#f7f5fa"></span><i>#f7f5fa</i></button><button class="swatch" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff"></span><i>#ffffff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#211a2a" title="点击复制 #211a2a"><span style="background:#211a2a;border:1px solid rgba(0,0,0,.08)"></span><i>#211a2a</i></button><button class="swatch sw-sm" data-hex="#2c2a2e" title="点击复制 #2c2a2e"><span style="background:#2c2a2e;border:1px solid rgba(0,0,0,.08)"></span><i>#2c2a2e</i></button><button class="swatch sw-sm" data-hex="#1c2415" title="点击复制 #1c2415"><span style="background:#1c2415;border:1px solid rgba(0,0,0,.08)"></span><i>#1c2415</i></button><button class="swatch sw-sm" data-hex="#f7f5fa" title="点击复制 #f7f5fa"><span style="background:#f7f5fa;border:1px solid rgba(0,0,0,.08)"></span><i>#f7f5fa</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#2c2a2e"></i>#2c2a2e</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">35px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:15px">15px</span><span class="typechip" style="font-size:11px">11px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">PingFang</span><span class="chip">DIN</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈28</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#07-lightvela-设计系统逆向提取" class="lv1">07 LightVela · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-001-页面清单" class="lv2">PAGE-001 页面清单</a><a href="#01-raw-color" class="lv2">01 Raw Color</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing-radius-shadow" class="lv2">03 Raw Spacing / Radius / Shadow</a><a href="#04-站方-token" class="lv2">04 站方 Token</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#05-token-candidates" class="lv2">05 Token Candidates</a><a href="#06-component-inventory" class="lv2">06 Component Inventory</a><a href="#07-状态矩阵" class="lv2">07 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#08-governance" class="lv2">08 Governance</a><a href="#09-design-debt" class="lv2">09 Design Debt</a><a href="#10-patterns-templates" class="lv2">10 Patterns &amp; Templates</a><a href="#11-design-principles" class="lv2">11 Design Principles</a><a href="#12-design-dna-10-条" class="lv2">12 Design DNA（10 条）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#13-figma-variables" class="lv2">13 Figma Variables</a><a href="#14-component-schema" class="lv2">14 Component Schema</a><a href="#15-code-mapping" class="lv2">15 Code Mapping</a><a href="#16-playground-stress-qa" class="lv2">16 Playground / Stress / QA</a><a href="#17-reconstruction-sheet" class="lv2">17 Reconstruction Sheet</a></nav></aside>
+    <article class="mdoc"><h1 id="07-lightvela-设计系统逆向提取">07 LightVela · 设计系统逆向提取</h1>
+<blockquote><p>采样对象：<code class="ic">https://lightvela.com/#session_token=65bb…58cd4</code>（<strong>登录态 App</strong>，桌面+移动）+ 根路径 landing 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色 landing + 浅色聊天 App（body 标记 #111111 为暗色底实现，页面渲染为白——<strong>主题双轨证据</strong>） 定位：「LightVela｜长期在线的云端 AI 伙伴 · 云端 Hermes Agent」——IM 生态（微信/QQ/企业微信/钉钉/飞书）接入的个人 AI Agent 技术栈：Tailwind（tw-prose/tw-gradient/tw-backdrop）+ 自定义 <code class="ic">color-fd/animate-fd</code> 命名空间 + <code class="ic">automation-tone</code> 语义组。DOM 3089 元素/173 svg/140 img/5 form —— <strong>11 站中唯一完整 App 内部样本</strong>。</p></blockquote>
+<hr>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-001-页面清单">PAGE-001 页面清单</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Label</th><th>URL</th><th>视口</th><th>状态</th></tr></thead><tbody><tr><td>PAGE-001</td><td>app-session</td><td>lightvela.com/#session_token=…</td><td>Desktop</td><td>200 ✅（登录态）</td></tr><tr><td>PAGE-002</td><td>app-session</td><td>同上</td><td>Mobile 390</td><td>200 ✅</td></tr><tr><td>PAGE-003</td><td>root</td><td>lightvela.com/</td><td>Desktop</td><td>200 ✅（同一 SPA landing+app 混合）</td></tr></tbody></table></div>
+<p>页面结构（Observed desktop 1440）：</p>
+<ol><li>白导航：LightVela 字标（衬线感）+ 5 菜单 + 语言胶囊「⊕ 中 ▾」+ <strong>黑胶囊「开始使用」</strong> + 用户头像（登录态实证）</li><li>Hero：灰 eyebrow「LightVela · 云端 Hermes Agent」→ 32px/400 H1「越用越懂你，长期…」<strong>带文字模糊渐显动画</strong>（typewriter 类入场，Observed 截图残影）</li><li><strong>深紫黑胶囊 CTA「我的智能体伙伴 ↗」</strong>（含圆形箭头徽章）H48</li><li>平台 Tab 组：微信/QQ/企业微信/钉钉/飞书（活动态=加粗+黑色下划线）</li><li><strong>真实聊天 App</strong>：左侧会话列表（搜索框+未读徽章「2」+ 会话项[名称+时间+摘要]）+ 右侧聊天窗（美股速览助手中的真实结构化内容：大盘基调/领涨主线 Top5/主线链条）+ 顶栏（视频/电话/搜索/更多图标）</li><li>「LightVela 的核心特征」H2 35/400 + 特性区（文档材料高效处理/沟通协同与事务推进 等 r12 卡）</li><li>背景：<strong>细竖纹 pinstripe 材质</strong>（全 landing 铺底）</li></ol>
+<h2 id="01-raw-color">01 Raw Color</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">Share</th><th>判定</th></tr></thead><tbody><tr><td>#2C2A2E</td><td style="text-align:right">47%</td><td>主墨（带紫调暖黑）——文字与深色表面双用</td></tr><tr><td>#FFFFFF</td><td style="text-align:right">10%</td><td>页面底/卡</td></tr><tr><td><strong>#1C2415</strong></td><td style="text-align:right">8%</td><td><strong>暗橄榄绿面</strong>（特色表面色，图标底/选中态）</td></tr><tr><td><strong>#211A2A</strong></td><td style="text-align:right">4–7%（3 透明度档）</td><td><strong>深紫黑</strong>（CTA 胶囊/深组件/遮罩基色）</td></tr><tr><td>#F7F5FA</td><td style="text-align:right">4%</td><td>紫调浅底（聊天区/输入框底）</td></tr><tr><td>#F8F8F8/#F1F2F5</td><td style="text-align:right">—</td><td>中性浅面</td></tr><tr><td>#000000 @ .25/.55</td><td style="text-align:right">6%</td><td>遮罩两档</td></tr><tr><td>语义色</td><td style="text-align:right">—</td><td>slate/red/amber/emerald 变量组（Tailwind 库存，供聊天内容标签用）Confidence: Medium</td></tr></tbody></table></div>
+<ul><li><strong>暗紫+暗橄榄双特色面</strong>是本站区别于所有对比站的色彩签名：黑白灰上叠「紫 #211A2A + 橄榄 #1C2415」两个低饱和暗色。Confidence: High。</li></ul>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Family</td><td><strong>PingFang SC ×3011</strong> + ui-monospace ×29 + <strong>Avenir Next ×12</strong>（数字/拉丁）</td></tr><tr><td>H1</td><td>32px / <strong>w400</strong>（克制 hero，配合模糊动画）</td></tr><tr><td>H2</td><td>35px/400「LightVela 的核心特征」</td></tr><tr><td>强标签</td><td>h4 14–15px / w400–700（卡片标题两档并存）</td></tr><tr><td>正文</td><td><strong>16px ×1399 主导</strong> · 13 ×628 · 12 ×367 · 11 ×161 · 10 ×106 · 9 ×52（<strong>9–11px 微字阶</strong>，聊天气泡/时间戳/徽章）</td></tr><tr><td>Weight</td><td>400 ×2236 / <strong>600 ×559</strong> / 500 ×164 / 700 ×69 / <strong>520 ×36</strong>（可变字重证据）</td></tr></tbody></table></div>
+<ul><li><strong>产品域 9–16px 密排 + 营销域 32–35px 轻字重</strong>双轨。520 字重 = variable font fvar 证据（Confidence: High）。</li></ul>
+<h2 id="03-raw-spacing-radius-shadow">03 Raw Spacing / Radius / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed</th></tr></thead><tbody><tr><td>Radius</td><td><strong>999px 胶囊 ×160（全站主导！）</strong> · 12 ×78 · 10 ×75 · 50% ×40 · 6 ×34 · 14/17 ×55（聊天气泡异形圆角）</td></tr><tr><td>Shadow</td><td><code class="ic">0 2px 16px rgba(0,0,0,.05)</code> ×52 + <code class="ic">0 1px 4px rgba(0,0,0,.06)</code> ×32 —— 全局轻投影铺底</td></tr><tr><td>组件高</td><td>CTA 胶囊 H48 · 聊天行 H66 · 特性卡 H49+ · 列表项 H36–66</td></tr><tr><td>边框</td><td>微透描边为主（hairline 谱系）</td></tr></tbody></table></div>
+<h2 id="04-站方-token">04 站方 Token</h2>
+<p>387 变量：<code class="ic">color-fd</code>(26) + <code class="ic">animate-fd</code>(18) —— <strong>自有 &quot;fd&quot; 命名空间 + 配套动效 Token</strong>（11 站中唯一自带 motion token 组）+ <code class="ic">automation-tone</code>(10)（Agent 自动化状态的语义色标）+ tw-prose(16)（富文本聊天排版）。Confidence: High。</p>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="05-token-candidates">05 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">color-ink</code></td><td>#2C2A2E</td><td>#2C2A2E</td><td>High</td></tr><tr><td><code class="ic">color-accent-deep</code></td><td>#211A2A（3 档透明）</td><td>实色 #211A2A + alpha 变体</td><td>High</td></tr><tr><td><code class="ic">color-surface-olive</code></td><td>#1C2415</td><td>图标/选中专用</td><td>High</td></tr><tr><td><code class="ic">color-bg-tint</code></td><td>#F7F5FA</td><td>聊天/输入底</td><td>High</td></tr><tr><td><code class="ic">color-bg-page</code></td><td>#FFFFFF + pinstripe 纹理</td><td>白+材质层</td><td>High</td></tr><tr><td><code class="ic">color-overlay</code></td><td>黑 @ .25/.55</td><td>两档</td><td>High</td></tr><tr><td><code class="ic">radius-pill</code></td><td>999px ×160</td><td><strong>胶囊为默认形状语言</strong></td><td>High</td></tr><tr><td><code class="ic">radius-chat</code></td><td>14/17px 组合</td><td>气泡异形角</td><td>Medium</td></tr><tr><td><code class="ic">radius-card</code></td><td>12/10px</td><td>12px</td><td>High</td></tr><tr><td><code class="ic">shadow-soft</code></td><td>0 2px 16px rgba(0,0,0,.05)</td><td>全局底影</td><td>High</td></tr><tr><td><code class="ic">type-app</code></td><td>13/12/11/10/9 密排</td><td>聊天域字阶</td><td>High</td></tr><tr><td><code class="ic">type-landing</code></td><td>32–35/400</td><td>营销域</td><td>High</td></tr><tr><td><code class="ic">motion-blur-in</code></td><td>H1 模糊渐显</td><td>animate-fd 域</td><td>Medium（参数未捕获）</td></tr></tbody></table></div>
+<h2 id="06-component-inventory">06 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>组件</th><th>证据</th><th>参数</th></tr></thead><tbody><tr><td>CHAT-001</td><td>会话列表项</td><td>6+</td><td>头像+名称+时间+单行摘要（ellipsis）+未读徽章（黑圆底白数字）· H66 · 活动态浅紫底</td></tr><tr><td>CHAT-002</td><td>聊天窗</td><td>1</td><td>顶栏（名称+操作图标排）+ 富文本消息（tw-prose：标题/列表/加粗/箭头链条「芯片→设备/EDA→光通信」）</td></tr><tr><td>CHAT-003</td><td>搜索框</td><td>1</td><td>r10 · 浅灰底 · 放大镜 icon</td></tr><tr><td>TAB-002</td><td>平台 Tab</td><td>5</td><td>icon+label 15px · 活动态加粗+黑色 2px 下划线 · 间距 48（视觉）</td></tr><tr><td>BTN-001</td><td>深紫胶囊 CTA</td><td>1+</td><td>#211A2A · H48 · 白字 14/600 · <strong>外挂圆形箭头徽章</strong>（白圈+↗）· r999</td></tr><tr><td>BTN-002</td><td>黑胶囊导航钮</td><td>1</td><td>「开始使用」黑底白字胶囊</td></tr><tr><td>LANG-001</td><td>语言切换胶囊</td><td>1</td><td>⊕图标+「中」+chevron · hairline pill</td></tr><tr><td>CARD-001</td><td>特性卡</td><td>4+</td><td>r12 · 白底轻影 · 标题+描述（H49+）</td></tr><tr><td>AVATAR-001</td><td>用户头像</td><td>1</td><td>圆形 + chevron 菜单</td></tr><tr><td>BADGE-001</td><td>未读徽章</td><td>2</td><td>黑圆 50% · 白字 10–11px</td></tr><tr><td>INPUT-001</td><td>表单域 ×5</td><td>form</td><td>登录/设置场景（App 内，未全展）</td></tr></tbody></table></div>
+<h2 id="07-状态矩阵">07 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Default</th><th>Active</th><th>Badge</th><th>Blur 动画</th></tr></thead><tbody><tr><td>平台 Tab</td><td>✅</td><td>✅ 加粗+下划线已证</td><td>—</td><td>—</td></tr><tr><td>会话项</td><td>✅</td><td>✅ 选中底已证</td><td>✅ 未读「2」已证</td><td>—</td></tr><tr><td>H1</td><td>—</td><td>—</td><td>—</td><td>✅ 模糊渐显入场（截图残影实证）</td></tr></tbody></table></div>
+<hr>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="08-governance">08 Governance</h2>
+<div class="twrap"><table><thead><tr><th>对象</th><th>现状</th><th>Action</th></tr></thead><tbody><tr><td>9/10/11px 微字阶</td><td>聊天域密集使用</td><td><strong>Keep 产品域 / 禁入营销域</strong>（下限警告：10px 以下仅时间戳类元数据）</td></tr><tr><td>双特色面 #211A2A/#1C2415</td><td>分工初现</td><td><strong>Normalize：紫=行动/主实体，橄榄=附属标识</strong></td></tr><tr><td>卡片标题 400 vs 700 并存</td><td>两档</td><td><strong>Merge → 600</strong>（产品域标准档）</td></tr><tr><td>body 暗色标记 vs 白色渲染</td><td>主题双轨</td><td><strong>Investigate</strong>（疑似暗色模式未完成/或 SSR 占位）</td></tr></tbody></table></div>
+<h2 id="09-design-debt">09 Design Debt</h2>
+<ul><li>营销域与产品域两套字阶/圆角节奏共存于同一 SPA，交接处（特性卡）风格轻微断裂。</li><li>999px 胶囊 ×160 的滥用风险：非交互元素（标签/徽章/输入）全胶囊化，按钮语义被稀释。</li></ul>
+<h2 id="10-patterns-templates">10 Patterns &amp; Templates</h2>
+<div class="twrap"><table><thead><tr><th>Pattern</th><th>公式</th></tr></thead><tbody><tr><td><code class="ic">IM-Shell</code></td><td>会话列表(搜索+未读+摘要) + 聊天窗(顶栏+prose 消息)</td></tr><tr><td><code class="ic">Platform-Tab-Picker</code></td><td>5 IM 图标 Tab + 活动下划线</td></tr><tr><td><code class="ic">Pill-CTA-Badge</code></td><td>胶囊主钮 + 外挂圆徽章（↗）</td></tr><tr><td><code class="ic">Blur-Reveal-Hero</code></td><td>32/400 H1 模糊渐显 + 灰 eyebrow</td></tr><tr><td><code class="ic">Pinstripe-Texture</code></td><td>细竖纹全页铺底</td></tr><tr><td><code class="ic">Prose-Agent-Report</code></td><td>tw-prose 结构化 AI 输出（标题/列表/链条箭头）</td></tr></tbody></table></div>
+<h2 id="11-design-principles">11 Design Principles</h2>
+<ol><li><strong>胶囊即形状语言</strong>：从 CTA、Tab、搜索框到徽章，圆弧优先。Confidence: High</li><li>AI 输出按编辑排版（prose）渲染，不是纯文本泡。Confidence: High</li><li>两个低饱和暗色（紫/橄榄）承担全部品牌表达，无艳色。Confidence: High</li><li>入场动效聚焦唯一主角（H1 模糊渐显），其余静态。Confidence: Medium</li><li>信息密度向 IM 客户端看齐（9–16px、H66 行、未读红点语义）。Confidence: High</li></ol>
+<h2 id="12-design-dna-10-条">12 Design DNA（10 条）</h2>
+<pre class="code"><code>01 Color    白底 pinstripe · 墨 #2C2A2E · 深紫 #211A2A（行动）· 暗橄榄 #1C2415（标识）· 紫浅底 #F7F5FA
+02 Shape    胶囊 999px 默认 · 卡 12px · 气泡 14/17 组合角
+03 Type     PingFang SC(+520 可变字重) · landing 32–35/400 · app 16→9 密排 · mono/Avenir 数字
+04 Shadow   全局轻影 0 2px 16px rgba(0,0,0,.05)
+05 Surface  白卡+浅紫底+暗紫实体三层；遮罩黑 @.25/.55
+06 Motion   blur-reveal 入场（animate-fd 域）· 其余静态
+07 Layout   IM 双栏(320+流式) · landing 居中单轴
+08 Icon     173 svg · 线性 · 操作簇（视频/电话/搜索/更多）H32 顶栏
+09 Content  Agent 人格化（我的智能体伙伴）· 结构化报告（基调/Top5/链条）· 平台枚举
+10 Brand    LightVela 衬线字标 · 云端常驻概念 · IM 生态图标矩阵</code></pre>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="13-figma-variables">13 Figma Variables</h2>
+<pre class="code"><code>Collection: lightvela/core
+  color/ink=#2C2A2E · action=#211A2A · mark=#1C2415 · bg/tint=#F7F5FA · bg/page=#FFFFFF
+  overlay/1=rgba(0,0,0,.25) · overlay/2=rgba(0,0,0,.55)
+  radius/pill=999 · card=12 · chat=14,17(组合)
+  shadow/soft=0 2px 16px rgba(0,0,0,.05) · row=0 1px 4px rgba(0,0,0,.06)
+  type: 35/400 · 32/400 · 16/400 · 13 · 12 · 11 · 10(元数据下限)
+  motion/blur-in=blur(8px)+opacity 0→1, 600ms(Visual Estimate)
+String: automation/tone=active|idle|done|error（automation-tone 变量组映射）</code></pre>
+<h2 id="14-component-schema">14 Component Schema</h2>
+<pre class="code"><code>Chat/SessionRow   Property: avatar · name · time · preview · unread=number · active=boolean
+Chat/Window       Property: title · actions[video,call,search,more] · messages[](prose)
+Button/Pill-Deep  Property: label · badgeIcon=arrow ↗ · size=M(48)
+Tab/Platform      Property: platforms[wechat,qq,wecom,dingtalk,feishu] · active
+Search/Bar        Property: placeholder
+Card/Feature      Property: title · desc
+Hero/BlurReveal   Property: eyebrow · text · cta</code></pre>
+<h2 id="15-code-mapping">15 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --lv-ink:#2c2a2e; --lv-action:#211a2a; --lv-mark:#1c2415; --lv-tint:#f7f5fa;
+  --lv-r-pill:999px; --lv-r-card:12px;
+  --lv-shadow:0 2px 16px rgba(0,0,0,.05);
+  --lv-motion-in:600ms cubic-bezier(.2,.7,.3,1); /* blur(8px)→0 + fade */
+}
+.hero h1{animation:blurIn var(--lv-motion-in) both}
+@keyframes blurIn{from{filter:blur(8px);opacity:0}to{filter:blur(0);opacity:1}}</code></pre>
+<p>Tailwind：<code class="ic">rounded-full rounded-xl(12) · shadow-[0_2px_16px_rgba(0,0,0,.05)] · prose(tw-prose 聊天富文本)</code></p>
+<h2 id="16-playground-stress-qa">16 Playground / Stress / QA</h2>
+<ul><li>Playground：SessionRow（unread 0/99+/长摘要 ellipsis）· Pill-Deep（badgeIcon bool）· Platform Tab（5 态）· prose 消息（长报告）</li><li>Stress：会话摘要 24 汉字截断 ✅（ellipsis 已证）；美股报告长列表（Top5+链条）prose 排版安全 ✅；9px 时间戳仅限元数据 ⚠️；阿拉伯语 IM 场景 RTL 未支持（Unknown/风险）。</li><li>QA：#2C2A2E/白 = 13.3:1 ✅；#211A2A 胶囊白字 = 15.6:1 ✅；H48 胶囊触控 ✅；未读徽章对比 ✅；pinstripe 纹理不干扰文字（Low 风险）。</li></ul>
+<h2 id="17-reconstruction-sheet">17 Reconstruction Sheet</h2>
+<pre class="code"><code>Canvas 1440 · BG #FFF + pinstripe(1px/24px 间隔 rgba 淡紫) · Ink #2C2A2E
+Action #211A2A(胶囊) · Mark #1C2415 · Tint #F7F5FA · 遮罩 25%/55%
+Pill 999 (CTA H48 白字14/600+↗圆徽) · 卡 12px · 气泡 14/17
+Shadow 0 2px 16px rgba(0,0,0,.05) 全局
+Type: PingFang SC · 35/400 H2 · 32/400 H1 · 16 正文 · 13/12/11/10 app 阶
+IM: 列表 320px · 行 H66 · 未读黑圆徽 · prose 消息域
+Motion: blur(8px)+fade 600ms 入场 · animate-fd Token 组</code></pre>
+<hr>
+<p><em>证据：<code class="ic">DATA.md</code> · <code class="ic">analysis.json</code> · <code class="ic">raw/app-session-desktop*.png</code>（登录态整页，含真实聊天内容）</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-010.html">‹ WorkBuddy（11站精编）</a>
+    <a class="pn-a pn-r" href="sites/X-012.html">Grok受限采样（11站精编） ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-011","title":"LightVela（11站精编）","palette":["#211a2a","#2c2a2e","#1c2415","#f7f5fa","#ffffff"],"fonts":["PingFang","DIN"],"radii":["2px","16px","4px"],"spaces":["2px","16px","4px"],"dark":false,"canvas":"#ffffff","ink":"#2c2a2e"};
+window.DSA_MD="# 07 LightVela · 设计系统逆向提取\n\n> 采样对象：`https://lightvela.com/#session_token=65bb…58cd4`（**登录态 App**，桌面+移动）+ 根路径 landing\n> 采样时间：2026-10-02 · Desktop 1440×900 / Mobile 390×844 · zh-CN · 浅色 landing + 浅色聊天 App（body 标记 #111111 为暗色底实现，页面渲染为白——**主题双轨证据**）\n> 定位：「LightVela｜长期在线的云端 AI 伙伴 · 云端 Hermes Agent」——IM 生态（微信/QQ/企业微信/钉钉/飞书）接入的个人 AI Agent\n> 技术栈：Tailwind（tw-prose/tw-gradient/tw-backdrop）+ 自定义 `color-fd/animate-fd` 命名空间 + `automation-tone` 语义组。DOM 3089 元素/173 svg/140 img/5 form —— **11 站中唯一完整 App 内部样本**。\n\n---\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE-001 页面清单\n\n| Page ID | Label | URL | 视口 | 状态 |\n|---|---|---|---|---|\n| PAGE-001 | app-session | lightvela.com/#session_token=… | Desktop | 200 ✅（登录态）|\n| PAGE-002 | app-session | 同上 | Mobile 390 | 200 ✅ |\n| PAGE-003 | root | lightvela.com/ | Desktop | 200 ✅（同一 SPA landing+app 混合）|\n\n页面结构（Observed desktop 1440）：\n1. 白导航：LightVela 字标（衬线感）+ 5 菜单 + 语言胶囊「⊕ 中 ▾」+ **黑胶囊「开始使用」** + 用户头像（登录态实证）\n2. Hero：灰 eyebrow「LightVela · 云端 Hermes Agent」→ 32px/400 H1「越用越懂你，长期…」**带文字模糊渐显动画**（typewriter 类入场，Observed 截图残影）\n3. **深紫黑胶囊 CTA「我的智能体伙伴 ↗」**（含圆形箭头徽章）H48\n4. 平台 Tab 组：微信/QQ/企业微信/钉钉/飞书（活动态=加粗+黑色下划线）\n5. **真实聊天 App**：左侧会话列表（搜索框+未读徽章「2」+ 会话项[名称+时间+摘要]）+ 右侧聊天窗（美股速览助手中的真实结构化内容：大盘基调/领涨主线 Top5/主线链条）+ 顶栏（视频/电话/搜索/更多图标）\n6. 「LightVela 的核心特征」H2 35/400 + 特性区（文档材料高效处理/沟通协同与事务推进 等 r12 卡）\n7. 背景：**细竖纹 pinstripe 材质**（全 landing 铺底）\n\n## 01 Raw Color\n\n| HEX | Share | 判定 |\n|---|---:|---|\n| #2C2A2E | 47% | 主墨（带紫调暖黑）——文字与深色表面双用 |\n| #FFFFFF | 10% | 页面底/卡 |\n| **#1C2415** | 8% | **暗橄榄绿面**（特色表面色，图标底/选中态）|\n| **#211A2A** | 4–7%（3 透明度档） | **深紫黑**（CTA 胶囊/深组件/遮罩基色）|\n| #F7F5FA | 4% | 紫调浅底（聊天区/输入框底）|\n| #F8F8F8/#F1F2F5 | — | 中性浅面 |\n| #000000 @ .25/.55 | 6% | 遮罩两档 |\n| 语义色 | — | slate/red/amber/emerald 变量组（Tailwind 库存，供聊天内容标签用）Confidence: Medium |\n\n- **暗紫+暗橄榄双特色面**是本站区别于所有对比站的色彩签名：黑白灰上叠「紫 #211A2A + 橄榄 #1C2415」两个低饱和暗色。Confidence: High。\n\n## 02 Raw Typography\n\n| 项 | Observed |\n|---|---|\n| Family | **PingFang SC ×3011** + ui-monospace ×29 + **Avenir Next ×12**（数字/拉丁）|\n| H1 | 32px / **w400**（克制 hero，配合模糊动画）|\n| H2 | 35px/400「LightVela 的核心特征」|\n| 强标签 | h4 14–15px / w400–700（卡片标题两档并存）|\n| 正文 | **16px ×1399 主导** · 13 ×628 · 12 ×367 · 11 ×161 · 10 ×106 · 9 ×52（**9–11px 微字阶**，聊天气泡/时间戳/徽章）|\n| Weight | 400 ×2236 / **600 ×559** / 500 ×164 / 700 ×69 / **520 ×36**（可变字重证据）|\n\n- **产品域 9–16px 密排 + 营销域 32–35px 轻字重**双轨。520 字重 = variable font fvar 证据（Confidence: High）。\n\n## 03 Raw Spacing / Radius / Shadow\n\n| 项 | Observed |\n|---|---|\n| Radius | **999px 胶囊 ×160（全站主导！）** · 12 ×78 · 10 ×75 · 50% ×40 · 6 ×34 · 14/17 ×55（聊天气泡异形圆角）|\n| Shadow | `0 2px 16px rgba(0,0,0,.05)` ×52 + `0 1px 4px rgba(0,0,0,.06)` ×32 —— 全局轻投影铺底 |\n| 组件高 | CTA 胶囊 H48 · 聊天行 H66 · 特性卡 H49+ · 列表项 H36–66 |\n| 边框 | 微透描边为主（hairline 谱系） |\n\n## 04 站方 Token\n\n387 变量：`color-fd`(26) + `animate-fd`(18) —— **自有 \"fd\" 命名空间 + 配套动效 Token**（11 站中唯一自带 motion token 组）+ `automation-tone`(10)（Agent 自动化状态的语义色标）+ tw-prose(16)（富文本聊天排版）。Confidence: High。\n\n---\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 05 Token Candidates\n\n| Token | Raw | Recommended | Confidence |\n|---|---|---|---|\n| `color-ink` | #2C2A2E | #2C2A2E | High |\n| `color-accent-deep` | #211A2A（3 档透明） | 实色 #211A2A + alpha 变体 | High |\n| `color-surface-olive` | #1C2415 | 图标/选中专用 | High |\n| `color-bg-tint` | #F7F5FA | 聊天/输入底 | High |\n| `color-bg-page` | #FFFFFF + pinstripe 纹理 | 白+材质层 | High |\n| `color-overlay` | 黑 @ .25/.55 | 两档 | High |\n| `radius-pill` | 999px ×160 | **胶囊为默认形状语言** | High |\n| `radius-chat` | 14/17px 组合 | 气泡异形角 | Medium |\n| `radius-card` | 12/10px | 12px | High |\n| `shadow-soft` | 0 2px 16px rgba(0,0,0,.05) | 全局底影 | High |\n| `type-app` | 13/12/11/10/9 密排 | 聊天域字阶 | High |\n| `type-landing` | 32–35/400 | 营销域 | High |\n| `motion-blur-in` | H1 模糊渐显 | animate-fd 域 | Medium（参数未捕获） |\n\n## 06 Component Inventory\n\n| ID | 组件 | 证据 | 参数 |\n|---|---|---|---|\n| CHAT-001 | 会话列表项 | 6+ | 头像+名称+时间+单行摘要（ellipsis）+未读徽章（黑圆底白数字）· H66 · 活动态浅紫底 |\n| CHAT-002 | 聊天窗 | 1 | 顶栏（名称+操作图标排）+ 富文本消息（tw-prose：标题/列表/加粗/箭头链条「芯片→设备/EDA→光通信」）|\n| CHAT-003 | 搜索框 | 1 | r10 · 浅灰底 · 放大镜 icon |\n| TAB-002 | 平台 Tab | 5 | icon+label 15px · 活动态加粗+黑色 2px 下划线 · 间距 48（视觉）|\n| BTN-001 | 深紫胶囊 CTA | 1+ | #211A2A · H48 · 白字 14/600 · **外挂圆形箭头徽章**（白圈+↗）· r999 |\n| BTN-002 | 黑胶囊导航钮 | 1 | 「开始使用」黑底白字胶囊 |\n| LANG-001 | 语言切换胶囊 | 1 | ⊕图标+「中」+chevron · hairline pill |\n| CARD-001 | 特性卡 | 4+ | r12 · 白底轻影 · 标题+描述（H49+） |\n| AVATAR-001 | 用户头像 | 1 | 圆形 + chevron 菜单 |\n| BADGE-001 | 未读徽章 | 2 | 黑圆 50% · 白字 10–11px |\n| INPUT-001 | 表单域 ×5 | form | 登录/设置场景（App 内，未全展）|\n\n## 07 状态矩阵\n\n| 组件 | Default | Active | Badge | Blur 动画 |\n|---|---|---|---|---|\n| 平台 Tab | ✅ | ✅ 加粗+下划线已证 | — | — |\n| 会话项 | ✅ | ✅ 选中底已证 | ✅ 未读「2」已证 | — |\n| H1 | — | — | — | ✅ 模糊渐显入场（截图残影实证）|\n\n---\n\n# 阶段 3 · 治理与 Design System\n\n## 08 Governance\n\n| 对象 | 现状 | Action |\n|---|---|---|\n| 9/10/11px 微字阶 | 聊天域密集使用 | **Keep 产品域 / 禁入营销域**（下限警告：10px 以下仅时间戳类元数据） |\n| 双特色面 #211A2A/#1C2415 | 分工初现 | **Normalize：紫=行动/主实体，橄榄=附属标识** |\n| 卡片标题 400 vs 700 并存 | 两档 | **Merge → 600**（产品域标准档） |\n| body 暗色标记 vs 白色渲染 | 主题双轨 | **Investigate**（疑似暗色模式未完成/或 SSR 占位） |\n\n## 09 Design Debt\n- 营销域与产品域两套字阶/圆角节奏共存于同一 SPA，交接处（特性卡）风格轻微断裂。\n- 999px 胶囊 ×160 的滥用风险：非交互元素（标签/徽章/输入）全胶囊化，按钮语义被稀释。\n\n## 10 Patterns & Templates\n\n| Pattern | 公式 |\n|---|---|\n| `IM-Shell` | 会话列表(搜索+未读+摘要) + 聊天窗(顶栏+prose 消息) |\n| `Platform-Tab-Picker` | 5 IM 图标 Tab + 活动下划线 |\n| `Pill-CTA-Badge` | 胶囊主钮 + 外挂圆徽章（↗）|\n| `Blur-Reveal-Hero` | 32/400 H1 模糊渐显 + 灰 eyebrow |\n| `Pinstripe-Texture` | 细竖纹全页铺底 |\n| `Prose-Agent-Report` | tw-prose 结构化 AI 输出（标题/列表/链条箭头）|\n\n## 11 Design Principles\n\n1. **胶囊即形状语言**：从 CTA、Tab、搜索框到徽章，圆弧优先。Confidence: High\n2. AI 输出按编辑排版（prose）渲染，不是纯文本泡。Confidence: High\n3. 两个低饱和暗色（紫/橄榄）承担全部品牌表达，无艳色。Confidence: High\n4. 入场动效聚焦唯一主角（H1 模糊渐显），其余静态。Confidence: Medium\n5. 信息密度向 IM 客户端看齐（9–16px、H66 行、未读红点语义）。Confidence: High\n\n## 12 Design DNA（10 条）\n\n```\n01 Color    白底 pinstripe · 墨 #2C2A2E · 深紫 #211A2A（行动）· 暗橄榄 #1C2415（标识）· 紫浅底 #F7F5FA\n02 Shape    胶囊 999px 默认 · 卡 12px · 气泡 14/17 组合角\n03 Type     PingFang SC(+520 可变字重) · landing 32–35/400 · app 16→9 密排 · mono/Avenir 数字\n04 Shadow   全局轻影 0 2px 16px rgba(0,0,0,.05)\n05 Surface  白卡+浅紫底+暗紫实体三层；遮罩黑 @.25/.55\n06 Motion   blur-reveal 入场（animate-fd 域）· 其余静态\n07 Layout   IM 双栏(320+流式) · landing 居中单轴\n08 Icon     173 svg · 线性 · 操作簇（视频/电话/搜索/更多）H32 顶栏\n09 Content  Agent 人格化（我的智能体伙伴）· 结构化报告（基调/Top5/链条）· 平台枚举\n10 Brand    LightVela 衬线字标 · 云端常驻概念 · IM 生态图标矩阵\n```\n\n---\n\n# 阶段 4 · Figma / Code / Playground\n\n## 13 Figma Variables\n\n```\nCollection: lightvela/core\n  color/ink=#2C2A2E · action=#211A2A · mark=#1C2415 · bg/tint=#F7F5FA · bg/page=#FFFFFF\n  overlay/1=rgba(0,0,0,.25) · overlay/2=rgba(0,0,0,.55)\n  radius/pill=999 · card=12 · chat=14,17(组合)\n  shadow/soft=0 2px 16px rgba(0,0,0,.05) · row=0 1px 4px rgba(0,0,0,.06)\n  type: 35/400 · 32/400 · 16/400 · 13 · 12 · 11 · 10(元数据下限)\n  motion/blur-in=blur(8px)+opacity 0→1, 600ms(Visual Estimate)\nString: automation/tone=active|idle|done|error（automation-tone 变量组映射）\n```\n\n## 14 Component Schema\n\n```\nChat/SessionRow   Property: avatar · name · time · preview · unread=number · active=boolean\nChat/Window       Property: title · actions[video,call,search,more] · messages[](prose)\nButton/Pill-Deep  Property: label · badgeIcon=arrow ↗ · size=M(48)\nTab/Platform      Property: platforms[wechat,qq,wecom,dingtalk,feishu] · active\nSearch/Bar        Property: placeholder\nCard/Feature      Property: title · desc\nHero/BlurReveal   Property: eyebrow · text · cta\n```\n\n## 15 Code Mapping\n\n```css\n:root{\n  --lv-ink:#2c2a2e; --lv-action:#211a2a; --lv-mark:#1c2415; --lv-tint:#f7f5fa;\n  --lv-r-pill:999px; --lv-r-card:12px;\n  --lv-shadow:0 2px 16px rgba(0,0,0,.05);\n  --lv-motion-in:600ms cubic-bezier(.2,.7,.3,1); /* blur(8px)→0 + fade */\n}\n.hero h1{animation:blurIn var(--lv-motion-in) both}\n@keyframes blurIn{from{filter:blur(8px);opacity:0}to{filter:blur(0);opacity:1}}\n```\nTailwind：`rounded-full rounded-xl(12) · shadow-[0_2px_16px_rgba(0,0,0,.05)] · prose(tw-prose 聊天富文本)`\n\n## 16 Playground / Stress / QA\n\n- Playground：SessionRow（unread 0/99+/长摘要 ellipsis）· Pill-Deep（badgeIcon bool）· Platform Tab（5 态）· prose 消息（长报告）\n- Stress：会话摘要 24 汉字截断 ✅（ellipsis 已证）；美股报告长列表（Top5+链条）prose 排版安全 ✅；9px 时间戳仅限元数据 ⚠️；阿拉伯语 IM 场景 RTL 未支持（Unknown/风险）。\n- QA：#2C2A2E/白 = 13.3:1 ✅；#211A2A 胶囊白字 = 15.6:1 ✅；H48 胶囊触控 ✅；未读徽章对比 ✅；pinstripe 纹理不干扰文字（Low 风险）。\n\n## 17 Reconstruction Sheet\n\n```\nCanvas 1440 · BG #FFF + pinstripe(1px/24px 间隔 rgba 淡紫) · Ink #2C2A2E\nAction #211A2A(胶囊) · Mark #1C2415 · Tint #F7F5FA · 遮罩 25%/55%\nPill 999 (CTA H48 白字14/600+↗圆徽) · 卡 12px · 气泡 14/17\nShadow 0 2px 16px rgba(0,0,0,.05) 全局\nType: PingFang SC · 35/400 H2 · 32/400 H1 · 16 正文 · 13/12/11/10 app 阶\nIM: 列表 320px · 行 H66 · 未读黑圆徽 · prose 消息域\nMotion: blur(8px)+fade 600ms 入场 · animate-fd Token 组\n```\n\n---\n*证据：`DATA.md` · `analysis.json` · `raw/app-session-desktop*.png`（登录态整页，含真实聊天内容）*\n";
+window.DSA_NEIGH={"prev":{"id":"X-010","title":"WorkBuddy（11站精编）"},"next":{"id":"X-012","title":"Grok受限采样（11站精编）"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

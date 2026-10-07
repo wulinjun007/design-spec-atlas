@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NutUI · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>NutUI</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#5396ff"></span><span style="flex:16.666666666666668;background:#00b2bd"></span><span style="flex:16.666666666666668;background:#2ceb85"></span><span style="flex:16.666666666666668;background:#e1251b"></span><span style="flex:16.666666666666668;background:#586272"></span><span style="flex:16.666666666666668;background:#0000ee"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#5396ff;color:#fff">Nu</span>
+      <div class="dhead-t">
+        <h1>NutUI</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 96</span>
+          <span class="org">京东</span>
+          <span class="chip">电商/零售/企业软件</span>
+          <span class="kv">正文 <b>15.0k 字</b></span>
+        </div>
+        <p class="dhead-sum">品牌色（非 CSS 聚类，来自渐变/截图 Observed）：京东红插画卡（约 #e1251b 域，Inferred）、反馈按钮 #5396ff、品牌渐变 linear-gradient(90deg, rgb(0,178…</p>
+        <div class="topics"><span class="chip chip-t">NutUI<i>96</i></span><span class="chip chip-t">NutUI 组件<i>95.35</i></span><span class="chip chip-t">NutUI 主题定制<i>94.7</i></span><span class="chip chip-t">Taro<i>94.05</i></span><span class="chip chip-t">Taro UI<i>93.4</i></span><span class="chip chip-t">Taro UI Design Resources<i>92.75</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://nutui.jd.com/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-008-京东·-design-system.md</code> · 总目录编号 CN-008</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#5396ff" title="点击复制 #5396ff"><span style="background:#5396ff"></span><i>#5396ff</i></button><button class="swatch" data-hex="#00b2bd" title="点击复制 #00b2bd"><span style="background:#00b2bd"></span><i>#00b2bd</i></button><button class="swatch" data-hex="#2ceb85" title="点击复制 #2ceb85"><span style="background:#2ceb85"></span><i>#2ceb85</i></button><button class="swatch" data-hex="#e1251b" title="点击复制 #e1251b"><span style="background:#e1251b"></span><i>#e1251b</i></button><button class="swatch" data-hex="#586272" title="点击复制 #586272"><span style="background:#586272"></span><i>#586272</i></button><button class="swatch" data-hex="#0000ee" title="点击复制 #0000ee"><span style="background:#0000ee"></span><i>#0000ee</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#010203" title="点击复制 #010203"><span style="background:#010203;border:1px solid rgba(0,0,0,.08)"></span><i>#010203</i></button><button class="swatch sw-sm" data-hex="#434343" title="点击复制 #434343"><span style="background:#434343;border:1px solid rgba(0,0,0,.08)"></span><i>#434343</i></button><button class="swatch sw-sm" data-hex="#545454" title="点击复制 #545454"><span style="background:#545454;border:1px solid rgba(0,0,0,.08)"></span><i>#545454</i></button><button class="swatch sw-sm" data-hex="#f5f5f5" title="点击复制 #f5f5f5"><span style="background:#f5f5f5;border:1px solid rgba(0,0,0,.08)"></span><i>#f5f5f5</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#060506"></i>#060506</b></span><span class="kv">文字 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">26px</span><span class="typechip" style="font-size:26px">64px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:13px">13px</span><span class="typechip" style="font-size:18px">18px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Roboto</span><span class="chip">PingFang</span><span class="chip">Inter</span><span class="chip">Rubik</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:20px"></b><i>20px</i></span><span class="radchip"><b style="border-radius:15px"></b><i>15px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:16px"></b><i>10px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:8px"></b><i>5px</i></span><span class="spacechip"><b style="width:24px"></b><i>15px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:102.4px"></b><i>64px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈52</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-008-京东-nutui-taro-设计系统逆向提取" class="lv1">CN-008 京东·NutUI / Taro · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-10-聚类容差-8-红色主视觉为位图插画-未入-css-聚类" class="lv2">01 Raw Color（Top 10，聚类容差 8；红色主视觉为位图插画，未入 CSS 聚类）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量" class="lv2">05 站方 Token（:root 变量）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system-三层映射" class="lv2">07 Color System（三层映射）</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-hero-star-徽章-特色组件" class="lv2">17 Component Schema（Hero Star 徽章 · 特色组件）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知" class="lv2">5.2 有依据推断 / 假设 / 未知</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-008-京东-nutui-taro-设计系统逆向提取">CN-008 京东·NutUI / Taro · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://nutui.jd.com/#/ · <a href="https://taro.jd.com/" target="_blank" rel="noopener">https://taro.jd.com/</a> · 京东 · 电商/零售/企业软件 · 中国 · 学习分值 96 采样：无头渲染（desktop 1440 + mobile 390；secondary 失败）· 截图 4 张（primary）· 证据档案 dsx400工作区/sites/CN-008/raw/ 体系识别：<strong>NutUI（京东零售自研移动组件库；官网为暗色营销站 + 图像驱动）</strong>。证据：NutUI logo/星标徽章/京东红插画、&quot;京东风格的轻量级移动端组件库&quot;文案、NutUI-Cat/Bingo/Biz 子产品矩阵。<code class="ic">--nutui-*</code> Token 未在 :root 暴露（组件 Token 在 SCSS 层，站点仅 1 个第三方 swiper 变量）→ 体系判定 High，<strong>Token 原值 Unknown</strong> 异常：secondary <a href="https://taro.jd.com/" target="_blank" rel="noopener">https://taro.jd.com/</a> 连接失败（ERR_CONNECTION_CLOSED，HTTP undefined）→ Taro 相关章节 Unknown</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://nutui.jd.com/#/" target="_blank" rel="noopener">https://nutui.jd.com/#/</a></td><td>200</td><td>暗色营销首页：黑底 + 红/多彩渐变插画</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://nutui.jd.com/#/" target="_blank" rel="noopener">https://nutui.jd.com/#/</a></td><td>200</td><td>同构纵向排布</td></tr><tr><td>secondary</td><td>desktop</td><td><a href="https://taro.jd.com/" target="_blank" rel="noopener">https://taro.jd.com/</a></td><td><strong>undefined</strong></td><td><strong>连接被拒，未采样</strong></td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-10-聚类容差-8-红色主视觉为位图插画-未入-css-聚类">01 Raw Color（Top 10，聚类容差 8；红色主视觉为位图插画，未入 CSS 聚类）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#ffffff</td><td>1</td><td>1249</td><td>83.7</td><td>surface（下半页白底区）</td><td>1/21</td></tr><tr><td>#010203</td><td>1</td><td>97</td><td>6.5</td><td>ink/dark-hero（近纯黑）</td><td>20.77/1.01</td></tr><tr><td>#f5f5f5</td><td>1</td><td>64</td><td>4.3</td><td>浅灰面</td><td>1.09/19.26</td></tr><tr><td>#807f7f</td><td>1</td><td>30</td><td>2</td><td>中灰文本</td><td>3.99/5.26</td></tr><tr><td>#434343</td><td>1</td><td>18</td><td>1.2</td><td>深灰标题（白区 h2）</td><td>9.89/2.12</td></tr><tr><td>#0000ee</td><td>1</td><td>16</td><td>1.1</td><td>默认链接残留</td><td>9.4/2.23</td></tr><tr><td>#d1d1d1 / #bebebe</td><td>1</td><td>12+4</td><td>0.8/0.3</td><td>浅灰 tint</td><td>-</td></tr><tr><td>#000000</td><td>0.7</td><td>2</td><td>0.1</td><td>scrim</td><td>21/1</td></tr><tr><td>#586272</td><td>1</td><td>1</td><td>0.1</td><td>按钮字色蓝灰</td><td>6.17/3.4</td></tr></tbody></table></div>
+<p>品牌色（非 CSS 聚类，来自渐变/截图 Observed）：京东红插画卡（约 #e1251b 域，Inferred）、反馈按钮 #5396ff、品牌渐变 <code class="ic">linear-gradient(90deg, rgb(0,178,189), rgb(44,235,133))</code>（#00b2bd→#2ceb85）×8、紫 <code class="ic">#6772ff→#0bbebe</code> ×4。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>Families: <strong>PingFang SC×1427（绝对主力）</strong> · Roboto×44（星标数字）· Arial×9 · Rubik×6 · MD Primer Bold×6 · Ambit×1 —— 苹方 + Roboto 数字组合。Observed</li><li>Weights: 400×1435 · <strong>700×44</strong> · 800×8 · 900×4 · 500×2 —— 400 正文 / 700 标题双档。</li><li>字号频次：<strong>16px×1151（主力）</strong> · 14px×149 · 12px×106 · 15px×42 · 26px×12 · 24px×12 · 32px×8 · 13px×5 · 18px×4 · 64px×2 · 22px×2</li><li>行高：normal×1393（主导，默认行高）· 17px×58 · 52px×24（随 26px 标题）· 63/64px×12（随 64 大字）</li><li>Headings 实证：h1 &quot;开源迭代，持续创新&quot; 32px/700；h4 区块题 26px/700/52；h2 子产品 24px/700 #434343；h4 页脚 16px/700。Observed</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th>场景</th></tr></thead><tbody><tr><td>0</td><td>1341</td><td>容器默认</td></tr><tr><td><strong>10px 15px</strong></td><td>48</td><td>卡片/徽章内距</td></tr><tr><td>10px</td><td>16</td><td>纵向节奏</td></tr><tr><td>2px 8px</td><td>12</td><td>小标签</td></tr><tr><td>20px / 20px 32px</td><td>10+6</td><td>区块/大卡</td></tr><tr><td>3px 20px</td><td>8</td><td>条形元素</td></tr><tr><td>5px 0px / 5px 12px / 5px 10px 5px 15px</td><td>6+4+4</td><td>导航/列表</td></tr><tr><td>64px 0px 5px</td><td>2</td><td>Hero 顶部</td></tr></tbody></table></div>
+<ul><li>Padding clusters(±2px)：10px(n=66) · 2px(n=63) · 20px(n=16) · 15px(n=3) · 24px(n=2) · 64px(n=2)</li><li>Gap clusters：20px(n=6) · 9px(n=3) · 16px(n=1)</li><li>判断：<strong>非严格 4pt 制</strong>——10/15/20/64 主导，10px 轴心（电商营销风常见密度）。Inferred（由频次结构推导）</li></ul>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>1103</td></tr><tr><td><strong>4px</strong></td><td>123（卡片/按钮）</td></tr><tr><td><strong>20px</strong></td><td>82（大卡/胶囊）</td></tr><tr><td><strong>10px</strong></td><td>73（中卡）</td></tr><tr><td>2px</td><td>36（线框标签）</td></tr><tr><td>50%</td><td>24（圆点/头像）</td></tr><tr><td>15px / 8 / 6 / 7</td><td>12+6+6+4</td></tr><tr><td>8px 8px 0 0（顶部圆）</td><td>10（反馈按钮类）</td></tr><tr><td>0px 24px 24px 0px</td><td>8（右侧贴边卡）</td></tr></tbody></table></div>
+<p>Radius clusters(±3px)：6px(n=268，含 4-8 档) · 20px(n=82) · 50px(n=24) · 15px(n=12) · 29px(n=4)。</p>
+<p>Borders：<code class="ic">1px solid rgba(84,84,84,.8)</code>×48（暗区描边）· <code class="ic">1px solid rgba(126,126,126,.8)</code>×12 · <code class="ic">1px solid #f2f2f2</code>×6（白区）。 Shadows：<code class="ic">rgb(255,255,255) 1px 0 5px</code>×82（<strong>白光晕</strong>，暗底上营造霓虹感）· <code class="ic">rgba(0,0,0,.1) 0 0 4px 1px</code>×36 · <code class="ic">rgba(0,0,0,.1) 0 0 2px 2px</code>×9 · <code class="ic">rgba(0,0,0,.5) 0 2px 5px</code>×6。</p>
+<h2 id="05-站方-token-root-变量">05 站方 Token（:root 变量）</h2>
+<p><strong>Not Observed</strong>。全站仅捕获 1 个第三方变量：<code class="ic">--swiper-theme-color: #007aff</code>（轮播库默认蓝，非 NutUI 体系）。NutUI 组件 Token（--nutui-color-primary 等定义于组件库 SCSS/构建产物）未随官网页面输出 → 组件 Token 数值 Unknown，需补采组件 demo 页或 npm 包源码。</p>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-jd-red</td><td>京东红（插画实域，hex 未入 CSS）</td><td>--color-brand</td><td>Low（Inferred #e1251b 域）</td></tr><tr><td>color-brand-grad</td><td>linear-gradient(90deg,#00b2bd,#2ceb85)</td><td>--gradient-brand</td><td>High（Observed ×8）</td></tr><tr><td>color-ink-dark</td><td>#010203</td><td>--color-bg-dark</td><td>High</td></tr><tr><td>color-ink</td><td>#434343（白区标题）/ #807f7f（正文灰）</td><td>--color-text</td><td>High</td></tr><tr><td>color-surface</td><td>#ffffff / #f5f5f5</td><td>--color-bg</td><td>High</td></tr><tr><td>radius-s / m / l</td><td>4px / 10px / 20px</td><td>--radius-*</td><td>High（频次实证）</td></tr><tr><td>card-padding</td><td>10px 15px</td><td>--space-card</td><td>High</td></tr><tr><td>section-y</td><td>20px</td><td>--space-section</td><td>Medium</td></tr><tr><td>font-body</td><td>16px PingFang SC / normal LH</td><td>--font-body</td><td>High</td></tr><tr><td>font-h1</td><td>32px/700</td><td>--font-display</td><td>High</td></tr><tr><td>shadow-glow</td><td>rgb(255,255,255) 1px 0 5px</td><td>--shadow-glow-dark</td><td>High</td></tr><tr><td>border-dark</td><td>1px rgba(84,84,84,.8)</td><td>--border-dark</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system-三层映射">07 Color System（三层映射）</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>档位</th><th>Observed/Inferred</th></tr></thead><tbody><tr><td>Primitive</td><td>红族</td><td>京东红插画（hex Unknown，截图 Observed 视觉）+ 红渐变 logo 笑脸</td></tr><tr><td>Primitive</td><td>青绿渐变</td><td>#00b2bd→#2ceb85（90deg）</td></tr><tr><td>Primitive</td><td>紫蓝渐变</td><td>#6772ff→#0bbebe（315deg）</td></tr><tr><td>Primitive</td><td>粉紫径向</td><td>rgb(220,177,198)→rgb(250,245,248)（Bingo 系）</td></tr><tr><td>Primitive</td><td>粉彩四组</td><td>rgb(249,188,203)/(219,210,255)/(173,217,255)→pastel 130deg（Biz 插画卡）</td></tr><tr><td>Semantic</td><td>bg-dark</td><td>#010203（Hero/导航区）</td></tr><tr><td>Semantic</td><td>bg-light</td><td>#ffffff / #f5f5f5（组件展示区）</td></tr><tr><td>Semantic</td><td>text</td><td>#434343（标题）/ #807f7f（灰文本）/ #ffffff（暗区文字）</td></tr><tr><td>Semantic</td><td>divider</td><td>rgba(84,84,84,.8)（暗）/ #f2f2f2（亮）</td></tr><tr><td>Semantic</td><td>action</td><td>#5396ff（反馈）/ #f4f6f9（次级钮，字 #586272）</td></tr><tr><td>Component</td><td>星标徽章</td><td>红 #e1251b 域 + 白字 + Roboto 数字（Inferred）</td></tr><tr><td>Component</td><td>swiper 主题蓝</td><td>#007aff（第三方残留）</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>LH</th><th>用途</th><th>Confidence</th></tr></thead><tbody><tr><td>Caption/Tag</td><td>12-13px</td><td>400</td><td>17-18px</td><td>标签（n=111）</td><td>Medium</td></tr><tr><td>Body</td><td><strong>16px</strong></td><td>400</td><td>normal</td><td>全站正文（n=1151，LH 默认）</td><td>High</td></tr><tr><td>Body-S</td><td>14px</td><td>500</td><td>normal</td><td>次级按钮/辅助</td><td>High</td></tr><tr><td>H3-Card</td><td>22px</td><td>700</td><td>42px</td><td>应用案例卡题</td><td>High</td></tr><tr><td>H2-Product</td><td>24px</td><td>700</td><td>normal</td><td>NutUI-Cat/Bingo/Biz 标题 #434343</td><td>High</td></tr><tr><td>H2-Section</td><td>26px</td><td>700</td><td>52px</td><td>区块题（白字，暗区）</td><td>High</td></tr><tr><td>H1-Display</td><td>32px</td><td>700</td><td>normal</td><td>&quot;开源迭代，持续创新&quot;</td><td>High</td></tr><tr><td>Hero-Wordmark</td><td>64px 级</td><td>900/400</td><td>64px</td><td>&quot;NutUI&quot; 白字大标</td><td>Medium</td></tr><tr><td>数字</td><td>Roboto</td><td>400</td><td>-</td><td>Star 计数 1.2k/6.5k</td><td>High</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<ul><li>判断：<strong>10px 轴心的密度制</strong>（非 4/8pt 主导）。档位表：2 / 5 / 8 / 10 / 15 / 20 / 24 / 32 / 64（全 Observed）。</li><li>核心组合：卡片 10×15 · 标签 2×8 · 区块 20 · Hero 64 顶距 · gap 20。</li><li>与同批 WeUI（16 轴）/Semi（4pt）对比：NutUI 官网更贴电商营销密度。Inferred</li></ul>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>组件类</th><th>Observed</th><th>形态</th></tr></thead><tbody><tr><td>顶部导航</td><td>1</td><td>黑底透明白字：红色粒子 logo + 4 项菜单（基础组件▾/高级组件▾/资源/加入我们）+ GitHub/Gitee 图标</td></tr><tr><td>Hero</td><td>1</td><td>黑底，白字 NutUI 64px 级 + 红色笑脸笔触 + 16px 副标&quot;京东风格的轻量级移动端组件库&quot;</td></tr><tr><td>Star 徽章</td><td>4</td><td>红 #e1251b 域圆角钮（React/Vue 图标+Star）+ 黑底红边计数格（Roboto 白字 1.2k/6.5k）</td></tr><tr><td>3D 插画主视觉</td><td>1</td><td>红色京东卡片 + 喇叭 + 彩色速度线（多张位图/base64，238 个 img）</td></tr><tr><td>反馈按钮</td><td>1</td><td>右侧贴边 #5396ff，98px 高，radius 6 6 0 0，旋转 matrix(0,-1,1,0)，字 #010203</td></tr><tr><td>分区卡（子产品）</td><td>3</td><td>白底区 h2 #434343 + 产品卡（NutUI-Cat/Bingo/Biz），青绿/紫蓝/粉彩渐变头图</td></tr><tr><td>区块条幅</td><td>4</td><td>黑底红渐变大横幅，h4 白字 26px/700/52（应用案例/资源共享/开源共建/企业购年度账单 22px）</td></tr><tr><td>页脚</td><td>1</td><td>黑底多列：16px/700 白列题（相关产品/社区）+ 灰链接</td></tr><tr><td>次级按钮</td><td>1</td><td>#f4f6f9 底 r4 14px/500 字 #586272，transition 0.2s ease-in-out</td></tr><tr><td>Radio（单选）</td><td>5</td><td>64×64 图形选择器（demo 内嵌）</td></tr><tr><td>输入框/表格/弹层</td><td>0</td><td>Not Observed（官网无组件实体渲染）</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>结果</th><th>证据</th></tr></thead><tbody><tr><td>hover</td><td>探针目标（反馈钮）无变化（changed:false）</td><td>hover 探针</td></tr><tr><td>transition</td><td><strong>0.2s ease-in-out</strong>（次级按钮&quot;下一个&quot;，本批四站唯一明确时长+缓动命名）</td><td>buttons[1].transition</td></tr><tr><td>按压/active</td><td>Not Observed</td><td>无数据</td></tr><tr><td>focus/disabled</td><td>Not Observed</td><td>无数据</td></tr><tr><td>选中</td><td>radio 图形态（64px 大热区）</td><td>inputs</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：暗色营销骨架（#010203 底 + 白光晕阴影 + 红主视觉）；10/15/20 密度节奏；4/10/20 三档圆角。</li><li><strong>Merge</strong>：描边双灰 rgba(84,84,84,.8) 与 rgba(126,126,126,.8) 并档为暗区分隔线族。</li><li><strong>Normalize</strong>：①#0000ee 默认链接残留（n=16）未治理；②swiper 默认蓝 #007aff 与反馈钮 #5396ff、图标蓝并存，第三方色应锁回品牌色；③京东红仅存在于位图/渐变，CSS 层无品牌红 Token——组件库 Token 与官网视觉断链（Inferred，官网未输出 --nutui-*）。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>taro.jd.com 无法访问</td><td>Page Inventory HTTP undefined</td><td>High</td><td>换镜像域名或补采 GitHub Pages</td></tr><tr><td>站方 Token 未暴露（仅 1 个 swiper 变量）</td><td>§05</td><td>High</td><td>从 NutUI npm 包 SCSS/组件 demo 页补采 --nutui-*</td></tr><tr><td>#0000ee 默认链接残留 n=16</td><td>§01 色彩表</td><td>Low</td><td>a 标签补色</td></tr><tr><td>行高 normal 主导（1393/1393+）</td><td>§02</td><td>Info</td><td>文档站可接受；组件规范需显式 LH</td></tr><tr><td>Hero 品牌色全靠位图（238 img、10 张 base64）</td><td>§03 Gradients</td><td>Low</td><td>关键渐变 CSS 化（90deg 青绿渐变已是 CSS）</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>暗色科技舞台 + 京东红聚光</strong>：黑底 #010203 上红主视觉 + 白光晕，电商大促视觉语系。Evidence: 截图 + §04 阴影。Confidence: High</li><li><strong>图像驱动的营销层</strong>：238 个 img、10 张 base64、7 组渐变——插画承担品牌叙事，CSS 只管骨架。Evidence: §03/counts.img=238。Confidence: High</li><li><strong>渐变即子品牌</strong>：青绿渐变=NutUI-Cat、粉紫径向=Bingo、粉彩=Biz，每组子产品一套渐变身份。Evidence: §03 渐变清单 + h2 子产品名。Confidence: High</li><li><strong>16px 大正文 + 苹方</strong>：与桌面文档惯例相反的移动端大字号偏好（n=1151）。Evidence: §02。Confidence: High</li><li><strong>400/700 极简字重轴</strong>：无 500/600 中间档（500 仅 2 例）。Evidence: §02 字重分布。Confidence: High</li><li><strong>10px 密度轴</strong>：卡片 10×15、标签 2×8，高密度电商取向。Evidence: §03。Confidence: High</li><li><strong>社区指标前置</strong>：Star 徽章置于 Hero 首屏（React 1.2k / Vue 6.5k），双框架身份显性化。Evidence: 截图。Confidence: High</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:      暗舞台 #010203 · 白区 #fff/#f5f5f5 · 京东红（位图层）· 品牌渐变 #00b2bd→#2ceb85
+            文本 #434343/#807f7f · 暗描边 rgba(84,84,84,.8) · 动作蓝 #5396ff
+Typography: PingFang SC 主 + Roboto 数字 · 正文 16px · 标题 700（24/26/32/64）· 大标 64px 级
+Spacing:    10px 轴 · 卡 10×15 · 标签 2×8 · 区块 20 · Hero 64 · gap 20
+Radius:     4px（控件）/ 10px（卡）/ 20px（大卡）/ 2px 线框 / 50% 圆 / 6-6-0-0 贴边钮
+Layout:     暗色通栏 Hero（全屏级）→ 白底组件区 → 黑底条幅带 → 黑底页脚；max-width Unknown（未捕获容器约束）
+Component:  导航(黑透明白字) · Star 徽章(红钮+计数格) · 子产品卡(渐变头图) · 反馈贴边钮(旋转)
+            次级钮 #f4f6f9 r4 · Radio 64px
+Interaction:0.2s ease-in-out 过渡 · hover 无形变 · 暗区白光晕反馈
+Motion:     Unknown（营销层 0.2s；组件动效体系需补采）
+Content:    中文 slogan（京东风格的轻量级移动端组件库）· 社区指标 1.2k/6.5k · 子产品英文名
+Brand:      红色粒子京东狗 logo + NutUI 白字 + 红笑脸笔触 · JD 橙徽章</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<ul><li>Collection <code class="ic">NutUI/Site</code>：bg/dark #010203、bg/light #FFFFFF、bg/subtle #F5F5F5、text/dark-title #434343、text/gray #807F7F、border/dark rgba(84,84,84,.8)、action/blue #5396FF、gradient/brand #00B2BD→#2CEB85、gradient/violet #6772FF→#0BBEBE</li><li>Collection <code class="ic">NutUI/Number</code>：radius 4/10/20/2、card-pad 10×15、section 20、hero-top 64、gap 20、font 12/14/16/24/26/32/64</li><li>缺口：--nutui-* 组件 Token（主色/状态色/暗色）未捕获 → 建 Collection 骨架留空，待补采。品牌红 Inferred 值不入正式变量（禁止编造）。</li></ul>
+<h2 id="17-component-schema-hero-star-徽章-特色组件">17 Component Schema（Hero Star 徽章 · 特色组件）</h2>
+<ul><li>Component Set：<code class="ic">RepoBadge</code></li><li>Properties：<code class="ic">framework</code>=react(蓝原子图标)|vue(V 绿图标)、<code class="ic">part</code>=button|count</li><li>数值锚点：button → bg 京东红（位图取色 Inferred）/ radius 8 / padding 10×15 / 白字 16px / 图标 20px；count → bg #010203 / 边 1px rgba(84,84,84,.8) / Roboto 白字 14px / 值文本 &quot;1.2k&quot;/&quot;6.5k&quot;</li><li>次选组件 <code class="ic">SectionBanner</code>（黑底条幅）：bg #010203+红渐变叠加 / h≈104（lh52×2）/ h4 白字 26px/700/52 居中</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --nutui-bg-dark:#010203; --nutui-bg:#fff; --nutui-bg-subtle:#f5f5f5;
+  --nutui-text:#434343; --nutui-text-2:#807f7f;
+  --nutui-border-dark:rgba(84,84,84,.8);
+  --nutui-action:#5396ff;
+  --nutui-grad-brand:linear-gradient(90deg,#00b2bd,#2ceb85);
+  --nutui-radius-s:4px; --nutui-radius-m:10px; --nutui-radius-l:20px;
+  --nutui-shadow-glow:1px 0 5px rgb(255,255,255);
+  --nutui-font:16px 'PingFang SC',sans-serif; /* 数字用 Roboto */
+}</code></pre>
+<ul><li>Tailwind：colors:{ink:'#010203',jd:'#e1251b（Inferred，需校准）',action:'#5396FF',sub:'#F5F5F5'}；borderRadius:{s:'4px',m:'10px',l:'20px'}；boxShadow:{glow:'1px 0 5px #fff'}；fontFamily:{cn:['PingFang SC'],num:['Roboto']}；transitionDuration:{site:200}。</li></ul>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390</td></tr><tr><td>导航</td><td>黑底 h≈88，左红粒子 logo+白 &quot;NUTUI&quot;，右 4 项 16px 白字菜单（▾ 下拉）+ GitHub/Gitee 圆图标</td></tr><tr><td>Hero</td><td>黑底全屏级（≈1250h）；&quot;NutUI&quot; 白字 64px 级 + 红笑脸；副标 16px 白；Star 徽章组（红钮 h≈44 + 计数格 h≈44 边框格）</td></tr><tr><td>主视觉</td><td>3D 红卡插画右置（位图），多彩速度线（青/紫/红渐变线）</td></tr><tr><td>反馈钮</td><td>固定右缘垂直居中，38×98，#5396ff，radius 6 6 0 0，16px 黑字，rotate -90°（matrix(0,-1,1,0,-49,0)）</td></tr><tr><td>白底区</td><td>h2 24px/700 #434343 产品卡区；卡片 radius 10-20；渐变头图（90deg #00b2bd→#2ceb85 等四组）</td></tr><tr><td>条幅带</td><td>黑底，h4 白 26px/700/52，应用案例卡 h4 22px/700/42</td></tr><tr><td>页脚</td><td>黑底，列题 16px/700 白，链接灰 #807f7f 级 14px</td></tr><tr><td>按钮</td><td>次级 #f4f6f9 / r4 / 14px/500 / #586272 / 6×16 / 0.2s ease-in-out</td></tr><tr><td>Input</td><td>Radio 64×64 图形选择（其余 Not Observed）</td></tr><tr><td>阴影</td><td>暗区白光晕 1px 0 5px #fff；白区 rgba(0,0,0,.1) 0 0 4px 1px</td></tr><tr><td>断点</td><td>min-width 768（主桌面档，n=40）· 1200（大屏）· 650/960 中档 · max-width 480（移动微调）</td></tr><tr><td>字体</td><td>PingFang SC（中文）· Roboto（数字/计数）</td></tr><tr><td>动效</td><td>0.2s ease-in-out（次级钮）；其余 Unknown</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：<strong>Low-Medium</strong>——官网无 --nutui-* 输出，品牌红依赖位图；复刻官网骨架可行，复刻组件库主题需 npm 包 SCSS。</li><li>组件层：官网营销组件（导航/徽章/条幅/卡）可复刻；NutUI 实体组件（Button/Cell/Popup…）未采样 → Not Observed。</li><li>断点：768/1200 min-width 主档明确，可行。</li><li>风险：①京东红 hex 未实证，取色需设计校准；②taro.jd.com 挂断使 Taro 集成层（NutUI 的多端形态）完全未知；③238 张位图复刻工作量大，建议 CSS 渐变替代次要插画。</li><li>补采建议：① NutUI 组件文档页（nutui.jd.com/demo 级路由）取组件 Token 与状态探针；② Taro 官网换源重试；③ JD 品牌红标准值查证（勿用本报告 Inferred 值上生产）。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-008/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-008-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色近黑底（主）</td><td>div.doc-content.doc-content-black = <code class="ic">rgb(6, 5, 6)</code>（#060506，全页 1440×4415）</td><td><code class="ic">initial.layers[0].backgroundColor</code></td></tr><tr><td>纯色近黑底（首页内容层）</td><td>div.doc-content-index = <code class="ic">rgb(7, 5, 5)</code>（#070505，1366×836）</td><td><code class="ic">initial.layers[1].backgroundColor</code></td></tr><tr><td>隐藏问卷浮层</td><td>div.hj-survey-1jii8h：position <code class="ic">fixed</code>、z-index <code class="ic">2147483547</code>、background <code class="ic">rgba(26, 25, 25, 0.7)</code>、<code class="ic">opacity: 0</code>、<code class="ic">pointer-events: none</code>（1440×900 铺屏）</td><td><code class="ic">initial.layers[2]</code></td></tr><tr><td>线性/径向/锥形渐变</td><td>不存在</td><td>3 个 layers + <code class="ic">pseudo: []</code> 的 backgroundImage 全为空</td></tr><tr><td>网格线 / 点阵 / 噪点 / 光晕 / backdrop-filter</td><td>不存在</td><td>对应字段全空（浮层 backdropFilter 为 &quot;&quot;）</td></tr><tr><td>图片底（CSS 背景）</td><td>不存在——首屏红色 3D 插画/彩色速度线均为位图内容元素（<code class="ic">&lt;img&gt;</code>），不是 CSS 背景层</td><td>layers 无 url() 背景</td></tr><tr><td>视频底 / Canvas 动画</td><td>不存在</td><td><code class="ic">videos: []</code>、<code class="ic">canvases: []</code></td></tr><tr><td>滚动视差 / 鼠标跟随 / 悬停浮起(背景) / attachment:fixed / @keyframes</td><td>均不存在</td><td><code class="ic">mouseLayers: []</code>、<code class="ic">scrollLayers: []</code>、<code class="ic">keyframes: []</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知">5.2 有依据推断 / 假设 / 未知</h2>
+<ul><li>问卷浮层触发方式（Inferred）：hj-survey 层 opacity 0 + pointer-events none 为隐藏待命态，触发条件（入口按钮/延时/退出意图）Unknown；z-index 取最大整型说明要求盖过一切浮层。</li><li>#060506 与 #070505 两级底色差 ΔRGB≈1（Inferred）：为刻意的&quot;内容层略抬升&quot;或渲染误差，肉眼不可辨；复刻时二选一即可。</li><li>首屏插画内的红/紫/青速度线属位图素材内部绘制（Unknown 原始矢量参数），不属于可复用背景特效。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<ul><li>底 → 顶：<code class="ic">div.doc-content.doc-content-black</code>（#060506 全页底）→ <code class="ic">div.doc-content-index</code>（#070505 首屏内容块）→ 位图内容元素（Logo、红色 3D 插画、star 徽章等）→ <code class="ic">div.hj-survey-1jii8h</code>（隐藏问卷浮层，rgba(26,25,25,0.7)，z-index 2147483547，待命态）。</li><li>独立背景特效层：无。整站背景 = 两级近黑纯色；视觉复杂度全部来自位图插画内容层。</li></ul>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（<code class="ic">mouseLayers: []</code>，<code class="ic">mouseSpringback: &quot;returned&quot;</code>）。</li><li>滚动响应：无（<code class="ic">scrollLayers: []</code>，背景不随滚动变化，无视差）。</li><li>Canvas 动态绘制：无（<code class="ic">canvases: []</code>，两标志 false）。</li><li>@keyframes：无触及背景/变换/滤镜的动画（插画无 CSS 动画驱动）。</li><li>hero（15:43）与 bgmove（19:52）截图字节一致，鼠标移动前后视觉无变化，交叉印证。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>bg.json 仅 1440×900 视口；纯色底天然平铺无需断点（原站移动端截图同为近黑底）。</li><li>demo 已实现：≤768px 收紧 hero 内边距、标题 64→40px；浮层参数不变。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td>--bg-base</td><td>#060506</td><td>页面底色（doc-content 实测 rgb(6,5,6)）</td></tr><tr><td>--panel-base</td><td>#070505</td><td>首屏内容层底色（doc-content-index 实测 rgb(7,5,5)）</td></tr><tr><td>--overlay-bg</td><td>rgba(26,25,25,0.7)</td><td>问卷/遮罩类浮层底色（实测）</td></tr><tr><td>--intensity</td><td>1</td><td>强度总控（占位，本站纯色无动效）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照 —— demo 近黑底 #060506/#070505 与原站 hero 底色一致（底色一致性已验证）；首屏无任何渐变/纹理/动效，与 bg.json 判定相符；移动 390×844 demo 截图 —— 纯色底平铺、布局无溢出。</li><li>未验证：问卷浮层实际触发场景与显出动画（原站为隐藏态）；暗色/亮色切换（nutui.jd.com 仅深色皮肤，doc-content-black 类名暗示存在亮色变体，未采样到）。</li><li>demo 截图档案：<code class="ic">dsx400工作区/demos/CN-008-demo-desktop.png</code>、<code class="ic">dsx400工作区/demos/CN-008-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-007.html">‹ Ant Design Mobile</a>
+    <a class="pn-a pn-r" href="sites/CN-009.html">Arco Design ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-008","title":"NutUI","palette":["#5396ff","#00b2bd","#2ceb85","#e1251b","#586272","#0000ee"],"fonts":["Roboto","PingFang","Inter","Rubik"],"radii":["2px","4px","20px","15px","8px","24px","5px","10px"],"spaces":["10px","20px","5px","15px","2px","64px","8px","32px","3px","12px"],"dark":true,"canvas":"#060506","ink":"#ffffff"};
+window.DSA_MD="# CN-008 京东·NutUI / Taro · 设计系统逆向提取\n\n> 目标：https://nutui.jd.com/#/ · https://taro.jd.com/ · 京东 · 电商/零售/企业软件 · 中国 · 学习分值 96\n> 采样：无头渲染（desktop 1440 + mobile 390；secondary 失败）· 截图 4 张（primary）· 证据档案 dsx400工作区/sites/CN-008/raw/\n> 体系识别：**NutUI（京东零售自研移动组件库；官网为暗色营销站 + 图像驱动）**。证据：NutUI logo/星标徽章/京东红插画、\"京东风格的轻量级移动端组件库\"文案、NutUI-Cat/Bingo/Biz 子产品矩阵。`--nutui-*` Token 未在 :root 暴露（组件 Token 在 SCSS 层，站点仅 1 个第三方 swiper 变量）→ 体系判定 High，**Token 原值 Unknown**\n> 异常：secondary https://taro.jd.com/ 连接失败（ERR_CONNECTION_CLOSED，HTTP undefined）→ Taro 相关章节 Unknown\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://nutui.jd.com/#/ | 200 | 暗色营销首页：黑底 + 红/多彩渐变插画 |\n| primary | mobile 390 | https://nutui.jd.com/#/ | 200 | 同构纵向排布 |\n| secondary | desktop | https://taro.jd.com/ | **undefined** | **连接被拒，未采样** |\n\n## 01 Raw Color（Top 10，聚类容差 8；红色主视觉为位图插画，未入 CSS 聚类）\n\n| HEX | Alpha | Count | Share% | Role | 对比度 vs W/B |\n|---|---|---|---|---|---|\n| #ffffff | 1 | 1249 | 83.7 | surface（下半页白底区） | 1/21 |\n| #010203 | 1 | 97 | 6.5 | ink/dark-hero（近纯黑） | 20.77/1.01 |\n| #f5f5f5 | 1 | 64 | 4.3 | 浅灰面 | 1.09/19.26 |\n| #807f7f | 1 | 30 | 2 | 中灰文本 | 3.99/5.26 |\n| #434343 | 1 | 18 | 1.2 | 深灰标题（白区 h2） | 9.89/2.12 |\n| #0000ee | 1 | 16 | 1.1 | 默认链接残留 | 9.4/2.23 |\n| #d1d1d1 / #bebebe | 1 | 12+4 | 0.8/0.3 | 浅灰 tint | - |\n| #000000 | 0.7 | 2 | 0.1 | scrim | 21/1 |\n| #586272 | 1 | 1 | 0.1 | 按钮字色蓝灰 | 6.17/3.4 |\n\n品牌色（非 CSS 聚类，来自渐变/截图 Observed）：京东红插画卡（约 #e1251b 域，Inferred）、反馈按钮 #5396ff、品牌渐变 `linear-gradient(90deg, rgb(0,178,189), rgb(44,235,133))`（#00b2bd→#2ceb85）×8、紫 `#6772ff→#0bbebe` ×4。\n\n## 02 Raw Typography\n\n- Families: **PingFang SC×1427（绝对主力）** · Roboto×44（星标数字）· Arial×9 · Rubik×6 · MD Primer Bold×6 · Ambit×1 —— 苹方 + Roboto 数字组合。Observed\n- Weights: 400×1435 · **700×44** · 800×8 · 900×4 · 500×2 —— 400 正文 / 700 标题双档。\n- 字号频次：**16px×1151（主力）** · 14px×149 · 12px×106 · 15px×42 · 26px×12 · 24px×12 · 32px×8 · 13px×5 · 18px×4 · 64px×2 · 22px×2\n- 行高：normal×1393（主导，默认行高）· 17px×58 · 52px×24（随 26px 标题）· 63/64px×12（随 64 大字）\n- Headings 实证：h1 \"开源迭代，持续创新\" 32px/700；h4 区块题 26px/700/52；h2 子产品 24px/700 #434343；h4 页脚 16px/700。Observed\n\n## 03 Raw Spacing\n\n| Padding raw | Count | 场景 |\n|---|---|---|\n| 0 | 1341 | 容器默认 |\n| **10px 15px** | 48 | 卡片/徽章内距 |\n| 10px | 16 | 纵向节奏 |\n| 2px 8px | 12 | 小标签 |\n| 20px / 20px 32px | 10+6 | 区块/大卡 |\n| 3px 20px | 8 | 条形元素 |\n| 5px 0px / 5px 12px / 5px 10px 5px 15px | 6+4+4 | 导航/列表 |\n| 64px 0px 5px | 2 | Hero 顶部 |\n\n- Padding clusters(±2px)：10px(n=66) · 2px(n=63) · 20px(n=16) · 15px(n=3) · 24px(n=2) · 64px(n=2)\n- Gap clusters：20px(n=6) · 9px(n=3) · 16px(n=1)\n- 判断：**非严格 4pt 制**——10/15/20/64 主导，10px 轴心（电商营销风常见密度）。Inferred（由频次结构推导）\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count |\n|---|---|\n| 0 | 1103 |\n| **4px** | 123（卡片/按钮） |\n| **20px** | 82（大卡/胶囊） |\n| **10px** | 73（中卡） |\n| 2px | 36（线框标签） |\n| 50% | 24（圆点/头像） |\n| 15px / 8 / 6 / 7 | 12+6+6+4 |\n| 8px 8px 0 0（顶部圆）| 10（反馈按钮类） |\n| 0px 24px 24px 0px | 8（右侧贴边卡） |\n\nRadius clusters(±3px)：6px(n=268，含 4-8 档) · 20px(n=82) · 50px(n=24) · 15px(n=12) · 29px(n=4)。\n\nBorders：`1px solid rgba(84,84,84,.8)`×48（暗区描边）· `1px solid rgba(126,126,126,.8)`×12 · `1px solid #f2f2f2`×6（白区）。\nShadows：`rgb(255,255,255) 1px 0 5px`×82（**白光晕**，暗底上营造霓虹感）· `rgba(0,0,0,.1) 0 0 4px 1px`×36 · `rgba(0,0,0,.1) 0 0 2px 2px`×9 · `rgba(0,0,0,.5) 0 2px 5px`×6。\n\n## 05 站方 Token（:root 变量）\n\n**Not Observed**。全站仅捕获 1 个第三方变量：`--swiper-theme-color: #007aff`（轮播库默认蓝，非 NutUI 体系）。NutUI 组件 Token（--nutui-color-primary 等定义于组件库 SCSS/构建产物）未随官网页面输出 → 组件 Token 数值 Unknown，需补采组件 demo 页或 npm 包源码。\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-jd-red | 京东红（插画实域，hex 未入 CSS） | --color-brand | Low（Inferred #e1251b 域） |\n| color-brand-grad | linear-gradient(90deg,#00b2bd,#2ceb85) | --gradient-brand | High（Observed ×8） |\n| color-ink-dark | #010203 | --color-bg-dark | High |\n| color-ink | #434343（白区标题）/ #807f7f（正文灰） | --color-text | High |\n| color-surface | #ffffff / #f5f5f5 | --color-bg | High |\n| radius-s / m / l | 4px / 10px / 20px | --radius-* | High（频次实证） |\n| card-padding | 10px 15px | --space-card | High |\n| section-y | 20px | --space-section | Medium |\n| font-body | 16px PingFang SC / normal LH | --font-body | High |\n| font-h1 | 32px/700 | --font-display | High |\n| shadow-glow | rgb(255,255,255) 1px 0 5px | --shadow-glow-dark | High |\n| border-dark | 1px rgba(84,84,84,.8) | --border-dark | High |\n\n## 07 Color System（三层映射）\n\n| 层 | 档位 | Observed/Inferred |\n|---|---|---|\n| Primitive | 红族 | 京东红插画（hex Unknown，截图 Observed 视觉）+ 红渐变 logo 笑脸 |\n| Primitive | 青绿渐变 | #00b2bd→#2ceb85（90deg） |\n| Primitive | 紫蓝渐变 | #6772ff→#0bbebe（315deg） |\n| Primitive | 粉紫径向 | rgb(220,177,198)→rgb(250,245,248)（Bingo 系） |\n| Primitive | 粉彩四组 | rgb(249,188,203)/(219,210,255)/(173,217,255)→pastel 130deg（Biz 插画卡） |\n| Semantic | bg-dark | #010203（Hero/导航区） |\n| Semantic | bg-light | #ffffff / #f5f5f5（组件展示区） |\n| Semantic | text | #434343（标题）/ #807f7f（灰文本）/ #ffffff（暗区文字） |\n| Semantic | divider | rgba(84,84,84,.8)（暗）/ #f2f2f2（亮） |\n| Semantic | action | #5396ff（反馈）/ #f4f6f9（次级钮，字 #586272） |\n| Component | 星标徽章 | 红 #e1251b 域 + 白字 + Roboto 数字（Inferred） |\n| Component | swiper 主题蓝 | #007aff（第三方残留） |\n\n## 08 Typography Scale\n\n| Token | Size | Weight | LH | 用途 | Confidence |\n|---|---|---|---|---|---|\n| Caption/Tag | 12-13px | 400 | 17-18px | 标签（n=111） | Medium |\n| Body | **16px** | 400 | normal | 全站正文（n=1151，LH 默认） | High |\n| Body-S | 14px | 500 | normal | 次级按钮/辅助 | High |\n| H3-Card | 22px | 700 | 42px | 应用案例卡题 | High |\n| H2-Product | 24px | 700 | normal | NutUI-Cat/Bingo/Biz 标题 #434343 | High |\n| H2-Section | 26px | 700 | 52px | 区块题（白字，暗区） | High |\n| H1-Display | 32px | 700 | normal | \"开源迭代，持续创新\" | High |\n| Hero-Wordmark | 64px 级 | 900/400 | 64px | \"NutUI\" 白字大标 | Medium |\n| 数字 | Roboto | 400 | - | Star 计数 1.2k/6.5k | High |\n\n## 09 Spacing System\n\n- 判断：**10px 轴心的密度制**（非 4/8pt 主导）。档位表：2 / 5 / 8 / 10 / 15 / 20 / 24 / 32 / 64（全 Observed）。\n- 核心组合：卡片 10×15 · 标签 2×8 · 区块 20 · Hero 64 顶距 · gap 20。\n- 与同批 WeUI（16 轴）/Semi（4pt）对比：NutUI 官网更贴电商营销密度。Inferred\n\n## 10 Component Inventory\n\n| 组件类 | Observed | 形态 |\n|---|---|---|\n| 顶部导航 | 1 | 黑底透明白字：红色粒子 logo + 4 项菜单（基础组件▾/高级组件▾/资源/加入我们）+ GitHub/Gitee 图标 |\n| Hero | 1 | 黑底，白字 NutUI 64px 级 + 红色笑脸笔触 + 16px 副标\"京东风格的轻量级移动端组件库\" |\n| Star 徽章 | 4 | 红 #e1251b 域圆角钮（React/Vue 图标+Star）+ 黑底红边计数格（Roboto 白字 1.2k/6.5k） |\n| 3D 插画主视觉 | 1 | 红色京东卡片 + 喇叭 + 彩色速度线（多张位图/base64，238 个 img） |\n| 反馈按钮 | 1 | 右侧贴边 #5396ff，98px 高，radius 6 6 0 0，旋转 matrix(0,-1,1,0)，字 #010203 |\n| 分区卡（子产品） | 3 | 白底区 h2 #434343 + 产品卡（NutUI-Cat/Bingo/Biz），青绿/紫蓝/粉彩渐变头图 |\n| 区块条幅 | 4 | 黑底红渐变大横幅，h4 白字 26px/700/52（应用案例/资源共享/开源共建/企业购年度账单 22px） |\n| 页脚 | 1 | 黑底多列：16px/700 白列题（相关产品/社区）+ 灰链接 |\n| 次级按钮 | 1 | #f4f6f9 底 r4 14px/500 字 #586272，transition 0.2s ease-in-out |\n| Radio（单选） | 5 | 64×64 图形选择器（demo 内嵌） |\n| 输入框/表格/弹层 | 0 | Not Observed（官网无组件实体渲染） |\n\n## 11 状态矩阵\n\n| 状态 | 结果 | 证据 |\n|---|---|---|\n| hover | 探针目标（反馈钮）无变化（changed:false） | hover 探针 |\n| transition | **0.2s ease-in-out**（次级按钮\"下一个\"，本批四站唯一明确时长+缓动命名） | buttons[1].transition |\n| 按压/active | Not Observed | 无数据 |\n| focus/disabled | Not Observed | 无数据 |\n| 选中 | radio 图形态（64px 大热区） | inputs |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：暗色营销骨架（#010203 底 + 白光晕阴影 + 红主视觉）；10/15/20 密度节奏；4/10/20 三档圆角。\n- **Merge**：描边双灰 rgba(84,84,84,.8) 与 rgba(126,126,126,.8) 并档为暗区分隔线族。\n- **Normalize**：①#0000ee 默认链接残留（n=16）未治理；②swiper 默认蓝 #007aff 与反馈钮 #5396ff、图标蓝并存，第三方色应锁回品牌色；③京东红仅存在于位图/渐变，CSS 层无品牌红 Token——组件库 Token 与官网视觉断链（Inferred，官网未输出 --nutui-*）。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| taro.jd.com 无法访问 | Page Inventory HTTP undefined | High | 换镜像域名或补采 GitHub Pages |\n| 站方 Token 未暴露（仅 1 个 swiper 变量） | §05 | High | 从 NutUI npm 包 SCSS/组件 demo 页补采 --nutui-* |\n| #0000ee 默认链接残留 n=16 | §01 色彩表 | Low | a 标签补色 |\n| 行高 normal 主导（1393/1393+） | §02 | Info | 文档站可接受；组件规范需显式 LH |\n| Hero 品牌色全靠位图（238 img、10 张 base64） | §03 Gradients | Low | 关键渐变 CSS 化（90deg 青绿渐变已是 CSS） |\n\n## 14 Design Principles\n\n1. **暗色科技舞台 + 京东红聚光**：黑底 #010203 上红主视觉 + 白光晕，电商大促视觉语系。Evidence: 截图 + §04 阴影。Confidence: High\n2. **图像驱动的营销层**：238 个 img、10 张 base64、7 组渐变——插画承担品牌叙事，CSS 只管骨架。Evidence: §03/counts.img=238。Confidence: High\n3. **渐变即子品牌**：青绿渐变=NutUI-Cat、粉紫径向=Bingo、粉彩=Biz，每组子产品一套渐变身份。Evidence: §03 渐变清单 + h2 子产品名。Confidence: High\n4. **16px 大正文 + 苹方**：与桌面文档惯例相反的移动端大字号偏好（n=1151）。Evidence: §02。Confidence: High\n5. **400/700 极简字重轴**：无 500/600 中间档（500 仅 2 例）。Evidence: §02 字重分布。Confidence: High\n6. **10px 密度轴**：卡片 10×15、标签 2×8，高密度电商取向。Evidence: §03。Confidence: High\n7. **社区指标前置**：Star 徽章置于 Hero 首屏（React 1.2k / Vue 6.5k），双框架身份显性化。Evidence: 截图。Confidence: High\n\n## 15 Design DNA\n\n```\nColor:      暗舞台 #010203 · 白区 #fff/#f5f5f5 · 京东红（位图层）· 品牌渐变 #00b2bd→#2ceb85\n            文本 #434343/#807f7f · 暗描边 rgba(84,84,84,.8) · 动作蓝 #5396ff\nTypography: PingFang SC 主 + Roboto 数字 · 正文 16px · 标题 700（24/26/32/64）· 大标 64px 级\nSpacing:    10px 轴 · 卡 10×15 · 标签 2×8 · 区块 20 · Hero 64 · gap 20\nRadius:     4px（控件）/ 10px（卡）/ 20px（大卡）/ 2px 线框 / 50% 圆 / 6-6-0-0 贴边钮\nLayout:     暗色通栏 Hero（全屏级）→ 白底组件区 → 黑底条幅带 → 黑底页脚；max-width Unknown（未捕获容器约束）\nComponent:  导航(黑透明白字) · Star 徽章(红钮+计数格) · 子产品卡(渐变头图) · 反馈贴边钮(旋转)\n            次级钮 #f4f6f9 r4 · Radio 64px\nInteraction:0.2s ease-in-out 过渡 · hover 无形变 · 暗区白光晕反馈\nMotion:     Unknown（营销层 0.2s；组件动效体系需补采）\nContent:    中文 slogan（京东风格的轻量级移动端组件库）· 社区指标 1.2k/6.5k · 子产品英文名\nBrand:      红色粒子京东狗 logo + NutUI 白字 + 红笑脸笔触 · JD 橙徽章\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n- Collection `NutUI/Site`：bg/dark #010203、bg/light #FFFFFF、bg/subtle #F5F5F5、text/dark-title #434343、text/gray #807F7F、border/dark rgba(84,84,84,.8)、action/blue #5396FF、gradient/brand #00B2BD→#2CEB85、gradient/violet #6772FF→#0BBEBE\n- Collection `NutUI/Number`：radius 4/10/20/2、card-pad 10×15、section 20、hero-top 64、gap 20、font 12/14/16/24/26/32/64\n- 缺口：--nutui-* 组件 Token（主色/状态色/暗色）未捕获 → 建 Collection 骨架留空，待补采。品牌红 Inferred 值不入正式变量（禁止编造）。\n\n## 17 Component Schema（Hero Star 徽章 · 特色组件）\n\n- Component Set：`RepoBadge`\n- Properties：`framework`=react(蓝原子图标)|vue(V 绿图标)、`part`=button|count\n- 数值锚点：button → bg 京东红（位图取色 Inferred）/ radius 8 / padding 10×15 / 白字 16px / 图标 20px；count → bg #010203 / 边 1px rgba(84,84,84,.8) / Roboto 白字 14px / 值文本 \"1.2k\"/\"6.5k\"\n- 次选组件 `SectionBanner`（黑底条幅）：bg #010203+红渐变叠加 / h≈104（lh52×2）/ h4 白字 26px/700/52 居中\n\n## 18 Code Mapping\n\n```css\n:root{\n  --nutui-bg-dark:#010203; --nutui-bg:#fff; --nutui-bg-subtle:#f5f5f5;\n  --nutui-text:#434343; --nutui-text-2:#807f7f;\n  --nutui-border-dark:rgba(84,84,84,.8);\n  --nutui-action:#5396ff;\n  --nutui-grad-brand:linear-gradient(90deg,#00b2bd,#2ceb85);\n  --nutui-radius-s:4px; --nutui-radius-m:10px; --nutui-radius-l:20px;\n  --nutui-shadow-glow:1px 0 5px rgb(255,255,255);\n  --nutui-font:16px 'PingFang SC',sans-serif; /* 数字用 Roboto */\n}\n```\n- Tailwind：colors:{ink:'#010203',jd:'#e1251b（Inferred，需校准）',action:'#5396FF',sub:'#F5F5F5'}；borderRadius:{s:'4px',m:'10px',l:'20px'}；boxShadow:{glow:'1px 0 5px #fff'}；fontFamily:{cn:['PingFang SC'],num:['Roboto']}；transitionDuration:{site:200}。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390 |\n| 导航 | 黑底 h≈88，左红粒子 logo+白 \"NUTUI\"，右 4 项 16px 白字菜单（▾ 下拉）+ GitHub/Gitee 圆图标 |\n| Hero | 黑底全屏级（≈1250h）；\"NutUI\" 白字 64px 级 + 红笑脸；副标 16px 白；Star 徽章组（红钮 h≈44 + 计数格 h≈44 边框格） |\n| 主视觉 | 3D 红卡插画右置（位图），多彩速度线（青/紫/红渐变线） |\n| 反馈钮 | 固定右缘垂直居中，38×98，#5396ff，radius 6 6 0 0，16px 黑字，rotate -90°（matrix(0,-1,1,0,-49,0)） |\n| 白底区 | h2 24px/700 #434343 产品卡区；卡片 radius 10-20；渐变头图（90deg #00b2bd→#2ceb85 等四组） |\n| 条幅带 | 黑底，h4 白 26px/700/52，应用案例卡 h4 22px/700/42 |\n| 页脚 | 黑底，列题 16px/700 白，链接灰 #807f7f 级 14px |\n| 按钮 | 次级 #f4f6f9 / r4 / 14px/500 / #586272 / 6×16 / 0.2s ease-in-out |\n| Input | Radio 64×64 图形选择（其余 Not Observed） |\n| 阴影 | 暗区白光晕 1px 0 5px #fff；白区 rgba(0,0,0,.1) 0 0 4px 1px |\n| 断点 | min-width 768（主桌面档，n=40）· 1200（大屏）· 650/960 中档 · max-width 480（移动微调） |\n| 字体 | PingFang SC（中文）· Roboto（数字/计数） |\n| 动效 | 0.2s ease-in-out（次级钮）；其余 Unknown |\n\n## 20 QA / 复刻可行性\n\n- Token 层：**Low-Medium**——官网无 --nutui-* 输出，品牌红依赖位图；复刻官网骨架可行，复刻组件库主题需 npm 包 SCSS。\n- 组件层：官网营销组件（导航/徽章/条幅/卡）可复刻；NutUI 实体组件（Button/Cell/Popup…）未采样 → Not Observed。\n- 断点：768/1200 min-width 主档明确，可行。\n- 风险：①京东红 hex 未实证，取色需设计校准；②taro.jd.com 挂断使 Taro 集成层（NutUI 的多端形态）完全未知；③238 张位图复刻工作量大，建议 CSS 渐变替代次要插画。\n- 补采建议：① NutUI 组件文档页（nutui.jd.com/demo 级路由）取组件 Token 与状态探针；② Taro 官网换源重试；③ JD 品牌红标准值查证（勿用本报告 Inferred 值上生产）。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-008/raw/bg.json` · 演示代码：`背景代码/CN-008-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色近黑底（主） | div.doc-content.doc-content-black = `rgb(6, 5, 6)`（#060506，全页 1440×4415） | `initial.layers[0].backgroundColor` |\n| 纯色近黑底（首页内容层） | div.doc-content-index = `rgb(7, 5, 5)`（#070505，1366×836） | `initial.layers[1].backgroundColor` |\n| 隐藏问卷浮层 | div.hj-survey-1jii8h：position `fixed`、z-index `2147483547`、background `rgba(26, 25, 25, 0.7)`、`opacity: 0`、`pointer-events: none`（1440×900 铺屏） | `initial.layers[2]` |\n| 线性/径向/锥形渐变 | 不存在 | 3 个 layers + `pseudo: []` 的 backgroundImage 全为空 |\n| 网格线 / 点阵 / 噪点 / 光晕 / backdrop-filter | 不存在 | 对应字段全空（浮层 backdropFilter 为 \"\"） |\n| 图片底（CSS 背景） | 不存在——首屏红色 3D 插画/彩色速度线均为位图内容元素（`<img>`），不是 CSS 背景层 | layers 无 url() 背景 |\n| 视频底 / Canvas 动画 | 不存在 | `videos: []`、`canvases: []` |\n| 滚动视差 / 鼠标跟随 / 悬停浮起(背景) / attachment:fixed / @keyframes | 均不存在 | `mouseLayers: []`、`scrollLayers: []`、`keyframes: []` |\n\n## 5.2 有依据推断 / 假设 / 未知\n- 问卷浮层触发方式（Inferred）：hj-survey 层 opacity 0 + pointer-events none 为隐藏待命态，触发条件（入口按钮/延时/退出意图）Unknown；z-index 取最大整型说明要求盖过一切浮层。\n- #060506 与 #070505 两级底色差 ΔRGB≈1（Inferred）：为刻意的\"内容层略抬升\"或渲染误差，肉眼不可辨；复刻时二选一即可。\n- 首屏插画内的红/紫/青速度线属位图素材内部绘制（Unknown 原始矢量参数），不属于可复用背景特效。\n\n## 5.3 图层结构\n- 底 → 顶：`div.doc-content.doc-content-black`（#060506 全页底）→ `div.doc-content-index`（#070505 首屏内容块）→ 位图内容元素（Logo、红色 3D 插画、star 徽章等）→ `div.hj-survey-1jii8h`（隐藏问卷浮层，rgba(26,25,25,0.7)，z-index 2147483547，待命态）。\n- 独立背景特效层：无。整站背景 = 两级近黑纯色；视觉复杂度全部来自位图插画内容层。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无（`mouseLayers: []`，`mouseSpringback: \"returned\"`）。\n- 滚动响应：无（`scrollLayers: []`，背景不随滚动变化，无视差）。\n- Canvas 动态绘制：无（`canvases: []`，两标志 false）。\n- @keyframes：无触及背景/变换/滤镜的动画（插画无 CSS 动画驱动）。\n- hero（15:43）与 bgmove（19:52）截图字节一致，鼠标移动前后视觉无变化，交叉印证。\n\n## 5.5 响应式行为\n- bg.json 仅 1440×900 视口；纯色底天然平铺无需断点（原站移动端截图同为近黑底）。\n- demo 已实现：≤768px 收紧 hero 内边距、标题 64→40px；浮层参数不变。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n| --- | --- | --- |\n| --bg-base | #060506 | 页面底色（doc-content 实测 rgb(6,5,6)） |\n| --panel-base | #070505 | 首屏内容层底色（doc-content-index 实测 rgb(7,5,5)） |\n| --overlay-bg | rgba(26,25,25,0.7) | 问卷/遮罩类浮层底色（实测） |\n| --intensity | 1 | 强度总控（占位，本站纯色无动效） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照 —— demo 近黑底 #060506/#070505 与原站 hero 底色一致（底色一致性已验证）；首屏无任何渐变/纹理/动效，与 bg.json 判定相符；移动 390×844 demo 截图 —— 纯色底平铺、布局无溢出。\n- 未验证：问卷浮层实际触发场景与显出动画（原站为隐藏态）；暗色/亮色切换（nutui.jd.com 仅深色皮肤，doc-content-black 类名暗示存在亮色变体，未采样到）。\n- demo 截图档案：`dsx400工作区/demos/CN-008-demo-desktop.png`、`dsx400工作区/demos/CN-008-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-007","title":"Ant Design Mobile"},"next":{"id":"CN-009","title":"Arco Design"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

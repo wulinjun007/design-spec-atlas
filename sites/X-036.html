@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seedance AI · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Seedance AI</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#d2a45d"></span><span style="flex:16.666666666666668;background:#d8af6b"></span><span style="flex:16.666666666666668;background:#e0b972"></span><span style="flex:16.666666666666668;background:#b98743"></span><span style="flex:16.666666666666668;background:#c8a76a"></span><span style="flex:16.666666666666668;background:#e17168"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#d2a45d;color:#1a1a1a">Se</span>
+      <div class="dhead-t">
+        <h1>Seedance AI</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>53.9k 字</b></span>
+        </div>
+        <p class="dhead-sum">Screenshot ID 索引：SHOT-001（首屏生成区）、SHOT-002（工具区）、SHOT-003（瀑布流）、SHOT-004（页尾）、SHOT-005（英文版首屏）、SHOT-006（登录页）、SHOT-0…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.seedanceai.free/?ref=www.faxianai.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>seedanceai-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#d2a45d" title="点击复制 #d2a45d"><span style="background:#d2a45d"></span><i>#d2a45d</i></button><button class="swatch" data-hex="#d8af6b" title="点击复制 #d8af6b"><span style="background:#d8af6b"></span><i>#d8af6b</i></button><button class="swatch" data-hex="#e0b972" title="点击复制 #e0b972"><span style="background:#e0b972"></span><i>#e0b972</i></button><button class="swatch" data-hex="#b98743" title="点击复制 #b98743"><span style="background:#b98743"></span><i>#b98743</i></button><button class="swatch" data-hex="#c8a76a" title="点击复制 #c8a76a"><span style="background:#c8a76a"></span><i>#c8a76a</i></button><button class="swatch" data-hex="#e17168" title="点击复制 #e17168"><span style="background:#e17168"></span><i>#e17168</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#f2eee6" title="点击复制 #f2eee6"><span style="background:#f2eee6;border:1px solid rgba(0,0,0,.08)"></span><i>#f2eee6</i></button><button class="swatch sw-sm" data-hex="#090908" title="点击复制 #090908"><span style="background:#090908;border:1px solid rgba(0,0,0,.08)"></span><i>#090908</i></button><button class="swatch sw-sm" data-hex="#151412" title="点击复制 #151412"><span style="background:#151412;border:1px solid rgba(0,0,0,.08)"></span><i>#151412</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#a7a098" title="点击复制 #a7a098"><span style="background:#a7a098;border:1px solid rgba(0,0,0,.08)"></span><i>#a7a098</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#090908"></i>#090908</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f2eee6"></i>#f2eee6</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:26px">26px</span><span class="typechip" style="font-size:26px">48px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:26px">40px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">PingFang</span><span class="chip">Microsoft YaHei</span><span class="chip">Segoe UI</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:20px"></b><i>20px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:10px"></b><i>10px</i></span><span class="radchip"><b style="border-radius:17px"></b><i>17px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:153.60000000000002px"></b><i>104px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:16px"></b><i>10px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>1536px / 1280px / 1024px / 768px / 640px / 1439px</b></span><span class="kv">动效 <b>80ms / 120ms / 180ms / 240ms</b></span><span class="kv">组件条目 <b>≈116</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#seedance-ai-网站设计系统逆向提取报告" class="lv1">Seedance AI 网站设计系统逆向提取报告</a><a href="#阶段-1-采样-raw-data" class="lv2">阶段 1 — 采样 + Raw Data</a><a href="#阶段-2-组件与-token-聚类" class="lv2">阶段 2 — 组件与 Token 聚类</a><a href="#阶段-3-治理-design-system" class="lv2">阶段 3 — 治理 + Design System</a><a href="#阶段-4-figma-code-playground" class="lv2">阶段 4 — Figma / Code / Playground</a><a href="#design-dna-10-条核心规则" class="lv2">Design DNA — 10 条核心规则</a><a href="#reconstruction-sheet-复刻参数总表" class="lv2">Reconstruction Sheet（复刻参数总表）</a></nav></aside>
+    <article class="mdoc"><h1 id="seedance-ai-网站设计系统逆向提取报告">Seedance AI 网站设计系统逆向提取报告</h1>
+<blockquote><p>依据《网站设计系统逆向提取总控指令 V2.0》执行</p>
+<ul><li>目标网站：Seedance AI（免费 AI 生图生视频 / 在线文生图与图生视频工具）</li><li>网站 URL：https://www.seedanceai.free/?ref=www.faxianai.com</li><li>研究设备：Desktop（1280×960 视口采样）+ 源码级分析（HTML / CSS / 计算样式）</li><li>采样日期：2026-10-02</li><li>提取方式：浏览器实景采样（含滚动、点击、登录页、中英双语）+ 页面 DOM / CSS 源码解析</li><li>主题：深色主题（Dark Only，站内未提供浅色切换入口）</li><li>技术栈：ThinkPHP 后端渲染 + React 式 SPA 组件（JS 渲染）+ Tailwind CSS v4（utility-first）+ 自定义 CSS 分层</li></ul></blockquote>
+<hr>
+<h2 id="阶段-1-采样-raw-data">阶段 1 — 采样 + Raw Data</h2>
+<h3 id="1-1-页面样本库-page-inventory">1.1 页面样本库（Page Inventory）</h3>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Page Name</th><th>URL</th><th>Route</th><th>Page Type</th><th>Product Area</th><th>Device</th><th>Theme</th></tr></thead><tbody><tr><td>PAGE-001</td><td>首页（中文）</td><td><code class="ic">https://www.seedanceai.free/?ref=www.faxianai.com</code></td><td><code class="ic">/</code></td><td>Landing + Composer（生成器）</td><td>生成核心</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-002</td><td>首页（英文）</td><td><code class="ic">https://www.seedanceai.free/?lang=en</code></td><td><code class="ic">/</code></td><td>Landing + Composer</td><td>生成核心</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-003</td><td>登录页</td><td><code class="ic">https://www.seedanceai.free/login</code></td><td><code class="ic">/login</code></td><td>Auth / Form</td><td>账号</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-004</td><td>首页 - 电商工具区</td><td><code class="ic">/</code>（滚动段 2）</td><td><code class="ic">/</code></td><td>功能导航卡片</td><td>电商工具</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-005</td><td>首页 - 图像处理区</td><td><code class="ic">/</code>（滚动段 2-3）</td><td><code class="ic">/</code></td><td>工具按钮组</td><td>图像处理</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-006</td><td>首页 - 灵感瀑布流</td><td><code class="ic">/</code>（滚动段 3-5）</td><td><code class="ic">/</code></td><td>内容展示（Masonry）</td><td>灵感画廊</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-007</td><td>首页 - 页尾 CTA</td><td><code class="ic">/</code>（滚动段 6）</td><td><code class="ic">/</code></td><td>营销收尾区</td><td>导流</td><td>Desktop</td><td>Dark</td></tr><tr><td>PAGE-008</td><td>登录弹窗（悬层）</td><td><code class="ic">/login</code>（同页弹层）</td><td><code class="ic">/login</code></td><td>Modal / Overlay</td><td>账号</td><td>Desktop</td><td>Dark</td></tr></tbody></table></div>
+<blockquote><p>说明：全站为单页应用式结构，核心页面模块均可在首页纵向滚动采样；登录为独立路由页面。</p></blockquote>
+<p><strong>Screenshot ID 索引</strong>：<code class="ic">SHOT-001</code>（首屏生成区）、<code class="ic">SHOT-002</code>（工具区）、<code class="ic">SHOT-003</code>（瀑布流）、<code class="ic">SHOT-004</code>（页尾）、<code class="ic">SHOT-005</code>（英文版首屏）、<code class="ic">SHOT-006</code>（登录页）、<code class="ic">SHOT-007</code>（登录弹窗）。</p>
+<hr>
+<h3 id="1-2-raw-color-database-原始颜色值">1.2 Raw Color Database（原始颜色值）</h3>
+<blockquote><p>数据来源：CSS <code class="ic">:root</code> / <code class="ic">.dark</code> 变量定义 + 组件硬编码值（DOM 计算样式级）。</p></blockquote>
+<h4 id="token-层原始值-observed">Token 层原始值（Observed）</h4>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">用途</th><th>出现位置</th><th>Category</th></tr></thead><tbody><tr><td><code class="ic">#090908</code></td><td style="text-align:right">页面背景（近纯黑暖调）</td><td><code class="ic">--background</code></td><td>Background</td></tr><tr><td><code class="ic">#f2eee6</code></td><td style="text-align:right">主文本（暖白）</td><td><code class="ic">--foreground</code> / <code class="ic">--card-foreground</code></td><td>Text</td></tr><tr><td><code class="ic">#151412</code></td><td style="text-align:right">卡片背景</td><td><code class="ic">--card</code> / <code class="ic">--surface-1</code> / sidebar</td><td>Surface</td></tr><tr><td><code class="ic">#211f1c</code></td><td style="text-align:right">次级面 / popover / muted</td><td><code class="ic">--secondary</code> / <code class="ic">--popover</code> / <code class="ic">--muted</code></td><td>Surface</td></tr><tr><td><code class="ic">#d2a45d</code></td><td style="text-align:right">主色（沙金）</td><td><code class="ic">--primary</code></td><td>Brand/Action</td></tr><tr><td><code class="ic">#e0b972</code></td><td style="text-align:right">主色 hover（亮金）</td><td><code class="ic">--primary-hover</code></td><td>Action Hover</td></tr><tr><td><code class="ic">#b98743</code></td><td style="text-align:right">主色 active（暗金）</td><td><code class="ic">--primary-active</code></td><td>Action Pressed</td></tr><tr><td><code class="ic">#17130d</code></td><td style="text-align:right">主色上文本（深褐黑）</td><td><code class="ic">--primary-foreground</code></td><td>Text on Primary</td></tr><tr><td><code class="ic">#a7a098</code></td><td style="text-align:right">次级文本（灰褐）</td><td><code class="ic">--muted-foreground</code></td><td>Text Muted</td></tr><tr><td><code class="ic">#28241f</code></td><td style="text-align:right">强调面 / 悬停容器</td><td><code class="ic">--accent</code></td><td>Surface Accent</td></tr><tr><td><code class="ic">#e17168</code></td><td style="text-align:right">危险（珊瑚红）</td><td><code class="ic">--destructive</code></td><td>Feedback</td></tr><tr><td><code class="ic">#36c978</code></td><td style="text-align:right">成功（绿）</td><td><code class="ic">--success</code></td><td>Feedback</td></tr><tr><td><code class="ic">#b96350</code></td><td style="text-align:right">品牌 Chalk（陶土红）</td><td><code class="ic">--brand-chalk</code></td><td>Brand</td></tr><tr><td><code class="ic">#d8af6b</code></td><td style="text-align:right">焦点环 / Ring（金）</td><td><code class="ic">--ring</code> / <code class="ic">--focus-ring</code></td><td>Focus</td></tr><tr><td><code class="ic">#f2eee61a</code></td><td style="text-align:right">边框（暖白 10%）</td><td><code class="ic">--border</code></td><td>Border</td></tr><tr><td><code class="ic">#f2eee626</code></td><td style="text-align:right">输入边框（暖白 15%）</td><td><code class="ic">--input</code></td><td>Border/Input</td></tr><tr><td><code class="ic">#f2eee60f</code></td><td style="text-align:right">hover 覆盖（暖白 6%）</td><td><code class="ic">--hover</code></td><td>Overlay</td></tr><tr><td><code class="ic">#d2a45d24</code></td><td style="text-align:right">active/selected（金 14%）</td><td><code class="ic">--active</code> / <code class="ic">--selected</code></td><td>Overlay</td></tr></tbody></table></div>
+<h4 id="surface-阶梯-8-级">Surface 阶梯（8 级）</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">HEX</th><th>明度递增</th></tr></thead><tbody><tr><td>surface-1</td><td style="text-align:right"><code class="ic">#151412</code></td><td>基准</td></tr><tr><td>surface-2</td><td style="text-align:right"><code class="ic">#1b1a18</code></td><td>+6</td></tr><tr><td>surface-3</td><td style="text-align:right"><code class="ic">#22211e</code></td><td>+13</td></tr><tr><td>surface-4</td><td style="text-align:right"><code class="ic">#292824</code></td><td>+20</td></tr><tr><td>surface-5</td><td style="text-align:right"><code class="ic">#302e2a</code></td><td>+27</td></tr><tr><td>surface-6</td><td style="text-align:right"><code class="ic">#373531</code></td><td>+34</td></tr><tr><td>surface-7</td><td style="text-align:right"><code class="ic">#3e3c38</code></td><td>+41</td></tr><tr><td>surface-8</td><td style="text-align:right"><code class="ic">#464440</code></td><td>+49</td></tr></tbody></table></div>
+<h4 id="组件硬编码颜色-observed-未-token-化-治理对象">组件硬编码颜色（Observed，未 Token 化 → 治理对象）</h4>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">用途</th><th>位置</th></tr></thead><tbody><tr><td><code class="ic">#c8a76a</code></td><td style="text-align:right">金色强调（步骤编号/眉题/装饰）</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#d3b578</code></td><td style="text-align:right">金色强调（recipe 标签 strong）</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#f0eee9</code> / <code class="ic">#f2f0eb</code></td><td style="text-align:right">浅色面（CTA 底、preview 高亮）</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#22211e</code></td><td style="text-align:right">图标容器/标签底（= surface-3）</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#131312</code> / <code class="ic">#1b1a18</code></td><td style="text-align:right">渐变卡片两端</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#0d0d0c</code></td><td style="text-align:right">预览深底</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#171715</code> / <code class="ic">#171717</code></td><td style="text-align:right">卡片底</td><td>tools-showcase / home.css</td></tr><tr><td><code class="ic">#101010</code></td><td style="text-align:right">登录弹窗底</td><td>login-dialog CSS</td></tr><tr><td><code class="ic">#403a2d</code></td><td style="text-align:right">菜单项 hover（金调深底）</td><td>home.css menu</td></tr><tr><td><code class="ic">#343434</code> / <code class="ic">#ffffff20</code></td><td style="text-align:right">描边</td><td>home.css</td></tr><tr><td><code class="ic">#2f7150</code> / <code class="ic">#7d342f</code></td><td style="text-align:right">成功/错误描边（toast）</td><td>home.css</td></tr><tr><td><code class="ic">#38c7ee</code>（NEW 蓝） / <code class="ic">#ff3775</code>（HOT 粉）</td><td style="text-align:right">徽标</td><td>nav-hover CSS</td></tr><tr><td><code class="ic">#f08e7e</code> <code class="ic">#e6b85c</code> <code class="ic">#6bc4a8</code> <code class="ic">#66aee8</code> <code class="ic">#8e98e8</code> <code class="ic">#b783d9</code> <code class="ic">#e07b9e</code></td><td style="text-align:right">7 个快捷工具图标色</td><td>tools-showcase CSS</td></tr><tr><td><code class="ic">#13c7ad</code> <code class="ic">#18bd8f</code> <code class="ic">#ef9f67</code> <code class="ic">#ec7481</code> <code class="ic">#6974e8</code> <code class="ic">#9a64da</code></td><td style="text-align:right">工具图标点缀色（nth-child 变体）</td><td>tools-showcase CSS</td></tr></tbody></table></div>
+<h4 id="浅色主题-root-中存在但页面未启用-仅记录">浅色主题（:root 中存在但页面未启用，仅记录）</h4>
+<p><code class="ic">--background:oklch(100% 0 0)</code>、<code class="ic">--foreground:oklch(14.5% 0 0)</code>、<code class="ic">--primary:oklch(20.5% 0 0)</code>（黑色主色）、<code class="ic">--border:oklch(92.2% 0 0)</code>、<code class="ic">--radius:.625rem</code>（10px）。→ 判断：主题系统支持双主题切换，但当前站点仅暴露 Dark。</p>
+<hr>
+<h3 id="1-3-raw-typography-database-原始字体数据">1.3 Raw Typography Database（原始字体数据）</h3>
+<h4 id="font-family-observed">Font Family（Observed）</h4>
+<pre class="code"><code>--default-font-family: &quot;Inter Variable&quot;, Inter, system-ui, -apple-system,
+BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;,
+&quot;Microsoft YaHei&quot;, sans-serif
+--default-mono-font-family: var(--font-mono)</code></pre>
+<ul><li>主字体：<strong>Inter Variable</strong>（可变字重，HTML 中可见 <code class="ic">font-variation-settings:&quot;wght&quot; 400,&quot;opsz&quot; 14</code>）</li><li>中文字体回退链：PingFang SC → Hiragino Sans GB → Microsoft YaHei</li><li>数字场景（积分、配额、奖励计数）：<code class="ic">font-variant-numeric:tabular-nums</code>（等宽数字）</li></ul>
+<h4 id="font-size-weight-line-height-observed-实测">Font Size / Weight / Line Height（Observed 实测）</h4>
+<div class="twrap"><table><thead><tr><th>场景</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th>证据</th></tr></thead><tbody><tr><td>Hero H1（桌面）</td><td style="text-align:right">48px</td><td style="text-align:right">500</td><td style="text-align:right">1.2</td><td><code class="ic">.hero-copy h1</code></td></tr><tr><td>Hero H1（≤899px）</td><td style="text-align:right">40px</td><td style="text-align:right">500</td><td style="text-align:right">1.2</td><td>media ≤899px</td></tr><tr><td>Hero H1（≤639px）</td><td style="text-align:right">32px</td><td style="text-align:right">500</td><td style="text-align:right">1.25</td><td>media ≤639px</td></tr><tr><td>Hero 副标题（桌面）</td><td style="text-align:right">16px</td><td style="text-align:right">400</td><td style="text-align:right">1.5</td><td><code class="ic">.hero-copy p</code></td></tr><tr><td>Hero 副标题（移动）</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">—</td><td>media ≤639px</td></tr><tr><td>导航项</td><td style="text-align:right">14px</td><td style="text-align:right">600</td><td style="text-align:right">—</td><td><code class="ic">.pxn-item</code></td></tr><tr><td>Composer 文本 / 输入框</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">20px(leading-5)</td><td>textarea 类</td></tr><tr><td>生成按钮 / 触发器</td><td style="text-align:right">14px</td><td style="text-align:right">500</td><td style="text-align:right">20px</td><td><code class="ic">.header-rewards</code> / HTML</td></tr><tr><td>快捷工具名</td><td style="text-align:right">14px</td><td style="text-align:right">600</td><td style="text-align:right">—</td><td><code class="ic">.pixpix-quick-tool</code></td></tr><tr><td>功能工具名（卡片）</td><td style="text-align:right">14px</td><td style="text-align:right">600</td><td style="text-align:right">22px</td><td><code class="ic">.pixpix-feature-copy strong</code></td></tr><tr><td>区块标题（工具区）</td><td style="text-align:right">18px</td><td style="text-align:right">500</td><td style="text-align:right">26px</td><td><code class="ic">.pixpix-tools-heading</code></td></tr><tr><td>Process 卡标题</td><td style="text-align:right">20px</td><td style="text-align:right">650</td><td style="text-align:right">—</td><td><code class="ic">.davinci-process-card h3</code></td></tr><tr><td>Capability 卡标题</td><td style="text-align:right">26px</td><td style="text-align:right">600</td><td style="text-align:right">—</td><td><code class="ic">.davinci-capability-card h3</code></td></tr><tr><td>Benefit 卡标题</td><td style="text-align:right">18px</td><td style="text-align:right">600</td><td style="text-align:right">—</td><td><code class="ic">.davinci-benefit-card h3</code></td></tr><tr><td>Recipe 卡标题</td><td style="text-align:right">21px</td><td style="text-align:right">650</td><td style="text-align:right">—</td><td><code class="ic">.davinci-recipe-copy h3</code></td></tr><tr><td>正文（卡片描述）</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">1.65~1.7</td><td>process/capability 卡</td></tr><tr><td>小字（标签/眉题/徽标）</td><td style="text-align:right">10~12px</td><td style="text-align:right">700~800</td><td style="text-align:right">—</td><td>capability-tags / pxn-new</td></tr><tr><td>眉题（Section Kicker）</td><td style="text-align:right">12px</td><td style="text-align:right">700</td><td style="text-align:right">—</td><td><code class="ic">.davinci-extra-heading&gt;span</code></td></tr><tr><td>账户头像首字母</td><td style="text-align:right">12px</td><td style="text-align:right">600</td><td style="text-align:right">1</td><td><code class="ic">.header-account-initials</code></td></tr><tr><td>FAQ 问题</td><td style="text-align:right">16px</td><td style="text-align:right">500</td><td style="text-align:right">24px</td><td><code class="ic">.faq-list button</code></td></tr><tr><td>Footer</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">20px</td><td><code class="ic">.site-footer-inner</code></td></tr><tr><td>Toast</td><td style="text-align:right">14px</td><td style="text-align:right">500</td><td style="text-align:right">1.5</td><td>home.css</td></tr></tbody></table></div>
+<h4 id="letter-spacing-证据">Letter Spacing 证据</h4>
+<ul><li>眉题/步骤编号/能力标签：<code class="ic">letter-spacing:.08em ~ .14em</code> + <code class="ic">text-transform:uppercase</code>（金色小标签体系）</li><li>大标题负间距：Process h3 <code class="ic">-.02em</code>、Recipe h3 <code class="ic">-.025em</code>、Capability h3 <code class="ic">-.03em</code>（字号越大负间距越深）</li><li>Hero H1：<code class="ic">letter-spacing:0</code></li></ul>
+<h4 id="typography-结论-observed-inferred">Typography 结论（Observed → Inferred）</h4>
+<ul><li>正文基准 = 14px（全站 57 处 <code class="ic">text-[14px]</code> 硬编码，高频）</li><li>标题层级使用<strong>可变字重 + 负字距</strong>体系，而非纯加粗：500 / 600 / 650 / 750 / 800 均有出现</li><li>存在两套并存字号语言：Tailwind utility（14px 为主）与自定义区块（16-48px）</li></ul>
+<hr>
+<h3 id="1-4-raw-spacing-database-原始间距">1.4 Raw Spacing Database（原始间距）</h3>
+<blockquote><p>Tailwind v4：<code class="ic">--spacing</code> 基数 = 0.25rem = <strong>4px</strong>；间距类均为 4px 倍数。</p></blockquote>
+<h4 id="observed-间距值">Observed 间距值</h4>
+<div class="twrap"><table><thead><tr><th>值</th><th style="text-align:right">用法</th><th>证据</th></tr></thead><tbody><tr><td>4px</td><td style="text-align:right">小间隙（<code class="ic">gap-1</code>、icon 间距）</td><td>Tailwind 基数</td></tr><tr><td>6px</td><td style="text-align:right"><code class="ic">gap-1.5</code>（按钮内 icon-文本 间隙）</td><td>HTML</td></tr><tr><td>8px</td><td style="text-align:right"><code class="ic">px-2</code>、<code class="ic">gap-2</code>、上传预览 gap、导航 gap-4 内</td><td>HTML/CSS</td></tr><tr><td>10px</td><td style="text-align:right">header-actions gap</td><td><code class="ic">.header-actions</code></td></tr><tr><td>12px</td><td style="text-align:right">header padding 桌面、feature 卡片 gap、process-top gap</td><td>CSS</td></tr><tr><td>14px</td><td style="text-align:right">工具区网格 gap（column）</td><td>tools CSS</td></tr><tr><td>16px</td><td style="text-align:right"><code class="ic">px-4</code>（按钮横 padding）、nav panel padding、login overlay 关闭钮 top/right</td><td>CSS</td></tr><tr><td>18px</td><td style="text-align:right">faux-prompt padding、toast padding</td><td>CSS</td></tr><tr><td>20px</td><td style="text-align:right">工具网格 gap（row）、process-top margin-bottom</td><td>CSS</td></tr><tr><td>24px</td><td style="text-align:right">header padding（桌面横）、卡片 padding（process/benefit/recipe）</td><td>CSS</td></tr><tr><td>28px</td><td style="text-align:right">tools showcase 上下 margin</td><td>CSS</td></tr><tr><td>30px</td><td style="text-align:right">capability 卡 padding</td><td>CSS</td></tr><tr><td>32px</td><td style="text-align:right">工具区 heading 下方、hero 顶部 padding（≤899）</td><td>CSS</td></tr><tr><td>40px</td><td style="text-align:right">login 表单 padding、hero padding-top（桌面 64→56）</td><td>CSS</td></tr><tr><td>48px</td><td style="text-align:right">extra-heading margin-bottom、benefit section padding</td><td>CSS</td></tr><tr><td>56px</td><td style="text-align:right">header 移动高、hero padding-top 移动</td><td>CSS</td></tr><tr><td>64px</td><td style="text-align:right">header 桌面高、hero padding-top 桌面、content-section 垂直 padding</td><td>CSS</td></tr><tr><td>72px</td><td style="text-align:right">footer min-height、recipe section padding-top</td><td>CSS</td></tr><tr><td>80px</td><td style="text-align:right">content-section 垂直 padding（桌面）、closing-cta padding-top</td><td>CSS</td></tr><tr><td>104px</td><td style="text-align:right">process section padding 垂直</td><td>CSS</td></tr></tbody></table></div>
+<h4 id="spacing-结论">Spacing 结论</h4>
+<ul><li>全站遵循 <strong>4pt 网格系统</strong>（所有间距均为 4 的倍数）</li><li>Section 级留白：64 / 80 / 104px 三档</li><li>组件内 padding：8 / 16 / 18 / 24 / 30 / 40px</li><li>网格 gap：12 / 14 / 20px（工具区）/ 6px（标签组）</li></ul>
+<hr>
+<h3 id="1-5-raw-radius-border-elevation">1.5 Raw Radius / Border / Elevation</h3>
+<h4 id="radius-observed-实测值">Radius（Observed 实测值）</h4>
+<div class="twrap"><table><thead><tr><th>值</th><th style="text-align:right">用途</th><th>出现频率</th></tr></thead><tbody><tr><td><code class="ic">999px</code></td><td style="text-align:right">胶囊：导航项/生成按钮/比例触发器/标签/CTA/result-actions</td><td>高频</td></tr><tr><td><code class="ic">20px</code></td><td style="text-align:right">主按钮 <code class="ic">rounded-[20px]</code></td><td>49 处（HTML 高频）</td></tr><tr><td><code class="ic">24px</code></td><td style="text-align:right">大卡片/弹窗（process/recipe/capability/benefit/closing-cta/login-dialog）</td><td>高频</td></tr><tr><td><code class="ic">18px</code></td><td style="text-align:right">下拉面板 / toast / menu</td><td>中频</td></tr><tr><td><code class="ic">17px</code></td><td style="text-align:right">工具图标容器 / feature-tool 卡片</td><td>高频</td></tr><tr><td><code class="ic">16px</code></td><td style="text-align:right">toast / 成功卡片</td><td>中频</td></tr><tr><td><code class="ic">15px</code></td><td style="text-align:right">faux-prompt</td><td>低频</td></tr><tr><td><code class="ic">14px</code></td><td style="text-align:right">圆形装饰（capability 光环内圆）</td><td>低频</td></tr><tr><td><code class="ic">12px</code></td><td style="text-align:right">导航项 / feature 图 / 菜单项 / result 按钮</td><td>高频</td></tr><tr><td><code class="ic">10px</code></td><td style="text-align:right">model-logo / upload preview</td><td>中频</td></tr><tr><td><code class="ic">8px</code></td><td style="text-align:right">无显著使用（token 基础 radius .625rem=10px 存在）</td><td>—</td></tr></tbody></table></div>
+<h4 id="border-observed">Border（Observed）</h4>
+<div class="twrap"><table><thead><tr><th>类型</th><th>值</th><th>位置</th></tr></thead><tbody><tr><td>默认边框</td><td><code class="ic">#f2eee61a</code>（暖白 10%）</td><td>token</td></tr><tr><td>输入边框</td><td><code class="ic">#f2eee626</code>（暖白 15%）</td><td>token</td></tr><tr><td>组件描边</td><td><code class="ic">rgba(255,255,255,.08 ~ .12)</code></td><td>tools/home CSS 硬编码</td></tr><tr><td>强调边（benefit 顶边）</td><td><code class="ic">rgba(200,167,106,.5)</code> 金色</td><td>tools CSS</td></tr><tr><td>FAQ 分隔线</td><td><code class="ic">#292929</code></td><td><code class="ic">.faq-list</code></td></tr><tr><td>导航徽标边框</td><td><code class="ic">rgba(255,255,255,.22)</code></td><td>nav CSS</td></tr></tbody></table></div>
+<h4 id="elevation-shadow-observed">Elevation / Shadow（Observed）</h4>
+<div class="twrap"><table><thead><tr><th>层级</th><th>值</th><th>位置</th></tr></thead><tbody><tr><td>token shadow-1~8</td><td><code class="ic">inset 高光 + inset ring + 0 0 0 1px + 递进 drop</code> 层叠系统</td><td><code class="ic">.dark</code> 变量</td></tr><tr><td>工具图标</td><td><code class="ic">0 6px 18px rgba(0,0,0,.2)</code></td><td>quick-icon</td></tr><tr><td>工具卡片 hover</td><td><code class="ic">0 10px 24px rgba(0,0,0,.3)</code></td><td>feature-tool:hover</td></tr><tr><td>Composer</td><td><code class="ic">0 0 0 1px + 0 1px 1px + 0 20px 40px #00000070</code></td><td>figma-composer</td></tr><tr><td>Process 卡</td><td><code class="ic">0 20px 54px rgba(0,0,0,.16)</code></td><td>process-card</td></tr><tr><td>下拉菜单</td><td><code class="ic">0 20px 70px #000a</code></td><td>seedance-menu</td></tr><tr><td>Toast</td><td><code class="ic">0 16px 44px #0008</code></td><td>seedance-toast</td></tr><tr><td>导航下拉（浅色版，未用）</td><td><code class="ic">0 12px 35px rgba(0,0,0,.16)</code></td><td>pxn-panel（默认浅色，被覆盖）</td></tr></tbody></table></div>
+<hr>
+<h3 id="1-6-raw-layout-grid">1.6 Raw Layout / Grid</h3>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th><th>证据</th></tr></thead><tbody><tr><td>页面内容最大宽</td><td><strong>1200px</strong></td><td><code class="ic">.content-section</code> / <code class="ic">.closing-cta-section</code></td></tr><tr><td>工具区最大宽</td><td><strong>1120px</strong></td><td><code class="ic">.pixpix-tools-showcase</code></td></tr><tr><td>Footer 最大宽</td><td><strong>1440px</strong></td><td><code class="ic">.site-footer-inner</code></td></tr><tr><td>FAQ 最大宽</td><td><strong>720px</strong></td><td><code class="ic">.faq-list</code></td></tr><tr><td>Hero H1 最大宽</td><td><strong>980px</strong></td><td><code class="ic">.hero-copy h1</code></td></tr><tr><td>快捷工具网格</td><td>7 列 <code class="ic">repeat(7,minmax(0,1fr))</code> gap 20×14</td><td>tools CSS</td></tr><tr><td>功能工具网格</td><td>9 列（横向滚动容器）gap 20×14</td><td>tools CSS</td></tr><tr><td>Process 网格</td><td>3 列 gap 14px</td><td>tools CSS</td></tr><tr><td>Recipe 网格</td><td>2 列 gap 14px</td><td>tools CSS</td></tr><tr><td>Capability 网格</td><td>2 列 gap 14px</td><td>tools CSS</td></tr><tr><td>Benefit 网格</td><td>4 列 gap 12px</td><td>tools CSS</td></tr><tr><td>灵感瀑布流</td><td>6 列 gap <strong>1px</strong> → 5 列(≤1439) → 4 列(≤1139, min-width 960)</td><td>CSS</td></tr><tr><td>Header</td><td>高 64px / padding 12px 24px（桌面）；56px / 10px 12px（≤639）</td><td>CSS</td></tr><tr><td>Header 位置</td><td><code class="ic">position:sticky; top:0; z-index:40</code>，滚动后毛玻璃</td><td>CSS</td></tr><tr><td>Footer</td><td>min-height 72px 居中</td><td>CSS</td></tr><tr><td>creation-hero</td><td>全宽（<code class="ic">width:100vw; margin-left:calc(50% - 50vw)</code>）背景图覆盖</td><td>CSS</td></tr></tbody></table></div>
+<p><strong>容器断点（Tailwind v4 container）</strong>：640 / 768 / 1024 / 1280 / 1536px。</p>
+<hr>
+<h3 id="1-7-raw-motion-原始动效">1.7 Raw Motion（原始动效）</h3>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th><th>证据</th></tr></thead><tbody><tr><td>motion-fast</td><td><code class="ic">.12s</code></td><td>token</td></tr><tr><td>motion-moderate</td><td><code class="ic">.18s</code></td><td>token</td></tr><tr><td>motion-slow</td><td><code class="ic">.24s</code></td><td>token</td></tr><tr><td>ease-out</td><td><code class="ic">cubic-bezier(.23, 1, .32, 1)</code></td><td>token</td></tr><tr><td>工具类 duration</td><td>80ms / 120ms</td><td><code class="ic">duration-80</code> / <code class="ic">duration-120</code></td></tr><tr><td>按钮按下</td><td><code class="ic">scale(.98)</code>（composer 系）/ <code class="ic">scale(.97)</code>（quick-tool）</td><td>CSS</td></tr><tr><td>CTA hover</td><td><code class="ic">translateY(-2px)</code></td><td><code class="ic">.davinci-extra-cta:hover</code></td></tr><tr><td>下拉展开</td><td><code class="ic">translate(-50%,-5px)→0 + opacity .14s</code></td><td>pxn-panel</td></tr><tr><td>卡片 hover</td><td>边框变金 <code class="ic">rgba(210,177,111,.32)</code> + 阴影加深</td><td>feature-tool:hover</td></tr><tr><td>菜单/面板</td><td><code class="ic">opacity .14s / transform .14s</code></td><td>nav-hover CSS</td></tr><tr><td>滚动 header</td><td>背景 <code class="ic">#090908cc</code> + <code class="ic">blur(20px)</code>，过渡 .16s</td><td>site-header</td></tr></tbody></table></div>
+<hr>
+<h3 id="1-8-页面结构与组件清单-observed">1.8 页面结构与组件清单（Observed）</h3>
+<pre class="code"><code>首页 / 英文版首页
+├─ Sticky Header（z-40，透明→滚动毛玻璃）
+│  ├─ Brand Mark（32×32 logo）
+│  ├─ 主导航（7 项：AI图片/AI视频/AI工具/图像编辑/视频编辑/视频超分/博客）
+│  │   └─ 电商工具胶囊组（pxn-commerce：商品套图/详情页等，hover 展开面板）
+│  ├─ 语言切换（中文/EN）
+│  ├─ 积分（tabular-nums）+ 赚积分
+│  ├─ 登录 / 账号按钮（36px 圆）
+│  └─ Promo 按钮：PixPix生成同款 / PixTV生成同款
+├─ Creation Hero（渐变+背景图）
+│  └─ Composer 生成器
+│     ├─ Prompt Textarea（84px 高 × 全宽，maxlength 1200，placeholder“描述你想创建的画面……”）
+│     ├─ 模式切换：图像 / 视频（选中态金）
+│     ├─ 模型触发器：Z-image-turbo（pill，surface-3）
+│     ├─ 比例触发器：3:4·1张·普通（pill）
+│     └─ 生成按钮（金色 pill，主 CTA）
+├─ 电商工具区（6 个功能卡片：品套图/A+/详情页/图片复刻/产品精修/视频复刻/带货视频）
+├─ 图像处理区（7 个快捷工具：局部重绘/高清放大/扩图/局部消除/移除背景/改变视角/裁剪）
+├─ 灵感瀑布流（6 列 masonry，AI 生成作品示例）
+├─ 【延伸区块（tools-showcase CSS 定义）】Process / Recipe / Capability / Benefit
+└─ 页尾 CTA：去Pixpix寻找灵感 + “从一句想法，到完整作品”
+    └─ Footer（min-height 72px）
+
+登录页 /login
+├─ 表单卡（居中，约 460px 列）
+│  ├─ 眉题 WELCOME BACK（金色小标签）
+│  ├─ 标题：登录 Seedance AI
+│  ├─ 邮箱输入（≈271×50px，placeholder name@example.com）
+│  ├─ 密码输入（placeholder 请输入密码）
+│  ├─ Cloudflare 人机验证
+│  └─ 登录 →（金色 pill，全宽）
+└─ 免费注册链接
+
+登录弹窗（页面内 Dialog）
+├─ Overlay：blur(16px) + rgba(0,0,0,.24)
+└─ Dialog：974×600px 内，两列 460px + 1fr，24px 圆角，bg #101010</code></pre>
+<hr>
+<h2 id="阶段-2-组件与-token-聚类">阶段 2 — 组件与 Token 聚类</h2>
+<h3 id="2-1-frequency-analysis-关键数值频率">2.1 Frequency Analysis（关键数值频率）</h3>
+<h4 id="字号频率-observed-统计">字号频率（Observed 统计）</h4>
+<div class="twrap"><table><thead><tr><th>值</th><th style="text-align:right">频率</th><th>判定</th></tr></thead><tbody><tr><td>14px</td><td style="text-align:right">57+（text-[14px]）+ 约 12 处组件 CSS</td><td><strong>Common（正文基准）</strong></td></tr><tr><td>16px</td><td style="text-align:right">FAQ/hero 副标题/区块标题</td><td>Occasional</td></tr><tr><td>12px</td><td style="text-align:right">眉题/徽标/小标签</td><td>Occasional</td></tr><tr><td>20~26px</td><td style="text-align:right">区块标题</td><td>Occasional</td></tr><tr><td>48px</td><td style="text-align:right">Hero H1 独一</td><td>Rare（仅首屏）</td></tr></tbody></table></div>
+<h4 id="圆角频率">圆角频率</h4>
+<div class="twrap"><table><thead><tr><th>值</th><th style="text-align:right">频率</th><th>判定</th></tr></thead><tbody><tr><td>999px（pill）</td><td style="text-align:right">极高（导航/CTA/标签/触发器）</td><td><strong>Common</strong></td></tr><tr><td>20px</td><td style="text-align:right">49 处（HTML 主按钮）</td><td><strong>Common（主圆角）</strong></td></tr><tr><td>24px</td><td style="text-align:right">高频（大卡/弹窗）</td><td>Common（大面圆角）</td></tr><tr><td>17px</td><td style="text-align:right">工具卡容器</td><td>Occasional</td></tr><tr><td>12px</td><td style="text-align:right">导航项/小元素</td><td>Occasional</td></tr></tbody></table></div>
+<h4 id="高度频率-observed">高度频率（Observed）</h4>
+<div class="twrap"><table><thead><tr><th>值</th><th style="text-align:right">频率</th><th>用途</th></tr></thead><tbody><tr><td>36px（h-9）</td><td style="text-align:right">37 处</td><td>按钮/触发器/导航项标准高</td></tr><tr><td>32px（h-8）</td><td style="text-align:right">少数</td><td>配额胶囊</td></tr><tr><td>40px（h-10）</td><td style="text-align:right">&lt;560px 移动端</td><td>移动按钮高</td></tr><tr><td>58px</td><td style="text-align:right">7 处</td><td>快捷工具图标容器</td></tr><tr><td>64px / 56px</td><td style="text-align:right">—</td><td>Header 桌面/移动高</td></tr></tbody></table></div>
+<h3 id="2-2-token-candidate-clustering">2.2 Token Candidate Clustering</h3>
+<h4 id="色彩聚类">色彩聚类</h4>
+<div class="twrap"><table><thead><tr><th>聚类</th><th>Raw Values</th><th style="text-align:right">Cluster Reason</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>金色主色</td><td><code class="ic">#d2a45d</code> <code class="ic">#e0b972</code> <code class="ic">#b98743</code> <code class="ic">#d8af6b</code> <code class="ic">#c8a76a</code> <code class="ic">#d3b578</code> <code class="ic">#d2a45d24</code></td><td style="text-align:right">同一沙金色系（金色强调贯穿 CTA/焦点/徽标）</td><td><strong>primary = #d2a45d</strong>（#c8a76a/#d3b578 为装饰漂移，见治理）</td><td>High</td></tr><tr><td>暖白文本</td><td><code class="ic">#f2eee6</code> <code class="ic">#f7f7f5</code> <code class="ic">#efede8</code> <code class="ic">#f4f2ed</code> <code class="ic">#f2f0eb</code> <code class="ic">#f0eee9</code> <code class="ic">#e8e6e1</code></td><td style="text-align:right">同一暖白家族，明度微差</td><td><strong>foreground = #f2eee6</strong>，浅色强调面收敛为 <code class="ic">#f2f0eb</code></td><td>High</td></tr><tr><td>灰褐文本</td><td><code class="ic">#a7a098</code> <code class="ic">#918f8a</code> <code class="ic">#9d9a94</code> <code class="ic">#9a9791</code> <code class="ic">#888</code> <code class="ic">#aaa7a0</code> <code class="ic">#bab7b0</code></td><td style="text-align:right">次级正文统一灰褐调</td><td><strong>muted-foreground = #a7a098</strong></td><td>High</td></tr><tr><td>深色面</td><td><code class="ic">#090908</code> <code class="ic">#151412</code> <code class="ic">#1b1a18</code> <code class="ic">#211f1c</code> <code class="ic">#22211e</code> <code class="ic">#28241f</code> <code class="ic">#131312</code> <code class="ic">#171715</code> <code class="ic">#0d0d0c</code> <code class="ic">#101010</code></td><td style="text-align:right">近黑暖调表面家族</td><td><strong>surface 阶梯 1-8</strong>（见 1.2）</td><td>High</td></tr><tr><td>危险/成功</td><td><code class="ic">#e17168</code> <code class="ic">#7d342f</code> <code class="ic">#36c978</code> <code class="ic">#2f7150</code></td><td style="text-align:right">语义色</td><td>destructive/success token</td><td>High</td></tr><tr><td>工具图标彩</td><td><code class="ic">#f08e7e</code> 等 7+6 色</td><td style="text-align:right">每工具一色点缀</td><td>独立 decorative 色板（工具专用）</td><td>Medium</td></tr></tbody></table></div>
+<h4 id="圆角聚类">圆角聚类</h4>
+<div class="twrap"><table><thead><tr><th>聚类</th><th style="text-align:right">Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>大面</td><td style="text-align:right">24px</td><td><strong>radius-xl = 24px</strong></td><td>High</td></tr><tr><td>按钮/卡片</td><td style="text-align:right">20px（49 处）</td><td><strong>radius-lg = 20px</strong></td><td>High</td></tr><tr><td>工具容器</td><td style="text-align:right">17px</td><td><strong>radius-md = 16px</strong>（17 收敛 16）</td><td>Medium</td></tr><tr><td>小元素/导航</td><td style="text-align:right">12px</td><td><strong>radius-sm = 12px</strong></td><td>High</td></tr><tr><td>胶囊</td><td style="text-align:right">999px</td><td><strong>radius-full</strong></td><td>High</td></tr><tr><td>微元素</td><td style="text-align:right">8/10px</td><td>radius-xs = 8px（10px 收敛）</td><td>Medium</td></tr></tbody></table></div>
+<h4 id="间距聚类">间距聚类</h4>
+<div class="twrap"><table><thead><tr><th>聚类</th><th style="text-align:right">Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>微距</td><td style="text-align:right">4px</td><td>space-1</td><td>High</td></tr><tr><td>小距</td><td style="text-align:right">6 / 8px</td><td>space-2 = 8px</td><td>High</td></tr><tr><td>中距</td><td style="text-align:right">10 / 12 / 14px</td><td>space-3 = 12px</td><td>Medium</td></tr><tr><td>大距</td><td style="text-align:right">16 / 18 / 20px</td><td>space-4 = 16px, space-5 = 20px</td><td>High</td></tr><tr><td>特大距</td><td style="text-align:right">24 / 28 / 30 / 32 / 40 / 48 / 56 / 64 / 72 / 80 / 104px</td><td>space-6 = 24, space-8 = 32, space-12 = 48, space-16 = 64, space-20 = 80</td><td>High</td></tr></tbody></table></div>
+<h4 id="动效聚类">动效聚类</h4>
+<div class="twrap"><table><thead><tr><th>聚类</th><th style="text-align:right">Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>微交互</td><td style="text-align:right">80ms / .12s</td><td>motion-fast = 120ms</td><td>High</td></tr><tr><td>常规</td><td style="text-align:right">.18s / .16s</td><td>motion-moderate = 180ms</td><td>High</td></tr><tr><td>大过渡</td><td style="text-align:right">.24s</td><td>motion-slow = 240ms</td><td>High</td></tr></tbody></table></div>
+<h3 id="2-3-组件候选清单-component-candidates">2.3 组件候选清单（Component Candidates）</h3>
+<div class="twrap"><table><thead><tr><th>候选组件</th><th style="text-align:right">观察实例数</th><th style="text-align:right">页面覆盖</th><th>判定</th></tr></thead><tbody><tr><td>Button（pill 金色/描边/ghost）</td><td style="text-align:right">30+</td><td style="text-align:right">PAGE-001~008</td><td><strong>Foundation</strong></td></tr><tr><td>Icon Button（36px 圆）</td><td style="text-align:right">6+</td><td style="text-align:right">Header</td><td>Foundation</td></tr><tr><td>导航项 / 胶囊组 / 下拉面板</td><td style="text-align:right">20+</td><td style="text-align:right">PAGE-001/002</td><td>Foundation</td></tr><tr><td>Input / Textarea</td><td style="text-align:right">4</td><td style="text-align:right">Composer / 登录</td><td>Foundation</td></tr><tr><td>触发器（模型/比例/模式切换）</td><td style="text-align:right">4</td><td style="text-align:right">Composer</td><td>Product Common</td></tr><tr><td>工具卡片（quick-tool）</td><td style="text-align:right">7</td><td style="text-align:right">PAGE-004/005</td><td>Product Common</td></tr><tr><td>功能卡片（feature-tool）</td><td style="text-align:right">6</td><td style="text-align:right">PAGE-004</td><td>Product Common</td></tr><tr><td>灵感图块（inspiration-tile）</td><td style="text-align:right">15+</td><td style="text-align:right">PAGE-006</td><td>Content</td></tr><tr><td>Process 卡</td><td style="text-align:right">3</td><td style="text-align:right">延伸区</td><td>Content</td></tr><tr><td>Recipe 卡</td><td style="text-align:right">2+</td><td style="text-align:right">延伸区</td><td>Content</td></tr><tr><td>Capability 卡</td><td style="text-align:right">2+</td><td style="text-align:right">延伸区</td><td>Content</td></tr><tr><td>Benefit 卡</td><td style="text-align:right">4</td><td style="text-align:right">延伸区</td><td>Content</td></tr><tr><td>FAQ 手风琴</td><td style="text-align:right">5+</td><td style="text-align:right">首页底</td><td>Content</td></tr><tr><td>Toast / Menu / Dialog</td><td style="text-align:right">3 类</td><td style="text-align:right">全站</td><td>Feedback</td></tr><tr><td>积分胶囊 / 语言切换</td><td style="text-align:right">2</td><td style="text-align:right">Header</td><td>Product Common</td></tr><tr><td>徽标（NEW/HOT）</td><td style="text-align:right">2</td><td style="text-align:right">导航</td><td>Foundation</td></tr></tbody></table></div>
+<hr>
+<h2 id="阶段-3-治理-design-system">阶段 3 — 治理 + Design System</h2>
+<h3 id="3-1-design-language-dna">3.1 Design Language DNA</h3>
+<pre class="code"><code>Design Language =
+  暖黑基底（Warm Dark）        +
+  沙金主色（Chalk Gold）        +
+  数字工具密度（Tool Density）   +
+  毛玻璃浮层（Glass Elevation）  +
+  可变字重排版（Variable Type）</code></pre>
+<p><strong>Evidence</strong>：</p>
+<ul><li>PAGE-001：近纯黑 <code class="ic">#090908</code> 底 + 沙金 CTA，Composer 双排工具栏高密度布局</li><li>PAGE-003：登录表单 50px 高输入域 + 金色按钮，工具化而非营销化</li><li>PAGE-002：英文版完全同构，仅文案切换，语言系统无损</li><li>PAGE-006：瀑布流 6 列 1px 间距“满铺”画廊，作品即内容</li></ul>
+<p><strong>Confidence：High</strong></p>
+<h4 id="品牌人格定位-evidence-based">品牌人格定位（Evidence-based）</h4>
+<div class="twrap"><table><thead><tr><th>维度</th><th>定位</th><th>证据</th></tr></thead><tbody><tr><td>Professional / Casual</td><td><strong>Professional</strong></td><td>严格 4pt 网格、tabular-nums、双主题 token 体系</td></tr><tr><td>Rational / Emotional</td><td><strong>Rational + 微 Emotional</strong></td><td>金色点缀克制；作品瀑布流提供情感内容</td></tr><tr><td>Premium / Accessible</td><td><strong>Premium</strong></td><td>毛玻璃、金色主色、8 级表面阶梯</td></tr><tr><td>Product-led / Brand-led</td><td><strong>Product-led</strong></td><td>首屏即生成器，无品牌叙事占位</td></tr><tr><td>Dense / Spacious</td><td><strong>Dense（工具区）+ Spacious（Section 间 64-104px）</strong></td><td>双密度并存</td></tr><tr><td>Serious / Playful</td><td><strong>Serious</strong></td><td>无插画/无吉祥物，全部功能直给</td></tr><tr><td>Technical / Human</td><td><strong>Technical</strong></td><td>模型名 Z-image-turbo、参数触发器（比例/张数/模式）</td></tr><tr><td>Quiet / Expressive</td><td><strong>Quiet</strong></td><td>色彩克制、无动效炫技</td></tr></tbody></table></div>
+<h4 id="visual-signature-去-logo-识别特征">Visual Signature（去 Logo 识别特征）</h4>
+<ol><li><strong>沙金 <code class="ic">#d2a45d</code> 单一强调色</strong>：所有主 CTA、选中态、焦点环均为金色系</li><li><strong>暖黑 <code class="ic">#090908</code> + 暖白 <code class="ic">#f2eee6</code> 对比</strong>：非纯黑白，全程暖调</li><li><strong>胶囊（999px）触发控件</strong>：导航项/触发器/标签/CTA 全线胶囊</li><li><strong>毛玻璃浮层</strong>：header 滚动后 blur(20px)、rewards/账号按钮 blur(12px)</li><li><strong>金色小标签眉题</strong>：uppercase + 0.08-0.14em 字距的金色 Kicker</li><li><strong>6 列 1px 无缝瀑布流</strong>：作品墙密集排布</li><li><strong>数字 tabular-nums</strong>：积分/奖励/配额统一等宽数字</li></ol>
+<hr>
+<h3 id="3-2-三层-color-system-governed">3.2 三层 Color System（Governed）</h3>
+<h4 id="primitive-原始色板">Primitive（原始色板）</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">HEX</th></tr></thead><tbody><tr><td>gold-100</td><td style="text-align:right"><code class="ic">#e0b972</code></td></tr><tr><td>gold-300</td><td style="text-align:right"><code class="ic">#d8af6b</code></td></tr><tr><td>gold-500</td><td style="text-align:right"><code class="ic">#d2a45d</code></td></tr><tr><td>gold-700</td><td style="text-align:right"><code class="ic">#b98743</code></td></tr><tr><td>chalk-500</td><td style="text-align:right"><code class="ic">#b96350</code></td></tr><tr><td>gray-950</td><td style="text-align:right"><code class="ic">#090908</code></td></tr><tr><td>gray-900</td><td style="text-align:right"><code class="ic">#151412</code></td></tr><tr><td>gray-850</td><td style="text-align:right"><code class="ic">#1b1a18</code></td></tr><tr><td>gray-800</td><td style="text-align:right"><code class="ic">#211f1c</code></td></tr><tr><td>gray-700</td><td style="text-align:right"><code class="ic">#28241f</code></td></tr><tr><td>gray-300</td><td style="text-align:right"><code class="ic">#a7a098</code></td></tr><tr><td>cream-50</td><td style="text-align:right"><code class="ic">#f2eee6</code></td></tr><tr><td>red-400</td><td style="text-align:right"><code class="ic">#e17168</code></td></tr><tr><td>green-400</td><td style="text-align:right"><code class="ic">#36c978</code></td></tr></tbody></table></div>
+<h4 id="semantic-语义层">Semantic（语义层）</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Value</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">color.bg.primary</code></td><td><code class="ic">#090908</code></td><td>页面背景</td></tr><tr><td><code class="ic">color.bg.elevated</code></td><td><code class="ic">#151412</code></td><td>卡片面</td></tr><tr><td><code class="ic">color.bg.overlay</code></td><td><code class="ic">#211f1c</code></td><td>弹层/悬浮</td></tr><tr><td><code class="ic">color.surface.1~8</code></td><td><code class="ic">#151412→#464440</code></td><td>表面阶梯</td></tr><tr><td><code class="ic">color.text.primary</code></td><td><code class="ic">#f2eee6</code></td><td>主文本</td></tr><tr><td><code class="ic">color.text.secondary</code></td><td><code class="ic">#a7a098</code></td><td>次级文本</td></tr><tr><td><code class="ic">color.text.disabled</code></td><td><code class="ic">#a7a098</code>（降透明度）</td><td>禁用</td></tr><tr><td><code class="ic">color.text.onPrimary</code></td><td><code class="ic">#17130d</code></td><td>金色上文本</td></tr><tr><td><code class="ic">color.border.default</code></td><td><code class="ic">#f2eee61a</code></td><td>边框</td></tr><tr><td><code class="ic">color.border.strong</code></td><td><code class="ic">#f2eee626</code></td><td>输入边框</td></tr><tr><td><code class="ic">color.action.primary</code></td><td><code class="ic">#d2a45d</code></td><td>主行动</td></tr><tr><td><code class="ic">color.action.hover</code></td><td><code class="ic">#e0b972</code></td><td>主行动 hover</td></tr><tr><td><code class="ic">color.action.active</code></td><td><code class="ic">#b98743</code></td><td>主行动按下</td></tr><tr><td><code class="ic">color.action.secondary</code></td><td><code class="ic">#211f1c</code></td><td>次级按钮底</td></tr><tr><td><code class="ic">color.focus.ring</code></td><td><code class="ic">#d8af6b</code></td><td>焦点环</td></tr><tr><td><code class="ic">color.state.hover</code></td><td><code class="ic">#f2eee60f</code></td><td>hover 覆盖层</td></tr><tr><td><code class="ic">color.state.active</code></td><td><code class="ic">#d2a45d24</code></td><td>按下/选中覆盖</td></tr><tr><td><code class="ic">color.feedback.success</code></td><td><code class="ic">#36c978</code></td><td>成功</td></tr><tr><td><code class="ic">color.feedback.error</code></td><td><code class="ic">#e17168</code></td><td>错误</td></tr><tr><td><code class="ic">color.brand.chalk</code></td><td><code class="ic">#b96350</code></td><td>品牌点缀</td></tr></tbody></table></div>
+<h4 id="component-token-组件层">Component Token（组件层）</h4>
+<pre class="code"><code>button.primary.bg        = color.action.primary
+button.primary.text      = color.text.onPrimary
+button.secondary.bg      = color.surface.3
+button.secondary.text    = color.text.primary
+button.ghost.bg          = transparent
+button.ghost.hover       = color.state.hover
+input.bg                 = color.bg.elevated
+input.border             = color.border.strong
+input.placeholder        = color.text.secondary
+header.bg.scrolled       = #090908cc + blur(20px)
+card.bg                  = color.surface.1
+tool.card.bg             = color.surface.3
+dialog.bg                = #101010
+menu.item.hover          = #403a2d
+tag.bg                   = color.surface.3</code></pre>
+<hr>
+<h3 id="3-3-typography-system-governed">3.3 Typography System（Governed）</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Font</th><th>Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th style="text-align:right">Letter Spacing</th><th>Usage</th></tr></thead><tbody><tr><td>display</td><td>Inter Variable</td><td>48px</td><td style="text-align:right">500</td><td style="text-align:right">1.2</td><td style="text-align:right">0</td><td>Hero H1（桌面）</td></tr><tr><td>display-m</td><td>Inter Variable</td><td>40px</td><td style="text-align:right">500</td><td style="text-align:right">1.2</td><td style="text-align:right">0</td><td>Hero（≤899）</td></tr><tr><td>display-s</td><td>Inter Variable</td><td>32px</td><td style="text-align:right">500</td><td style="text-align:right">1.25</td><td style="text-align:right">0</td><td>Hero（≤639）</td></tr><tr><td>heading-xl</td><td>Inter Variable</td><td>26px</td><td style="text-align:right">600</td><td style="text-align:right">—</td><td style="text-align:right">-0.03em</td><td>Capability 标题</td></tr><tr><td>heading-lg</td><td>Inter Variable</td><td>21px</td><td style="text-align:right">650</td><td style="text-align:right">—</td><td style="text-align:right">-0.025em</td><td>Recipe 标题</td></tr><tr><td>heading-md</td><td>Inter Variable</td><td>20px</td><td style="text-align:right">650</td><td style="text-align:right">—</td><td style="text-align:right">-0.02em</td><td>Process 标题</td></tr><tr><td>heading-sm</td><td>Inter Variable</td><td>18px</td><td style="text-align:right">500~600</td><td style="text-align:right">26px</td><td style="text-align:right">-0.01~-0.02em</td><td>区块标题/Benefit</td></tr><tr><td>title</td><td>Inter Variable</td><td>16px</td><td style="text-align:right">500</td><td style="text-align:right">24px</td><td style="text-align:right">0</td><td>FAQ 问题</td></tr><tr><td>body</td><td>Inter Variable</td><td>14px</td><td style="text-align:right">400</td><td style="text-align:right">20px</td><td style="text-align:right">0</td><td>正文/输入/按钮（<strong>基准</strong>）</td></tr><tr><td>body-strong</td><td>Inter Variable</td><td>14px</td><td style="text-align:right">600</td><td style="text-align:right">20px</td><td style="text-align:right">0</td><td>工具名/导航</td></tr><tr><td>label</td><td>Inter Variable</td><td>12px</td><td style="text-align:right">700</td><td style="text-align:right">—</td><td style="text-align:right">0.08-0.14em</td><td>眉题（大写）</td></tr><tr><td>caption</td><td>Inter Variable</td><td>10-12px</td><td style="text-align:right">400</td><td style="text-align:right">—</td><td style="text-align:right">0</td><td>标签/徽标/小字</td></tr><tr><td>numeric</td><td>Inter Variable</td><td>14px</td><td style="text-align:right">500</td><td style="text-align:right">20px</td><td style="text-align:right">tabular-nums</td><td>积分/配额/奖励</td></tr></tbody></table></div>
+<p><strong>规则（Governed）</strong>：</p>
+<ul><li>标题层级：48 → 40 → 32 → 26 → 21 → 20 → 18 → 16px（近似 1.2~1.25 递进，非严格等比）</li><li>标题字距：字号 ≥20px 施加负字距（-0.02em 起，越大越深）</li><li>眉题：一律大写 + 金色 + 0.08em 以上字距</li><li>数字：一律 <code class="ic">tabular-nums</code></li><li>中英混排：英文 Inter，中文回退 PingFang SC → 微软雅黑，字重用可变轴 <code class="ic">opsz</code></li></ul>
+<hr>
+<h3 id="3-4-spacing-system-governed">3.4 Spacing System（Governed）</h3>
+<p><strong>体系判定：4pt 网格</strong>（Confidence: High）</p>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">px</th><th>用途</th></tr></thead><tbody><tr><td>space-1</td><td style="text-align:right">4</td><td>微间隙/图标间隙</td></tr><tr><td>space-2</td><td style="text-align:right">8</td><td>按钮 icon 距/输入内边距</td></tr><tr><td>space-3</td><td style="text-align:right">12</td><td>组件内间隙</td></tr><tr><td>space-4</td><td style="text-align:right">16</td><td>按钮横 padding/面板 padding</td></tr><tr><td>space-5</td><td style="text-align:right">20</td><td>卡片内间隙/网格 row gap</td></tr><tr><td>space-6</td><td style="text-align:right">24</td><td>卡片 padding/header 桌面横 padding</td></tr><tr><td>space-8</td><td style="text-align:right">32</td><td>Section 间距/CTA 下方</td></tr><tr><td>space-12</td><td style="text-align:right">48</td><td>区块标题下距</td></tr><tr><td>space-16</td><td style="text-align:right">64</td><td>Section 垂直 padding/header 高</td></tr><tr><td>space-20</td><td style="text-align:right">80</td><td>大 Section 留白</td></tr><tr><td>space-26</td><td style="text-align:right">104</td><td>Process 区垂直留白</td></tr></tbody></table></div>
+<ul><li>页面 Margin（横向）：桌面 20px（<code class="ic">100%-40px</code> 容器）；窄屏 16px / 10px（<code class="ic">100%-32px</code>）</li><li>Section Gap：64 / 80 / 104px</li><li>网格 Gap：12 / 14 / 20px；标签组 6px</li><li>文本行距：正文 20px / 描述 1.65-1.7 倍</li></ul>
+<hr>
+<h3 id="3-5-radius-border-elevation-governed">3.5 Radius / Border / Elevation（Governed）</h3>
+<h4 id="radius-scale">Radius Scale</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">值</th><th>用途</th></tr></thead><tbody><tr><td>radius-xs</td><td style="text-align:right">8px</td><td>微元素（upload preview）</td></tr><tr><td>radius-sm</td><td style="text-align:right">12px</td><td>导航项/小卡/图</td></tr><tr><td>radius-md</td><td style="text-align:right">16px</td><td>工具容器（17→16 收敛）</td></tr><tr><td>radius-lg</td><td style="text-align:right">20px</td><td>主按钮/卡片</td></tr><tr><td>radius-xl</td><td style="text-align:right">24px</td><td>大卡/弹窗</td></tr><tr><td>radius-full</td><td style="text-align:right">999px</td><td>胶囊控件</td></tr></tbody></table></div>
+<h4 id="border">Border</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">值</th><th>用途</th></tr></thead><tbody><tr><td>border-width</td><td style="text-align:right">1px</td><td>全站统一</td></tr><tr><td>border-color</td><td style="text-align:right"><code class="ic">#f2eee61a</code></td><td>默认</td></tr><tr><td>border-strong</td><td style="text-align:right"><code class="ic">#f2eee626</code></td><td>输入</td></tr><tr><td>divider</td><td style="text-align:right"><code class="ic">#292929</code> / <code class="ic">#ffffff1a</code></td><td>分隔</td></tr><tr><td>focus-ring</td><td style="text-align:right"><code class="ic">#d8af6b</code>，<code class="ic">0 0 0 2px ring + 0 0 0 4px background</code></td><td>焦点</td></tr></tbody></table></div>
+<h4 id="elevation">Elevation</h4>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">构成</th><th>用途</th></tr></thead><tbody><tr><td>elevation-0</td><td style="text-align:right">无</td><td>背景内容</td></tr><tr><td>elevation-1</td><td style="text-align:right"><code class="ic">inset 1px ring + 0 0 0 1px</code></td><td>卡片基准</td></tr><tr><td>elevation-2</td><td style="text-align:right">+<code class="ic">0 1px 1px drop</code></td><td>hover 元素</td></tr><tr><td>elevation-3</td><td style="text-align:right">工具卡 <code class="ic">0 6px 18px rgba(0,0,0,.2)</code></td><td>浮动工具</td></tr><tr><td>elevation-4</td><td style="text-align:right">卡片 <code class="ic">0 20px 54px rgba(0,0,0,.16)</code></td><td>大卡</td></tr><tr><td>elevation-5</td><td style="text-align:right">Composer <code class="ic">0 20px 40px #00000070</code></td><td>核心生成器</td></tr><tr><td>elevation-6</td><td style="text-align:right">Menu <code class="ic">0 20px 70px #000a</code></td><td>浮层</td></tr></tbody></table></div>
+<hr>
+<h3 id="3-6-grid-layout-governed">3.6 Grid &amp; Layout（Governed）</h3>
+<ul><li><strong>内容列宽</strong>：1200px（主内容）/ 1120px（工具区）/ 1440px（footer max）/ 720px（FAQ）</li><li><strong>栅格</strong>：7 列工具 / 9 列功能 / 3 列流程 / 2 列配方与能力 / 4 列优势 / 6→4 列瀑布流</li><li><strong>Section 对齐</strong>：全部居中 <code class="ic">margin:auto</code>，<code class="ic">width:min(Xpx, 100% - 40px)</code></li><li><strong>Header 区域</strong>：sticky 顶部，内容区 64px 高、内边距 12px 24px</li><li><strong>Hero 区域</strong>：全宽出血（100vw + 负 margin），垂直 padding 64px</li><li><strong>Footer</strong>：min-height 72px，居中文本，14px/20px muted</li></ul>
+<hr>
+<h3 id="3-7-responsive-system-governed">3.7 Responsive System（Governed）</h3>
+<div class="twrap"><table><thead><tr><th>Breakpoint</th><th>规则</th><th>Evidence</th></tr></thead><tbody><tr><td>≥1536px</td><td>container 2xl（内容自动加宽）</td><td>Tailwind</td></tr><tr><td>≥1280px</td><td>container xl</td><td>Tailwind</td></tr><tr><td>≥1024px</td><td>container lg</td><td>Tailwind</td></tr><tr><td>≥768px</td><td>container md</td><td>Tailwind</td></tr><tr><td>≥640px</td><td>container sm</td><td>Tailwind</td></tr><tr><td><strong>≤1439px</strong></td><td>瀑布流 6 列 → <strong>5 列</strong>（第 6 列隐藏）</td><td>media</td></tr><tr><td><strong>≤1139px</strong></td><td>瀑布流 5 → <strong>4 列</strong>（第 5 列隐藏，min-width:960px）</td><td>media</td></tr><tr><td>≤1119px</td><td>main / footer 宽度收窄</td><td>media</td></tr><tr><td>≤959px</td><td>瀑布流保持 4 列强制横向滚动</td><td>media</td></tr><tr><td><strong>≤899px</strong></td><td>Hero H1 48→40px；feature-story 改单列；use-case 卡堆叠</td><td>media</td></tr><tr><td><strong>≤820px</strong></td><td>登录/推荐弹窗改单列、收窄</td><td>media</td></tr><tr><td>≤760px</td><td>成功卡片/Toast/menu 全宽化</td><td>media</td></tr><tr><td><strong>≤639px</strong></td><td>Header 64→56px、padding 12px；隐藏语言/标签文字；导航收为图标；Hero 32px；Composer 工具换行（flex-wrap row-gap 6px）</td><td>media</td></tr><tr><td><strong>&lt;560px</strong></td><td>关键按钮 h-9→h-10（36→40px），gap-3</td><td>media</td></tr></tbody></table></div>
+<p><strong>可执行移动规则</strong>：</p>
+<ol><li>按钮最小触控高度 40px（&lt;560px 时 h-10）</li><li>导航文字标签隐藏，保留图标（.language-switch、header-quota-label display:none）</li><li>Composer 工具栏允许换行（flex-wrap + row-gap 6px）</li><li>瀑布流列数按 6→5→4 三级递减，≤959px 强制 4 列横滚</li><li>弹窗全宽（<code class="ic">100vw - 32px</code>），菜单 <code class="ic">max-width:calc(100vw - 24px)</code></li></ol>
+<hr>
+<h3 id="3-8-icon-system-governed">3.8 Icon System（Governed）</h3>
+<ul><li><strong>风格</strong>：Stroke 线性（stroke-width 1.8，stroke-linecap/linejoin round），快速工具图标用 SVG mask 着色</li><li><strong>尺寸</strong>：12px（积分小图标）→ 16px（面板内）→ 20px（工具容器内）→ 22px（滚动按钮）→ 24px（mask 图标）→ 25px（feature 图内 icon）</li><li><strong>着色方式</strong>：<code class="ic">--pixpix-quick-icon-color</code> + mask 双变量（<code class="ic">-webkit-mask</code> + <code class="ic">mask</code>）</li><li><strong>工具图标色彩体系</strong>：7 个快捷工具各自 1 色（粉珊瑚/金黄/薄荷绿/天蓝/蓝紫/紫/玫粉）</li><li><strong>分类</strong>：Navigation（nav 项箭头）、Action（生成/箭头→）、Status（NEW 蓝 <code class="ic">#38c7ee</code> / HOT 粉 <code class="ic">#ff3775</code> 徽标）、Product（工具图标 13+ 个）</li><li><strong>品牌图标</strong>：Brand Mark 32×32px（桌面）/ 28px（移动）</li></ul>
+<hr>
+<h3 id="3-9-image-media-governed">3.9 Image / Media（Governed）</h3>
+<div class="twrap"><table><thead><tr><th>场景</th><th>比例</th><th>Radius</th><th>处理</th></tr></thead><tbody><tr><td>灵感瀑布流作品</td><td>1:1.8~2.0（高&gt;宽）</td><td>0（无缝 1px 间距）</td><td>object-fit:cover</td></tr><tr><td>Feature 工具图</td><td>192×144px</td><td>12px</td><td>cover，深底 <code class="ic">#181715</code></td></tr><tr><td>Recipe 卡图</td><td>42% 卡宽、min-height 252px</td><td>0（卡片裁切）</td><td><code class="ic">filter:saturate(.82) contrast(1.04)</code> + 右侧渐变遮罩</td></tr><tr><td>Upload 预览</td><td>58×58px</td><td>10px</td><td>cover + <code class="ic">#ffffff30</code> 边框</td></tr><tr><td>生成结果</td><td>max-width 1040px / max-height 760px</td><td>18px</td><td>深底 <code class="ic">#0b0b0b</code></td></tr><tr><td>Hero 背景</td><td>全宽 cover</td><td>—</td><td>底部渐变 + webp</td></tr></tbody></table></div>
+<p><strong>Image Language</strong>：作品展示强调“满铺、无缝、高密度”；功能配图统一深底小圆角；无插画/无 3D/无摄影素材，产品图全部为 AI 生成示例。</p>
+<hr>
+<h3 id="3-10-组件体系-component-inventory-生产卡">3.10 组件体系（Component Inventory + 生产卡）</h3>
+<blockquote><p>完整组件生产卡（Anatomy / Width / Height / Padding / Gap / Typography / Color / Border / Radius / Shadow / Icon / Alignment / Overflow / Content Rules / Responsive / Variants / States / Properties / Dependencies / Tokens）见阶段 4 及附录。此处给出治理后的组件总清单与归属。</p></blockquote>
+<div class="twrap"><table><thead><tr><th>ID</th><th>组件</th><th>分类</th><th>归属</th><th>治理动作</th></tr></thead><tbody><tr><td>BTN-001</td><td>主按钮（Primary Gold Pill）</td><td>Action</td><td>Foundation</td><td>Keep</td></tr><tr><td>BTN-002</td><td>次级按钮（Surface Pill）</td><td>Action</td><td>Foundation</td><td>Keep</td></tr><tr><td>BTN-003</td><td>幽灵/文本按钮</td><td>Action</td><td>Foundation</td><td>Keep</td></tr><tr><td>BTN-004</td><td>图标按钮（36px 圆）</td><td>Action</td><td>Foundation</td><td>Keep</td></tr><tr><td>BTN-005</td><td>Promo 按钮（PixPix/PixTV）</td><td>Action</td><td>Product Common</td><td>Keep</td></tr><tr><td>NAV-001</td><td>导航项</td><td>Navigation</td><td>Foundation</td><td>Keep</td></tr><tr><td>NAV-002</td><td>胶囊工具组（commerce）</td><td>Navigation</td><td>Product Common</td><td>Keep</td></tr><tr><td>NAV-003</td><td>下拉面板（模型选择）</td><td>Navigation</td><td>Product Common</td><td>Keep</td></tr><tr><td>HDR-001</td><td>Header 容器</td><td>Navigation</td><td>Foundation</td><td>Keep</td></tr><tr><td>HDR-002</td><td>积分胶囊</td><td>Navigation</td><td>Product Common</td><td>Keep</td></tr><tr><td>HDR-003</td><td>语言切换</td><td>Navigation</td><td>Product Common</td><td>Keep</td></tr><tr><td>INP-001</td><td>文本框（Textarea）</td><td>Input</td><td>Foundation</td><td>Keep</td></tr><tr><td>INP-002</td><td>单行输入</td><td>Input</td><td>Foundation</td><td>Keep</td></tr><tr><td>TRG-001</td><td>模式切换（图像/视频）</td><td>Input</td><td>Product Common</td><td>Keep</td></tr><tr><td>TRG-002</td><td>模型触发器</td><td>Input</td><td>Product Common</td><td>Keep</td></tr><tr><td>TRG-003</td><td>比例触发器</td><td>Input</td><td>Product Common</td><td>Keep</td></tr><tr><td>CMP-001</td><td>Composer 生成器</td><td>Composition</td><td><strong>Business</strong></td><td>Keep</td></tr><tr><td>CARD-001</td><td>快捷工具卡（Quick Tool）</td><td>Data Display</td><td>Product Common</td><td>Keep</td></tr><tr><td>CARD-002</td><td>功能工具卡（Feature Tool）</td><td>Data Display</td><td>Product Common</td><td>Keep</td></tr><tr><td>CARD-003</td><td>Process 卡</td><td>Content</td><td>Content</td><td>Keep</td></tr><tr><td>CARD-004</td><td>Recipe 卡</td><td>Content</td><td>Content</td><td>Keep</td></tr><tr><td>CARD-005</td><td>Capability 卡</td><td>Content</td><td>Content</td><td>Keep</td></tr><tr><td>CARD-006</td><td>Benefit 卡</td><td>Content</td><td>Content</td><td>Keep</td></tr><tr><td>TILE-001</td><td>灵感图块</td><td>Data Display</td><td>Content</td><td>Keep</td></tr><tr><td>FDB-001</td><td>Toast</td><td>Feedback</td><td>Foundation</td><td>Keep</td></tr><tr><td>FDB-002</td><td>Menu（下拉菜单）</td><td>Feedback</td><td>Foundation</td><td>Keep</td></tr><tr><td>FDB-003</td><td>Dialog（登录弹窗）</td><td>Feedback</td><td>Foundation</td><td>Keep</td></tr><tr><td>FDB-004</td><td>FAQ 手风琴</td><td>Feedback</td><td>Content</td><td>Keep</td></tr><tr><td>BAD-001</td><td>徽标（NEW/HOT）</td><td>Data Display</td><td>Foundation</td><td>Keep</td></tr><tr><td>FTR-001</td><td>Footer</td><td>Navigation</td><td>Foundation</td><td>Keep</td></tr><tr><td>SEC-001</td><td>Section 标题（含眉题）</td><td>Content</td><td>Foundation</td><td>Keep</td></tr></tbody></table></div>
+<h4 id="组件生产卡示例-btn-001-主按钮">组件生产卡示例（BTN-001 主按钮）</h4>
+<pre class="code"><code>ID: BTN-001
+Name: Primary Button（金色胶囊）
+Category: Action
+Usage: 生成/提交/主 CTA（全站唯一金色主行动）
+Source: PAGE-001 Composer / PAGE-003 登录 / 各 CTA
+
+Anatomy:
+Button
+└─ Container (pill, h-9, px-4)
+   ├─ Leading Slot（可选 Icon）
+   ├─ Content（Label, 14px/500）
+   └─ Trailing Slot（可选 Icon / →）
+
+Width: Hug（min 36px；登录按钮 Fill 271px）
+Height: Fixed 36px（&lt;560px → 40px）
+Min Width: 36px；Max Width: 无（Fill 时 100%）
+Padding: 8px 16px（h-9 px-4）；紧凑模式 40×40px
+Gap: 6px（gap-1.5）
+Typography: 14px / 500 / 20px
+Color: bg=#d2a45d, text=#17130d
+Border: 无
+Radius: 999px（HTML rounded-[20px] 被 .figma-generate-button 999px 覆盖，实为胶囊）
+Shadow: 无（依赖 bg 高对比）
+Icon: 可选，16px 线性
+Alignment: inline-flex items-center justify-center
+Overflow: visible（ellipsis 不适用，单行）
+Content Rules: 标签 ≤6 字（中文）；单行不换行；紧凑模式仅 Icon
+Responsive: h-9→h-10 @&lt;560px；宽度 Hug→Fill（表单场景）
+Variants: Primary（金）/ Secondary（surface-3）/ Ghost（透明+hover 覆盖）
+States: Default / Hover(#e0b972) / Pressed(#b98743 + scale .98) / Focused(ring #d8af6b 2px+4px) / Disabled(opacity-50 pointer-events-none) / Loading(未观察，Not Observed)
+Properties: LeadingIcon=bool, TrailingIcon=bool, Label=string, FullWidth=bool, Size=36/40
+Dependencies: Icon 16px、Typography body-strong
+Tokens: bg=color.action.primary, text=color.text.onPrimary, radius=radius-full, padding=space-2/space-4, gap=space-2</code></pre>
+<h4 id="组件生产卡示例-inp-001-prompt-textarea">组件生产卡示例（INP-001 Prompt Textarea）</h4>
+<pre class="code"><code>ID: INP-001
+Name: Prompt Textarea（创作提示词）
+Category: Input
+Usage: Composer 核心输入（生成画面描述）
+Source: PAGE-001 / PAGE-002
+
+Anatomy:
+Textarea Container
+└─ Textarea（transparent bg）
+   ├─ Placeholder（muted）
+   └─（可选）附件预览行
+
+Width: Fill（100%）
+Height: 84px（初始，style 内联；min 40px 自动增高）
+Padding: 8px 12px（px-2 py-2）
+Gap: 无
+Typography: 14px / 400 / 24px（line-height 24px 证据）
+Color: text=foreground(#f2eee6), placeholder=muted(#a7a098), bg=transparent
+Border: 容器有 1px #f2eee626（input token）
+Radius: 容器 20px
+Shadow: 无（容器整体浮于 hero）
+Icon: 无
+Alignment: 顶部对齐
+Overflow: y 自动增高（overflow-y:hidden + 高度增长），maxlength=1200
+Content Rules: placeholder“描述你想创建的画面……”；max 1200 字符；多行
+Responsive: 全宽自适应
+Variants: 默认 / 聚焦（ring 金）
+States: Default / Focused / Disabled / Error(Not Observed)
+Properties: Value=string, MaxLength=1200, Placeholder=string, Disabled=bool
+Dependencies: —（独立）
+Tokens: text=color.text.primary, placeholder=color.text.secondary, border=color.border.strong</code></pre>
+<blockquote><p>其余组件生产卡按同一 Schema 已在附录 A 全量列出关键参数（不逐一展开正文）。</p></blockquote>
+<hr>
+<h3 id="3-11-variant-size-state-property-矩阵">3.11 Variant / Size / State / Property 矩阵</h3>
+<h4 id="variant-矩阵">Variant 矩阵</h4>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Variants</th></tr></thead><tbody><tr><td>Button</td><td>Primary / Secondary / Ghost</td></tr><tr><td>Nav Item</td><td>普通 / 胶囊组内 / 带徽标（NEW/HOT）</td></tr><tr><td>Card</td><td>Quick / Feature / Process / Recipe / Capability / Benefit</td></tr><tr><td>Trigger</td><td>Mode（Image/Video）/ Model / Ratio</td></tr><tr><td>Dialog</td><td>Login（两列）/ Referral / 通用</td></tr></tbody></table></div>
+<h4 id="state-矩阵-未观察-not-observed-不补全">State 矩阵（未观察 = Not Observed，不补全）</h4>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody><tr><td>主按钮</td><td>金底深字</td><td>#e0b972</td><td>#b98743+scale .98</td><td>ring 金</td><td>—</td><td>opacity-50</td><td>Not Observed</td><td>Not Observed</td></tr><tr><td>次级按钮</td><td>surface-3</td><td>surface-4</td><td>surface-5</td><td>ring</td><td>—</td><td>opacity-50</td><td>Not Observed</td><td>Not Observed</td></tr><tr><td>导航项</td><td>透明</td><td>#f2eee60f</td><td>—</td><td>ring</td><td>金覆盖 #d2a45d24</td><td>—</td><td>—</td><td>—</td></tr><tr><td>工具卡</td><td>surface-3 描边</td><td>金描边+阴影升</td><td>scale .97</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>CTA（浅色）</td><td>#f2f0eb</td><td>#fff + translateY(-2px)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Toast</td><td>#171717</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>error/success 描边色</td></tr><tr><td>Input</td><td>透明</td><td>—</td><td>—</td><td>ring 金</td><td>—</td><td>opacity</td><td>—</td><td>Not Observed</td></tr><tr><td>Header</td><td>透明</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>滚动 Header</td><td>#090908cc + blur20</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h4 id="property-清单-核心">Property 清单（核心）</h4>
+<ul><li>Button：LeadingIcon / TrailingIcon / Label / FullWidth / Size / Variant / Disabled</li><li>Trigger：Value / Options / Variant / Size</li><li>Card：Title / Description / Icon / Image / Tag[] / CTA</li><li>Dialog：Open / Size / Children / CloseOnOverlay</li><li>Toast：Type(success|error|default) / Message / Duration</li></ul>
+<hr>
+<h3 id="3-12-依赖图-dependency-graph">3.12 依赖图（Dependency Graph）</h3>
+<pre class="code"><code>Composer (CMP-001)
+├─ Textarea (INP-001)
+├─ Mode Trigger (TRG-001)
+├─ Model Trigger (TRG-002) → Menu (FDB-002) → Nav 面板样式
+├─ Ratio Trigger (TRG-003)
+└─ Primary Button (BTN-001)
+
+Header (HDR-001)
+├─ Brand Mark
+├─ Nav Item (NAV-001) → Badge (BAD-001)
+├─ Commerce 胶囊组 (NAV-002) → Dropdown Panel (NAV-003)
+├─ 积分胶囊 (HDR-002)
+├─ Icon Button (BTN-004)
+└─ Promo Button (BTN-005)
+
+Quick Tool Card (CARD-001) → Icon(mask) + Label
+Feature Tool Card (CARD-002) → Image + Title
+Dialog (FDB-003)
+├─ Surface
+├─ Heading
+├─ Input (INP-002)
+├─ Button (BTN-001)
+└─ Overlay（blur）</code></pre>
+<h3 id="3-13-governance-治理决策">3.13 Governance（治理决策）</h3>
+<h4 id="治理动作汇总">治理动作汇总</h4>
+<div class="twrap"><table><thead><tr><th>组件/值</th><th>动作</th><th>原因</th></tr></thead><tbody><tr><td>金色系 #c8a76a / #d3b578 / #d2a45d 并存</td><td><strong>Merge → #d2a45d（primary）/ #d8af6b（ring）</strong></td><td>同一沙金族，tools CSS 硬编码未走 token</td></tr><tr><td>圆角 17px（工具容器）</td><td><strong>Normalize → 16px</strong></td><td>与 radius-md 聚类</td></tr><tr><td>圆角 20px vs 999px 主按钮</td><td>保留 <strong>999px</strong> 为正式值（20px 为未生效的 HTML 残余）</td><td>计算样式裁决</td></tr><tr><td>正文 14px 硬编码 57 处</td><td><strong>Normalize → token body</strong></td><td>消除 utility 散值</td></tr><tr><td>背景色 #171717 / #171715 / #101010 / #0d0d0c</td><td><strong>Merge → surface-1（#151412）或专属 dialog.bg #101010</strong></td><td>同族表面漂移</td></tr><tr><td>文本灰 #888 / #aaa / #918f8a 等</td><td><strong>Merge → muted-foreground #a7a098</strong></td><td>次级文本漂移</td></tr><tr><td>文字 hover 白 #fff vs #f2eee6</td><td><strong>Merge → #f2eee6</strong></td><td>暖白唯一化</td></tr><tr><td>快捷工具 7 色 + 功能工具 6 色</td><td><strong>Keep（独立 decorative 色板）</strong></td><td>业务语义色，不属于基础 token</td></tr><tr><td>浅色主题 :root</td><td><strong>Keep（未启用）</strong></td><td>潜在主题扩展</td></tr><tr><td>pxn-panel 浅色（#fff）默认值</td><td><strong>Deprecate（被深色覆盖，死代码）</strong></td><td>未使用分支</td></tr><tr><td>duration-80 / 120ms 混用</td><td><strong>Normalize → motion-fast 120ms</strong></td><td>统一动效 token</td></tr></tbody></table></div>
+<h4 id="design-system-debt-债务清单">Design System Debt（债务清单）</h4>
+<div class="twrap"><table><thead><tr><th>组件/位置</th><th style="text-align:right">Issue</th><th>Count</th><th>Severity</th><th>Scope</th><th>Action</th></tr></thead><tbody><tr><td>tools-showcase CSS</td><td style="text-align:right">全文件硬编码色值（未走 token）</td><td>40+</td><td>High</td><td>工具区</td><td>Normalize</td></tr><tr><td>主按钮圆角</td><td style="text-align:right">HTML 20px vs CSS 999px 冲突</td><td>49</td><td>Medium</td><td>全局按钮</td><td>Investigate→定 999px</td></tr><tr><td>text-[14px]</td><td style="text-align:right">utility 散值</td><td>57</td><td>Medium</td><td>全站</td><td>Normalize→body token</td></tr><tr><td>金色三值</td><td style="text-align:right">#d2a45d/#c8a76a/#d3b578</td><td>3</td><td>Medium</td><td>装饰区</td><td>Merge</td></tr><tr><td>pxn-panel 浅色</td><td style="text-align:right">死代码（默认被覆盖）</td><td>1</td><td>Low</td><td>导航</td><td>Deprecate</td></tr><tr><td>home.css 深色面</td><td style="text-align:right">#171717 等 4 值</td><td>4</td><td>Low</td><td>Toast/Menu</td><td>Merge</td></tr><tr><td>徽标色</td><td style="text-align:right">NEW 蓝/HOT 粉未入 token</td><td>2</td><td>Low</td><td>导航</td><td>Keep+Token 化</td></tr></tbody></table></div>
+<hr>
+<h3 id="3-14-interaction-language-governed">3.14 Interaction Language（Governed）</h3>
+<pre class="code"><code>Interaction Principle =
+  Low Motion（80-240ms 微过渡）
+  + Color Feedback（金/表面阶梯响应）
+  + Small Elevation Change（hover 升一档）
+  + Press Scale（0.97-0.98）
+  + Glass On Scroll（滚动毛玻璃）</code></pre>
+<p><strong>Evidence</strong>：</p>
+<ul><li>全部过渡 ≤240ms，ease-out cubic-bezier(.23,1,.32,1)</li><li>hover 用表面层 +1（surface-3→4→5）+ 金描边，非位移</li><li>按下 scale(.98/.97)</li><li>header 滚动 64px 阈值后 blur(20px)+cc 背景</li><li>下拉面板 fade+5px 位移 .14s</li></ul>
+<p><strong>Accessibility</strong>：全站 <code class="ic">prefers-reduced-motion:reduce</code> 分支完整（shimmer/转圈/入场全部降级）；focus-visible ring 金双环。</p>
+<h3 id="3-15-motion-system-governed">3.15 Motion System（Governed）</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>值</th><th>用途</th></tr></thead><tbody><tr><td>motion-fast</td><td>120ms</td><td>hover 色变、按下、图标动效</td></tr><tr><td>motion-moderate</td><td>180ms</td><td>面板展开、卡片过渡</td></tr><tr><td>motion-slow</td><td>240ms</td><td>大浮层、位移过渡</td></tr><tr><td>easing-default</td><td><code class="ic">cubic-bezier(.23,1,.32,1)</code></td><td>出场</td></tr><tr><td>easing-standard</td><td><code class="ic">cubic-bezier(.4,0,.2,1)</code></td><td>通用</td></tr><tr><td>press-scale</td><td>0.97 / 0.98</td><td>按钮按下</td></tr><tr><td>hover-lift</td><td>translateY(-2px)</td><td>CTA</td></tr><tr><td>glass-blur</td><td>20px（header）/ 12px（按钮）/ 16px（overlay）</td><td>毛玻璃</td></tr><tr><td>scroll-threshold</td><td>header 64px</td><td>滚动状态切换</td></tr></tbody></table></div>
+<hr>
+<h3 id="3-16-信息层级-information-hierarchy">3.16 信息层级（Information Hierarchy）</h3>
+<div class="twrap"><table><thead><tr><th>Level</th><th>手段</th><th>示例</th></tr></thead><tbody><tr><td>L1</td><td>48px + 金色渐变 + 大字重</td><td>Hero H1、Capability 标题 26px</td></tr><tr><td>L2</td><td>20-21px + 650 weight + 负字距</td><td>区块卡标题</td></tr><tr><td>L3</td><td>14-18px + 500-600</td><td>区块标题、工具名</td></tr><tr><td>L4</td><td>14px muted 灰</td><td>描述、次级信息</td></tr></tbody></table></div>
+<p>容器层级：背景 → surface-1 卡 → surface-3 浮控件 → 弹窗（#101010+阴影）→ 覆盖层（blur）。金 = 行动，灰 = 信息，白 = 内容。</p>
+<h3 id="3-17-content-design-governed">3.17 Content Design（Governed）</h3>
+<ul><li>按钮文案：命令式（生成 / 登录 / 免费注册 / 去 Pixpix 寻找灵感），无装饰词</li><li>Headline：产品直给（&quot;从一句想法，到完整作品&quot;），技术理性</li><li>输入 placeholder：动作描述句（&quot;描述你想创建的画面……&quot;）</li><li>语气：<strong>Direct + Technical</strong></li><li>积分/配额显示：数字 tabular-nums + 图标</li><li>空状态/错误状态：页面未见专用组件（Not Observed）</li></ul>
+<h3 id="3-18-pattern-library-governed">3.18 Pattern Library（Governed）</h3>
+<div class="twrap"><table><thead><tr><th>Pattern</th><th>构成</th></tr></thead><tbody><tr><td>Composer Pattern</td><td>Textarea + Mode + Model + Ratio + Generate（生成闭环）</td></tr><tr><td>Tool Grid Pattern</td><td>Section 标题（眉题+标题+More→）+ N 列工具卡网格</td></tr><tr><td>Masonry Gallery</td><td>6 列 1px 无缝瀑布流（列内堆叠，图块整卡可点）</td></tr><tr><td>Section Pattern</td><td>眉题（金小标）→ 标题 → 描述 → 网格 → CTA</td></tr><tr><td>Feature Card Pattern</td><td>图/图标 + 标题 + 标签组 + 描述</td></tr><tr><td>Dialog Pattern</td><td>Overlay(blur16) + 两列（视觉图 460px + 表单）</td></tr><tr><td>FAQ Pattern</td><td>720px 居中 + 底部分隔线手风琴</td></tr><tr><td>Header Pattern</td><td>Logo + 7 导航 + 胶囊工具组 + 右侧行动区</td></tr></tbody></table></div>
+<h3 id="3-19-page-template-governed">3.19 Page Template（Governed）</h3>
+<ul><li><strong>Landing（Composer 首页）</strong>：Header(sticky) → Hero(全宽出血, Composer) → 工具区(1120px) → 瀑布流(出血) → Closing CTA(1200px) → Footer(1440px)</li><li><strong>Auth（登录）</strong>：Header(简化) → 居中表单卡（460px 列）→ Footer</li></ul>
+<hr>
+<h2 id="阶段-4-figma-code-playground">阶段 4 — Figma / Code / Playground</h2>
+<h3 id="4-1-figma-component-schema-核心组件">4.1 Figma Component Schema（核心组件）</h3>
+<h4 id="button-component-set">Button / Component Set</h4>
+<pre class="code"><code>Component Set: Button
+Properties:
+  Variant: Primary / Secondary / Ghost
+  Size: S(32px) / M(36px) / L(40px, 移动)
+  State: Default / Hover / Pressed / Focused / Disabled
+  LeadingIcon: Boolean
+  TrailingIcon: Boolean
+  Label: Text
+  FullWidth: Boolean</code></pre>
+<h4 id="card-quick-tool">Card / Quick Tool</h4>
+<pre class="code"><code>Component Set: Card / QuickTool
+Properties:
+  Icon: Instance (7 色可选)
+  Label: Text
+  State: Default / Hover / Pressed</code></pre>
+<h4 id="trigger-composer">Trigger（Composer）</h4>
+<pre class="code"><code>Component Set: Trigger
+Properties:
+  Variant: Mode / Model / Ratio
+  Value: Text
+  Options: Text[]
+  State: Default / Open / Selected</code></pre>
+<h4 id="dialog">Dialog</h4>
+<pre class="code"><code>Component Set: Dialog
+Properties:
+  Variant: Login / Referral / Generic
+  Size: Desktop(974×600) / Mobile(全宽)
+  State: Closed / Open
+  ShowCover: Boolean（登录图列显隐）</code></pre>
+<h4 id="nav-item-dropdown">Nav Item / Dropdown</h4>
+<pre class="code"><code>Component Set: NavItem
+Properties:
+  Label: Text
+  Badge: none / NEW / HOT
+  InCapsuleGroup: Boolean
+
+Component Set: DropdownPanel
+Properties:
+  Columns: 1 / 2（模型面板 2 列）
+  Width: hug（590px 模型面板）</code></pre>
+<h3 id="4-2-figma-auto-layout-规格">4.2 Figma Auto Layout 规格</h3>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Direction</th><th>Width</th><th>Height</th><th>Padding</th><th>Gap</th><th>Align</th><th>Distribute</th><th>Wrap</th></tr></thead><tbody><tr><td>Button</td><td>H</td><td>Hug</td><td>Fixed 36</td><td>8/16</td><td>6</td><td>center</td><td>center</td><td>No</td></tr><tr><td>Header Inner</td><td>H</td><td>Fill</td><td>Fixed 64</td><td>12/24</td><td>—</td><td>space-between</td><td>center</td><td>No</td></tr><tr><td>Nav Group</td><td>H</td><td>Hug</td><td>Fixed 36</td><td>0/11</td><td>7</td><td>center</td><td>center</td><td>No</td></tr><tr><td>Composer</td><td>V</td><td>Fill(1120max)</td><td>Hug</td><td>8/12</td><td>4</td><td>stretch</td><td>start</td><td>Yes(tools)</td></tr><tr><td>Quick Tool Grid</td><td>H</td><td>Fill</td><td>Hug</td><td>—</td><td>14/20</td><td>center</td><td>space-between</td><td>Yes</td></tr><tr><td>Feature Card</td><td>H</td><td>Hug(192+7)</td><td>Fixed 144+</td><td>7</td><td>12</td><td>start</td><td>start</td><td>No</td></tr><tr><td>Process Card</td><td>V</td><td>Fill</td><td>Hug</td><td>24</td><td>20(标题距)</td><td>start</td><td>start</td><td>No</td></tr><tr><td>Capability Card</td><td>V</td><td>Fill(470 内文 max)</td><td>Min 310</td><td>30</td><td>12</td><td>start</td><td>start</td><td>No</td></tr><tr><td>Benefit Card</td><td>V</td><td>Fill</td><td>Min 218</td><td>24</td><td>10</td><td>start</td><td>start</td><td>No</td></tr><tr><td>Dialog</td><td>H</td><td>Fixed 974</td><td>Fixed 600</td><td>8</td><td>—</td><td>stretch</td><td>—</td><td>No</td></tr><tr><td>Dialog Form</td><td>V</td><td>Fill</td><td>Fill</td><td>40</td><td>8</td><td>center(垂直)</td><td>start</td><td>No</td></tr><tr><td>Toast</td><td>H</td><td>Hug(≤420)</td><td>Hug</td><td>14/18</td><td>—</td><td>start</td><td>center</td><td>No</td></tr></tbody></table></div>
+<h3 id="4-3-figma-variables-variables-mapping">4.3 Figma Variables（Variables Mapping）</h3>
+<h4 id="color-variables-对应-figma-color-variables">Color Variables（对应 Figma Color Variables）</h4>
+<pre class="code"><code>Dark 主题组（唯一启用）
+Background        = #090908
+Foreground        = #f2eee6
+Card              = #151412
+Popover           = #211f1c
+Primary           = #d2a45d
+PrimaryHover      = #e0b972
+PrimaryActive     = #b98743
+OnPrimary         = #17130d
+MutedForeground   = #a7a098
+Accent            = #28241f
+Destructive       = #e17168
+Success           = #36c978
+Border            = #f2eee61a
+InputBorder       = #f2eee626
+Ring              = #d8af6b
+HoverOverlay      = #f2eee60f
+ActiveOverlay     = #d2a45d24
+BrandChalk        = #b96350
+Surface1..8       = #151412 .. #464440
+ToolIcon1..7      = #f08e7e #e6b85c #6bc4a8 #66aee8 #8e98e8 #b783d9 #e07b9e
+NewBadge          = #38c7ee
+HotBadge          = #ff3775</code></pre>
+<h4 id="number-variables">Number Variables</h4>
+<pre class="code"><code>Radius XS=8 / SM=12 / MD=16 / LG=20 / XL=24 / FULL=999
+Space 1=4 2=8 3=12 4=16 5=20 6=24 8=32 12=48 16=64 20=80 26=104
+Motion Fast=120ms Moderate=180ms Slow=240ms
+HeaderHeight=64（移动 56）
+ButtonHeight=36（移动 40）
+IconQuick=58 / BrandMark=32 / FooterMin=72
+Breakpoints=640/768/1024/1280/1536</code></pre>
+<h4 id="string-variables">String Variables</h4>
+<pre class="code"><code>FontFamily = &quot;Inter Variable&quot;
+FontFallback = system-ui, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;
+EasingDefault = cubic-bezier(.23,1,.32,1)
+EasingStandard = cubic-bezier(.4,0,.2,1)</code></pre>
+<h4 id="boolean-properties">Boolean Properties</h4>
+<pre class="code"><code>Button/LeadingIcon, Button/TrailingIcon, Button/FullWidth
+Card/HasIcon, Card/HasTags
+Dialog/ShowCover
+NavItem/InCapsuleGroup</code></pre>
+<h3 id="4-4-naming-convention">4.4 Naming Convention</h3>
+<pre class="code"><code>组件层：
+Button / Primary / M
+Button / Secondary / M / LeadingIcon
+Trigger / Model / Default
+Card / QuickTool / Default
+Dialog / Login / Desktop
+NavItem / 电商工具 / WithBadge
+
+Token 层：
+color/bg/base              color/text/primary
+color/action/primary       color/surface/3
+space/200                  radius/lg
+motion/fast                font/body
+
+CSS Variable 层：
+--color-bg-base  --color-text-primary  --color-action-primary
+--surface-3      --space-200           --radius-lg
+--motion-fast    --font-body</code></pre>
+<h3 id="4-5-code-mapping-web-实现建议">4.5 Code Mapping（Web 实现建议）</h3>
+<h4 id="design-token-css-variables-推荐值">Design Token（CSS Variables 推荐值）</h4>
+<pre class="code"><code>:root, .dark {
+  --color-bg-base: #090908;
+  --color-bg-card: #151412;
+  --color-text-primary: #f2eee6;
+  --color-text-secondary: #a7a098;
+  --color-text-on-primary: #17130d;
+  --color-action-primary: #d2a45d;
+  --color-action-hover: #e0b972;
+  --color-action-active: #b98743;
+  --color-border-default: #f2eee61a;
+  --color-border-input: #f2eee626;
+  --color-focus-ring: #d8af6b;
+  --color-overlay-hover: #f2eee60f;
+  --color-overlay-active: #d2a45d24;
+  --surface-1: #151412; --surface-2: #1b1a18; --surface-3: #22211e;
+  --surface-4: #292824; --surface-5: #302e2a; --surface-6: #373531;
+  --radius-xs: 8px; --radius-sm: 12px; --radius-md: 16px;
+  --radius-lg: 20px; --radius-xl: 24px; --radius-full: 999px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-12: 48px;
+  --space-16: 64px; --space-20: 80px; --space-26: 104px;
+  --motion-fast: 120ms; --motion-moderate: 180ms; --motion-slow: 240ms;
+  --ease-out: cubic-bezier(.23,1,.32,1);
+  --font-body: &quot;Inter Variable&quot;, Inter, system-ui, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;
+}</code></pre>
+<h4 id="关键组件实现要点">关键组件实现要点</h4>
+<pre class="code"><code>主按钮:        bg var(--color-action-primary); color var(--color-text-on-primary);
+               border-radius var(--radius-full); height 36px; padding 8px 16px;
+               gap 6px; font 14px/500; transition background var(--motion-fast) var(--ease-out)
+主按钮 hover:  background var(--color-action-hover)
+主按钮 active: background var(--color-action-active); transform scale(.98)
+主按钮 focus:  box-shadow 0 0 0 2px var(--color-focus-ring), 0 0 0 4px var(--color-bg-base)
+次级按钮:      background var(--surface-3); color var(--color-text-primary)
+                hover → surface-4; active → surface-5
+
+Header 滚动:  backdrop-filter blur(20px); background color-mix(in srgb, #090908 80%, transparent)
+工具栏按钮:   backdrop-filter blur(12px); background color-mix(in srgb, var(--surface-3) 36%, transparent)
+
+容器:         width min(1120px, calc(100% - 40px)); margin-inline auto
+Section:      padding-block var(--space-16) / var(--space-20)
+瀑布流:       grid-template-columns repeat(6, minmax(0,1fr)); gap 1px;
+               @media ≤1439px repeat(5); @media ≤1139px repeat(4)</code></pre>
+<h4 id="tailwind-映射建议">Tailwind 映射建议</h4>
+<pre class="code"><code>theme.extend:
+  colors: { primary:#d2a45d, base:#090908, card:#151412, foreground:#f2eee6,
+            muted:#a7a098, border:{DEFAULT:'#f2eee61a',input:'#f2eee626'}, ring:'#d8af6b' }
+  borderRadius: { xs:8, sm:12, md:16, lg:20, xl:24, full:'999px' }
+  spacing: 使用 4px 基数（默认即可）
+  transitionDuration: { fast:'120ms', moderate:'180ms', slow:'240ms' }
+  fontFamily: { body:['Inter Variable','PingFang SC','Microsoft YaHei','sans-serif'] }</code></pre>
+<h3 id="4-6-component-playground-控制项设计">4.6 Component Playground（控制项设计）</h3>
+<pre class="code"><code>Button Playground:
+  Variant: [Primary | Secondary | Ghost]
+  Size: [S 32 | M 36 | L 40]
+  State: [Default | Hover | Pressed | Focused | Disabled]
+  Label: [text]
+  LeadingIcon: [on/off]
+  TrailingIcon: [on/off]
+  Width: [Hug | Fill]
+  Language: [中文 | EN]
+
+QuickTool Playground:
+  IconColor: [7 色]
+  Label: [text]
+  State: [Default | Hover | Pressed]
+  Columns: [7]
+
+Trigger Playground:
+  Variant: [Mode | Model | Ratio]
+  Value: [text]
+  Open: [closed | open]
+
+Dialog Playground:
+  Variant: [Login | Generic]
+  Size: [Desktop 974 | Mobile full]
+  ShowCover: [on/off]</code></pre>
+<h3 id="4-7-stress-test-极限测试结论">4.7 Stress Test（极限测试结论）</h3>
+<div class="twrap"><table><thead><tr><th>用例</th><th>结果</th><th>说明</th></tr></thead><tbody><tr><td>按钮短文本/长文本</td><td>Pass</td><td>Hug 宽度，单行；极长文本建议 ellipsis</td></tr><tr><td>按钮无/单/双图标</td><td>Pass</td><td>前后槽位布尔控制</td></tr><tr><td>中文/英文</td><td>Pass</td><td>双语言同构已验证</td></tr><tr><td>German/Thai/Arabic</td><td>Risk</td><td>未采样；阿拉伯语需 RTL 镜像（站点无 RTL 证据）</td></tr><tr><td>输入超长（&gt;1200 字符）</td><td>Pass</td><td>maxlength 硬限制</td></tr><tr><td>输入窄宽/宽宽</td><td>Pass</td><td>Fill 100%</td></tr><tr><td>禁用态</td><td>Pass</td><td>opacity-50 + pointer-events-none</td></tr><tr><td>移动端触控</td><td>Pass</td><td>&lt;560px 按钮 40px</td></tr><tr><td>本地化文本溢出</td><td>Risk</td><td>工具名英文较长时 9 列卡片可能换行截断（feature-copy strong 无 wrap 处理）</td></tr></tbody></table></div>
+<h3 id="4-8-qa-checklist">4.8 QA Checklist</h3>
+<div class="twrap"><table><thead><tr><th>项</th><th>状态</th></tr></thead><tbody><tr><td>Token 覆盖</td><td>基础色/间距/圆角/动效已全覆盖；工具图标 13 色与徽标色待入 token</td></tr><tr><td>无 Token 数值</td><td>tools-showcase 40+ 硬编码值（治理中）</td></tr><tr><td>Variant 完整</td><td>Button/Card/Trigger/Dialog 均收敛</td></tr><tr><td>State 完整</td><td>Loading/Error 多处 Not Observed（Toast error 除外）</td></tr><tr><td>Property 复杂度</td><td>适中，无过度参数化</td></tr><tr><td>统一 Grid</td><td>内容列 1120/1200px，工具网格统一 14px column gap</td></tr><tr><td>Auto Layout 可实现</td><td>全部组件已按 Figma Auto Layout 规格输出</td></tr><tr><td>响应式破版风险</td><td>瀑布流 ≤959px 横滚为主动设计；9 列工具卡建议移动端改 2 列横滚</td></tr><tr><td>本地化溢出</td><td>英文工具名在窄卡有截断风险（Medium）</td></tr><tr><td>对比度</td><td>主色 #d2a45d on #17130d 达标；muted #a7a098 on #090908 ≈ 7:1（达标）</td></tr><tr><td>焦点</td><td>focus-visible ring 金双环齐全</td></tr><tr><td>命中面积</td><td>桌面 36px（边界值）、移动 40px（达标）</td></tr><tr><td>重复组件</td><td>工具卡 Quick/Feature 结构相似（建议合并为 Card 变体：Variant=quick/feature）</td></tr><tr><td>历史/一次性</td><td>pxn-panel 浅色死代码、duration-80 一次性</td></tr></tbody></table></div>
+<hr>
+<h2 id="design-dna-10-条核心规则">Design DNA — 10 条核心规则</h2>
+<pre class="code"><code>01 Color     暖黑 #090908 为底、暖白 #f2eee6 为文、沙金 #d2a45d 为唯一行动色；
+             层级靠 8 级表面阶梯（#151412→#464440）而非阴影堆叠。
+
+02 Typography 正文 14px/400；标题 500-650 可变字重 + 负字距（≥20px 起）；
+             眉题一律 12px 金色大写 + 0.08-0.14em 字距；数字一律 tabular-nums。
+
+03 Spacing   严格 4pt 网格；Section 垂直留白 64/80/104px；
+             组件 padding 8-30px；网格 gap 12/14/20px。
+
+04 Radius    胶囊（999px）给触发控件；20px 给按钮卡片；24px 给大卡弹窗；
+             12px 给小元素；收敛体系 radius-xs/sm/md/lg/xl/full。
+
+05 Layout    内容列 min(1120px, 100%-40px)；Section 居中出血可控；
+             瀑布流 6→5→4 列 1px 无缝；Header sticky 64px。
+
+06 Component 一切控件为胶囊或 12-24px 圆角卡；主 CTA 全站唯一金色；
+             卡片 hover = 表面 +1 档 + 金描边 + 阴影升一档。
+
+07 Interaction hover 用色变+表面升档；按下 scale .97-.98；
+             焦点金双环；滚动 header 毛玻璃 blur20。
+
+08 Motion    全站 ≤240ms（120/180/240）；ease-out(.23,1,.32,1)；
+             尊重 prefers-reduced-motion。
+
+09 Content   命令式文案（生成/登录/复刻）；技术理性语气；作品即内容。
+
+10 Brand     沙金+暖黑+暖白三位一体；无插画无摄影，全 AI 作品展示；
+             双语言同构；工具密度高而克制。</code></pre>
+<blockquote><p>一个设计师只读这 10 条规则，即可设计出视觉上属于 Seedance AI 的新页面。</p></blockquote>
+<hr>
+<h2 id="reconstruction-sheet-复刻参数总表">Reconstruction Sheet（复刻参数总表）</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>1440×900（参考）/ 1280 采样</td></tr><tr><td>Max Width</td><td>内容 1200px / 工具区 1120px / Footer 1440px</td></tr><tr><td>Grid</td><td>自由栅格 + 出血区；工具区 7/9 列</td></tr><tr><td>Columns</td><td>内容单列；瀑布流 6→5→4</td></tr><tr><td>Gutter</td><td>工具网格 14px（列）/ 20px（行）</td></tr><tr><td>Page Margin</td><td>20px（<code class="ic">100%-40px</code>）/ 16px（移动）</td></tr><tr><td>Breakpoints</td><td>640/768/1024/1280/1536 + 1439/1139/959/899/820/760/639/560</td></tr><tr><td>Color BG</td><td>#090908</td></tr><tr><td>Color Text</td><td>#f2eee6 / #a7a098</td></tr><tr><td>Color Primary</td><td>#d2a45d（hover #e0b972 / active #b98743 / on #17130d）</td></tr><tr><td>Color Border</td><td>#f2eee61a / #f2eee626</td></tr><tr><td>Color Ring</td><td>#d8af6b</td></tr><tr><td>Surface</td><td>#151412→#464440 ×8</td></tr><tr><td>Typography</td><td>Inter Variable；14px 基准；48/40/32/26/21/20/18/16 标题阶梯</td></tr><tr><td>Spacing</td><td>4pt 网格：4/8/12/16/20/24/32/48/64/80/104</td></tr><tr><td>Radius</td><td>8/12/16/20/24/999</td></tr><tr><td>Border</td><td>1px；全站统一</td></tr><tr><td>Shadow</td><td>层叠体系 elevation 0-6</td></tr><tr><td>Button</td><td>金胶囊 36px（移动 40），14px/500，on #17130d</td></tr><tr><td>Input</td><td>透明底 + 15% 暖白描边，14px，行高 24px</td></tr><tr><td>Card</td><td>surface-1/3，radius 17→16/24，1px 描边</td></tr><tr><td>Modal</td><td>974×600（登录两列 460+1fr），#101010，24px 圆角，overlay blur16</td></tr><tr><td>Navigation</td><td>36px 高，12px 圆角，hover 6% 覆盖；sticky+毛玻璃</td></tr><tr><td>Icon</td><td>线性 stroke 1.8；12/16/20/24px；mask 双变量着色</td></tr><tr><td>Motion</td><td>120/180/240ms；ease-out(.23,1,.32,1)</td></tr><tr><td>语言</td><td>中文 / English（同构）；RTL 未支持</td></tr></tbody></table></div>
+<pre class="code"><code>
+---
+
+## 证据附录
+
+### Appendix A — 数据源清单
+
+| 源 | 说明 |
+|---|---|
+| `index.html`（123,894 B） | 首页 DOM（中文） |
+| `login.html`（1,409 B） | 登录页 DOM（JS 渲染壳） |
+| `assets_index-BRuwlIWf.css`（112,786 B） | 主样式（token/组件/响应式） |
+| `assets_pixpix-tools-showcase-20260814-v3.css`（19,790 B） | 工具区/延伸区块样式 |
+| `assets_pixpix-nav-hover-20260814.css`（5,781 B） | 导航 hover/下拉面板 |
+| `static_seedance_home.css`（2,022 B） | Toast/Menu/结果卡/上传预览 |
+| `assets_pixpix-nav-layout-compact-20260814.css` / `video-edit-hover` / `queue-progress` | 布局与进度样式 |
+| 浏览器采样 7 组截图 | SHOT-001~007（见 1.1） |
+
+### Appendix B — 观测与推断分类声明
+
+- **Observed**：1.2-1.8 节全部原始值（DOM/CSS 实测）
+- **Inferred**：字体回退推断、断点行为推断（基于 media query 选择器集合）、工具图标着色机制（mask 变量为 CSS 实测）
+- **Recommended**：阶段 3 全部 Governed 值（如 radius 17→16、金色三值合并）
+- **Unknown**：Loading/Error 组件完整状态（Not Observed）；German/Thai/Arabic 表现；RTL 能力；浅色主题实际渲染效果
+
+### Appendix C — 置信度总表
+
+| 结论 | Confidence |
+|---|---|
+| 深色为唯一启用主题 | High |
+| 4pt 间距网格 | High |
+| 沙金唯一主行动色 | High |
+| 主按钮实为 999px 胶囊 | High（计算样式裁决） |
+| 瀑布流 6→5→4 列断点 | High |
+| 工具卡圆角 17→16 收敛 | Medium（治理建议） |
+| 金色装饰值合并 | Medium（治理建议） |
+| 移动端 40px 触控 | High（media 实测） |
+
+---
+
+*报告结束。生成方式：浏览器实景采样 + DOM/CSS 源码级参数提取；所有数值可溯源至附录 A 数据源。*
+
+---
+
+## Appendix D — 全量组件生产卡速查表
+
+&gt; 每个核心组件按 Part 17 Schema 提取关键参数（Anatomy 结构树同 BTN-001 范式）。标注 &quot;Not Observed&quot; 表示页面无证据，禁止补全。
+
+### CARD-001 快捷工具卡（Quick Tool）
+
+```text
+ID: CARD-001   Name: Quick Tool Card   Category: Data Display
+Anatomy: Container(V) ├─ Icon Box(58×58, radius 16, surface-3, 1px 描边, shadow 0 6px 18px) └─ Label(14px/600)
+Width: Hug（网格 7 列均分）   Height: Hug（icon 58 + gap 10 + label）
+Padding: 0   Gap: 10px（icon-label）   Align: center（列方向）
+Color: icon=工具专属色(mask 双变量), label=#eee→foreground   Radius: 16px
+States: Default / Hover(transform:none, color 变亮) / Pressed(scale .97) / Active(scale .97)
+Properties: IconColor(7 色), Label(string), Link(url)   Tokens: surface-3, radius-md, body-strong
+Responsive: 7 列→移动端横滚（scrollbar 隐藏）</code></pre>
+<h3 id="card-002-功能工具卡-feature-tool">CARD-002 功能工具卡（Feature Tool）</h3>
+<pre class="code"><code>ID: CARD-002   Name: Feature Tool Card   Category: Data Display
+Anatomy: Container(H) ├─ Image(192×144, radius 12, bg #181715, cover) └─ Copy(V) ├─ Title(14px/600/22px) └─ small(隐藏)
+Width: Hug（9 列横滚容器内）   Height: Hug   Padding: 7px   Gap: 12px
+Color: card=#22211e(surface-3), border=#ffffff1a   Radius: 16px（17 收敛）
+Shadow: 0 6px 18px rgba(0,0,0,.24)；hover 0 10px 24px rgba(0,0,0,.3)
+States: Default / Hover(border rgba(210,177,111,.32))   Properties: Image(url), Title(string)
+Responsive: 桌面 9 列横滚（scroll-shell + 44px 圆形滚动按钮）</code></pre>
+<h3 id="card-003-process-卡">CARD-003 Process 卡</h3>
+<pre class="code"><code>ID: CARD-003   Name: Process Card（流程步骤）   Category: Content
+Anatomy: Container(V) ├─ Top(H): 步骤编号(金色 12px/750/.08em) + 渐变线 └─ Preview(150px 高, 装饰) └─ h3(20px/650/-.02em) └─ p(14px/1.65 #918f8a)
+Width: Fill（3 列网格）   Height: Hug   Padding: 24px   Gap: 10-20px
+Color: bg=linear-gradient(145deg,#1b1a18,#131312), border=#ffffff17   Radius: 24px
+Shadow: 0 20px 54px rgba(0,0,0,.16)   Tokens: surface-2/3, radius-xl, heading-md
+Responsive: 3 列→移动 1 列（≤899 推断）</code></pre>
+<h3 id="card-004-recipe-卡">CARD-004 Recipe 卡</h3>
+<pre class="code"><code>ID: CARD-004   Name: Recipe Card（配方案例）   Category: Content
+Anatomy: Container(grid 42%/58%) ├─ Image(滤镜 saturate.82 contrast1.04 + 渐变遮罩 + 顶部标签 pill) └─ Copy: strong(金色 10px uppercase .08em) + h3(21px/650) + tags(6px gap pill) + p(12px/1.65)
+Width: Fill（2 列网格）   Height: Min 252px   Radius: 24px   border #ffffff17
+Tokens: radius-xl, heading-lg, caption   States: Hover 未定义（Not Observed）</code></pre>
+<h3 id="card-005-capability-卡">CARD-005 Capability 卡</h3>
+<pre class="code"><code>ID: CARD-005   Name: Capability Card（能力展示）   Category: Content
+Anatomy: Container(V) ├─ meta(金色标签+线) ├─ h3(26px/600/-.03em) ├─ p(14px/1.7 max-470) └─ tags(pill 11px 6-10px padding)
+Width: Fill（2 列网格）   Height: Min 310px   Padding: 30px   Radius: 24px
+Color: bg=radial-gradient(circle at 88% 8%, rgba(200,167,106,.13)) + 金色同心圆装饰(210px border circle)
+Shadow: 无（装饰圆代替阴影）   Tokens: radius-xl, heading-xl</code></pre>
+<h3 id="card-006-benefit-卡">CARD-006 Benefit 卡</h3>
+<pre class="code"><code>ID: CARD-006   Name: Benefit Card（优势点）   Category: Content
+Anatomy: Container(V) ├─ span(金色 11px/750/.08em) ├─ h3(18px/600/-.02em) └─ p(13px/1.65 #918f89)
+Width: Fill（4 列网格）   Height: Min 218px   Padding: 24px   Gap: 10px   Radius: 24px
+Border: 顶边金色 rgba(200,167,106,.5)，其余 #ffffff12   Tokens: radius-xl, heading-sm</code></pre>
+<h3 id="nav-001-002-003-导航体系">NAV-001/002/003 导航体系</h3>
+<pre class="code"><code>NAV-001 NavItem: H, Hug, 36px 高, padding 0 11px, gap 7px, radius 12px, 14px/600
+  Default 透明 / Hover #f2eee60f→rgba(255,255,255,.13) / Focus ring
+NAV-002 胶囊工具组(commerce): padding 0 2px, border #ffffff38, radius 999px, bg rgba(255,255,255,.08)
+  内部项继承 999px；hover 展开 DropdownPanel
+NAV-003 DropdownPanel: absolute top calc(100%+8px) left 50%, width max-content, padding 16px,
+  radius 18px, bg popover #211f1c, border #e9e9e7(浅色残留,治理 Deprecate), shadow 0 12px 35px
+  opacity/transform .14s；模型面板 590px 2 列 grid, gap 3px 16px；model-item: 44px logo radius 8px bg #f3f3f1(浅色残留) → 深色实际 #22211e, name 14px/500, desc 11px #888</code></pre>
+<h3 id="hdr-001-002-003-header-体系">HDR-001/002/003 Header 体系</h3>
+<pre class="code"><code>HDR-001 Header: sticky top0 z40, 默认透明, 滚动后 bg #090908cc + blur(20px), 过渡 .16s
+  Inner: 64px 高, padding 12px 24px, space-between；移动 56px/10px 12px
+HDR-002 积分胶囊: min-h 32px, border #ffffff1f, radius 999px, padding 0 10px, gap 10px,
+  14px, tabular-nums；子图标 12px
+HDR-003 语言切换: 纯文本按钮；移动隐藏（.language-switch display:none @≤639）
+奖励按钮: 36px 高 pill, bg surface-3 36% + blur(12px), hover surface-4 68%
+账号按钮: 36px 圆, 首字母 12px/600；Promo 按钮(登录态 头像样式)</code></pre>
+<h3 id="inp-002-单行输入-登录表单">INP-002 单行输入（登录表单）</h3>
+<pre class="code"><code>ID: INP-002   Name: Text Input   Category: Input
+Anatomy: Container(V) └─ Input(透明底)
+Width: 约 271px（登录卡内 Fill）   Height: 约 50px（截图实测 436-486px 视口）
+Padding: 8px 12px   Typography: 14px   Color: text #f2eee6, placeholder muted
+Border: 1px #f2eee626（input token）   Radius: 容器 20px（推断）
+States: Default / Focus(ring 金) / Error(Not Observed)   Properties: Type(email|password), Placeholder, Required
+Tokens: color.border.strong, color.text.secondary(placeholder)</code></pre>
+<h3 id="fdb-001-002-003-004-反馈体系">FDB-001/002/003/004 反馈体系</h3>
+<pre class="code"><code>FDB-001 Toast: fixed right 24 top 84, max-w 420, padding 14px 18px, radius 16px,
+  bg #171717, border #343434, shadow 0 16px 44px #0008, 14px/500/1.5
+  Variant: default / error(border #7d342f) / success(border #2f7150)
+FDB-002 Menu: fixed z9999, min-w 260, max-h 420(overflow auto), padding 8px,
+  radius 18px, bg #171614, border #343434, shadow 0 20px 70px #000a
+  item: padding 11px 13px, radius 12px, hover/active bg #403a2d
+FDB-003 Dialog(Login): overlay blur(16px)+rgba(0,0,0,.24)；
+  面板 min(974px,100vw-32px) × min(600px,100vh-32px), padding 8px, radius 24px, bg #101010
+  两列 grid 460px+1fr；cover 图 radius 16px；form padding 40px；关闭钮 16px 右上 bg #ffffff0f
+  ≤820px: 单列布局
+FDB-004 FAQ: 容器 min(720px,100%) 居中, 分隔线 #292929；
+  按钮 padding 18px 16px, 问题 16px/500/24px；展开区 [role=region] 内部</code></pre>
+<h3 id="tile-001-灵感图块">TILE-001 灵感图块</h3>
+<pre class="code"><code>ID: TILE-001   Name: Inspiration Tile   Category: Data Display
+Anatomy: Link(Fill) └─ Image(cover)
+Width: Fill（瀑布流列内）   Height: 随图 1:1.8-2.0   Padding: 0   Radius: 0（1px 间隙无缝）
+Color: bg surface-1（占位）   States: Default / Hover(金描边推断, Not Observed 全量)
+Properties: Image(url), Link(url)   Responsive: 6→5→4 列</code></pre>
+<h3 id="sec-001-section-标题">SEC-001 Section 标题</h3>
+<pre class="code"><code>ID: SEC-001   Name: Section Heading   Category: Content
+Anatomy: Container(V) ├─ Kicker(金色 12px/700 uppercase .14em) └─ h2 └─ p(muted)
+Width: Max 720px（extra-heading）/ 左对齐变体 split   Align: center（默认）
+Gap: kicker 下 14px；标题下 48px（至网格）   Tokens: label, muted-foreground</code></pre>
+<h3 id="btn-002-003-004-005-按钮家族">BTN-002/003/004/005 按钮家族</h3>
+<pre class="code"><code>BTN-002 Secondary: bg surface-3, text foreground, hover surface-4, active surface-5, 同 pill/36px/14px
+BTN-003 Ghost/Text: bg transparent, text foreground, hover bg-hover(#f2eee60f)
+BTN-004 Icon Button: 36×36 圆, bg surface-3 36%+blur12, hover surface-4, 头像场景首字母
+BTN-005 Promo: pill, 浅色面 #f2f0eb 文字 #151412（PixPix/PixTV 生成同款）；
+  hover #fff + translateY(-2px)；含箭头 span 16px</code></pre></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-035.html">‹ MiniMax H3</a>
+    <a class="pn-a pn-r" href="sites/X-037.html">vidIQ ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-036","title":"Seedance AI","palette":["#d2a45d","#d8af6b","#e0b972","#b98743","#c8a76a","#e17168"],"fonts":["Inter","PingFang","Microsoft YaHei","Segoe UI"],"radii":["20px","24px","12px","10px","17px","16px","8px","18px"],"spaces":["20px","4px","104px","6px","8px","16px","40px","10px","12px","14px"],"dark":true,"canvas":"#090908","ink":"#f2eee6"};
+window.DSA_MD="# Seedance AI 网站设计系统逆向提取报告\n\n> 依据《网站设计系统逆向提取总控指令 V2.0》执行\n>\n> - 目标网站：Seedance AI（免费 AI 生图生视频 / 在线文生图与图生视频工具）\n> - 网站 URL：https://www.seedanceai.free/?ref=www.faxianai.com\n> - 研究设备：Desktop（1280×960 视口采样）+ 源码级分析（HTML / CSS / 计算样式）\n> - 采样日期：2026-10-02\n> - 提取方式：浏览器实景采样（含滚动、点击、登录页、中英双语）+ 页面 DOM / CSS 源码解析\n> - 主题：深色主题（Dark Only，站内未提供浅色切换入口）\n> - 技术栈：ThinkPHP 后端渲染 + React 式 SPA 组件（JS 渲染）+ Tailwind CSS v4（utility-first）+ 自定义 CSS 分层\n\n---\n\n## 阶段 1 — 采样 + Raw Data\n\n### 1.1 页面样本库（Page Inventory）\n\n| Page ID | Page Name | URL | Route | Page Type | Product Area | Device | Theme |\n|---|---|---|---|---|---|---|---|\n| PAGE-001 | 首页（中文） | `https://www.seedanceai.free/?ref=www.faxianai.com` | `/` | Landing + Composer（生成器） | 生成核心 | Desktop | Dark |\n| PAGE-002 | 首页（英文） | `https://www.seedanceai.free/?lang=en` | `/` | Landing + Composer | 生成核心 | Desktop | Dark |\n| PAGE-003 | 登录页 | `https://www.seedanceai.free/login` | `/login` | Auth / Form | 账号 | Desktop | Dark |\n| PAGE-004 | 首页 - 电商工具区 | `/`（滚动段 2） | `/` | 功能导航卡片 | 电商工具 | Desktop | Dark |\n| PAGE-005 | 首页 - 图像处理区 | `/`（滚动段 2-3） | `/` | 工具按钮组 | 图像处理 | Desktop | Dark |\n| PAGE-006 | 首页 - 灵感瀑布流 | `/`（滚动段 3-5） | `/` | 内容展示（Masonry） | 灵感画廊 | Desktop | Dark |\n| PAGE-007 | 首页 - 页尾 CTA | `/`（滚动段 6） | `/` | 营销收尾区 | 导流 | Desktop | Dark |\n| PAGE-008 | 登录弹窗（悬层） | `/login`（同页弹层） | `/login` | Modal / Overlay | 账号 | Desktop | Dark |\n\n> 说明：全站为单页应用式结构，核心页面模块均可在首页纵向滚动采样；登录为独立路由页面。\n\n**Screenshot ID 索引**：`SHOT-001`（首屏生成区）、`SHOT-002`（工具区）、`SHOT-003`（瀑布流）、`SHOT-004`（页尾）、`SHOT-005`（英文版首屏）、`SHOT-006`（登录页）、`SHOT-007`（登录弹窗）。\n\n---\n\n### 1.2 Raw Color Database（原始颜色值）\n\n> 数据来源：CSS `:root` / `.dark` 变量定义 + 组件硬编码值（DOM 计算样式级）。\n\n#### Token 层原始值（Observed）\n\n| HEX | 用途 | 出现位置 | Category |\n|---|---:|---|---|\n| `#090908` | 页面背景（近纯黑暖调） | `--background` | Background |\n| `#f2eee6` | 主文本（暖白） | `--foreground` / `--card-foreground` | Text |\n| `#151412` | 卡片背景 | `--card` / `--surface-1` / sidebar | Surface |\n| `#211f1c` | 次级面 / popover / muted | `--secondary` / `--popover` / `--muted` | Surface |\n| `#d2a45d` | 主色（沙金） | `--primary` | Brand/Action |\n| `#e0b972` | 主色 hover（亮金） | `--primary-hover` | Action Hover |\n| `#b98743` | 主色 active（暗金） | `--primary-active` | Action Pressed |\n| `#17130d` | 主色上文本（深褐黑） | `--primary-foreground` | Text on Primary |\n| `#a7a098` | 次级文本（灰褐） | `--muted-foreground` | Text Muted |\n| `#28241f` | 强调面 / 悬停容器 | `--accent` | Surface Accent |\n| `#e17168` | 危险（珊瑚红） | `--destructive` | Feedback |\n| `#36c978` | 成功（绿） | `--success` | Feedback |\n| `#b96350` | 品牌 Chalk（陶土红） | `--brand-chalk` | Brand |\n| `#d8af6b` | 焦点环 / Ring（金） | `--ring` / `--focus-ring` | Focus |\n| `#f2eee61a` | 边框（暖白 10%） | `--border` | Border |\n| `#f2eee626` | 输入边框（暖白 15%） | `--input` | Border/Input |\n| `#f2eee60f` | hover 覆盖（暖白 6%） | `--hover` | Overlay |\n| `#d2a45d24` | active/selected（金 14%） | `--active` / `--selected` | Overlay |\n\n#### Surface 阶梯（8 级）\n\n| Token | HEX | 明度递增 |\n|---|---:|---|\n| surface-1 | `#151412` | 基准 |\n| surface-2 | `#1b1a18` | +6 |\n| surface-3 | `#22211e` | +13 |\n| surface-4 | `#292824` | +20 |\n| surface-5 | `#302e2a` | +27 |\n| surface-6 | `#373531` | +34 |\n| surface-7 | `#3e3c38` | +41 |\n| surface-8 | `#464440` | +49 |\n\n#### 组件硬编码颜色（Observed，未 Token 化 → 治理对象）\n\n| HEX | 用途 | 位置 |\n|---|---:|---|\n| `#c8a76a` | 金色强调（步骤编号/眉题/装饰） | tools-showcase CSS |\n| `#d3b578` | 金色强调（recipe 标签 strong） | tools-showcase CSS |\n| `#f0eee9` / `#f2f0eb` | 浅色面（CTA 底、preview 高亮） | tools-showcase CSS |\n| `#22211e` | 图标容器/标签底（= surface-3） | tools-showcase CSS |\n| `#131312` / `#1b1a18` | 渐变卡片两端 | tools-showcase CSS |\n| `#0d0d0c` | 预览深底 | tools-showcase CSS |\n| `#171715` / `#171717` | 卡片底 | tools-showcase / home.css |\n| `#101010` | 登录弹窗底 | login-dialog CSS |\n| `#403a2d` | 菜单项 hover（金调深底） | home.css menu |\n| `#343434` / `#ffffff20` | 描边 | home.css |\n| `#2f7150` / `#7d342f` | 成功/错误描边（toast） | home.css |\n| `#38c7ee`（NEW 蓝） / `#ff3775`（HOT 粉） | 徽标 | nav-hover CSS |\n| `#f08e7e` `#e6b85c` `#6bc4a8` `#66aee8` `#8e98e8` `#b783d9` `#e07b9e` | 7 个快捷工具图标色 | tools-showcase CSS |\n| `#13c7ad` `#18bd8f` `#ef9f67` `#ec7481` `#6974e8` `#9a64da` | 工具图标点缀色（nth-child 变体） | tools-showcase CSS |\n\n#### 浅色主题（:root 中存在但页面未启用，仅记录）\n\n`--background:oklch(100% 0 0)`、`--foreground:oklch(14.5% 0 0)`、`--primary:oklch(20.5% 0 0)`（黑色主色）、`--border:oklch(92.2% 0 0)`、`--radius:.625rem`（10px）。→ 判断：主题系统支持双主题切换，但当前站点仅暴露 Dark。\n\n---\n\n### 1.3 Raw Typography Database（原始字体数据）\n\n#### Font Family（Observed）\n\n```text\n--default-font-family: \"Inter Variable\", Inter, system-ui, -apple-system,\nBlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\",\n\"Microsoft YaHei\", sans-serif\n--default-mono-font-family: var(--font-mono)\n```\n\n- 主字体：**Inter Variable**（可变字重，HTML 中可见 `font-variation-settings:\"wght\" 400,\"opsz\" 14`）\n- 中文字体回退链：PingFang SC → Hiragino Sans GB → Microsoft YaHei\n- 数字场景（积分、配额、奖励计数）：`font-variant-numeric:tabular-nums`（等宽数字）\n\n#### Font Size / Weight / Line Height（Observed 实测）\n\n| 场景 | Size | Weight | Line Height | 证据 |\n|---|---:|---:|---:|---|\n| Hero H1（桌面） | 48px | 500 | 1.2 | `.hero-copy h1` |\n| Hero H1（≤899px） | 40px | 500 | 1.2 | media ≤899px |\n| Hero H1（≤639px） | 32px | 500 | 1.25 | media ≤639px |\n| Hero 副标题（桌面） | 16px | 400 | 1.5 | `.hero-copy p` |\n| Hero 副标题（移动） | 14px | 400 | — | media ≤639px |\n| 导航项 | 14px | 600 | — | `.pxn-item` |\n| Composer 文本 / 输入框 | 14px | 400 | 20px(leading-5) | textarea 类 |\n| 生成按钮 / 触发器 | 14px | 500 | 20px | `.header-rewards` / HTML |\n| 快捷工具名 | 14px | 600 | — | `.pixpix-quick-tool` |\n| 功能工具名（卡片） | 14px | 600 | 22px | `.pixpix-feature-copy strong` |\n| 区块标题（工具区） | 18px | 500 | 26px | `.pixpix-tools-heading` |\n| Process 卡标题 | 20px | 650 | — | `.davinci-process-card h3` |\n| Capability 卡标题 | 26px | 600 | — | `.davinci-capability-card h3` |\n| Benefit 卡标题 | 18px | 600 | — | `.davinci-benefit-card h3` |\n| Recipe 卡标题 | 21px | 650 | — | `.davinci-recipe-copy h3` |\n| 正文（卡片描述） | 14px | 400 | 1.65~1.7 | process/capability 卡 |\n| 小字（标签/眉题/徽标） | 10~12px | 700~800 | — | capability-tags / pxn-new |\n| 眉题（Section Kicker） | 12px | 700 | — | `.davinci-extra-heading>span` |\n| 账户头像首字母 | 12px | 600 | 1 | `.header-account-initials` |\n| FAQ 问题 | 16px | 500 | 24px | `.faq-list button` |\n| Footer | 14px | 400 | 20px | `.site-footer-inner` |\n| Toast | 14px | 500 | 1.5 | home.css |\n\n#### Letter Spacing 证据\n\n- 眉题/步骤编号/能力标签：`letter-spacing:.08em ~ .14em` + `text-transform:uppercase`（金色小标签体系）\n- 大标题负间距：Process h3 `-.02em`、Recipe h3 `-.025em`、Capability h3 `-.03em`（字号越大负间距越深）\n- Hero H1：`letter-spacing:0`\n\n#### Typography 结论（Observed → Inferred）\n\n- 正文基准 = 14px（全站 57 处 `text-[14px]` 硬编码，高频）\n- 标题层级使用**可变字重 + 负字距**体系，而非纯加粗：500 / 600 / 650 / 750 / 800 均有出现\n- 存在两套并存字号语言：Tailwind utility（14px 为主）与自定义区块（16-48px）\n\n---\n\n### 1.4 Raw Spacing Database（原始间距）\n\n> Tailwind v4：`--spacing` 基数 = 0.25rem = **4px**；间距类均为 4px 倍数。\n\n#### Observed 间距值\n\n| 值 | 用法 | 证据 |\n|---|---:|---|\n| 4px | 小间隙（`gap-1`、icon 间距） | Tailwind 基数 |\n| 6px | `gap-1.5`（按钮内 icon-文本 间隙） | HTML |\n| 8px | `px-2`、`gap-2`、上传预览 gap、导航 gap-4 内 | HTML/CSS |\n| 10px | header-actions gap | `.header-actions` |\n| 12px | header padding 桌面、feature 卡片 gap、process-top gap | CSS |\n| 14px | 工具区网格 gap（column） | tools CSS |\n| 16px | `px-4`（按钮横 padding）、nav panel padding、login overlay 关闭钮 top/right | CSS |\n| 18px | faux-prompt padding、toast padding | CSS |\n| 20px | 工具网格 gap（row）、process-top margin-bottom | CSS |\n| 24px | header padding（桌面横）、卡片 padding（process/benefit/recipe） | CSS |\n| 28px | tools showcase 上下 margin | CSS |\n| 30px | capability 卡 padding | CSS |\n| 32px | 工具区 heading 下方、hero 顶部 padding（≤899） | CSS |\n| 40px | login 表单 padding、hero padding-top（桌面 64→56） | CSS |\n| 48px | extra-heading margin-bottom、benefit section padding | CSS |\n| 56px | header 移动高、hero padding-top 移动 | CSS |\n| 64px | header 桌面高、hero padding-top 桌面、content-section 垂直 padding | CSS |\n| 72px | footer min-height、recipe section padding-top | CSS |\n| 80px | content-section 垂直 padding（桌面）、closing-cta padding-top | CSS |\n| 104px | process section padding 垂直 | CSS |\n\n#### Spacing 结论\n\n- 全站遵循 **4pt 网格系统**（所有间距均为 4 的倍数）\n- Section 级留白：64 / 80 / 104px 三档\n- 组件内 padding：8 / 16 / 18 / 24 / 30 / 40px\n- 网格 gap：12 / 14 / 20px（工具区）/ 6px（标签组）\n\n---\n\n### 1.5 Raw Radius / Border / Elevation\n\n#### Radius（Observed 实测值）\n\n| 值 | 用途 | 出现频率 |\n|---|---:|---|\n| `999px` | 胶囊：导航项/生成按钮/比例触发器/标签/CTA/result-actions | 高频 |\n| `20px` | 主按钮 `rounded-[20px]` | 49 处（HTML 高频） |\n| `24px` | 大卡片/弹窗（process/recipe/capability/benefit/closing-cta/login-dialog） | 高频 |\n| `18px` | 下拉面板 / toast / menu | 中频 |\n| `17px` | 工具图标容器 / feature-tool 卡片 | 高频 |\n| `16px` | toast / 成功卡片 | 中频 |\n| `15px` | faux-prompt | 低频 |\n| `14px` | 圆形装饰（capability 光环内圆） | 低频 |\n| `12px` | 导航项 / feature 图 / 菜单项 / result 按钮 | 高频 |\n| `10px` | model-logo / upload preview | 中频 |\n| `8px` | 无显著使用（token 基础 radius .625rem=10px 存在） | — |\n\n#### Border（Observed）\n\n| 类型 | 值 | 位置 |\n|---|---|---|\n| 默认边框 | `#f2eee61a`（暖白 10%） | token |\n| 输入边框 | `#f2eee626`（暖白 15%） | token |\n| 组件描边 | `rgba(255,255,255,.08 ~ .12)` | tools/home CSS 硬编码 |\n| 强调边（benefit 顶边） | `rgba(200,167,106,.5)` 金色 | tools CSS |\n| FAQ 分隔线 | `#292929` | `.faq-list` |\n| 导航徽标边框 | `rgba(255,255,255,.22)` | nav CSS |\n\n#### Elevation / Shadow（Observed）\n\n| 层级 | 值 | 位置 |\n|---|---|---|\n| token shadow-1~8 | `inset 高光 + inset ring + 0 0 0 1px + 递进 drop` 层叠系统 | `.dark` 变量 |\n| 工具图标 | `0 6px 18px rgba(0,0,0,.2)` | quick-icon |\n| 工具卡片 hover | `0 10px 24px rgba(0,0,0,.3)` | feature-tool:hover |\n| Composer | `0 0 0 1px + 0 1px 1px + 0 20px 40px #00000070` | figma-composer |\n| Process 卡 | `0 20px 54px rgba(0,0,0,.16)` | process-card |\n| 下拉菜单 | `0 20px 70px #000a` | seedance-menu |\n| Toast | `0 16px 44px #0008` | seedance-toast |\n| 导航下拉（浅色版，未用） | `0 12px 35px rgba(0,0,0,.16)` | pxn-panel（默认浅色，被覆盖） |\n\n---\n\n### 1.6 Raw Layout / Grid\n\n| 项 | 值 | 证据 |\n|---|---|---|\n| 页面内容最大宽 | **1200px** | `.content-section` / `.closing-cta-section` |\n| 工具区最大宽 | **1120px** | `.pixpix-tools-showcase` |\n| Footer 最大宽 | **1440px** | `.site-footer-inner` |\n| FAQ 最大宽 | **720px** | `.faq-list` |\n| Hero H1 最大宽 | **980px** | `.hero-copy h1` |\n| 快捷工具网格 | 7 列 `repeat(7,minmax(0,1fr))` gap 20×14 | tools CSS |\n| 功能工具网格 | 9 列（横向滚动容器）gap 20×14 | tools CSS |\n| Process 网格 | 3 列 gap 14px | tools CSS |\n| Recipe 网格 | 2 列 gap 14px | tools CSS |\n| Capability 网格 | 2 列 gap 14px | tools CSS |\n| Benefit 网格 | 4 列 gap 12px | tools CSS |\n| 灵感瀑布流 | 6 列 gap **1px** → 5 列(≤1439) → 4 列(≤1139, min-width 960) | CSS |\n| Header | 高 64px / padding 12px 24px（桌面）；56px / 10px 12px（≤639） | CSS |\n| Header 位置 | `position:sticky; top:0; z-index:40`，滚动后毛玻璃 | CSS |\n| Footer | min-height 72px 居中 | CSS |\n| creation-hero | 全宽（`width:100vw; margin-left:calc(50% - 50vw)`）背景图覆盖 | CSS |\n\n**容器断点（Tailwind v4 container）**：640 / 768 / 1024 / 1280 / 1536px。\n\n---\n\n### 1.7 Raw Motion（原始动效）\n\n| 参数 | 值 | 证据 |\n|---|---|---|\n| motion-fast | `.12s` | token |\n| motion-moderate | `.18s` | token |\n| motion-slow | `.24s` | token |\n| ease-out | `cubic-bezier(.23, 1, .32, 1)` | token |\n| 工具类 duration | 80ms / 120ms | `duration-80` / `duration-120` |\n| 按钮按下 | `scale(.98)`（composer 系）/ `scale(.97)`（quick-tool） | CSS |\n| CTA hover | `translateY(-2px)` | `.davinci-extra-cta:hover` |\n| 下拉展开 | `translate(-50%,-5px)→0 + opacity .14s` | pxn-panel |\n| 卡片 hover | 边框变金 `rgba(210,177,111,.32)` + 阴影加深 | feature-tool:hover |\n| 菜单/面板 | `opacity .14s / transform .14s` | nav-hover CSS |\n| 滚动 header | 背景 `#090908cc` + `blur(20px)`，过渡 .16s | site-header |\n\n---\n\n### 1.8 页面结构与组件清单（Observed）\n\n```\n首页 / 英文版首页\n├─ Sticky Header（z-40，透明→滚动毛玻璃）\n│  ├─ Brand Mark（32×32 logo）\n│  ├─ 主导航（7 项：AI图片/AI视频/AI工具/图像编辑/视频编辑/视频超分/博客）\n│  │   └─ 电商工具胶囊组（pxn-commerce：商品套图/详情页等，hover 展开面板）\n│  ├─ 语言切换（中文/EN）\n│  ├─ 积分（tabular-nums）+ 赚积分\n│  ├─ 登录 / 账号按钮（36px 圆）\n│  └─ Promo 按钮：PixPix生成同款 / PixTV生成同款\n├─ Creation Hero（渐变+背景图）\n│  └─ Composer 生成器\n│     ├─ Prompt Textarea（84px 高 × 全宽，maxlength 1200，placeholder“描述你想创建的画面……”）\n│     ├─ 模式切换：图像 / 视频（选中态金）\n│     ├─ 模型触发器：Z-image-turbo（pill，surface-3）\n│     ├─ 比例触发器：3:4·1张·普通（pill）\n│     └─ 生成按钮（金色 pill，主 CTA）\n├─ 电商工具区（6 个功能卡片：品套图/A+/详情页/图片复刻/产品精修/视频复刻/带货视频）\n├─ 图像处理区（7 个快捷工具：局部重绘/高清放大/扩图/局部消除/移除背景/改变视角/裁剪）\n├─ 灵感瀑布流（6 列 masonry，AI 生成作品示例）\n├─ 【延伸区块（tools-showcase CSS 定义）】Process / Recipe / Capability / Benefit\n└─ 页尾 CTA：去Pixpix寻找灵感 + “从一句想法，到完整作品”\n    └─ Footer（min-height 72px）\n\n登录页 /login\n├─ 表单卡（居中，约 460px 列）\n│  ├─ 眉题 WELCOME BACK（金色小标签）\n│  ├─ 标题：登录 Seedance AI\n│  ├─ 邮箱输入（≈271×50px，placeholder name@example.com）\n│  ├─ 密码输入（placeholder 请输入密码）\n│  ├─ Cloudflare 人机验证\n│  └─ 登录 →（金色 pill，全宽）\n└─ 免费注册链接\n\n登录弹窗（页面内 Dialog）\n├─ Overlay：blur(16px) + rgba(0,0,0,.24)\n└─ Dialog：974×600px 内，两列 460px + 1fr，24px 圆角，bg #101010\n```\n\n---\n\n## 阶段 2 — 组件与 Token 聚类\n\n### 2.1 Frequency Analysis（关键数值频率）\n\n#### 字号频率（Observed 统计）\n\n| 值 | 频率 | 判定 |\n|---|---:|---|\n| 14px | 57+（text-[14px]）+ 约 12 处组件 CSS | **Common（正文基准）** |\n| 16px | FAQ/hero 副标题/区块标题 | Occasional |\n| 12px | 眉题/徽标/小标签 | Occasional |\n| 20~26px | 区块标题 | Occasional |\n| 48px | Hero H1 独一 | Rare（仅首屏） |\n\n#### 圆角频率\n\n| 值 | 频率 | 判定 |\n|---|---:|---|\n| 999px（pill） | 极高（导航/CTA/标签/触发器） | **Common** |\n| 20px | 49 处（HTML 主按钮） | **Common（主圆角）** |\n| 24px | 高频（大卡/弹窗） | Common（大面圆角） |\n| 17px | 工具卡容器 | Occasional |\n| 12px | 导航项/小元素 | Occasional |\n\n#### 高度频率（Observed）\n\n| 值 | 频率 | 用途 |\n|---|---:|---|\n| 36px（h-9） | 37 处 | 按钮/触发器/导航项标准高 |\n| 32px（h-8） | 少数 | 配额胶囊 |\n| 40px（h-10） | <560px 移动端 | 移动按钮高 |\n| 58px | 7 处 | 快捷工具图标容器 |\n| 64px / 56px | — | Header 桌面/移动高 |\n\n### 2.2 Token Candidate Clustering\n\n#### 色彩聚类\n\n| 聚类 | Raw Values | Cluster Reason | Recommended | Confidence |\n|---|---|---:|---|\n| 金色主色 | `#d2a45d` `#e0b972` `#b98743` `#d8af6b` `#c8a76a` `#d3b578` `#d2a45d24` | 同一沙金色系（金色强调贯穿 CTA/焦点/徽标） | **primary = #d2a45d**（#c8a76a/#d3b578 为装饰漂移，见治理） | High |\n| 暖白文本 | `#f2eee6` `#f7f7f5` `#efede8` `#f4f2ed` `#f2f0eb` `#f0eee9` `#e8e6e1` | 同一暖白家族，明度微差 | **foreground = #f2eee6**，浅色强调面收敛为 `#f2f0eb` | High |\n| 灰褐文本 | `#a7a098` `#918f8a` `#9d9a94` `#9a9791` `#888` `#aaa7a0` `#bab7b0` | 次级正文统一灰褐调 | **muted-foreground = #a7a098** | High |\n| 深色面 | `#090908` `#151412` `#1b1a18` `#211f1c` `#22211e` `#28241f` `#131312` `#171715` `#0d0d0c` `#101010` | 近黑暖调表面家族 | **surface 阶梯 1-8**（见 1.2） | High |\n| 危险/成功 | `#e17168` `#7d342f` `#36c978` `#2f7150` | 语义色 | destructive/success token | High |\n| 工具图标彩 | `#f08e7e` 等 7+6 色 | 每工具一色点缀 | 独立 decorative 色板（工具专用） | Medium |\n\n#### 圆角聚类\n\n| 聚类 | Raw Values | Recommended | Confidence |\n|---|---:|---|\n| 大面 | 24px | **radius-xl = 24px** | High |\n| 按钮/卡片 | 20px（49 处） | **radius-lg = 20px** | High |\n| 工具容器 | 17px | **radius-md = 16px**（17 收敛 16） | Medium |\n| 小元素/导航 | 12px | **radius-sm = 12px** | High |\n| 胶囊 | 999px | **radius-full** | High |\n| 微元素 | 8/10px | radius-xs = 8px（10px 收敛） | Medium |\n\n#### 间距聚类\n\n| 聚类 | Raw Values | Recommended | Confidence |\n|---|---:|---|\n| 微距 | 4px | space-1 | High |\n| 小距 | 6 / 8px | space-2 = 8px | High |\n| 中距 | 10 / 12 / 14px | space-3 = 12px | Medium |\n| 大距 | 16 / 18 / 20px | space-4 = 16px, space-5 = 20px | High |\n| 特大距 | 24 / 28 / 30 / 32 / 40 / 48 / 56 / 64 / 72 / 80 / 104px | space-6 = 24, space-8 = 32, space-12 = 48, space-16 = 64, space-20 = 80 | High |\n\n#### 动效聚类\n\n| 聚类 | Raw Values | Recommended | Confidence |\n|---|---:|---|\n| 微交互 | 80ms / .12s | motion-fast = 120ms | High |\n| 常规 | .18s / .16s | motion-moderate = 180ms | High |\n| 大过渡 | .24s | motion-slow = 240ms | High |\n\n### 2.3 组件候选清单（Component Candidates）\n\n| 候选组件 | 观察实例数 | 页面覆盖 | 判定 |\n|---|---:|---:|---|\n| Button（pill 金色/描边/ghost） | 30+ | PAGE-001~008 | **Foundation** |\n| Icon Button（36px 圆） | 6+ | Header | Foundation |\n| 导航项 / 胶囊组 / 下拉面板 | 20+ | PAGE-001/002 | Foundation |\n| Input / Textarea | 4 | Composer / 登录 | Foundation |\n| 触发器（模型/比例/模式切换） | 4 | Composer | Product Common |\n| 工具卡片（quick-tool） | 7 | PAGE-004/005 | Product Common |\n| 功能卡片（feature-tool） | 6 | PAGE-004 | Product Common |\n| 灵感图块（inspiration-tile） | 15+ | PAGE-006 | Content |\n| Process 卡 | 3 | 延伸区 | Content |\n| Recipe 卡 | 2+ | 延伸区 | Content |\n| Capability 卡 | 2+ | 延伸区 | Content |\n| Benefit 卡 | 4 | 延伸区 | Content |\n| FAQ 手风琴 | 5+ | 首页底 | Content |\n| Toast / Menu / Dialog | 3 类 | 全站 | Feedback |\n| 积分胶囊 / 语言切换 | 2 | Header | Product Common |\n| 徽标（NEW/HOT） | 2 | 导航 | Foundation |\n\n---\n\n## 阶段 3 — 治理 + Design System\n\n### 3.1 Design Language DNA\n\n```text\nDesign Language =\n  暖黑基底（Warm Dark）        +\n  沙金主色（Chalk Gold）        +\n  数字工具密度（Tool Density）   +\n  毛玻璃浮层（Glass Elevation）  +\n  可变字重排版（Variable Type）\n```\n\n**Evidence**：\n- PAGE-001：近纯黑 `#090908` 底 + 沙金 CTA，Composer 双排工具栏高密度布局\n- PAGE-003：登录表单 50px 高输入域 + 金色按钮，工具化而非营销化\n- PAGE-002：英文版完全同构，仅文案切换，语言系统无损\n- PAGE-006：瀑布流 6 列 1px 间距“满铺”画廊，作品即内容\n\n**Confidence：High**\n\n#### 品牌人格定位（Evidence-based）\n\n| 维度 | 定位 | 证据 |\n|---|---|---|\n| Professional / Casual | **Professional** | 严格 4pt 网格、tabular-nums、双主题 token 体系 |\n| Rational / Emotional | **Rational + 微 Emotional** | 金色点缀克制；作品瀑布流提供情感内容 |\n| Premium / Accessible | **Premium** | 毛玻璃、金色主色、8 级表面阶梯 |\n| Product-led / Brand-led | **Product-led** | 首屏即生成器，无品牌叙事占位 |\n| Dense / Spacious | **Dense（工具区）+ Spacious（Section 间 64-104px）** | 双密度并存 |\n| Serious / Playful | **Serious** | 无插画/无吉祥物，全部功能直给 |\n| Technical / Human | **Technical** | 模型名 Z-image-turbo、参数触发器（比例/张数/模式） |\n| Quiet / Expressive | **Quiet** | 色彩克制、无动效炫技 |\n\n#### Visual Signature（去 Logo 识别特征）\n\n1. **沙金 `#d2a45d` 单一强调色**：所有主 CTA、选中态、焦点环均为金色系\n2. **暖黑 `#090908` + 暖白 `#f2eee6` 对比**：非纯黑白，全程暖调\n3. **胶囊（999px）触发控件**：导航项/触发器/标签/CTA 全线胶囊\n4. **毛玻璃浮层**：header 滚动后 blur(20px)、rewards/账号按钮 blur(12px)\n5. **金色小标签眉题**：uppercase + 0.08-0.14em 字距的金色 Kicker\n6. **6 列 1px 无缝瀑布流**：作品墙密集排布\n7. **数字 tabular-nums**：积分/奖励/配额统一等宽数字\n\n---\n\n### 3.2 三层 Color System（Governed）\n\n#### Primitive（原始色板）\n\n| Token | HEX |\n|---|---:|\n| gold-100 | `#e0b972` |\n| gold-300 | `#d8af6b` |\n| gold-500 | `#d2a45d` |\n| gold-700 | `#b98743` |\n| chalk-500 | `#b96350` |\n| gray-950 | `#090908` |\n| gray-900 | `#151412` |\n| gray-850 | `#1b1a18` |\n| gray-800 | `#211f1c` |\n| gray-700 | `#28241f` |\n| gray-300 | `#a7a098` |\n| cream-50 | `#f2eee6` |\n| red-400 | `#e17168` |\n| green-400 | `#36c978` |\n\n#### Semantic（语义层）\n\n| Token | Value | 用途 |\n|---|---|---|\n| `color.bg.primary` | `#090908` | 页面背景 |\n| `color.bg.elevated` | `#151412` | 卡片面 |\n| `color.bg.overlay` | `#211f1c` | 弹层/悬浮 |\n| `color.surface.1~8` | `#151412→#464440` | 表面阶梯 |\n| `color.text.primary` | `#f2eee6` | 主文本 |\n| `color.text.secondary` | `#a7a098` | 次级文本 |\n| `color.text.disabled` | `#a7a098`（降透明度） | 禁用 |\n| `color.text.onPrimary` | `#17130d` | 金色上文本 |\n| `color.border.default` | `#f2eee61a` | 边框 |\n| `color.border.strong` | `#f2eee626` | 输入边框 |\n| `color.action.primary` | `#d2a45d` | 主行动 |\n| `color.action.hover` | `#e0b972` | 主行动 hover |\n| `color.action.active` | `#b98743` | 主行动按下 |\n| `color.action.secondary` | `#211f1c` | 次级按钮底 |\n| `color.focus.ring` | `#d8af6b` | 焦点环 |\n| `color.state.hover` | `#f2eee60f` | hover 覆盖层 |\n| `color.state.active` | `#d2a45d24` | 按下/选中覆盖 |\n| `color.feedback.success` | `#36c978` | 成功 |\n| `color.feedback.error` | `#e17168` | 错误 |\n| `color.brand.chalk` | `#b96350` | 品牌点缀 |\n\n#### Component Token（组件层）\n\n```text\nbutton.primary.bg        = color.action.primary\nbutton.primary.text      = color.text.onPrimary\nbutton.secondary.bg      = color.surface.3\nbutton.secondary.text    = color.text.primary\nbutton.ghost.bg          = transparent\nbutton.ghost.hover       = color.state.hover\ninput.bg                 = color.bg.elevated\ninput.border             = color.border.strong\ninput.placeholder        = color.text.secondary\nheader.bg.scrolled       = #090908cc + blur(20px)\ncard.bg                  = color.surface.1\ntool.card.bg             = color.surface.3\ndialog.bg                = #101010\nmenu.item.hover          = #403a2d\ntag.bg                   = color.surface.3\n```\n\n---\n\n### 3.3 Typography System（Governed）\n\n| Token | Font | Size | Weight | Line Height | Letter Spacing | Usage |\n|---|---|---|---:|---:|---:|---|\n| display | Inter Variable | 48px | 500 | 1.2 | 0 | Hero H1（桌面） |\n| display-m | Inter Variable | 40px | 500 | 1.2 | 0 | Hero（≤899） |\n| display-s | Inter Variable | 32px | 500 | 1.25 | 0 | Hero（≤639） |\n| heading-xl | Inter Variable | 26px | 600 | — | -0.03em | Capability 标题 |\n| heading-lg | Inter Variable | 21px | 650 | — | -0.025em | Recipe 标题 |\n| heading-md | Inter Variable | 20px | 650 | — | -0.02em | Process 标题 |\n| heading-sm | Inter Variable | 18px | 500~600 | 26px | -0.01~-0.02em | 区块标题/Benefit |\n| title | Inter Variable | 16px | 500 | 24px | 0 | FAQ 问题 |\n| body | Inter Variable | 14px | 400 | 20px | 0 | 正文/输入/按钮（**基准**） |\n| body-strong | Inter Variable | 14px | 600 | 20px | 0 | 工具名/导航 |\n| label | Inter Variable | 12px | 700 | — | 0.08-0.14em | 眉题（大写） |\n| caption | Inter Variable | 10-12px | 400 | — | 0 | 标签/徽标/小字 |\n| numeric | Inter Variable | 14px | 500 | 20px | tabular-nums | 积分/配额/奖励 |\n\n**规则（Governed）**：\n- 标题层级：48 → 40 → 32 → 26 → 21 → 20 → 18 → 16px（近似 1.2~1.25 递进，非严格等比）\n- 标题字距：字号 ≥20px 施加负字距（-0.02em 起，越大越深）\n- 眉题：一律大写 + 金色 + 0.08em 以上字距\n- 数字：一律 `tabular-nums`\n- 中英混排：英文 Inter，中文回退 PingFang SC → 微软雅黑，字重用可变轴 `opsz`\n\n---\n\n### 3.4 Spacing System（Governed）\n\n**体系判定：4pt 网格**（Confidence: High）\n\n| Token | px | 用途 |\n|---|---:|---|\n| space-1 | 4 | 微间隙/图标间隙 |\n| space-2 | 8 | 按钮 icon 距/输入内边距 |\n| space-3 | 12 | 组件内间隙 |\n| space-4 | 16 | 按钮横 padding/面板 padding |\n| space-5 | 20 | 卡片内间隙/网格 row gap |\n| space-6 | 24 | 卡片 padding/header 桌面横 padding |\n| space-8 | 32 | Section 间距/CTA 下方 |\n| space-12 | 48 | 区块标题下距 |\n| space-16 | 64 | Section 垂直 padding/header 高 |\n| space-20 | 80 | 大 Section 留白 |\n| space-26 | 104 | Process 区垂直留白 |\n\n- 页面 Margin（横向）：桌面 20px（`100%-40px` 容器）；窄屏 16px / 10px（`100%-32px`）\n- Section Gap：64 / 80 / 104px\n- 网格 Gap：12 / 14 / 20px；标签组 6px\n- 文本行距：正文 20px / 描述 1.65-1.7 倍\n\n---\n\n### 3.5 Radius / Border / Elevation（Governed）\n\n#### Radius Scale\n\n| Token | 值 | 用途 |\n|---|---:|---|\n| radius-xs | 8px | 微元素（upload preview） |\n| radius-sm | 12px | 导航项/小卡/图 |\n| radius-md | 16px | 工具容器（17→16 收敛） |\n| radius-lg | 20px | 主按钮/卡片 |\n| radius-xl | 24px | 大卡/弹窗 |\n| radius-full | 999px | 胶囊控件 |\n\n#### Border\n\n| Token | 值 | 用途 |\n|---|---:|---|\n| border-width | 1px | 全站统一 |\n| border-color | `#f2eee61a` | 默认 |\n| border-strong | `#f2eee626` | 输入 |\n| divider | `#292929` / `#ffffff1a` | 分隔 |\n| focus-ring | `#d8af6b`，`0 0 0 2px ring + 0 0 0 4px background` | 焦点 |\n\n#### Elevation\n\n| Token | 构成 | 用途 |\n|---|---:|---|\n| elevation-0 | 无 | 背景内容 |\n| elevation-1 | `inset 1px ring + 0 0 0 1px` | 卡片基准 |\n| elevation-2 | +`0 1px 1px drop` | hover 元素 |\n| elevation-3 | 工具卡 `0 6px 18px rgba(0,0,0,.2)` | 浮动工具 |\n| elevation-4 | 卡片 `0 20px 54px rgba(0,0,0,.16)` | 大卡 |\n| elevation-5 | Composer `0 20px 40px #00000070` | 核心生成器 |\n| elevation-6 | Menu `0 20px 70px #000a` | 浮层 |\n\n---\n\n### 3.6 Grid & Layout（Governed）\n\n- **内容列宽**：1200px（主内容）/ 1120px（工具区）/ 1440px（footer max）/ 720px（FAQ）\n- **栅格**：7 列工具 / 9 列功能 / 3 列流程 / 2 列配方与能力 / 4 列优势 / 6→4 列瀑布流\n- **Section 对齐**：全部居中 `margin:auto`，`width:min(Xpx, 100% - 40px)`\n- **Header 区域**：sticky 顶部，内容区 64px 高、内边距 12px 24px\n- **Hero 区域**：全宽出血（100vw + 负 margin），垂直 padding 64px\n- **Footer**：min-height 72px，居中文本，14px/20px muted\n\n---\n\n### 3.7 Responsive System（Governed）\n\n| Breakpoint | 规则 | Evidence |\n|---|---|---|\n| ≥1536px | container 2xl（内容自动加宽） | Tailwind |\n| ≥1280px | container xl | Tailwind |\n| ≥1024px | container lg | Tailwind |\n| ≥768px | container md | Tailwind |\n| ≥640px | container sm | Tailwind |\n| **≤1439px** | 瀑布流 6 列 → **5 列**（第 6 列隐藏） | media |\n| **≤1139px** | 瀑布流 5 → **4 列**（第 5 列隐藏，min-width:960px） | media |\n| ≤1119px | main / footer 宽度收窄 | media |\n| ≤959px | 瀑布流保持 4 列强制横向滚动 | media |\n| **≤899px** | Hero H1 48→40px；feature-story 改单列；use-case 卡堆叠 | media |\n| **≤820px** | 登录/推荐弹窗改单列、收窄 | media |\n| ≤760px | 成功卡片/Toast/menu 全宽化 | media |\n| **≤639px** | Header 64→56px、padding 12px；隐藏语言/标签文字；导航收为图标；Hero 32px；Composer 工具换行（flex-wrap row-gap 6px） | media |\n| **<560px** | 关键按钮 h-9→h-10（36→40px），gap-3 | media |\n\n**可执行移动规则**：\n1. 按钮最小触控高度 40px（<560px 时 h-10）\n2. 导航文字标签隐藏，保留图标（.language-switch、header-quota-label display:none）\n3. Composer 工具栏允许换行（flex-wrap + row-gap 6px）\n4. 瀑布流列数按 6→5→4 三级递减，≤959px 强制 4 列横滚\n5. 弹窗全宽（`100vw - 32px`），菜单 `max-width:calc(100vw - 24px)`\n\n---\n\n### 3.8 Icon System（Governed）\n\n- **风格**：Stroke 线性（stroke-width 1.8，stroke-linecap/linejoin round），快速工具图标用 SVG mask 着色\n- **尺寸**：12px（积分小图标）→ 16px（面板内）→ 20px（工具容器内）→ 22px（滚动按钮）→ 24px（mask 图标）→ 25px（feature 图内 icon）\n- **着色方式**：`--pixpix-quick-icon-color` + mask 双变量（`-webkit-mask` + `mask`）\n- **工具图标色彩体系**：7 个快捷工具各自 1 色（粉珊瑚/金黄/薄荷绿/天蓝/蓝紫/紫/玫粉）\n- **分类**：Navigation（nav 项箭头）、Action（生成/箭头→）、Status（NEW 蓝 `#38c7ee` / HOT 粉 `#ff3775` 徽标）、Product（工具图标 13+ 个）\n- **品牌图标**：Brand Mark 32×32px（桌面）/ 28px（移动）\n\n---\n\n### 3.9 Image / Media（Governed）\n\n| 场景 | 比例 | Radius | 处理 |\n|---|---|---|---|\n| 灵感瀑布流作品 | 1:1.8~2.0（高>宽） | 0（无缝 1px 间距） | object-fit:cover |\n| Feature 工具图 | 192×144px | 12px | cover，深底 `#181715` |\n| Recipe 卡图 | 42% 卡宽、min-height 252px | 0（卡片裁切） | `filter:saturate(.82) contrast(1.04)` + 右侧渐变遮罩 |\n| Upload 预览 | 58×58px | 10px | cover + `#ffffff30` 边框 |\n| 生成结果 | max-width 1040px / max-height 760px | 18px | 深底 `#0b0b0b` |\n| Hero 背景 | 全宽 cover | — | 底部渐变 + webp |\n\n**Image Language**：作品展示强调“满铺、无缝、高密度”；功能配图统一深底小圆角；无插画/无 3D/无摄影素材，产品图全部为 AI 生成示例。\n\n---\n\n### 3.10 组件体系（Component Inventory + 生产卡）\n\n> 完整组件生产卡（Anatomy / Width / Height / Padding / Gap / Typography / Color / Border / Radius / Shadow / Icon / Alignment / Overflow / Content Rules / Responsive / Variants / States / Properties / Dependencies / Tokens）见阶段 4 及附录。此处给出治理后的组件总清单与归属。\n\n| ID | 组件 | 分类 | 归属 | 治理动作 |\n|---|---|---|---|---|\n| BTN-001 | 主按钮（Primary Gold Pill） | Action | Foundation | Keep |\n| BTN-002 | 次级按钮（Surface Pill） | Action | Foundation | Keep |\n| BTN-003 | 幽灵/文本按钮 | Action | Foundation | Keep |\n| BTN-004 | 图标按钮（36px 圆） | Action | Foundation | Keep |\n| BTN-005 | Promo 按钮（PixPix/PixTV） | Action | Product Common | Keep |\n| NAV-001 | 导航项 | Navigation | Foundation | Keep |\n| NAV-002 | 胶囊工具组（commerce） | Navigation | Product Common | Keep |\n| NAV-003 | 下拉面板（模型选择） | Navigation | Product Common | Keep |\n| HDR-001 | Header 容器 | Navigation | Foundation | Keep |\n| HDR-002 | 积分胶囊 | Navigation | Product Common | Keep |\n| HDR-003 | 语言切换 | Navigation | Product Common | Keep |\n| INP-001 | 文本框（Textarea） | Input | Foundation | Keep |\n| INP-002 | 单行输入 | Input | Foundation | Keep |\n| TRG-001 | 模式切换（图像/视频） | Input | Product Common | Keep |\n| TRG-002 | 模型触发器 | Input | Product Common | Keep |\n| TRG-003 | 比例触发器 | Input | Product Common | Keep |\n| CMP-001 | Composer 生成器 | Composition | **Business** | Keep |\n| CARD-001 | 快捷工具卡（Quick Tool） | Data Display | Product Common | Keep |\n| CARD-002 | 功能工具卡（Feature Tool） | Data Display | Product Common | Keep |\n| CARD-003 | Process 卡 | Content | Content | Keep |\n| CARD-004 | Recipe 卡 | Content | Content | Keep |\n| CARD-005 | Capability 卡 | Content | Content | Keep |\n| CARD-006 | Benefit 卡 | Content | Content | Keep |\n| TILE-001 | 灵感图块 | Data Display | Content | Keep |\n| FDB-001 | Toast | Feedback | Foundation | Keep |\n| FDB-002 | Menu（下拉菜单） | Feedback | Foundation | Keep |\n| FDB-003 | Dialog（登录弹窗） | Feedback | Foundation | Keep |\n| FDB-004 | FAQ 手风琴 | Feedback | Content | Keep |\n| BAD-001 | 徽标（NEW/HOT） | Data Display | Foundation | Keep |\n| FTR-001 | Footer | Navigation | Foundation | Keep |\n| SEC-001 | Section 标题（含眉题） | Content | Foundation | Keep |\n\n#### 组件生产卡示例（BTN-001 主按钮）\n\n```text\nID: BTN-001\nName: Primary Button（金色胶囊）\nCategory: Action\nUsage: 生成/提交/主 CTA（全站唯一金色主行动）\nSource: PAGE-001 Composer / PAGE-003 登录 / 各 CTA\n\nAnatomy:\nButton\n└─ Container (pill, h-9, px-4)\n   ├─ Leading Slot（可选 Icon）\n   ├─ Content（Label, 14px/500）\n   └─ Trailing Slot（可选 Icon / →）\n\nWidth: Hug（min 36px；登录按钮 Fill 271px）\nHeight: Fixed 36px（<560px → 40px）\nMin Width: 36px；Max Width: 无（Fill 时 100%）\nPadding: 8px 16px（h-9 px-4）；紧凑模式 40×40px\nGap: 6px（gap-1.5）\nTypography: 14px / 500 / 20px\nColor: bg=#d2a45d, text=#17130d\nBorder: 无\nRadius: 999px（HTML rounded-[20px] 被 .figma-generate-button 999px 覆盖，实为胶囊）\nShadow: 无（依赖 bg 高对比）\nIcon: 可选，16px 线性\nAlignment: inline-flex items-center justify-center\nOverflow: visible（ellipsis 不适用，单行）\nContent Rules: 标签 ≤6 字（中文）；单行不换行；紧凑模式仅 Icon\nResponsive: h-9→h-10 @<560px；宽度 Hug→Fill（表单场景）\nVariants: Primary（金）/ Secondary（surface-3）/ Ghost（透明+hover 覆盖）\nStates: Default / Hover(#e0b972) / Pressed(#b98743 + scale .98) / Focused(ring #d8af6b 2px+4px) / Disabled(opacity-50 pointer-events-none) / Loading(未观察，Not Observed)\nProperties: LeadingIcon=bool, TrailingIcon=bool, Label=string, FullWidth=bool, Size=36/40\nDependencies: Icon 16px、Typography body-strong\nTokens: bg=color.action.primary, text=color.text.onPrimary, radius=radius-full, padding=space-2/space-4, gap=space-2\n```\n\n#### 组件生产卡示例（INP-001 Prompt Textarea）\n\n```text\nID: INP-001\nName: Prompt Textarea（创作提示词）\nCategory: Input\nUsage: Composer 核心输入（生成画面描述）\nSource: PAGE-001 / PAGE-002\n\nAnatomy:\nTextarea Container\n└─ Textarea（transparent bg）\n   ├─ Placeholder（muted）\n   └─（可选）附件预览行\n\nWidth: Fill（100%）\nHeight: 84px（初始，style 内联；min 40px 自动增高）\nPadding: 8px 12px（px-2 py-2）\nGap: 无\nTypography: 14px / 400 / 24px（line-height 24px 证据）\nColor: text=foreground(#f2eee6), placeholder=muted(#a7a098), bg=transparent\nBorder: 容器有 1px #f2eee626（input token）\nRadius: 容器 20px\nShadow: 无（容器整体浮于 hero）\nIcon: 无\nAlignment: 顶部对齐\nOverflow: y 自动增高（overflow-y:hidden + 高度增长），maxlength=1200\nContent Rules: placeholder“描述你想创建的画面……”；max 1200 字符；多行\nResponsive: 全宽自适应\nVariants: 默认 / 聚焦（ring 金）\nStates: Default / Focused / Disabled / Error(Not Observed)\nProperties: Value=string, MaxLength=1200, Placeholder=string, Disabled=bool\nDependencies: —（独立）\nTokens: text=color.text.primary, placeholder=color.text.secondary, border=color.border.strong\n```\n\n> 其余组件生产卡按同一 Schema 已在附录 A 全量列出关键参数（不逐一展开正文）。\n\n---\n\n### 3.11 Variant / Size / State / Property 矩阵\n\n#### Variant 矩阵\n\n| 组件 | Variants |\n|---|---|\n| Button | Primary / Secondary / Ghost |\n| Nav Item | 普通 / 胶囊组内 / 带徽标（NEW/HOT） |\n| Card | Quick / Feature / Process / Recipe / Capability / Benefit |\n| Trigger | Mode（Image/Video）/ Model / Ratio |\n| Dialog | Login（两列）/ Referral / 通用 |\n\n#### State 矩阵（未观察 = Not Observed，不补全）\n\n| 组件 | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n| 主按钮 | 金底深字 | #e0b972 | #b98743+scale .98 | ring 金 | — | opacity-50 | Not Observed | Not Observed |\n| 次级按钮 | surface-3 | surface-4 | surface-5 | ring | — | opacity-50 | Not Observed | Not Observed |\n| 导航项 | 透明 | #f2eee60f | — | ring | 金覆盖 #d2a45d24 | — | — | — |\n| 工具卡 | surface-3 描边 | 金描边+阴影升 | scale .97 | — | — | — | — | — |\n| CTA（浅色） | #f2f0eb | #fff + translateY(-2px) | — | — | — | — | — | — |\n| Toast | #171717 | — | — | — | — | — | — | error/success 描边色 |\n| Input | 透明 | — | — | ring 金 | — | opacity | — | Not Observed |\n| Header | 透明 | — | — | — | — | — | — | — |\n| 滚动 Header | #090908cc + blur20 | — | — | — | — | — | — | — |\n\n#### Property 清单（核心）\n\n- Button：LeadingIcon / TrailingIcon / Label / FullWidth / Size / Variant / Disabled\n- Trigger：Value / Options / Variant / Size\n- Card：Title / Description / Icon / Image / Tag[] / CTA\n- Dialog：Open / Size / Children / CloseOnOverlay\n- Toast：Type(success|error|default) / Message / Duration\n\n---\n\n### 3.12 依赖图（Dependency Graph）\n\n```text\nComposer (CMP-001)\n├─ Textarea (INP-001)\n├─ Mode Trigger (TRG-001)\n├─ Model Trigger (TRG-002) → Menu (FDB-002) → Nav 面板样式\n├─ Ratio Trigger (TRG-003)\n└─ Primary Button (BTN-001)\n\nHeader (HDR-001)\n├─ Brand Mark\n├─ Nav Item (NAV-001) → Badge (BAD-001)\n├─ Commerce 胶囊组 (NAV-002) → Dropdown Panel (NAV-003)\n├─ 积分胶囊 (HDR-002)\n├─ Icon Button (BTN-004)\n└─ Promo Button (BTN-005)\n\nQuick Tool Card (CARD-001) → Icon(mask) + Label\nFeature Tool Card (CARD-002) → Image + Title\nDialog (FDB-003)\n├─ Surface\n├─ Heading\n├─ Input (INP-002)\n├─ Button (BTN-001)\n└─ Overlay（blur）\n```\n\n### 3.13 Governance（治理决策）\n\n#### 治理动作汇总\n\n| 组件/值 | 动作 | 原因 |\n|---|---|---|\n| 金色系 #c8a76a / #d3b578 / #d2a45d 并存 | **Merge → #d2a45d（primary）/ #d8af6b（ring）** | 同一沙金族，tools CSS 硬编码未走 token |\n| 圆角 17px（工具容器） | **Normalize → 16px** | 与 radius-md 聚类 |\n| 圆角 20px vs 999px 主按钮 | 保留 **999px** 为正式值（20px 为未生效的 HTML 残余） | 计算样式裁决 |\n| 正文 14px 硬编码 57 处 | **Normalize → token body** | 消除 utility 散值 |\n| 背景色 #171717 / #171715 / #101010 / #0d0d0c | **Merge → surface-1（#151412）或专属 dialog.bg #101010** | 同族表面漂移 |\n| 文本灰 #888 / #aaa / #918f8a 等 | **Merge → muted-foreground #a7a098** | 次级文本漂移 |\n| 文字 hover 白 #fff vs #f2eee6 | **Merge → #f2eee6** | 暖白唯一化 |\n| 快捷工具 7 色 + 功能工具 6 色 | **Keep（独立 decorative 色板）** | 业务语义色，不属于基础 token |\n| 浅色主题 :root | **Keep（未启用）** | 潜在主题扩展 |\n| pxn-panel 浅色（#fff）默认值 | **Deprecate（被深色覆盖，死代码）** | 未使用分支 |\n| duration-80 / 120ms 混用 | **Normalize → motion-fast 120ms** | 统一动效 token |\n\n#### Design System Debt（债务清单）\n\n| 组件/位置 | Issue | Count | Severity | Scope | Action |\n|---|---:|---|---|---|---|\n| tools-showcase CSS | 全文件硬编码色值（未走 token） | 40+ | High | 工具区 | Normalize |\n| 主按钮圆角 | HTML 20px vs CSS 999px 冲突 | 49 | Medium | 全局按钮 | Investigate→定 999px |\n| text-[14px] | utility 散值 | 57 | Medium | 全站 | Normalize→body token |\n| 金色三值 | #d2a45d/#c8a76a/#d3b578 | 3 | Medium | 装饰区 | Merge |\n| pxn-panel 浅色 | 死代码（默认被覆盖） | 1 | Low | 导航 | Deprecate |\n| home.css 深色面 | #171717 等 4 值 | 4 | Low | Toast/Menu | Merge |\n| 徽标色 | NEW 蓝/HOT 粉未入 token | 2 | Low | 导航 | Keep+Token 化 |\n\n---\n\n### 3.14 Interaction Language（Governed）\n\n```text\nInteraction Principle =\n  Low Motion（80-240ms 微过渡）\n  + Color Feedback（金/表面阶梯响应）\n  + Small Elevation Change（hover 升一档）\n  + Press Scale（0.97-0.98）\n  + Glass On Scroll（滚动毛玻璃）\n```\n\n**Evidence**：\n- 全部过渡 ≤240ms，ease-out cubic-bezier(.23,1,.32,1)\n- hover 用表面层 +1（surface-3→4→5）+ 金描边，非位移\n- 按下 scale(.98/.97)\n- header 滚动 64px 阈值后 blur(20px)+cc 背景\n- 下拉面板 fade+5px 位移 .14s\n\n**Accessibility**：全站 `prefers-reduced-motion:reduce` 分支完整（shimmer/转圈/入场全部降级）；focus-visible ring 金双环。\n\n### 3.15 Motion System（Governed）\n\n| Token | 值 | 用途 |\n|---|---|---|\n| motion-fast | 120ms | hover 色变、按下、图标动效 |\n| motion-moderate | 180ms | 面板展开、卡片过渡 |\n| motion-slow | 240ms | 大浮层、位移过渡 |\n| easing-default | `cubic-bezier(.23,1,.32,1)` | 出场 |\n| easing-standard | `cubic-bezier(.4,0,.2,1)` | 通用 |\n| press-scale | 0.97 / 0.98 | 按钮按下 |\n| hover-lift | translateY(-2px) | CTA |\n| glass-blur | 20px（header）/ 12px（按钮）/ 16px（overlay） | 毛玻璃 |\n| scroll-threshold | header 64px | 滚动状态切换 |\n\n---\n\n### 3.16 信息层级（Information Hierarchy）\n\n| Level | 手段 | 示例 |\n|---|---|---|\n| L1 | 48px + 金色渐变 + 大字重 | Hero H1、Capability 标题 26px |\n| L2 | 20-21px + 650 weight + 负字距 | 区块卡标题 |\n| L3 | 14-18px + 500-600 | 区块标题、工具名 |\n| L4 | 14px muted 灰 | 描述、次级信息 |\n\n容器层级：背景 → surface-1 卡 → surface-3 浮控件 → 弹窗（#101010+阴影）→ 覆盖层（blur）。金 = 行动，灰 = 信息，白 = 内容。\n\n### 3.17 Content Design（Governed）\n\n- 按钮文案：命令式（生成 / 登录 / 免费注册 / 去 Pixpix 寻找灵感），无装饰词\n- Headline：产品直给（\"从一句想法，到完整作品\"），技术理性\n- 输入 placeholder：动作描述句（\"描述你想创建的画面……\"）\n- 语气：**Direct + Technical**\n- 积分/配额显示：数字 tabular-nums + 图标\n- 空状态/错误状态：页面未见专用组件（Not Observed）\n\n### 3.18 Pattern Library（Governed）\n\n| Pattern | 构成 |\n|---|---|\n| Composer Pattern | Textarea + Mode + Model + Ratio + Generate（生成闭环） |\n| Tool Grid Pattern | Section 标题（眉题+标题+More→）+ N 列工具卡网格 |\n| Masonry Gallery | 6 列 1px 无缝瀑布流（列内堆叠，图块整卡可点） |\n| Section Pattern | 眉题（金小标）→ 标题 → 描述 → 网格 → CTA |\n| Feature Card Pattern | 图/图标 + 标题 + 标签组 + 描述 |\n| Dialog Pattern | Overlay(blur16) + 两列（视觉图 460px + 表单） |\n| FAQ Pattern | 720px 居中 + 底部分隔线手风琴 |\n| Header Pattern | Logo + 7 导航 + 胶囊工具组 + 右侧行动区 |\n\n### 3.19 Page Template（Governed）\n\n- **Landing（Composer 首页）**：Header(sticky) → Hero(全宽出血, Composer) → 工具区(1120px) → 瀑布流(出血) → Closing CTA(1200px) → Footer(1440px)\n- **Auth（登录）**：Header(简化) → 居中表单卡（460px 列）→ Footer\n\n---\n\n## 阶段 4 — Figma / Code / Playground\n\n### 4.1 Figma Component Schema（核心组件）\n\n#### Button / Component Set\n\n```text\nComponent Set: Button\nProperties:\n  Variant: Primary / Secondary / Ghost\n  Size: S(32px) / M(36px) / L(40px, 移动)\n  State: Default / Hover / Pressed / Focused / Disabled\n  LeadingIcon: Boolean\n  TrailingIcon: Boolean\n  Label: Text\n  FullWidth: Boolean\n```\n\n#### Card / Quick Tool\n\n```text\nComponent Set: Card / QuickTool\nProperties:\n  Icon: Instance (7 色可选)\n  Label: Text\n  State: Default / Hover / Pressed\n```\n\n#### Trigger（Composer）\n\n```text\nComponent Set: Trigger\nProperties:\n  Variant: Mode / Model / Ratio\n  Value: Text\n  Options: Text[]\n  State: Default / Open / Selected\n```\n\n#### Dialog\n\n```text\nComponent Set: Dialog\nProperties:\n  Variant: Login / Referral / Generic\n  Size: Desktop(974×600) / Mobile(全宽)\n  State: Closed / Open\n  ShowCover: Boolean（登录图列显隐）\n```\n\n#### Nav Item / Dropdown\n\n```text\nComponent Set: NavItem\nProperties:\n  Label: Text\n  Badge: none / NEW / HOT\n  InCapsuleGroup: Boolean\n\nComponent Set: DropdownPanel\nProperties:\n  Columns: 1 / 2（模型面板 2 列）\n  Width: hug（590px 模型面板）\n```\n\n### 4.2 Figma Auto Layout 规格\n\n| 组件 | Direction | Width | Height | Padding | Gap | Align | Distribute | Wrap |\n|---|---|---|---|---|---|---|---|---|\n| Button | H | Hug | Fixed 36 | 8/16 | 6 | center | center | No |\n| Header Inner | H | Fill | Fixed 64 | 12/24 | — | space-between | center | No |\n| Nav Group | H | Hug | Fixed 36 | 0/11 | 7 | center | center | No |\n| Composer | V | Fill(1120max) | Hug | 8/12 | 4 | stretch | start | Yes(tools) |\n| Quick Tool Grid | H | Fill | Hug | — | 14/20 | center | space-between | Yes |\n| Feature Card | H | Hug(192+7) | Fixed 144+ | 7 | 12 | start | start | No |\n| Process Card | V | Fill | Hug | 24 | 20(标题距) | start | start | No |\n| Capability Card | V | Fill(470 内文 max) | Min 310 | 30 | 12 | start | start | No |\n| Benefit Card | V | Fill | Min 218 | 24 | 10 | start | start | No |\n| Dialog | H | Fixed 974 | Fixed 600 | 8 | — | stretch | — | No |\n| Dialog Form | V | Fill | Fill | 40 | 8 | center(垂直) | start | No |\n| Toast | H | Hug(≤420) | Hug | 14/18 | — | start | center | No |\n\n### 4.3 Figma Variables（Variables Mapping）\n\n#### Color Variables（对应 Figma Color Variables）\n\n```text\nDark 主题组（唯一启用）\nBackground        = #090908\nForeground        = #f2eee6\nCard              = #151412\nPopover           = #211f1c\nPrimary           = #d2a45d\nPrimaryHover      = #e0b972\nPrimaryActive     = #b98743\nOnPrimary         = #17130d\nMutedForeground   = #a7a098\nAccent            = #28241f\nDestructive       = #e17168\nSuccess           = #36c978\nBorder            = #f2eee61a\nInputBorder       = #f2eee626\nRing              = #d8af6b\nHoverOverlay      = #f2eee60f\nActiveOverlay     = #d2a45d24\nBrandChalk        = #b96350\nSurface1..8       = #151412 .. #464440\nToolIcon1..7      = #f08e7e #e6b85c #6bc4a8 #66aee8 #8e98e8 #b783d9 #e07b9e\nNewBadge          = #38c7ee\nHotBadge          = #ff3775\n```\n\n#### Number Variables\n\n```text\nRadius XS=8 / SM=12 / MD=16 / LG=20 / XL=24 / FULL=999\nSpace 1=4 2=8 3=12 4=16 5=20 6=24 8=32 12=48 16=64 20=80 26=104\nMotion Fast=120ms Moderate=180ms Slow=240ms\nHeaderHeight=64（移动 56）\nButtonHeight=36（移动 40）\nIconQuick=58 / BrandMark=32 / FooterMin=72\nBreakpoints=640/768/1024/1280/1536\n```\n\n#### String Variables\n\n```text\nFontFamily = \"Inter Variable\"\nFontFallback = system-ui, \"PingFang SC\", \"Microsoft YaHei\"\nEasingDefault = cubic-bezier(.23,1,.32,1)\nEasingStandard = cubic-bezier(.4,0,.2,1)\n```\n\n#### Boolean Properties\n\n```text\nButton/LeadingIcon, Button/TrailingIcon, Button/FullWidth\nCard/HasIcon, Card/HasTags\nDialog/ShowCover\nNavItem/InCapsuleGroup\n```\n\n### 4.4 Naming Convention\n\n```text\n组件层：\nButton / Primary / M\nButton / Secondary / M / LeadingIcon\nTrigger / Model / Default\nCard / QuickTool / Default\nDialog / Login / Desktop\nNavItem / 电商工具 / WithBadge\n\nToken 层：\ncolor/bg/base              color/text/primary\ncolor/action/primary       color/surface/3\nspace/200                  radius/lg\nmotion/fast                font/body\n\nCSS Variable 层：\n--color-bg-base  --color-text-primary  --color-action-primary\n--surface-3      --space-200           --radius-lg\n--motion-fast    --font-body\n```\n\n### 4.5 Code Mapping（Web 实现建议）\n\n#### Design Token（CSS Variables 推荐值）\n\n```css\n:root, .dark {\n  --color-bg-base: #090908;\n  --color-bg-card: #151412;\n  --color-text-primary: #f2eee6;\n  --color-text-secondary: #a7a098;\n  --color-text-on-primary: #17130d;\n  --color-action-primary: #d2a45d;\n  --color-action-hover: #e0b972;\n  --color-action-active: #b98743;\n  --color-border-default: #f2eee61a;\n  --color-border-input: #f2eee626;\n  --color-focus-ring: #d8af6b;\n  --color-overlay-hover: #f2eee60f;\n  --color-overlay-active: #d2a45d24;\n  --surface-1: #151412; --surface-2: #1b1a18; --surface-3: #22211e;\n  --surface-4: #292824; --surface-5: #302e2a; --surface-6: #373531;\n  --radius-xs: 8px; --radius-sm: 12px; --radius-md: 16px;\n  --radius-lg: 20px; --radius-xl: 24px; --radius-full: 999px;\n  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;\n  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-12: 48px;\n  --space-16: 64px; --space-20: 80px; --space-26: 104px;\n  --motion-fast: 120ms; --motion-moderate: 180ms; --motion-slow: 240ms;\n  --ease-out: cubic-bezier(.23,1,.32,1);\n  --font-body: \"Inter Variable\", Inter, system-ui, \"PingFang SC\", \"Microsoft YaHei\", sans-serif;\n}\n```\n\n#### 关键组件实现要点\n\n```text\n主按钮:        bg var(--color-action-primary); color var(--color-text-on-primary);\n               border-radius var(--radius-full); height 36px; padding 8px 16px;\n               gap 6px; font 14px/500; transition background var(--motion-fast) var(--ease-out)\n主按钮 hover:  background var(--color-action-hover)\n主按钮 active: background var(--color-action-active); transform scale(.98)\n主按钮 focus:  box-shadow 0 0 0 2px var(--color-focus-ring), 0 0 0 4px var(--color-bg-base)\n次级按钮:      background var(--surface-3); color var(--color-text-primary)\n                hover → surface-4; active → surface-5\n\nHeader 滚动:  backdrop-filter blur(20px); background color-mix(in srgb, #090908 80%, transparent)\n工具栏按钮:   backdrop-filter blur(12px); background color-mix(in srgb, var(--surface-3) 36%, transparent)\n\n容器:         width min(1120px, calc(100% - 40px)); margin-inline auto\nSection:      padding-block var(--space-16) / var(--space-20)\n瀑布流:       grid-template-columns repeat(6, minmax(0,1fr)); gap 1px;\n               @media ≤1439px repeat(5); @media ≤1139px repeat(4)\n```\n\n#### Tailwind 映射建议\n\n```text\ntheme.extend:\n  colors: { primary:#d2a45d, base:#090908, card:#151412, foreground:#f2eee6,\n            muted:#a7a098, border:{DEFAULT:'#f2eee61a',input:'#f2eee626'}, ring:'#d8af6b' }\n  borderRadius: { xs:8, sm:12, md:16, lg:20, xl:24, full:'999px' }\n  spacing: 使用 4px 基数（默认即可）\n  transitionDuration: { fast:'120ms', moderate:'180ms', slow:'240ms' }\n  fontFamily: { body:['Inter Variable','PingFang SC','Microsoft YaHei','sans-serif'] }\n```\n\n### 4.6 Component Playground（控制项设计）\n\n```text\nButton Playground:\n  Variant: [Primary | Secondary | Ghost]\n  Size: [S 32 | M 36 | L 40]\n  State: [Default | Hover | Pressed | Focused | Disabled]\n  Label: [text]\n  LeadingIcon: [on/off]\n  TrailingIcon: [on/off]\n  Width: [Hug | Fill]\n  Language: [中文 | EN]\n\nQuickTool Playground:\n  IconColor: [7 色]\n  Label: [text]\n  State: [Default | Hover | Pressed]\n  Columns: [7]\n\nTrigger Playground:\n  Variant: [Mode | Model | Ratio]\n  Value: [text]\n  Open: [closed | open]\n\nDialog Playground:\n  Variant: [Login | Generic]\n  Size: [Desktop 974 | Mobile full]\n  ShowCover: [on/off]\n```\n\n### 4.7 Stress Test（极限测试结论）\n\n| 用例 | 结果 | 说明 |\n|---|---|---|\n| 按钮短文本/长文本 | Pass | Hug 宽度，单行；极长文本建议 ellipsis |\n| 按钮无/单/双图标 | Pass | 前后槽位布尔控制 |\n| 中文/英文 | Pass | 双语言同构已验证 |\n| German/Thai/Arabic | Risk | 未采样；阿拉伯语需 RTL 镜像（站点无 RTL 证据） |\n| 输入超长（>1200 字符） | Pass | maxlength 硬限制 |\n| 输入窄宽/宽宽 | Pass | Fill 100% |\n| 禁用态 | Pass | opacity-50 + pointer-events-none |\n| 移动端触控 | Pass | <560px 按钮 40px |\n| 本地化文本溢出 | Risk | 工具名英文较长时 9 列卡片可能换行截断（feature-copy strong 无 wrap 处理） |\n\n### 4.8 QA Checklist\n\n| 项 | 状态 |\n|---|---|\n| Token 覆盖 | 基础色/间距/圆角/动效已全覆盖；工具图标 13 色与徽标色待入 token |\n| 无 Token 数值 | tools-showcase 40+ 硬编码值（治理中） |\n| Variant 完整 | Button/Card/Trigger/Dialog 均收敛 |\n| State 完整 | Loading/Error 多处 Not Observed（Toast error 除外） |\n| Property 复杂度 | 适中，无过度参数化 |\n| 统一 Grid | 内容列 1120/1200px，工具网格统一 14px column gap |\n| Auto Layout 可实现 | 全部组件已按 Figma Auto Layout 规格输出 |\n| 响应式破版风险 | 瀑布流 ≤959px 横滚为主动设计；9 列工具卡建议移动端改 2 列横滚 |\n| 本地化溢出 | 英文工具名在窄卡有截断风险（Medium） |\n| 对比度 | 主色 #d2a45d on #17130d 达标；muted #a7a098 on #090908 ≈ 7:1（达标） |\n| 焦点 | focus-visible ring 金双环齐全 |\n| 命中面积 | 桌面 36px（边界值）、移动 40px（达标） |\n| 重复组件 | 工具卡 Quick/Feature 结构相似（建议合并为 Card 变体：Variant=quick/feature） |\n| 历史/一次性 | pxn-panel 浅色死代码、duration-80 一次性 |\n\n---\n\n## Design DNA — 10 条核心规则\n\n```text\n01 Color     暖黑 #090908 为底、暖白 #f2eee6 为文、沙金 #d2a45d 为唯一行动色；\n             层级靠 8 级表面阶梯（#151412→#464440）而非阴影堆叠。\n\n02 Typography 正文 14px/400；标题 500-650 可变字重 + 负字距（≥20px 起）；\n             眉题一律 12px 金色大写 + 0.08-0.14em 字距；数字一律 tabular-nums。\n\n03 Spacing   严格 4pt 网格；Section 垂直留白 64/80/104px；\n             组件 padding 8-30px；网格 gap 12/14/20px。\n\n04 Radius    胶囊（999px）给触发控件；20px 给按钮卡片；24px 给大卡弹窗；\n             12px 给小元素；收敛体系 radius-xs/sm/md/lg/xl/full。\n\n05 Layout    内容列 min(1120px, 100%-40px)；Section 居中出血可控；\n             瀑布流 6→5→4 列 1px 无缝；Header sticky 64px。\n\n06 Component 一切控件为胶囊或 12-24px 圆角卡；主 CTA 全站唯一金色；\n             卡片 hover = 表面 +1 档 + 金描边 + 阴影升一档。\n\n07 Interaction hover 用色变+表面升档；按下 scale .97-.98；\n             焦点金双环；滚动 header 毛玻璃 blur20。\n\n08 Motion    全站 ≤240ms（120/180/240）；ease-out(.23,1,.32,1)；\n             尊重 prefers-reduced-motion。\n\n09 Content   命令式文案（生成/登录/复刻）；技术理性语气；作品即内容。\n\n10 Brand     沙金+暖黑+暖白三位一体；无插画无摄影，全 AI 作品展示；\n             双语言同构；工具密度高而克制。\n```\n\n> 一个设计师只读这 10 条规则，即可设计出视觉上属于 Seedance AI 的新页面。\n\n---\n\n## Reconstruction Sheet（复刻参数总表）\n\n| 项 | 值 |\n|---|---|\n| Canvas | 1440×900（参考）/ 1280 采样 |\n| Max Width | 内容 1200px / 工具区 1120px / Footer 1440px |\n| Grid | 自由栅格 + 出血区；工具区 7/9 列 |\n| Columns | 内容单列；瀑布流 6→5→4 |\n| Gutter | 工具网格 14px（列）/ 20px（行） |\n| Page Margin | 20px（`100%-40px`）/ 16px（移动） |\n| Breakpoints | 640/768/1024/1280/1536 + 1439/1139/959/899/820/760/639/560 |\n| Color BG | #090908 |\n| Color Text | #f2eee6 / #a7a098 |\n| Color Primary | #d2a45d（hover #e0b972 / active #b98743 / on #17130d） |\n| Color Border | #f2eee61a / #f2eee626 |\n| Color Ring | #d8af6b |\n| Surface | #151412→#464440 ×8 |\n| Typography | Inter Variable；14px 基准；48/40/32/26/21/20/18/16 标题阶梯 |\n| Spacing | 4pt 网格：4/8/12/16/20/24/32/48/64/80/104 |\n| Radius | 8/12/16/20/24/999 |\n| Border | 1px；全站统一 |\n| Shadow | 层叠体系 elevation 0-6 |\n| Button | 金胶囊 36px（移动 40），14px/500，on #17130d |\n| Input | 透明底 + 15% 暖白描边，14px，行高 24px |\n| Card | surface-1/3，radius 17→16/24，1px 描边 |\n| Modal | 974×600（登录两列 460+1fr），#101010，24px 圆角，overlay blur16 |\n| Navigation | 36px 高，12px 圆角，hover 6% 覆盖；sticky+毛玻璃 |\n| Icon | 线性 stroke 1.8；12/16/20/24px；mask 双变量着色 |\n| Motion | 120/180/240ms；ease-out(.23,1,.32,1) |\n| 语言 | 中文 / English（同构）；RTL 未支持 |\n```\n\n---\n\n## 证据附录\n\n### Appendix A — 数据源清单\n\n| 源 | 说明 |\n|---|---|\n| `index.html`（123,894 B） | 首页 DOM（中文） |\n| `login.html`（1,409 B） | 登录页 DOM（JS 渲染壳） |\n| `assets_index-BRuwlIWf.css`（112,786 B） | 主样式（token/组件/响应式） |\n| `assets_pixpix-tools-showcase-20260814-v3.css`（19,790 B） | 工具区/延伸区块样式 |\n| `assets_pixpix-nav-hover-20260814.css`（5,781 B） | 导航 hover/下拉面板 |\n| `static_seedance_home.css`（2,022 B） | Toast/Menu/结果卡/上传预览 |\n| `assets_pixpix-nav-layout-compact-20260814.css` / `video-edit-hover` / `queue-progress` | 布局与进度样式 |\n| 浏览器采样 7 组截图 | SHOT-001~007（见 1.1） |\n\n### Appendix B — 观测与推断分类声明\n\n- **Observed**：1.2-1.8 节全部原始值（DOM/CSS 实测）\n- **Inferred**：字体回退推断、断点行为推断（基于 media query 选择器集合）、工具图标着色机制（mask 变量为 CSS 实测）\n- **Recommended**：阶段 3 全部 Governed 值（如 radius 17→16、金色三值合并）\n- **Unknown**：Loading/Error 组件完整状态（Not Observed）；German/Thai/Arabic 表现；RTL 能力；浅色主题实际渲染效果\n\n### Appendix C — 置信度总表\n\n| 结论 | Confidence |\n|---|---|\n| 深色为唯一启用主题 | High |\n| 4pt 间距网格 | High |\n| 沙金唯一主行动色 | High |\n| 主按钮实为 999px 胶囊 | High（计算样式裁决） |\n| 瀑布流 6→5→4 列断点 | High |\n| 工具卡圆角 17→16 收敛 | Medium（治理建议） |\n| 金色装饰值合并 | Medium（治理建议） |\n| 移动端 40px 触控 | High（media 实测） |\n\n---\n\n*报告结束。生成方式：浏览器实景采样 + DOM/CSS 源码级参数提取；所有数值可溯源至附录 A 数据源。*\n\n---\n\n## Appendix D — 全量组件生产卡速查表\n\n> 每个核心组件按 Part 17 Schema 提取关键参数（Anatomy 结构树同 BTN-001 范式）。标注 \"Not Observed\" 表示页面无证据，禁止补全。\n\n### CARD-001 快捷工具卡（Quick Tool）\n\n```text\nID: CARD-001   Name: Quick Tool Card   Category: Data Display\nAnatomy: Container(V) ├─ Icon Box(58×58, radius 16, surface-3, 1px 描边, shadow 0 6px 18px) └─ Label(14px/600)\nWidth: Hug（网格 7 列均分）   Height: Hug（icon 58 + gap 10 + label）\nPadding: 0   Gap: 10px（icon-label）   Align: center（列方向）\nColor: icon=工具专属色(mask 双变量), label=#eee→foreground   Radius: 16px\nStates: Default / Hover(transform:none, color 变亮) / Pressed(scale .97) / Active(scale .97)\nProperties: IconColor(7 色), Label(string), Link(url)   Tokens: surface-3, radius-md, body-strong\nResponsive: 7 列→移动端横滚（scrollbar 隐藏）\n```\n\n### CARD-002 功能工具卡（Feature Tool）\n\n```text\nID: CARD-002   Name: Feature Tool Card   Category: Data Display\nAnatomy: Container(H) ├─ Image(192×144, radius 12, bg #181715, cover) └─ Copy(V) ├─ Title(14px/600/22px) └─ small(隐藏)\nWidth: Hug（9 列横滚容器内）   Height: Hug   Padding: 7px   Gap: 12px\nColor: card=#22211e(surface-3), border=#ffffff1a   Radius: 16px（17 收敛）\nShadow: 0 6px 18px rgba(0,0,0,.24)；hover 0 10px 24px rgba(0,0,0,.3)\nStates: Default / Hover(border rgba(210,177,111,.32))   Properties: Image(url), Title(string)\nResponsive: 桌面 9 列横滚（scroll-shell + 44px 圆形滚动按钮）\n```\n\n### CARD-003 Process 卡\n\n```text\nID: CARD-003   Name: Process Card（流程步骤）   Category: Content\nAnatomy: Container(V) ├─ Top(H): 步骤编号(金色 12px/750/.08em) + 渐变线 └─ Preview(150px 高, 装饰) └─ h3(20px/650/-.02em) └─ p(14px/1.65 #918f8a)\nWidth: Fill（3 列网格）   Height: Hug   Padding: 24px   Gap: 10-20px\nColor: bg=linear-gradient(145deg,#1b1a18,#131312), border=#ffffff17   Radius: 24px\nShadow: 0 20px 54px rgba(0,0,0,.16)   Tokens: surface-2/3, radius-xl, heading-md\nResponsive: 3 列→移动 1 列（≤899 推断）\n```\n\n### CARD-004 Recipe 卡\n\n```text\nID: CARD-004   Name: Recipe Card（配方案例）   Category: Content\nAnatomy: Container(grid 42%/58%) ├─ Image(滤镜 saturate.82 contrast1.04 + 渐变遮罩 + 顶部标签 pill) └─ Copy: strong(金色 10px uppercase .08em) + h3(21px/650) + tags(6px gap pill) + p(12px/1.65)\nWidth: Fill（2 列网格）   Height: Min 252px   Radius: 24px   border #ffffff17\nTokens: radius-xl, heading-lg, caption   States: Hover 未定义（Not Observed）\n```\n\n### CARD-005 Capability 卡\n\n```text\nID: CARD-005   Name: Capability Card（能力展示）   Category: Content\nAnatomy: Container(V) ├─ meta(金色标签+线) ├─ h3(26px/600/-.03em) ├─ p(14px/1.7 max-470) └─ tags(pill 11px 6-10px padding)\nWidth: Fill（2 列网格）   Height: Min 310px   Padding: 30px   Radius: 24px\nColor: bg=radial-gradient(circle at 88% 8%, rgba(200,167,106,.13)) + 金色同心圆装饰(210px border circle)\nShadow: 无（装饰圆代替阴影）   Tokens: radius-xl, heading-xl\n```\n\n### CARD-006 Benefit 卡\n\n```text\nID: CARD-006   Name: Benefit Card（优势点）   Category: Content\nAnatomy: Container(V) ├─ span(金色 11px/750/.08em) ├─ h3(18px/600/-.02em) └─ p(13px/1.65 #918f89)\nWidth: Fill（4 列网格）   Height: Min 218px   Padding: 24px   Gap: 10px   Radius: 24px\nBorder: 顶边金色 rgba(200,167,106,.5)，其余 #ffffff12   Tokens: radius-xl, heading-sm\n```\n\n### NAV-001/002/003 导航体系\n\n```text\nNAV-001 NavItem: H, Hug, 36px 高, padding 0 11px, gap 7px, radius 12px, 14px/600\n  Default 透明 / Hover #f2eee60f→rgba(255,255,255,.13) / Focus ring\nNAV-002 胶囊工具组(commerce): padding 0 2px, border #ffffff38, radius 999px, bg rgba(255,255,255,.08)\n  内部项继承 999px；hover 展开 DropdownPanel\nNAV-003 DropdownPanel: absolute top calc(100%+8px) left 50%, width max-content, padding 16px,\n  radius 18px, bg popover #211f1c, border #e9e9e7(浅色残留,治理 Deprecate), shadow 0 12px 35px\n  opacity/transform .14s；模型面板 590px 2 列 grid, gap 3px 16px；model-item: 44px logo radius 8px bg #f3f3f1(浅色残留) → 深色实际 #22211e, name 14px/500, desc 11px #888\n```\n\n### HDR-001/002/003 Header 体系\n\n```text\nHDR-001 Header: sticky top0 z40, 默认透明, 滚动后 bg #090908cc + blur(20px), 过渡 .16s\n  Inner: 64px 高, padding 12px 24px, space-between；移动 56px/10px 12px\nHDR-002 积分胶囊: min-h 32px, border #ffffff1f, radius 999px, padding 0 10px, gap 10px,\n  14px, tabular-nums；子图标 12px\nHDR-003 语言切换: 纯文本按钮；移动隐藏（.language-switch display:none @≤639）\n奖励按钮: 36px 高 pill, bg surface-3 36% + blur(12px), hover surface-4 68%\n账号按钮: 36px 圆, 首字母 12px/600；Promo 按钮(登录态 头像样式)\n```\n\n### INP-002 单行输入（登录表单）\n\n```text\nID: INP-002   Name: Text Input   Category: Input\nAnatomy: Container(V) └─ Input(透明底)\nWidth: 约 271px（登录卡内 Fill）   Height: 约 50px（截图实测 436-486px 视口）\nPadding: 8px 12px   Typography: 14px   Color: text #f2eee6, placeholder muted\nBorder: 1px #f2eee626（input token）   Radius: 容器 20px（推断）\nStates: Default / Focus(ring 金) / Error(Not Observed)   Properties: Type(email|password), Placeholder, Required\nTokens: color.border.strong, color.text.secondary(placeholder)\n```\n\n### FDB-001/002/003/004 反馈体系\n\n```text\nFDB-001 Toast: fixed right 24 top 84, max-w 420, padding 14px 18px, radius 16px,\n  bg #171717, border #343434, shadow 0 16px 44px #0008, 14px/500/1.5\n  Variant: default / error(border #7d342f) / success(border #2f7150)\nFDB-002 Menu: fixed z9999, min-w 260, max-h 420(overflow auto), padding 8px,\n  radius 18px, bg #171614, border #343434, shadow 0 20px 70px #000a\n  item: padding 11px 13px, radius 12px, hover/active bg #403a2d\nFDB-003 Dialog(Login): overlay blur(16px)+rgba(0,0,0,.24)；\n  面板 min(974px,100vw-32px) × min(600px,100vh-32px), padding 8px, radius 24px, bg #101010\n  两列 grid 460px+1fr；cover 图 radius 16px；form padding 40px；关闭钮 16px 右上 bg #ffffff0f\n  ≤820px: 单列布局\nFDB-004 FAQ: 容器 min(720px,100%) 居中, 分隔线 #292929；\n  按钮 padding 18px 16px, 问题 16px/500/24px；展开区 [role=region] 内部\n```\n\n### TILE-001 灵感图块\n\n```text\nID: TILE-001   Name: Inspiration Tile   Category: Data Display\nAnatomy: Link(Fill) └─ Image(cover)\nWidth: Fill（瀑布流列内）   Height: 随图 1:1.8-2.0   Padding: 0   Radius: 0（1px 间隙无缝）\nColor: bg surface-1（占位）   States: Default / Hover(金描边推断, Not Observed 全量)\nProperties: Image(url), Link(url)   Responsive: 6→5→4 列\n```\n\n### SEC-001 Section 标题\n\n```text\nID: SEC-001   Name: Section Heading   Category: Content\nAnatomy: Container(V) ├─ Kicker(金色 12px/700 uppercase .14em) └─ h2 └─ p(muted)\nWidth: Max 720px（extra-heading）/ 左对齐变体 split   Align: center（默认）\nGap: kicker 下 14px；标题下 48px（至网格）   Tokens: label, muted-foreground\n```\n\n### BTN-002/003/004/005 按钮家族\n\n```text\nBTN-002 Secondary: bg surface-3, text foreground, hover surface-4, active surface-5, 同 pill/36px/14px\nBTN-003 Ghost/Text: bg transparent, text foreground, hover bg-hover(#f2eee60f)\nBTN-004 Icon Button: 36×36 圆, bg surface-3 36%+blur12, hover surface-4, 头像场景首字母\nBTN-005 Promo: pill, 浅色面 #f2f0eb 文字 #151412（PixPix/PixTV 生成同款）；\n  hover #fff + translateY(-2px)；含箭头 span 16px\n```\n";
+window.DSA_NEIGH={"prev":{"id":"X-035","title":"MiniMax H3"},"next":{"id":"X-037","title":"vidIQ"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

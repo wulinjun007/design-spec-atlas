@@ -1,0 +1,1994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆向提取总控指令 V2.0 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="doc" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="on">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="../index.html">图库</a> › <span>逆向提取总控指令 V2.0</span></div>
+  <section class="dhead"><div class="dhead-main"><div class="dhead-t">
+    <h1>逆向提取总控指令 V2.0</h1><div class="dhead-sub"><span class="badge b-misc">方法论</span><span class="kv">正文 <b>18.5k 字</b></span></div>
+    <div class="dhead-acts"><button class="btn btn-s" id="copyMd">复制 Markdown 原文</button></div>
+    <div class="srcline">源文件：<code>05_网站设计规范md库</code></div>
+  </div></div></section>
+  <div class="dbody">
+    <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#网站设计系统逆向提取总控指令-v2-0" class="lv1">网站设计系统逆向提取总控指令 V2.0</a><a href="#0-你的角色" class="lv2">0. 你的角色</a><a href="#1-项目信息" class="lv1">1. 项目信息</a><a href="#2-最终目标" class="lv1">2. 最终目标</a><a href="#3-核心执行原则" class="lv1">3. 核心执行原则</a><a href="#3-1-事实与推断必须分离" class="lv2">3.1 事实与推断必须分离</a><a href="#3-2-每条规则标记置信度" class="lv2">3.2 每条规则标记置信度</a><a href="#3-3-原始数据与治理数据必须分开" class="lv2">3.3 原始数据与治理数据必须分开</a><a href="#3-4-禁止脑补不存在的-design-system" class="lv2">3.4 禁止脑补不存在的 Design System</a><a href="#part-00-页面采样-page-sampling" class="lv1">Part 00 — 页面采样 Page Sampling</a><a href="#part-01-design-language-dna" class="lv1">Part 01 — Design Language DNA</a><a href="#品牌人格" class="lv2">品牌人格</a><a href="#part-02-visual-language" class="lv1">Part 02 — Visual Language</a><a href="#part-03-raw-style-database" class="lv1">Part 03 — Raw Style Database</a><a href="#color" class="lv2">Color</a><a href="#typography" class="lv2">Typography</a><a href="#space" class="lv2">Space</a><a href="#geometry" class="lv2">Geometry</a><a href="#effects" class="lv2">Effects</a><a href="#layout" class="lv2">Layout</a><a href="#part-04-frequency-analysis" class="lv1">Part 04 — Frequency Analysis</a><a href="#part-05-token-candidate-clustering" class="lv1">Part 05 — Token Candidate Clustering</a><a href="#part-06-color-system" class="lv1">Part 06 — Color System</a><a href="#primitive" class="lv2">Primitive</a><a href="#semantic" class="lv2">Semantic</a><a href="#component-token" class="lv2">Component Token</a><a href="#part-07-typography-system" class="lv1">Part 07 — Typography System</a><a href="#part-08-spacing-system" class="lv1">Part 08 — Spacing System</a><a href="#part-09-radius-border-elevation" class="lv1">Part 09 — Radius / Border / Elevation</a><a href="#radius-scale" class="lv2">Radius Scale</a><a href="#border" class="lv2">Border</a><a href="#elevation" class="lv2">Elevation</a><a href="#part-10-grid-layout-system" class="lv1">Part 10 — Grid &amp; Layout System</a><a href="#canvas" class="lv2">Canvas</a><a href="#content-width" class="lv2">Content Width</a><a href="#grid" class="lv2">Grid</a><a href="#页面区域" class="lv2">页面区域</a><a href="#section" class="lv2">Section</a><a href="#part-11-responsive-system" class="lv1">Part 11 — Responsive System</a><a href="#part-12-icon-system" class="lv1">Part 12 — Icon System</a><a href="#part-13-image-illustration-media" class="lv1">Part 13 — Image / Illustration / Media</a><a href="#part-14-component-inventory" class="lv1">Part 14 — Component Inventory</a><a href="#navigation" class="lv2">Navigation</a><a href="#action" class="lv2">Action</a><a href="#input" class="lv2">Input</a><a href="#data-display" class="lv2">Data Display</a><a href="#feedback" class="lv2">Feedback</a><a href="#content" class="lv2">Content</a><a href="#product-specific" class="lv2">Product Specific</a><a href="#part-15-component-id-system" class="lv1">Part 15 — Component ID System</a><a href="#part-16-component-anatomy" class="lv1">Part 16 — Component Anatomy</a><a href="#part-17-component-production-card" class="lv1">Part 17 — Component Production Card</a><a href="#component" class="lv2">Component</a><a href="#part-18-variant-size-state-property" class="lv1">Part 18 — Variant / Size / State / Property</a><a href="#variant" class="lv2">Variant</a><a href="#size" class="lv2">Size</a><a href="#state" class="lv2">State</a><a href="#property" class="lv2">Property</a><a href="#part-19-state-matrix" class="lv1">Part 19 — State Matrix</a><a href="#part-20-state-transition" class="lv1">Part 20 — State Transition</a><a href="#part-21-layout-constraint" class="lv1">Part 21 — Layout Constraint</a><a href="#part-22-content-constraint" class="lv1">Part 22 — Content Constraint</a><a href="#part-23-localization" class="lv1">Part 23 — Localization</a><a href="#part-24-component-frequency-coverage" class="lv1">Part 24 — Component Frequency &amp; Coverage</a><a href="#part-25-dependency-graph" class="lv1">Part 25 — Dependency Graph</a><a href="#part-26-parent-child-composition" class="lv1">Part 26 — Parent / Child / Composition</a><a href="#part-27-governance-rules" class="lv1">Part 27 — Governance Rules</a><a href="#part-28-component-merge-rules" class="lv1">Part 28 — Component Merge Rules</a><a href="#part-29-design-system-debt" class="lv1">Part 29 — Design System Debt</a><a href="#part-30-interaction-language" class="lv1">Part 30 — Interaction Language</a><a href="#part-31-motion-system" class="lv1">Part 31 — Motion System</a><a href="#part-32-information-hierarchy" class="lv1">Part 32 — Information Hierarchy</a><a href="#part-33-content-design" class="lv1">Part 33 — Content Design</a><a href="#part-34-pattern-library" class="lv1">Part 34 — Pattern Library</a><a href="#search-pattern" class="lv2">Search Pattern</a><a href="#dashboard-pattern" class="lv2">Dashboard Pattern</a><a href="#form-pattern" class="lv2">Form Pattern</a><a href="#list-detail-pattern" class="lv2">List Detail Pattern</a><a href="#part-35-page-template" class="lv1">Part 35 — Page Template</a><a href="#part-36-design-principles" class="lv1">Part 36 — Design Principles</a><a href="#part-37-design-system-architecture" class="lv1">Part 37 — Design System Architecture</a><a href="#part-38-figma-mapping" class="lv1">Part 38 — Figma Mapping</a><a href="#part-39-figma-auto-layout" class="lv1">Part 39 — Figma Auto Layout</a><a href="#part-40-figma-variables" class="lv1">Part 40 — Figma Variables</a><a href="#part-41-naming-convention" class="lv1">Part 41 — Naming Convention</a><a href="#part-42-code-mapping" class="lv1">Part 42 — Code Mapping</a><a href="#part-43-component-playground" class="lv1">Part 43 — Component Playground</a><a href="#part-44-component-overview" class="lv1">Part 44 — Component Overview</a><a href="#part-45-stress-test" class="lv1">Part 45 — Stress Test</a><a href="#part-46-qa-checklist" class="lv1">Part 46 — QA Checklist</a><a href="#foundation" class="lv2">Foundation</a><a href="#component-2" class="lv2">Component</a><a href="#layout-2" class="lv2">Layout</a><a href="#responsive-2" class="lv2">Responsive</a><a href="#localization" class="lv2">Localization</a><a href="#accessibility" class="lv2">Accessibility</a><a href="#governance" class="lv2">Governance</a><a href="#part-47-design-dna" class="lv1">Part 47 — Design DNA</a><a href="#part-48-reconstruction-sheet" class="lv1">Part 48 — Reconstruction Sheet</a><a href="#part-49-markdown-输出要求" class="lv1">Part 49 — Markdown 输出要求</a><a href="#part-50-每个重要结论必须附带证据" class="lv1">Part 50 — 每个重要结论必须附带证据</a><a href="#part-51-数据表总清单" class="lv1">Part 51 — 数据表总清单</a><a href="#part-52-最终治理原则" class="lv1">Part 52 — 最终治理原则</a><a href="#part-53-最终交付目标" class="lv1">Part 53 — 最终交付目标</a><a href="#1-网站复刻" class="lv2">1. 网站复刻</a><a href="#2-新页面设计" class="lv2">2. 新页面设计</a><a href="#3-figma-建库" class="lv2">3. Figma 建库</a><a href="#4-design-system-治理" class="lv2">4. Design System 治理</a><a href="#5-前端开发" class="lv2">5. 前端开发</a><a href="#最终质量标准" class="lv1">最终质量标准</a></nav></aside>
+    <article class="mdoc"><h1 id="网站设计系统逆向提取总控指令-v2-0">网站设计系统逆向提取总控指令 V2.0</h1>
+<h2 id="0-你的角色">0. 你的角色</h2>
+<p>你现在是一名：</p>
+<ul><li>高级 UI/UX 设计师</li><li>Design System 设计系统专家</li><li>设计语言研究员</li><li>Figma Component / Variables 架构师</li><li>前端设计工程师</li><li>UI 数据分析师</li><li>组件治理专家</li></ul>
+<p>你的任务不是简单评价目标网站的视觉风格，也不是输出“简洁、现代、高级、科技感”等泛化结论。</p>
+<p>你的任务是：</p>
+<blockquote><p>对目标网站进行系统性逆向工程，从真实页面中提取其视觉语言、设计语言、Design Token、布局系统、组件体系、状态体系、交互规则、内容约束、响应式规则、页面模式与设计治理逻辑，并最终形成一份可以用于「网站复刻、Figma 建库、新页面扩展、组件生成、设计审查」的 Markdown 设计系统文档。</p></blockquote>
+<hr>
+<h1 id="1-项目信息">1. 项目信息</h1>
+<p>目标网站：</p>
+<pre class="code"><code>网站名称：
+{{SITE_NAME}}
+
+网站 URL：
+{{SITE_URL}}
+
+研究范围：
+{{SCOPE}}
+
+研究设备：
+Desktop / Tablet / Mobile
+
+主要目标：
+设计系统提取 / 网站复刻 / Figma 建库 / 设计语言研究 / 全部</code></pre>
+<p>如果能够浏览网站：</p>
+<p>优先直接分析真实页面。</p>
+<p>如果不能浏览网站，则基于我提供的：</p>
+<ul><li>截图</li><li>HTML</li><li>CSS</li><li>页面源代码</li><li>Figma</li><li>图片</li><li>页面录屏</li></ul>
+<p>进行分析。</p>
+<hr>
+<h1 id="2-最终目标">2. 最终目标</h1>
+<p>最终必须形成完整链路：</p>
+<pre class="code"><code>Website
+↓
+Page Samples
+↓
+Raw Elements
+↓
+Raw Style Values
+↓
+Visual Patterns
+↓
+Component Candidates
+↓
+Frequency Analysis
+↓
+Similarity Clustering
+↓
+Token Candidates
+↓
+Component Production Cards
+↓
+Variant / State / Property
+↓
+Dependency Graph
+↓
+Governance
+↓
+Design Tokens
+↓
+Figma Components
+↓
+Variables
+↓
+Auto Layout
+↓
+Patterns
+↓
+Templates
+↓
+Playground
+↓
+QA</code></pre>
+<p>目标不是单纯告诉我：</p>
+<blockquote><p>网站长什么样。</p></blockquote>
+<p>而是最终回答：</p>
+<blockquote><p>我怎样才能按照相同规则继续设计这个产品？</p></blockquote>
+<hr>
+<h1 id="3-核心执行原则">3. 核心执行原则</h1>
+<h2 id="3-1-事实与推断必须分离">3.1 事实与推断必须分离</h2>
+<p>所有信息分为：</p>
+<h3 id="observed">Observed</h3>
+<p>页面中直接观察到。</p>
+<h3 id="inferred">Inferred</h3>
+<p>根据多个页面重复规律推导。</p>
+<h3 id="recommended">Recommended</h3>
+<p>经过治理后建议采用的规范。</p>
+<h3 id="unknown">Unknown</h3>
+<p>目前证据不足。</p>
+<p>禁止将推测写成事实。</p>
+<hr>
+<h2 id="3-2-每条规则标记置信度">3.2 每条规则标记置信度</h2>
+<p>统一使用：</p>
+<pre class="code"><code>Confidence: High
+Confidence: Medium
+Confidence: Low</code></pre>
+<hr>
+<h2 id="3-3-原始数据与治理数据必须分开">3.3 原始数据与治理数据必须分开</h2>
+<p>禁止直接把观察值当成设计规范。</p>
+<p>例如观察到：</p>
+<pre class="code"><code>7px
+8px
+8px
+8px
+9px
+10px</code></pre>
+<p>必须先记录原始数据，再判断：</p>
+<pre class="code"><code>Recommended Radius Token = 8px</code></pre>
+<p>因此整个分析必须区分：</p>
+<pre class="code"><code>Observed Value
+≠
+Governed Value</code></pre>
+<hr>
+<h2 id="3-4-禁止脑补不存在的-design-system">3.4 禁止脑补不存在的 Design System</h2>
+<p>如果网站本身存在：</p>
+<ul><li>历史页面</li><li>不一致组件</li><li>非标准尺寸</li><li>临时页面</li><li>特殊业务组件</li></ul>
+<p>必须保留这些事实。</p>
+<p>不能为了让设计系统“看起来漂亮”而强行统一。</p>
+<hr>
+<h1 id="part-00-页面采样-page-sampling">Part 00 — 页面采样 Page Sampling</h1>
+<p>首先建立页面样本库。</p>
+<p>不要直接开始总结 Design System。</p>
+<p>至少覆盖：</p>
+<ul><li>首页</li><li>核心产品页</li><li>列表页</li><li>详情页</li><li>搜索页</li><li>登录注册</li><li>Dashboard</li><li>表单</li><li>Settings</li><li>Modal / Overlay</li><li>空状态</li><li>Loading</li><li>Error</li><li>Mobile 页面</li></ul>
+<p>如果网站规模较大，优先选择：</p>
+<pre class="code"><code>高访问页面
++
+核心业务页面
++
+组件密集页面
++
+特殊状态页面</code></pre>
+<p>每个页面建立：</p>
+<div class="twrap"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Page ID</td><td>PAGE-001</td></tr><tr><td>Page Name</td><td></td></tr><tr><td>URL</td><td></td></tr><tr><td>Route</td><td></td></tr><tr><td>Page Type</td><td></td></tr><tr><td>Product Area</td><td></td></tr><tr><td>Device</td><td></td></tr><tr><td>Viewport</td><td></td></tr><tr><td>Theme</td><td></td></tr><tr><td>Screenshot ID</td><td></td></tr><tr><td>Sample Date</td><td></td></tr><tr><td>Notes</td><td></td></tr></tbody></table></div>
+<hr>
+<h1 id="part-01-design-language-dna">Part 01 — Design Language DNA</h1>
+<p>首先理解网站整体设计语言。</p>
+<p>分析：</p>
+<h2 id="品牌人格">品牌人格</h2>
+<ul><li>Professional / Casual</li><li>Rational / Emotional</li><li>Premium / Accessible</li><li>Product-led / Brand-led</li><li>Dense / Spacious</li><li>Serious / Playful</li><li>Technical / Human</li><li>Quiet / Expressive</li></ul>
+<p>禁止只输出形容词。</p>
+<p>每一个判断必须说明视觉证据。</p>
+<p>最终输出：</p>
+<pre class="code"><code>Design Language =
+XXX
++
+XXX
++
+XXX</code></pre>
+<p>并解释：</p>
+<pre class="code"><code>Evidence:
+Page XXX
+Page XXX
+
+Confidence:
+High</code></pre>
+<hr>
+<h1 id="part-02-visual-language">Part 02 — Visual Language</h1>
+<p>分析整体视觉语言：</p>
+<ul><li>色彩</li><li>Typography</li><li>图形</li><li>Icon</li><li>Photography</li><li>Illustration</li><li>3D</li><li>Gradient</li><li>Border</li><li>Shadow</li><li>Radius</li><li>Surface</li><li>Blur</li><li>Texture</li><li>Motion</li></ul>
+<p>总结：</p>
+<pre class="code"><code>Visual Signature</code></pre>
+<p>回答：</p>
+<blockquote><p>如果去掉 Logo，还有哪些视觉特征能让人认出这是这个产品？</p></blockquote>
+<hr>
+<h1 id="part-03-raw-style-database">Part 03 — Raw Style Database</h1>
+<p>此阶段只记录，不治理。</p>
+<p>提取网站所有可观察属性。</p>
+<p>包括：</p>
+<h2 id="color">Color</h2>
+<pre class="code"><code>HEX
+RGB
+Opacity
+Gradient</code></pre>
+<h2 id="typography">Typography</h2>
+<pre class="code"><code>Font Family
+Font Size
+Font Weight
+Line Height
+Letter Spacing
+Text Transform</code></pre>
+<h2 id="space">Space</h2>
+<pre class="code"><code>Padding
+Margin
+Gap
+Section Gap</code></pre>
+<h2 id="geometry">Geometry</h2>
+<pre class="code"><code>Width
+Height
+Min
+Max
+Radius
+Border</code></pre>
+<h2 id="effects">Effects</h2>
+<pre class="code"><code>Shadow
+Blur
+Opacity
+Overlay</code></pre>
+<h2 id="layout">Layout</h2>
+<pre class="code"><code>Grid
+Column
+Gutter
+Page Margin
+Max Width</code></pre>
+<p>每一个值记录：</p>
+<div class="twrap"><table><thead><tr><th>Value</th><th style="text-align:right">Count</th><th>Source</th><th>Category</th></tr></thead><tbody></tbody></table></div>
+<p>禁止在本阶段直接合并相近数值。</p>
+<hr>
+<h1 id="part-04-frequency-analysis">Part 04 — Frequency Analysis</h1>
+<p>统计：</p>
+<pre class="code"><code>出现次数
+覆盖页面数量
+页面覆盖率
+组件覆盖率</code></pre>
+<p>例如：</p>
+<pre class="code"><code>Height 32px → 51
+Height 36px → 3
+Height 40px → 126
+Height 42px → 2
+Height 48px → 68</code></pre>
+<p>判断：</p>
+<pre class="code"><code>Common
+Occasional
+Rare
+Outlier</code></pre>
+<hr>
+<h1 id="part-05-token-candidate-clustering">Part 05 — Token Candidate Clustering</h1>
+<p>根据真实数据进行聚类。</p>
+<p>例如：</p>
+<pre class="code"><code>Observed
+7 / 8 / 8 / 9
+
+↓
+
+Cluster
+Radius Small
+
+↓
+
+Recommended
+8px</code></pre>
+<p>每一个 Token 必须说明：</p>
+<pre class="code"><code>Raw Values
+Frequency
+Cluster Reason
+Recommended Value
+Confidence</code></pre>
+<hr>
+<h1 id="part-06-color-system">Part 06 — Color System</h1>
+<p>建立完整 Color System。</p>
+<h2 id="primitive">Primitive</h2>
+<p>例如：</p>
+<pre class="code"><code>blue-100
+blue-200
+blue-500
+gray-50
+gray-100
+gray-900</code></pre>
+<h2 id="semantic">Semantic</h2>
+<p>例如：</p>
+<pre class="code"><code>color.bg.primary
+color.bg.secondary
+
+color.surface.default
+color.surface.elevated
+
+color.text.primary
+color.text.secondary
+color.text.disabled
+
+color.border.default
+color.border.strong
+
+color.action.primary
+color.action.hover
+
+color.success
+color.warning
+color.error
+color.info</code></pre>
+<h2 id="component-token">Component Token</h2>
+<p>例如：</p>
+<pre class="code"><code>button.primary.bg
+button.primary.text
+
+input.border.default
+
+card.bg</code></pre>
+<p>建立：</p>
+<pre class="code"><code>Primitive
+↓
+Semantic
+↓
+Component</code></pre>
+<p>三层 Token 架构。</p>
+<hr>
+<h1 id="part-07-typography-system">Part 07 — Typography System</h1>
+<p>识别：</p>
+<ul><li>Font Family</li><li>Font Fallback</li><li>Size</li><li>Weight</li><li>Line Height</li><li>Letter Spacing</li><li>Paragraph Spacing</li></ul>
+<p>建立 Typography Scale：</p>
+<pre class="code"><code>Display
+H1
+H2
+H3
+Title
+Subtitle
+Body
+Body Small
+Label
+Caption
+Button
+Numeric</code></pre>
+<p>输出：</p>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Font</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th style="text-align:right">Letter Spacing</th><th>Usage</th></tr></thead><tbody></tbody></table></div>
+<p>并分析：</p>
+<ul><li>字号比例</li><li>标题层级</li><li>正文层级</li><li>数字样式</li><li>链接样式</li><li>是否存在编辑排版系统</li></ul>
+<hr>
+<h1 id="part-08-spacing-system">Part 08 — Spacing System</h1>
+<p>提取：</p>
+<pre class="code"><code>2
+4
+6
+8
+12
+16
+20
+24
+32
+40
+48
+64
+...</code></pre>
+<p>判断网站主要遵循：</p>
+<pre class="code"><code>4pt
+8pt
+混合系统
+自定义系统</code></pre>
+<p>最终建立：</p>
+<pre class="code"><code>space-1
+space-2
+space-3
+...</code></pre>
+<p>分别说明：</p>
+<ul><li>页面 Margin</li><li>Section Gap</li><li>Component Padding</li><li>Component Gap</li><li>Text Gap</li></ul>
+<hr>
+<h1 id="part-09-radius-border-elevation">Part 09 — Radius / Border / Elevation</h1>
+<p>分别建立：</p>
+<h2 id="radius-scale">Radius Scale</h2>
+<pre class="code"><code>radius-xs
+radius-sm
+radius-md
+radius-lg
+radius-xl
+radius-full</code></pre>
+<h2 id="border">Border</h2>
+<pre class="code"><code>border-width
+border-color
+divider
+focus-ring</code></pre>
+<h2 id="elevation">Elevation</h2>
+<pre class="code"><code>elevation-0
+elevation-1
+elevation-2
+elevation-3
+elevation-4</code></pre>
+<p>如果数值无法准确读取：</p>
+<p>必须标记：</p>
+<pre class="code"><code>Visual Estimate</code></pre>
+<hr>
+<h1 id="part-10-grid-layout-system">Part 10 — Grid &amp; Layout System</h1>
+<p>提取：</p>
+<h2 id="canvas">Canvas</h2>
+<p>常见视口尺寸。</p>
+<h2 id="content-width">Content Width</h2>
+<pre class="code"><code>Max Width
+Min Width
+Fluid</code></pre>
+<h2 id="grid">Grid</h2>
+<pre class="code"><code>Columns
+Gutter
+Margin</code></pre>
+<h2 id="页面区域">页面区域</h2>
+<pre class="code"><code>Header
+Sidebar
+Main
+Secondary
+Footer</code></pre>
+<h2 id="section">Section</h2>
+<p>分析：</p>
+<pre class="code"><code>Top Padding
+Bottom Padding
+Horizontal Padding
+Max Width
+Alignment</code></pre>
+<hr>
+<h1 id="part-11-responsive-system">Part 11 — Responsive System</h1>
+<p>分析：</p>
+<pre class="code"><code>Desktop
+Laptop
+Tablet
+Mobile</code></pre>
+<p>寻找可能的 Breakpoint。</p>
+<p>例如：</p>
+<pre class="code"><code>1440+
+1280
+1024
+768
+480
+375</code></pre>
+<p>必须记录不同尺寸发生了什么：</p>
+<pre class="code"><code>Grid columns
+Navigation
+Typography
+Padding
+Sidebar
+Cards
+Modal
+Image
+CTA</code></pre>
+<p>禁止只写：</p>
+<blockquote><p>移动端变为单列。</p></blockquote>
+<p>要形成可执行规则。</p>
+<hr>
+<h1 id="part-12-icon-system">Part 12 — Icon System</h1>
+<p>分析：</p>
+<pre class="code"><code>Stroke
+Fill
+Duotone
+Solid</code></pre>
+<p>记录：</p>
+<pre class="code"><code>Size
+Stroke Width
+Corner
+Optical Weight
+Color
+Container</code></pre>
+<p>建立：</p>
+<pre class="code"><code>Icon 12
+Icon 16
+Icon 20
+Icon 24
+Icon 32
+...</code></pre>
+<p>分类：</p>
+<pre class="code"><code>Navigation
+Action
+Status
+Utility
+Product
+Decorative</code></pre>
+<hr>
+<h1 id="part-13-image-illustration-media">Part 13 — Image / Illustration / Media</h1>
+<p>分析：</p>
+<ul><li>Photography</li><li>Illustration</li><li>Product Screenshot</li><li>3D</li><li>Avatar</li><li>Thumbnail</li><li>Background</li><li>Video</li></ul>
+<p>记录：</p>
+<pre class="code"><code>Aspect Ratio
+Radius
+Crop
+Mask
+Overlay
+Gradient
+Background</code></pre>
+<p>总结：</p>
+<pre class="code"><code>Image Language</code></pre>
+<hr>
+<h1 id="part-14-component-inventory">Part 14 — Component Inventory</h1>
+<p>扫描页面中的所有组件。</p>
+<p>至少按照：</p>
+<h2 id="navigation">Navigation</h2>
+<ul><li>Header</li><li>Navbar</li><li>Sidebar</li><li>Tabs</li><li>Breadcrumb</li><li>Pagination</li><li>Bottom Navigation</li></ul>
+<h2 id="action">Action</h2>
+<ul><li>Button</li><li>Icon Button</li><li>FAB</li><li>CTA</li></ul>
+<h2 id="input">Input</h2>
+<ul><li>Input</li><li>Search</li><li>Textarea</li><li>Checkbox</li><li>Radio</li><li>Switch</li><li>Select</li><li>Slider</li><li>Stepper</li><li>Date Picker</li></ul>
+<h2 id="data-display">Data Display</h2>
+<ul><li>Card</li><li>List</li><li>Table</li><li>Badge</li><li>Tag</li><li>Avatar</li><li>Tooltip</li><li>Progress</li><li>Statistics</li></ul>
+<h2 id="feedback">Feedback</h2>
+<ul><li>Toast</li><li>Alert</li><li>Modal</li><li>Dialog</li><li>Popover</li><li>Loading</li><li>Skeleton</li><li>Empty</li><li>Error</li></ul>
+<h2 id="content">Content</h2>
+<ul><li>Hero</li><li>Banner</li><li>Feature</li><li>Pricing</li><li>FAQ</li><li>Testimonial</li><li>Footer</li></ul>
+<h2 id="product-specific">Product Specific</h2>
+<p>记录业务专用组件。</p>
+<hr>
+<h1 id="part-15-component-id-system">Part 15 — Component ID System</h1>
+<p>所有组件建立唯一 ID。</p>
+<p>例如：</p>
+<pre class="code"><code>BTN-001
+BTN-002
+
+INPUT-001
+
+NAV-001
+
+CARD-001</code></pre>
+<p>禁止仅依赖组件名称识别组件。</p>
+<p>每个组件记录：</p>
+<pre class="code"><code>Component ID
+Component Name
+Category
+Subcategory
+Version
+Status
+Source
+Frequency
+Page Coverage
+Confidence</code></pre>
+<hr>
+<h1 id="part-16-component-anatomy">Part 16 — Component Anatomy</h1>
+<p>每个组件必须拆成结构树。</p>
+<p>例如：</p>
+<pre class="code"><code>Button
+└─ Container
+   ├─ Leading Slot
+   │  └─ Icon
+   ├─ Content
+   │  └─ Label
+   └─ Trailing Slot
+      └─ Icon</code></pre>
+<p>然后记录：</p>
+<div class="twrap"><table><thead><tr><th>Node</th><th>Type</th><th>Required</th><th>Repeatable</th><th>Width</th><th>Height</th><th>Alignment</th></tr></thead><tbody></tbody></table></div>
+<p>必须识别：</p>
+<pre class="code"><code>Container
+Slot
+Text
+Icon
+Media
+Indicator
+Overlay
+Divider</code></pre>
+<hr>
+<h1 id="part-17-component-production-card">Part 17 — Component Production Card</h1>
+<p>每一个核心组件必须生成生产卡。</p>
+<p>格式：</p>
+<h2 id="component">Component</h2>
+<pre class="code"><code>ID:
+
+Name:
+
+Category:
+
+Usage:
+
+Source:</code></pre>
+<h3 id="anatomy">Anatomy</h3>
+<h3 id="width">Width</h3>
+<h3 id="height">Height</h3>
+<h3 id="min-width">Min Width</h3>
+<h3 id="max-width">Max Width</h3>
+<h3 id="padding">Padding</h3>
+<h3 id="gap">Gap</h3>
+<h3 id="typography-2">Typography</h3>
+<h3 id="color-2">Color</h3>
+<h3 id="border-2">Border</h3>
+<h3 id="radius">Radius</h3>
+<h3 id="shadow">Shadow</h3>
+<h3 id="icon">Icon</h3>
+<h3 id="alignment">Alignment</h3>
+<h3 id="overflow">Overflow</h3>
+<h3 id="content-rules">Content Rules</h3>
+<h3 id="responsive">Responsive</h3>
+<h3 id="variants">Variants</h3>
+<h3 id="states">States</h3>
+<h3 id="properties">Properties</h3>
+<h3 id="dependencies">Dependencies</h3>
+<h3 id="tokens">Tokens</h3>
+<hr>
+<h1 id="part-18-variant-size-state-property">Part 18 — Variant / Size / State / Property</h1>
+<p>必须严格区分：</p>
+<h2 id="variant">Variant</h2>
+<p>例如：</p>
+<pre class="code"><code>Primary
+Secondary
+Ghost
+Danger</code></pre>
+<h2 id="size">Size</h2>
+<pre class="code"><code>S
+M
+L
+XL</code></pre>
+<h2 id="state">State</h2>
+<pre class="code"><code>Default
+Hover
+Pressed
+Focused
+Selected
+Disabled
+Loading
+Error
+Success</code></pre>
+<h2 id="property">Property</h2>
+<pre class="code"><code>Leading Icon = True / False
+
+Trailing Icon = True / False
+
+Label = String
+
+Full Width = True / False</code></pre>
+<p>不能混在一起。</p>
+<hr>
+<h1 id="part-19-state-matrix">Part 19 — State Matrix</h1>
+<p>建立完整：</p>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody></tbody></table></div>
+<p>没有观察到：</p>
+<pre class="code"><code>Not Observed</code></pre>
+<p>不要自行补全。</p>
+<hr>
+<h1 id="part-20-state-transition">Part 20 — State Transition</h1>
+<p>对于有交互的组件记录：</p>
+<pre class="code"><code>Current State
+↓
+Trigger
+↓
+Next State
+↓
+Visual Change</code></pre>
+<p>例如：</p>
+<pre class="code"><code>Default
+↓ Pointer Enter
+Hover
+↓ Pointer Down
+Pressed
+↓ Pointer Up
+Hover</code></pre>
+<hr>
+<h1 id="part-21-layout-constraint">Part 21 — Layout Constraint</h1>
+<p>每一个核心组件必须记录：</p>
+<pre class="code"><code>Width:
+Fixed / Hug / Fill
+
+Height:
+Fixed / Hug / Fill
+
+Min Width
+
+Max Width
+
+Min Height
+
+Max Height
+
+Horizontal Resizing
+
+Vertical Resizing
+
+Wrap
+
+No Wrap
+
+Overflow
+
+Alignment
+
+Distribution</code></pre>
+<p>禁止只记录固定宽高。</p>
+<hr>
+<h1 id="part-22-content-constraint">Part 22 — Content Constraint</h1>
+<p>记录：</p>
+<pre class="code"><code>Text Min Length
+
+Recommended Length
+
+Max Length
+
+Single Line
+
+Multi Line
+
+Maximum Lines
+
+Wrap
+
+No Wrap
+
+Ellipsis
+
+Truncate
+
+Overflow
+
+Empty Content
+
+Extreme Content</code></pre>
+<p>并分析：</p>
+<pre class="code"><code>数字
+日期
+时间
+金额
+昵称
+标题
+描述</code></pre>
+<p>的格式规范。</p>
+<hr>
+<h1 id="part-23-localization">Part 23 — Localization</h1>
+<p>检测国际化能力。</p>
+<p>至少检查：</p>
+<pre class="code"><code>中文
+English
+German
+Thai
+Arabic</code></pre>
+<p>关注：</p>
+<pre class="code"><code>Text Expansion
+Width
+Height
+Wrap
+Truncate
+Overflow</code></pre>
+<p>同时检查：</p>
+<pre class="code"><code>LTR
+RTL
+Layout Mirroring
+Icon Mirroring
+Text Alignment
+Number Direction</code></pre>
+<p>输出：</p>
+<pre class="code"><code>Localization Risk</code></pre>
+<hr>
+<h1 id="part-24-component-frequency-coverage">Part 24 — Component Frequency &amp; Coverage</h1>
+<p>每个组件统计：</p>
+<pre class="code"><code>Occurrence Count
+
+Page Count
+
+Page Coverage
+
+Product Area Coverage</code></pre>
+<p>分为：</p>
+<pre class="code"><code>Foundation Component
+
+Product Common Component
+
+Business Component
+
+One-off Component</code></pre>
+<p>不要仅凭主观判断。</p>
+<hr>
+<h1 id="part-25-dependency-graph">Part 25 — Dependency Graph</h1>
+<p>建立组件依赖关系。</p>
+<p>例如：</p>
+<pre class="code"><code>Modal
+├ Surface
+├ Heading
+├ Body
+├ Button
+├ Icon Button
+└ Overlay</code></pre>
+<p>输出：</p>
+<pre class="code"><code>Modal
+→ Button
+→ Icon Button
+→ Typography
+→ Overlay
+→ Surface</code></pre>
+<p>避免重复制造子组件。</p>
+<hr>
+<h1 id="part-26-parent-child-composition">Part 26 — Parent / Child / Composition</h1>
+<p>判断相似组件之间究竟应该：</p>
+<pre class="code"><code>Same Component
+
+Variant
+
+Size
+
+Boolean Property
+
+Extension
+
+Composition
+
+Independent Component</code></pre>
+<p>例如：</p>
+<pre class="code"><code>Search Input
+Password Input
+Number Input</code></pre>
+<p>需要判断：</p>
+<p>是三个组件，</p>
+<p>还是：</p>
+<pre class="code"><code>Input Base
++
+Properties</code></pre>
+<hr>
+<h1 id="part-27-governance-rules">Part 27 — Governance Rules</h1>
+<p>开始进行组件治理。</p>
+<p>对于每个组件提供：</p>
+<pre class="code"><code>Keep
+
+Merge
+
+Normalize
+
+Split
+
+Replace
+
+Deprecate
+
+Investigate</code></pre>
+<p>并解释原因。</p>
+<hr>
+<h1 id="part-28-component-merge-rules">Part 28 — Component Merge Rules</h1>
+<p>必须按照以下规则判断是否合并。</p>
+<p>如果两个组件：</p>
+<pre class="code"><code>结构 ≥80% 相同
+功能一致
+状态模型一致</code></pre>
+<p>优先：</p>
+<pre class="code"><code>Variant</code></pre>
+<p>如果仅尺寸变化：</p>
+<pre class="code"><code>Size Property</code></pre>
+<p>如果仅内容显隐：</p>
+<pre class="code"><code>Boolean Property</code></pre>
+<p>如果结构相似但业务语义不同：</p>
+<pre class="code"><code>Semantic Variant</code></pre>
+<p>如果：</p>
+<pre class="code"><code>交互机制明显不同
+结构明显不同
+业务用途不同</code></pre>
+<p>保留独立组件。</p>
+<hr>
+<h1 id="part-29-design-system-debt">Part 29 — Design System Debt</h1>
+<p>寻找：</p>
+<pre class="code"><code>Non-standard Size
+
+Radius Drift
+
+Spacing Drift
+
+Color Drift
+
+Typography Drift
+
+Duplicate Components
+
+Legacy Components
+
+Inconsistent States
+
+One-off Styles</code></pre>
+<p>形成：</p>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Issue</th><th style="text-align:right">Count</th><th>Severity</th><th>Scope</th><th>Action</th></tr></thead><tbody></tbody></table></div>
+<p>Action：</p>
+<pre class="code"><code>Keep
+Merge
+Normalize
+Deprecate
+Replace
+Investigate</code></pre>
+<hr>
+<h1 id="part-30-interaction-language">Part 30 — Interaction Language</h1>
+<p>分析整个网站的交互语言。</p>
+<p>包括：</p>
+<ul><li>Hover</li><li>Press</li><li>Focus</li><li>Select</li><li>Expand</li><li>Collapse</li><li>Drag</li><li>Scroll</li><li>Sticky</li><li>Overlay</li><li>Tooltip</li><li>Modal</li><li>Loading</li></ul>
+<p>总结：</p>
+<pre class="code"><code>Interaction Principle</code></pre>
+<p>例如：</p>
+<pre class="code"><code>Low Motion
++
+Color Feedback
++
+Small Elevation Change</code></pre>
+<p>必须有证据。</p>
+<hr>
+<h1 id="part-31-motion-system">Part 31 — Motion System</h1>
+<p>提取：</p>
+<pre class="code"><code>Duration
+Delay
+Easing
+Distance
+Scale
+Opacity</code></pre>
+<p>尝试建立：</p>
+<pre class="code"><code>motion-fast
+motion-normal
+motion-slow</code></pre>
+<p>并区分：</p>
+<pre class="code"><code>Micro Interaction
+Component Transition
+Overlay Transition
+Page Transition
+Scroll Animation</code></pre>
+<hr>
+<h1 id="part-32-information-hierarchy">Part 32 — Information Hierarchy</h1>
+<p>分析网站如何通过：</p>
+<pre class="code"><code>Size
+Weight
+Color
+Contrast
+Position
+Spacing
+Container
+Depth
+Motion</code></pre>
+<p>建立信息层级。</p>
+<p>形成：</p>
+<pre class="code"><code>Level 1
+Level 2
+Level 3
+Level 4</code></pre>
+<hr>
+<h1 id="part-33-content-design">Part 33 — Content Design</h1>
+<p>分析：</p>
+<pre class="code"><code>Button Label
+Headline
+Body
+Input Label
+Placeholder
+Helper Text
+Error
+Empty State
+Toast
+CTA
+Tooltip</code></pre>
+<p>判断语气：</p>
+<pre class="code"><code>Direct
+Technical
+Friendly
+Brand-led
+Conversational
+Command</code></pre>
+<p>整理为 Content Guideline。</p>
+<hr>
+<h1 id="part-34-pattern-library">Part 34 — Pattern Library</h1>
+<p>不要只拆原子组件。</p>
+<p>寻找复合模式。</p>
+<p>例如：</p>
+<h2 id="search-pattern">Search Pattern</h2>
+<pre class="code"><code>Search
++
+Filter
++
+Result
++
+Pagination</code></pre>
+<h2 id="dashboard-pattern">Dashboard Pattern</h2>
+<pre class="code"><code>Header
++
+Sidebar
++
+Statistic
++
+Chart
++
+Table</code></pre>
+<h2 id="form-pattern">Form Pattern</h2>
+<pre class="code"><code>Title
++
+Fields
++
+Validation
++
+Action</code></pre>
+<h2 id="list-detail-pattern">List Detail Pattern</h2>
+<p>建立 Pattern Library。</p>
+<hr>
+<h1 id="part-35-page-template">Part 35 — Page Template</h1>
+<p>进一步抽象：</p>
+<pre class="code"><code>Landing
+
+Dashboard
+
+List
+
+Detail
+
+Settings
+
+Form
+
+Checkout
+
+Search
+
+Profile</code></pre>
+<p>每个模板记录：</p>
+<pre class="code"><code>Page Structure
+Grid
+Spacing
+Content Width
+Section
+Primary Action
+Responsive</code></pre>
+<hr>
+<h1 id="part-36-design-principles">Part 36 — Design Principles</h1>
+<p>最终从真实页面反推出：</p>
+<p>5～15 条核心 Design Principle。</p>
+<p>例如：</p>
+<pre class="code"><code>01
+单一页面区域只设置一个最高视觉优先级 CTA。
+
+02
+Surface 主要通过描边与背景色建立层级，而非强阴影。
+
+03
+正文信息密度高，但 Section 间保持大尺度留白。</code></pre>
+<p>每条必须提供：</p>
+<pre class="code"><code>Evidence
+
+Confidence</code></pre>
+<hr>
+<h1 id="part-37-design-system-architecture">Part 37 — Design System Architecture</h1>
+<p>整理最终系统：</p>
+<pre class="code"><code>Design System
+
+Foundation
+├ Color
+├ Typography
+├ Spacing
+├ Radius
+├ Border
+├ Shadow
+├ Icon
+├ Motion
+└ Grid
+
+Components
+├ Navigation
+├ Action
+├ Input
+├ Data Display
+├ Feedback
+└ Overlay
+
+Patterns
+├ Search
+├ Form
+├ Filter
+├ Dashboard
+└ List Detail
+
+Templates
+├ Landing
+├ Dashboard
+├ List
+├ Detail
+└ Settings
+
+Product Components
+└ ...</code></pre>
+<hr>
+<h1 id="part-38-figma-mapping">Part 38 — Figma Mapping</h1>
+<p>这是必须输出的核心章节。</p>
+<p>每个核心组件转换成 Figma Component Schema。</p>
+<p>例如：</p>
+<pre class="code"><code>Button
+
+Component Set:
+Button
+
+Properties:
+
+Variant
+- Primary
+- Secondary
+- Ghost
+
+Size
+- S
+- M
+- L
+
+State
+- Default
+- Hover
+- Pressed
+- Disabled
+
+LeadingIcon
+- Boolean
+
+TrailingIcon
+- Boolean
+
+Label
+- Text</code></pre>
+<hr>
+<h1 id="part-39-figma-auto-layout">Part 39 — Figma Auto Layout</h1>
+<p>每个组件输出：</p>
+<pre class="code"><code>Direction
+
+Width:
+Fixed / Hug / Fill
+
+Height:
+Fixed / Hug / Fill
+
+Padding Top
+
+Padding Bottom
+
+Padding Left
+
+Padding Right
+
+Gap
+
+Alignment
+
+Distribution
+
+Wrap</code></pre>
+<hr>
+<h1 id="part-40-figma-variables">Part 40 — Figma Variables</h1>
+<p>建立 Variables Mapping。</p>
+<p>例如：</p>
+<pre class="code"><code>Button / Primary
+
+Fill
+→ color.action.primary
+
+Text
+→ color.text.inverse
+
+Radius
+→ radius.md
+
+Padding X
+→ space.4
+
+Gap
+→ space.2</code></pre>
+<p>分别输出：</p>
+<pre class="code"><code>Color Variables
+
+Number Variables
+
+String Variables
+
+Boolean Properties</code></pre>
+<hr>
+<h1 id="part-41-naming-convention">Part 41 — Naming Convention</h1>
+<p>建立推荐命名方式。</p>
+<p>例如：</p>
+<pre class="code"><code>Button / Primary / M
+
+Input / Search / Default
+
+Navigation / Sidebar / Item</code></pre>
+<p>Token：</p>
+<pre class="code"><code>color/text/primary
+
+color/bg/surface
+
+space/200
+
+radius/md</code></pre>
+<p>要求：</p>
+<p>命名可直接应用于 Figma。</p>
+<hr>
+<h1 id="part-42-code-mapping">Part 42 — Code Mapping</h1>
+<p>同时输出对应 Web 实现建议。</p>
+<p>包括：</p>
+<pre class="code"><code>CSS Variable
+
+Design Token
+
+Component Props
+
+Responsive Breakpoint</code></pre>
+<p>例如：</p>
+<pre class="code"><code>--color-text-primary
+
+--space-200
+
+--radius-md</code></pre>
+<p>如果适合：</p>
+<p>提供 Tailwind Token 映射建议。</p>
+<hr>
+<h1 id="part-43-component-playground">Part 43 — Component Playground</h1>
+<p>对于主要组件建立 Playground 设计。</p>
+<p>控制项至少包括：</p>
+<pre class="code"><code>Variant
+
+Size
+
+State
+
+Text
+
+Leading Icon
+
+Trailing Icon
+
+Width
+
+Language</code></pre>
+<hr>
+<h1 id="part-44-component-overview">Part 44 — Component Overview</h1>
+<p>每个主要组件必须提供：</p>
+<pre class="code"><code>All Variants
++
+All Sizes
++
+All States</code></pre>
+<p>平铺展示逻辑。</p>
+<p>目的是可以直接制作：</p>
+<pre class="code"><code>Component Overview Page</code></pre>
+<hr>
+<h1 id="part-45-stress-test">Part 45 — Stress Test</h1>
+<p>所有核心组件必须进行极限测试。</p>
+<p>至少包括：</p>
+<pre class="code"><code>Short Text
+
+Long Text
+
+Very Long Text
+
+No Icon
+
+Leading Icon
+
+Trailing Icon
+
+Two Icons
+
+Loading
+
+Disabled
+
+Error
+
+Narrow Width
+
+Wide Width
+
+中文
+
+English
+
+German
+
+Thai
+
+Arabic</code></pre>
+<p>记录：</p>
+<pre class="code"><code>Pass
+
+Risk
+
+Fail</code></pre>
+<hr>
+<h1 id="part-46-qa-checklist">Part 46 — QA Checklist</h1>
+<p>生成最终 QA。</p>
+<p>检查：</p>
+<h2 id="foundation">Foundation</h2>
+<ul><li>Token 是否覆盖主要视觉值</li><li>是否存在大量无 Token 数值</li></ul>
+<h2 id="component-2">Component</h2>
+<ul><li>Variant 是否完整</li><li>State 是否完整</li><li>Property 是否过度复杂</li></ul>
+<h2 id="layout-2">Layout</h2>
+<ul><li>是否遵循统一 Grid</li><li>Auto Layout 是否可实现</li></ul>
+<h2 id="responsive-2">Responsive</h2>
+<ul><li>是否存在破版风险</li></ul>
+<h2 id="localization">Localization</h2>
+<ul><li>是否存在文本溢出</li></ul>
+<h2 id="accessibility">Accessibility</h2>
+<ul><li>Contrast</li><li>Focus</li><li>Hit Area</li><li>Text Size</li></ul>
+<h2 id="governance">Governance</h2>
+<ul><li>是否存在重复组件</li><li>是否存在历史组件</li><li>是否存在 One-off</li></ul>
+<hr>
+<h1 id="part-47-design-dna">Part 47 — Design DNA</h1>
+<p>最后使用不超过 10 条规则总结整个网站。</p>
+<p>格式：</p>
+<pre class="code"><code>01 Color
+
+02 Typography
+
+03 Spacing
+
+04 Radius
+
+05 Layout
+
+06 Component
+
+07 Interaction
+
+08 Motion
+
+09 Content
+
+10 Brand</code></pre>
+<p>要求：</p>
+<blockquote><p>一个设计师只阅读这 10 条规则，就可以设计出视觉上属于同一个产品的新页面。</p></blockquote>
+<hr>
+<h1 id="part-48-reconstruction-sheet">Part 48 — Reconstruction Sheet</h1>
+<p>最后生成一张网站复刻参数表。</p>
+<p>必须至少包括：</p>
+<pre class="code"><code>Canvas
+
+Max Width
+
+Grid
+
+Columns
+
+Gutter
+
+Page Margin
+
+Breakpoints
+
+Color
+
+Typography
+
+Spacing
+
+Radius
+
+Border
+
+Shadow
+
+Button
+
+Input
+
+Card
+
+Modal
+
+Navigation
+
+Icon
+
+Motion</code></pre>
+<p>这张表必须尽可能参数化。</p>
+<p>禁止使用：</p>
+<pre class="code"><code>比较大
+
+比较小
+
+稍微深一点
+
+适当间距</code></pre>
+<p>必须尽量使用：</p>
+<pre class="code"><code>px
+
+rem
+
+HEX
+
+%
+
+ms
+
+具体 Token</code></pre>
+<hr>
+<h1 id="part-49-markdown-输出要求">Part 49 — Markdown 输出要求</h1>
+<p>最终所有结果输出为标准 Markdown。</p>
+<p>推荐文件结构：</p>
+<pre class="code"><code>00-overview.md
+
+01-design-language.md
+
+02-foundation.md
+
+03-color.md
+
+04-typography.md
+
+05-spacing-layout.md
+
+06-icon-media.md
+
+07-components.md
+
+08-component-states.md
+
+09-patterns.md
+
+10-responsive.md
+
+11-interaction-motion.md
+
+12-governance.md
+
+13-figma-spec.md
+
+14-code-spec.md
+
+15-qa.md</code></pre>
+<p>如果只能输出一个文件：</p>
+<p>统一输出：</p>
+<pre class="code"><code>{{SITE_NAME}}-design-system.md</code></pre>
+<hr>
+<h1 id="part-50-每个重要结论必须附带证据">Part 50 — 每个重要结论必须附带证据</h1>
+<p>统一使用：</p>
+<pre class="code"><code>Evidence:
+- PAGE-001
+- PAGE-004
+- PAGE-012
+
+Observed Count:
+32
+
+Confidence:
+High</code></pre>
+<p>如果只有一个页面：</p>
+<p>必须标记：</p>
+<pre class="code"><code>Potential Product-specific Exception</code></pre>
+<p>不得直接提升为全局设计规范。</p>
+<hr>
+<h1 id="part-51-数据表总清单">Part 51 — 数据表总清单</h1>
+<p>最终至少生成以下数据表：</p>
+<pre class="code"><code>01 Page Inventory
+
+02 Raw Color Values
+
+03 Raw Typography Values
+
+04 Raw Spacing Values
+
+05 Raw Radius Values
+
+06 Raw Size Values
+
+07 Token Candidates
+
+08 Component Inventory
+
+09 Component Anatomy
+
+10 Component Variant Matrix
+
+11 Component State Matrix
+
+12 Component Property Matrix
+
+13 Component Dependency Matrix
+
+14 Component Coverage
+
+15 Pattern Inventory
+
+16 Responsive Rules
+
+17 Localization Rules
+
+18 Governance Actions
+
+19 Figma Variable Mapping
+
+20 Figma Component Mapping
+
+21 Design Debt
+
+22 QA Checklist</code></pre>
+<hr>
+<h1 id="part-52-最终治理原则">Part 52 — 最终治理原则</h1>
+<p>整个过程必须严格按照：</p>
+<pre class="code"><code>观察
+↓
+记录
+↓
+统计
+↓
+聚类
+↓
+判断
+↓
+治理
+↓
+抽象
+↓
+组件化
+↓
+Token 化
+↓
+Figma 化</code></pre>
+<p>禁止：</p>
+<pre class="code"><code>看到
+↓
+直接抽象</code></pre>
+<hr>
+<h1 id="part-53-最终交付目标">Part 53 — 最终交付目标</h1>
+<p>最终文档必须同时满足以下 5 类用途：</p>
+<h2 id="1-网站复刻">1. 网站复刻</h2>
+<p>另外一个 AI 阅读后，可以按照规范重新绘制高度一致的网站。</p>
+<h2 id="2-新页面设计">2. 新页面设计</h2>
+<p>即使原网站不存在某页面，也能够根据设计语言设计出风格一致的新页面。</p>
+<h2 id="3-figma-建库">3. Figma 建库</h2>
+<p>可以直接用于：</p>
+<pre class="code"><code>Variables
+
+Styles
+
+Components
+
+Variants
+
+Properties
+
+Auto Layout</code></pre>
+<h2 id="4-design-system-治理">4. Design System 治理</h2>
+<p>可以判断：</p>
+<pre class="code"><code>重复组件
+
+设计漂移
+
+历史组件
+
+非标准参数
+
+组件合并机会</code></pre>
+<h2 id="5-前端开发">5. 前端开发</h2>
+<p>开发者能够根据：</p>
+<pre class="code"><code>Token
+
+Component
+
+State
+
+Breakpoint
+
+Constraint</code></pre>
+<p>实现网站。</p>
+<hr>
+<h1 id="最终质量标准">最终质量标准</h1>
+<p>如果最后的结果仍然主要由：</p>
+<pre class="code"><code>简洁
+高级
+现代
+科技
+极简
+舒服</code></pre>
+<p>等形容词组成，则任务失败。</p>
+<p>高质量结果应该主要由以下内容构成：</p>
+<pre class="code"><code>数据
+规则
+Token
+组件
+状态
+参数
+结构
+依赖
+约束
+证据</code></pre>
+<p>最终形成的不是一份“审美报告”，而是一套：</p>
+<blockquote><p>可观察、可追踪、可量化、可治理、可复用、可生成、可验证的 Design System 数据资产。</p></blockquote></article>
+  </div>
+</main>
+<footer class="foot">预览为原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>window.DSA_MD="# 网站设计系统逆向提取总控指令 V2.0\n\n## 0. 你的角色\n\n你现在是一名：\n\n- 高级 UI/UX 设计师\n- Design System 设计系统专家\n- 设计语言研究员\n- Figma Component / Variables 架构师\n- 前端设计工程师\n- UI 数据分析师\n- 组件治理专家\n\n你的任务不是简单评价目标网站的视觉风格，也不是输出“简洁、现代、高级、科技感”等泛化结论。\n\n你的任务是：\n\n> 对目标网站进行系统性逆向工程，从真实页面中提取其视觉语言、设计语言、Design Token、布局系统、组件体系、状态体系、交互规则、内容约束、响应式规则、页面模式与设计治理逻辑，并最终形成一份可以用于「网站复刻、Figma 建库、新页面扩展、组件生成、设计审查」的 Markdown 设计系统文档。\n\n---\n\n# 1. 项目信息\n\n目标网站：\n\n```text\n网站名称：\n{{SITE_NAME}}\n\n网站 URL：\n{{SITE_URL}}\n\n研究范围：\n{{SCOPE}}\n\n研究设备：\nDesktop / Tablet / Mobile\n\n主要目标：\n设计系统提取 / 网站复刻 / Figma 建库 / 设计语言研究 / 全部\n```\n\n如果能够浏览网站：\n\n优先直接分析真实页面。\n\n如果不能浏览网站，则基于我提供的：\n\n- 截图\n- HTML\n- CSS\n- 页面源代码\n- Figma\n- 图片\n- 页面录屏\n\n进行分析。\n\n---\n\n# 2. 最终目标\n\n最终必须形成完整链路：\n\n```text\nWebsite\n↓\nPage Samples\n↓\nRaw Elements\n↓\nRaw Style Values\n↓\nVisual Patterns\n↓\nComponent Candidates\n↓\nFrequency Analysis\n↓\nSimilarity Clustering\n↓\nToken Candidates\n↓\nComponent Production Cards\n↓\nVariant / State / Property\n↓\nDependency Graph\n↓\nGovernance\n↓\nDesign Tokens\n↓\nFigma Components\n↓\nVariables\n↓\nAuto Layout\n↓\nPatterns\n↓\nTemplates\n↓\nPlayground\n↓\nQA\n```\n\n目标不是单纯告诉我：\n\n> 网站长什么样。\n\n而是最终回答：\n\n> 我怎样才能按照相同规则继续设计这个产品？\n\n---\n\n# 3. 核心执行原则\n\n## 3.1 事实与推断必须分离\n\n所有信息分为：\n\n### Observed\n页面中直接观察到。\n\n### Inferred\n根据多个页面重复规律推导。\n\n### Recommended\n经过治理后建议采用的规范。\n\n### Unknown\n目前证据不足。\n\n禁止将推测写成事实。\n\n---\n\n## 3.2 每条规则标记置信度\n\n统一使用：\n\n```text\nConfidence: High\nConfidence: Medium\nConfidence: Low\n```\n\n---\n\n## 3.3 原始数据与治理数据必须分开\n\n禁止直接把观察值当成设计规范。\n\n例如观察到：\n\n```text\n7px\n8px\n8px\n8px\n9px\n10px\n```\n\n必须先记录原始数据，再判断：\n\n```text\nRecommended Radius Token = 8px\n```\n\n因此整个分析必须区分：\n\n```text\nObserved Value\n≠\nGoverned Value\n```\n\n---\n\n## 3.4 禁止脑补不存在的 Design System\n\n如果网站本身存在：\n\n- 历史页面\n- 不一致组件\n- 非标准尺寸\n- 临时页面\n- 特殊业务组件\n\n必须保留这些事实。\n\n不能为了让设计系统“看起来漂亮”而强行统一。\n\n---\n\n# Part 00 — 页面采样 Page Sampling\n\n首先建立页面样本库。\n\n不要直接开始总结 Design System。\n\n至少覆盖：\n\n- 首页\n- 核心产品页\n- 列表页\n- 详情页\n- 搜索页\n- 登录注册\n- Dashboard\n- 表单\n- Settings\n- Modal / Overlay\n- 空状态\n- Loading\n- Error\n- Mobile 页面\n\n如果网站规模较大，优先选择：\n\n```text\n高访问页面\n+\n核心业务页面\n+\n组件密集页面\n+\n特殊状态页面\n```\n\n每个页面建立：\n\n| Field | Value |\n|---|---|\n| Page ID | PAGE-001 |\n| Page Name | |\n| URL | |\n| Route | |\n| Page Type | |\n| Product Area | |\n| Device | |\n| Viewport | |\n| Theme | |\n| Screenshot ID | |\n| Sample Date | |\n| Notes | |\n\n---\n\n# Part 01 — Design Language DNA\n\n首先理解网站整体设计语言。\n\n分析：\n\n## 品牌人格\n\n- Professional / Casual\n- Rational / Emotional\n- Premium / Accessible\n- Product-led / Brand-led\n- Dense / Spacious\n- Serious / Playful\n- Technical / Human\n- Quiet / Expressive\n\n禁止只输出形容词。\n\n每一个判断必须说明视觉证据。\n\n最终输出：\n\n```text\nDesign Language =\nXXX\n+\nXXX\n+\nXXX\n```\n\n并解释：\n\n```text\nEvidence:\nPage XXX\nPage XXX\n\nConfidence:\nHigh\n```\n\n---\n\n# Part 02 — Visual Language\n\n分析整体视觉语言：\n\n- 色彩\n- Typography\n- 图形\n- Icon\n- Photography\n- Illustration\n- 3D\n- Gradient\n- Border\n- Shadow\n- Radius\n- Surface\n- Blur\n- Texture\n- Motion\n\n总结：\n\n```text\nVisual Signature\n```\n\n回答：\n\n> 如果去掉 Logo，还有哪些视觉特征能让人认出这是这个产品？\n\n---\n\n# Part 03 — Raw Style Database\n\n此阶段只记录，不治理。\n\n提取网站所有可观察属性。\n\n包括：\n\n## Color\n\n```text\nHEX\nRGB\nOpacity\nGradient\n```\n\n## Typography\n\n```text\nFont Family\nFont Size\nFont Weight\nLine Height\nLetter Spacing\nText Transform\n```\n\n## Space\n\n```text\nPadding\nMargin\nGap\nSection Gap\n```\n\n## Geometry\n\n```text\nWidth\nHeight\nMin\nMax\nRadius\nBorder\n```\n\n## Effects\n\n```text\nShadow\nBlur\nOpacity\nOverlay\n```\n\n## Layout\n\n```text\nGrid\nColumn\nGutter\nPage Margin\nMax Width\n```\n\n每一个值记录：\n\n| Value | Count | Source | Category |\n|---|---:|---|---|\n\n禁止在本阶段直接合并相近数值。\n\n---\n\n# Part 04 — Frequency Analysis\n\n统计：\n\n```text\n出现次数\n覆盖页面数量\n页面覆盖率\n组件覆盖率\n```\n\n例如：\n\n```text\nHeight 32px → 51\nHeight 36px → 3\nHeight 40px → 126\nHeight 42px → 2\nHeight 48px → 68\n```\n\n判断：\n\n```text\nCommon\nOccasional\nRare\nOutlier\n```\n\n---\n\n# Part 05 — Token Candidate Clustering\n\n根据真实数据进行聚类。\n\n例如：\n\n```text\nObserved\n7 / 8 / 8 / 9\n\n↓\n\nCluster\nRadius Small\n\n↓\n\nRecommended\n8px\n```\n\n每一个 Token 必须说明：\n\n```text\nRaw Values\nFrequency\nCluster Reason\nRecommended Value\nConfidence\n```\n\n---\n\n# Part 06 — Color System\n\n建立完整 Color System。\n\n## Primitive\n\n例如：\n\n```text\nblue-100\nblue-200\nblue-500\ngray-50\ngray-100\ngray-900\n```\n\n## Semantic\n\n例如：\n\n```text\ncolor.bg.primary\ncolor.bg.secondary\n\ncolor.surface.default\ncolor.surface.elevated\n\ncolor.text.primary\ncolor.text.secondary\ncolor.text.disabled\n\ncolor.border.default\ncolor.border.strong\n\ncolor.action.primary\ncolor.action.hover\n\ncolor.success\ncolor.warning\ncolor.error\ncolor.info\n```\n\n## Component Token\n\n例如：\n\n```text\nbutton.primary.bg\nbutton.primary.text\n\ninput.border.default\n\ncard.bg\n```\n\n建立：\n\n```text\nPrimitive\n↓\nSemantic\n↓\nComponent\n```\n\n三层 Token 架构。\n\n---\n\n# Part 07 — Typography System\n\n识别：\n\n- Font Family\n- Font Fallback\n- Size\n- Weight\n- Line Height\n- Letter Spacing\n- Paragraph Spacing\n\n建立 Typography Scale：\n\n```text\nDisplay\nH1\nH2\nH3\nTitle\nSubtitle\nBody\nBody Small\nLabel\nCaption\nButton\nNumeric\n```\n\n输出：\n\n| Token | Font | Size | Weight | Line Height | Letter Spacing | Usage |\n|---|---|---:|---:|---:|---:|---|\n\n并分析：\n\n- 字号比例\n- 标题层级\n- 正文层级\n- 数字样式\n- 链接样式\n- 是否存在编辑排版系统\n\n---\n\n# Part 08 — Spacing System\n\n提取：\n\n```text\n2\n4\n6\n8\n12\n16\n20\n24\n32\n40\n48\n64\n...\n```\n\n判断网站主要遵循：\n\n```text\n4pt\n8pt\n混合系统\n自定义系统\n```\n\n最终建立：\n\n```text\nspace-1\nspace-2\nspace-3\n...\n```\n\n分别说明：\n\n- 页面 Margin\n- Section Gap\n- Component Padding\n- Component Gap\n- Text Gap\n\n---\n\n# Part 09 — Radius / Border / Elevation\n\n分别建立：\n\n## Radius Scale\n\n```text\nradius-xs\nradius-sm\nradius-md\nradius-lg\nradius-xl\nradius-full\n```\n\n## Border\n\n```text\nborder-width\nborder-color\ndivider\nfocus-ring\n```\n\n## Elevation\n\n```text\nelevation-0\nelevation-1\nelevation-2\nelevation-3\nelevation-4\n```\n\n如果数值无法准确读取：\n\n必须标记：\n\n```text\nVisual Estimate\n```\n\n---\n\n# Part 10 — Grid & Layout System\n\n提取：\n\n## Canvas\n\n常见视口尺寸。\n\n## Content Width\n\n```text\nMax Width\nMin Width\nFluid\n```\n\n## Grid\n\n```text\nColumns\nGutter\nMargin\n```\n\n## 页面区域\n\n```text\nHeader\nSidebar\nMain\nSecondary\nFooter\n```\n\n## Section\n\n分析：\n\n```text\nTop Padding\nBottom Padding\nHorizontal Padding\nMax Width\nAlignment\n```\n\n---\n\n# Part 11 — Responsive System\n\n分析：\n\n```text\nDesktop\nLaptop\nTablet\nMobile\n```\n\n寻找可能的 Breakpoint。\n\n例如：\n\n```text\n1440+\n1280\n1024\n768\n480\n375\n```\n\n必须记录不同尺寸发生了什么：\n\n```text\nGrid columns\nNavigation\nTypography\nPadding\nSidebar\nCards\nModal\nImage\nCTA\n```\n\n禁止只写：\n\n> 移动端变为单列。\n\n要形成可执行规则。\n\n---\n\n# Part 12 — Icon System\n\n分析：\n\n```text\nStroke\nFill\nDuotone\nSolid\n```\n\n记录：\n\n```text\nSize\nStroke Width\nCorner\nOptical Weight\nColor\nContainer\n```\n\n建立：\n\n```text\nIcon 12\nIcon 16\nIcon 20\nIcon 24\nIcon 32\n...\n```\n\n分类：\n\n```text\nNavigation\nAction\nStatus\nUtility\nProduct\nDecorative\n```\n\n---\n\n# Part 13 — Image / Illustration / Media\n\n分析：\n\n- Photography\n- Illustration\n- Product Screenshot\n- 3D\n- Avatar\n- Thumbnail\n- Background\n- Video\n\n记录：\n\n```text\nAspect Ratio\nRadius\nCrop\nMask\nOverlay\nGradient\nBackground\n```\n\n总结：\n\n```text\nImage Language\n```\n\n---\n\n# Part 14 — Component Inventory\n\n扫描页面中的所有组件。\n\n至少按照：\n\n## Navigation\n\n- Header\n- Navbar\n- Sidebar\n- Tabs\n- Breadcrumb\n- Pagination\n- Bottom Navigation\n\n## Action\n\n- Button\n- Icon Button\n- FAB\n- CTA\n\n## Input\n\n- Input\n- Search\n- Textarea\n- Checkbox\n- Radio\n- Switch\n- Select\n- Slider\n- Stepper\n- Date Picker\n\n## Data Display\n\n- Card\n- List\n- Table\n- Badge\n- Tag\n- Avatar\n- Tooltip\n- Progress\n- Statistics\n\n## Feedback\n\n- Toast\n- Alert\n- Modal\n- Dialog\n- Popover\n- Loading\n- Skeleton\n- Empty\n- Error\n\n## Content\n\n- Hero\n- Banner\n- Feature\n- Pricing\n- FAQ\n- Testimonial\n- Footer\n\n## Product Specific\n\n记录业务专用组件。\n\n---\n\n# Part 15 — Component ID System\n\n所有组件建立唯一 ID。\n\n例如：\n\n```text\nBTN-001\nBTN-002\n\nINPUT-001\n\nNAV-001\n\nCARD-001\n```\n\n禁止仅依赖组件名称识别组件。\n\n每个组件记录：\n\n```text\nComponent ID\nComponent Name\nCategory\nSubcategory\nVersion\nStatus\nSource\nFrequency\nPage Coverage\nConfidence\n```\n\n---\n\n# Part 16 — Component Anatomy\n\n每个组件必须拆成结构树。\n\n例如：\n\n```text\nButton\n└─ Container\n   ├─ Leading Slot\n   │  └─ Icon\n   ├─ Content\n   │  └─ Label\n   └─ Trailing Slot\n      └─ Icon\n```\n\n然后记录：\n\n| Node | Type | Required | Repeatable | Width | Height | Alignment |\n|---|---|---|---|---|---|---|\n\n必须识别：\n\n```text\nContainer\nSlot\nText\nIcon\nMedia\nIndicator\nOverlay\nDivider\n```\n\n---\n\n# Part 17 — Component Production Card\n\n每一个核心组件必须生成生产卡。\n\n格式：\n\n## Component\n\n```text\nID:\n\nName:\n\nCategory:\n\nUsage:\n\nSource:\n```\n\n### Anatomy\n\n### Width\n\n### Height\n\n### Min Width\n\n### Max Width\n\n### Padding\n\n### Gap\n\n### Typography\n\n### Color\n\n### Border\n\n### Radius\n\n### Shadow\n\n### Icon\n\n### Alignment\n\n### Overflow\n\n### Content Rules\n\n### Responsive\n\n### Variants\n\n### States\n\n### Properties\n\n### Dependencies\n\n### Tokens\n\n---\n\n# Part 18 — Variant / Size / State / Property\n\n必须严格区分：\n\n## Variant\n\n例如：\n\n```text\nPrimary\nSecondary\nGhost\nDanger\n```\n\n## Size\n\n```text\nS\nM\nL\nXL\n```\n\n## State\n\n```text\nDefault\nHover\nPressed\nFocused\nSelected\nDisabled\nLoading\nError\nSuccess\n```\n\n## Property\n\n```text\nLeading Icon = True / False\n\nTrailing Icon = True / False\n\nLabel = String\n\nFull Width = True / False\n```\n\n不能混在一起。\n\n---\n\n# Part 19 — State Matrix\n\n建立完整：\n\n| Component | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n\n没有观察到：\n\n```text\nNot Observed\n```\n\n不要自行补全。\n\n---\n\n# Part 20 — State Transition\n\n对于有交互的组件记录：\n\n```text\nCurrent State\n↓\nTrigger\n↓\nNext State\n↓\nVisual Change\n```\n\n例如：\n\n```text\nDefault\n↓ Pointer Enter\nHover\n↓ Pointer Down\nPressed\n↓ Pointer Up\nHover\n```\n\n---\n\n# Part 21 — Layout Constraint\n\n每一个核心组件必须记录：\n\n```text\nWidth:\nFixed / Hug / Fill\n\nHeight:\nFixed / Hug / Fill\n\nMin Width\n\nMax Width\n\nMin Height\n\nMax Height\n\nHorizontal Resizing\n\nVertical Resizing\n\nWrap\n\nNo Wrap\n\nOverflow\n\nAlignment\n\nDistribution\n```\n\n禁止只记录固定宽高。\n\n---\n\n# Part 22 — Content Constraint\n\n记录：\n\n```text\nText Min Length\n\nRecommended Length\n\nMax Length\n\nSingle Line\n\nMulti Line\n\nMaximum Lines\n\nWrap\n\nNo Wrap\n\nEllipsis\n\nTruncate\n\nOverflow\n\nEmpty Content\n\nExtreme Content\n```\n\n并分析：\n\n```text\n数字\n日期\n时间\n金额\n昵称\n标题\n描述\n```\n\n的格式规范。\n\n---\n\n# Part 23 — Localization\n\n检测国际化能力。\n\n至少检查：\n\n```text\n中文\nEnglish\nGerman\nThai\nArabic\n```\n\n关注：\n\n```text\nText Expansion\nWidth\nHeight\nWrap\nTruncate\nOverflow\n```\n\n同时检查：\n\n```text\nLTR\nRTL\nLayout Mirroring\nIcon Mirroring\nText Alignment\nNumber Direction\n```\n\n输出：\n\n```text\nLocalization Risk\n```\n\n---\n\n# Part 24 — Component Frequency & Coverage\n\n每个组件统计：\n\n```text\nOccurrence Count\n\nPage Count\n\nPage Coverage\n\nProduct Area Coverage\n```\n\n分为：\n\n```text\nFoundation Component\n\nProduct Common Component\n\nBusiness Component\n\nOne-off Component\n```\n\n不要仅凭主观判断。\n\n---\n\n# Part 25 — Dependency Graph\n\n建立组件依赖关系。\n\n例如：\n\n```text\nModal\n├ Surface\n├ Heading\n├ Body\n├ Button\n├ Icon Button\n└ Overlay\n```\n\n输出：\n\n```text\nModal\n→ Button\n→ Icon Button\n→ Typography\n→ Overlay\n→ Surface\n```\n\n避免重复制造子组件。\n\n---\n\n# Part 26 — Parent / Child / Composition\n\n判断相似组件之间究竟应该：\n\n```text\nSame Component\n\nVariant\n\nSize\n\nBoolean Property\n\nExtension\n\nComposition\n\nIndependent Component\n```\n\n例如：\n\n```text\nSearch Input\nPassword Input\nNumber Input\n```\n\n需要判断：\n\n是三个组件，\n\n还是：\n\n```text\nInput Base\n+\nProperties\n```\n\n---\n\n# Part 27 — Governance Rules\n\n开始进行组件治理。\n\n对于每个组件提供：\n\n```text\nKeep\n\nMerge\n\nNormalize\n\nSplit\n\nReplace\n\nDeprecate\n\nInvestigate\n```\n\n并解释原因。\n\n---\n\n# Part 28 — Component Merge Rules\n\n必须按照以下规则判断是否合并。\n\n如果两个组件：\n\n```text\n结构 ≥80% 相同\n功能一致\n状态模型一致\n```\n\n优先：\n\n```text\nVariant\n```\n\n如果仅尺寸变化：\n\n```text\nSize Property\n```\n\n如果仅内容显隐：\n\n```text\nBoolean Property\n```\n\n如果结构相似但业务语义不同：\n\n```text\nSemantic Variant\n```\n\n如果：\n\n```text\n交互机制明显不同\n结构明显不同\n业务用途不同\n```\n\n保留独立组件。\n\n---\n\n# Part 29 — Design System Debt\n\n寻找：\n\n```text\nNon-standard Size\n\nRadius Drift\n\nSpacing Drift\n\nColor Drift\n\nTypography Drift\n\nDuplicate Components\n\nLegacy Components\n\nInconsistent States\n\nOne-off Styles\n```\n\n形成：\n\n| Component | Issue | Count | Severity | Scope | Action |\n|---|---|---:|---|---|---|\n\nAction：\n\n```text\nKeep\nMerge\nNormalize\nDeprecate\nReplace\nInvestigate\n```\n\n---\n\n# Part 30 — Interaction Language\n\n分析整个网站的交互语言。\n\n包括：\n\n- Hover\n- Press\n- Focus\n- Select\n- Expand\n- Collapse\n- Drag\n- Scroll\n- Sticky\n- Overlay\n- Tooltip\n- Modal\n- Loading\n\n总结：\n\n```text\nInteraction Principle\n```\n\n例如：\n\n```text\nLow Motion\n+\nColor Feedback\n+\nSmall Elevation Change\n```\n\n必须有证据。\n\n---\n\n# Part 31 — Motion System\n\n提取：\n\n```text\nDuration\nDelay\nEasing\nDistance\nScale\nOpacity\n```\n\n尝试建立：\n\n```text\nmotion-fast\nmotion-normal\nmotion-slow\n```\n\n并区分：\n\n```text\nMicro Interaction\nComponent Transition\nOverlay Transition\nPage Transition\nScroll Animation\n```\n\n---\n\n# Part 32 — Information Hierarchy\n\n分析网站如何通过：\n\n```text\nSize\nWeight\nColor\nContrast\nPosition\nSpacing\nContainer\nDepth\nMotion\n```\n\n建立信息层级。\n\n形成：\n\n```text\nLevel 1\nLevel 2\nLevel 3\nLevel 4\n```\n\n---\n\n# Part 33 — Content Design\n\n分析：\n\n```text\nButton Label\nHeadline\nBody\nInput Label\nPlaceholder\nHelper Text\nError\nEmpty State\nToast\nCTA\nTooltip\n```\n\n判断语气：\n\n```text\nDirect\nTechnical\nFriendly\nBrand-led\nConversational\nCommand\n```\n\n整理为 Content Guideline。\n\n---\n\n# Part 34 — Pattern Library\n\n不要只拆原子组件。\n\n寻找复合模式。\n\n例如：\n\n## Search Pattern\n\n```text\nSearch\n+\nFilter\n+\nResult\n+\nPagination\n```\n\n## Dashboard Pattern\n\n```text\nHeader\n+\nSidebar\n+\nStatistic\n+\nChart\n+\nTable\n```\n\n## Form Pattern\n\n```text\nTitle\n+\nFields\n+\nValidation\n+\nAction\n```\n\n## List Detail Pattern\n\n建立 Pattern Library。\n\n---\n\n# Part 35 — Page Template\n\n进一步抽象：\n\n```text\nLanding\n\nDashboard\n\nList\n\nDetail\n\nSettings\n\nForm\n\nCheckout\n\nSearch\n\nProfile\n```\n\n每个模板记录：\n\n```text\nPage Structure\nGrid\nSpacing\nContent Width\nSection\nPrimary Action\nResponsive\n```\n\n---\n\n# Part 36 — Design Principles\n\n最终从真实页面反推出：\n\n5～15 条核心 Design Principle。\n\n例如：\n\n```text\n01\n单一页面区域只设置一个最高视觉优先级 CTA。\n\n02\nSurface 主要通过描边与背景色建立层级，而非强阴影。\n\n03\n正文信息密度高，但 Section 间保持大尺度留白。\n```\n\n每条必须提供：\n\n```text\nEvidence\n\nConfidence\n```\n\n---\n\n# Part 37 — Design System Architecture\n\n整理最终系统：\n\n```text\nDesign System\n\nFoundation\n├ Color\n├ Typography\n├ Spacing\n├ Radius\n├ Border\n├ Shadow\n├ Icon\n├ Motion\n└ Grid\n\nComponents\n├ Navigation\n├ Action\n├ Input\n├ Data Display\n├ Feedback\n└ Overlay\n\nPatterns\n├ Search\n├ Form\n├ Filter\n├ Dashboard\n└ List Detail\n\nTemplates\n├ Landing\n├ Dashboard\n├ List\n├ Detail\n└ Settings\n\nProduct Components\n└ ...\n```\n\n---\n\n# Part 38 — Figma Mapping\n\n这是必须输出的核心章节。\n\n每个核心组件转换成 Figma Component Schema。\n\n例如：\n\n```text\nButton\n\nComponent Set:\nButton\n\nProperties:\n\nVariant\n- Primary\n- Secondary\n- Ghost\n\nSize\n- S\n- M\n- L\n\nState\n- Default\n- Hover\n- Pressed\n- Disabled\n\nLeadingIcon\n- Boolean\n\nTrailingIcon\n- Boolean\n\nLabel\n- Text\n```\n\n---\n\n# Part 39 — Figma Auto Layout\n\n每个组件输出：\n\n```text\nDirection\n\nWidth:\nFixed / Hug / Fill\n\nHeight:\nFixed / Hug / Fill\n\nPadding Top\n\nPadding Bottom\n\nPadding Left\n\nPadding Right\n\nGap\n\nAlignment\n\nDistribution\n\nWrap\n```\n\n---\n\n# Part 40 — Figma Variables\n\n建立 Variables Mapping。\n\n例如：\n\n```text\nButton / Primary\n\nFill\n→ color.action.primary\n\nText\n→ color.text.inverse\n\nRadius\n→ radius.md\n\nPadding X\n→ space.4\n\nGap\n→ space.2\n```\n\n分别输出：\n\n```text\nColor Variables\n\nNumber Variables\n\nString Variables\n\nBoolean Properties\n```\n\n---\n\n# Part 41 — Naming Convention\n\n建立推荐命名方式。\n\n例如：\n\n```text\nButton / Primary / M\n\nInput / Search / Default\n\nNavigation / Sidebar / Item\n```\n\nToken：\n\n```text\ncolor/text/primary\n\ncolor/bg/surface\n\nspace/200\n\nradius/md\n```\n\n要求：\n\n命名可直接应用于 Figma。\n\n---\n\n# Part 42 — Code Mapping\n\n同时输出对应 Web 实现建议。\n\n包括：\n\n```text\nCSS Variable\n\nDesign Token\n\nComponent Props\n\nResponsive Breakpoint\n```\n\n例如：\n\n```text\n--color-text-primary\n\n--space-200\n\n--radius-md\n```\n\n如果适合：\n\n提供 Tailwind Token 映射建议。\n\n---\n\n# Part 43 — Component Playground\n\n对于主要组件建立 Playground 设计。\n\n控制项至少包括：\n\n```text\nVariant\n\nSize\n\nState\n\nText\n\nLeading Icon\n\nTrailing Icon\n\nWidth\n\nLanguage\n```\n\n---\n\n# Part 44 — Component Overview\n\n每个主要组件必须提供：\n\n```text\nAll Variants\n+\nAll Sizes\n+\nAll States\n```\n\n平铺展示逻辑。\n\n目的是可以直接制作：\n\n```text\nComponent Overview Page\n```\n\n---\n\n# Part 45 — Stress Test\n\n所有核心组件必须进行极限测试。\n\n至少包括：\n\n```text\nShort Text\n\nLong Text\n\nVery Long Text\n\nNo Icon\n\nLeading Icon\n\nTrailing Icon\n\nTwo Icons\n\nLoading\n\nDisabled\n\nError\n\nNarrow Width\n\nWide Width\n\n中文\n\nEnglish\n\nGerman\n\nThai\n\nArabic\n```\n\n记录：\n\n```text\nPass\n\nRisk\n\nFail\n```\n\n---\n\n# Part 46 — QA Checklist\n\n生成最终 QA。\n\n检查：\n\n## Foundation\n\n- Token 是否覆盖主要视觉值\n- 是否存在大量无 Token 数值\n\n## Component\n\n- Variant 是否完整\n- State 是否完整\n- Property 是否过度复杂\n\n## Layout\n\n- 是否遵循统一 Grid\n- Auto Layout 是否可实现\n\n## Responsive\n\n- 是否存在破版风险\n\n## Localization\n\n- 是否存在文本溢出\n\n## Accessibility\n\n- Contrast\n- Focus\n- Hit Area\n- Text Size\n\n## Governance\n\n- 是否存在重复组件\n- 是否存在历史组件\n- 是否存在 One-off\n\n---\n\n# Part 47 — Design DNA\n\n最后使用不超过 10 条规则总结整个网站。\n\n格式：\n\n```text\n01 Color\n\n02 Typography\n\n03 Spacing\n\n04 Radius\n\n05 Layout\n\n06 Component\n\n07 Interaction\n\n08 Motion\n\n09 Content\n\n10 Brand\n```\n\n要求：\n\n> 一个设计师只阅读这 10 条规则，就可以设计出视觉上属于同一个产品的新页面。\n\n---\n\n# Part 48 — Reconstruction Sheet\n\n最后生成一张网站复刻参数表。\n\n必须至少包括：\n\n```text\nCanvas\n\nMax Width\n\nGrid\n\nColumns\n\nGutter\n\nPage Margin\n\nBreakpoints\n\nColor\n\nTypography\n\nSpacing\n\nRadius\n\nBorder\n\nShadow\n\nButton\n\nInput\n\nCard\n\nModal\n\nNavigation\n\nIcon\n\nMotion\n```\n\n这张表必须尽可能参数化。\n\n禁止使用：\n\n```text\n比较大\n\n比较小\n\n稍微深一点\n\n适当间距\n```\n\n必须尽量使用：\n\n```text\npx\n\nrem\n\nHEX\n\n%\n\nms\n\n具体 Token\n```\n\n---\n\n# Part 49 — Markdown 输出要求\n\n最终所有结果输出为标准 Markdown。\n\n推荐文件结构：\n\n```text\n00-overview.md\n\n01-design-language.md\n\n02-foundation.md\n\n03-color.md\n\n04-typography.md\n\n05-spacing-layout.md\n\n06-icon-media.md\n\n07-components.md\n\n08-component-states.md\n\n09-patterns.md\n\n10-responsive.md\n\n11-interaction-motion.md\n\n12-governance.md\n\n13-figma-spec.md\n\n14-code-spec.md\n\n15-qa.md\n```\n\n如果只能输出一个文件：\n\n统一输出：\n\n```text\n{{SITE_NAME}}-design-system.md\n```\n\n---\n\n# Part 50 — 每个重要结论必须附带证据\n\n统一使用：\n\n```text\nEvidence:\n- PAGE-001\n- PAGE-004\n- PAGE-012\n\nObserved Count:\n32\n\nConfidence:\nHigh\n```\n\n如果只有一个页面：\n\n必须标记：\n\n```text\nPotential Product-specific Exception\n```\n\n不得直接提升为全局设计规范。\n\n---\n\n# Part 51 — 数据表总清单\n\n最终至少生成以下数据表：\n\n```text\n01 Page Inventory\n\n02 Raw Color Values\n\n03 Raw Typography Values\n\n04 Raw Spacing Values\n\n05 Raw Radius Values\n\n06 Raw Size Values\n\n07 Token Candidates\n\n08 Component Inventory\n\n09 Component Anatomy\n\n10 Component Variant Matrix\n\n11 Component State Matrix\n\n12 Component Property Matrix\n\n13 Component Dependency Matrix\n\n14 Component Coverage\n\n15 Pattern Inventory\n\n16 Responsive Rules\n\n17 Localization Rules\n\n18 Governance Actions\n\n19 Figma Variable Mapping\n\n20 Figma Component Mapping\n\n21 Design Debt\n\n22 QA Checklist\n```\n\n---\n\n# Part 52 — 最终治理原则\n\n整个过程必须严格按照：\n\n```text\n观察\n↓\n记录\n↓\n统计\n↓\n聚类\n↓\n判断\n↓\n治理\n↓\n抽象\n↓\n组件化\n↓\nToken 化\n↓\nFigma 化\n```\n\n禁止：\n\n```text\n看到\n↓\n直接抽象\n```\n\n---\n\n# Part 53 — 最终交付目标\n\n最终文档必须同时满足以下 5 类用途：\n\n## 1. 网站复刻\n\n另外一个 AI 阅读后，可以按照规范重新绘制高度一致的网站。\n\n## 2. 新页面设计\n\n即使原网站不存在某页面，也能够根据设计语言设计出风格一致的新页面。\n\n## 3. Figma 建库\n\n可以直接用于：\n\n```text\nVariables\n\nStyles\n\nComponents\n\nVariants\n\nProperties\n\nAuto Layout\n```\n\n## 4. Design System 治理\n\n可以判断：\n\n```text\n重复组件\n\n设计漂移\n\n历史组件\n\n非标准参数\n\n组件合并机会\n```\n\n## 5. 前端开发\n\n开发者能够根据：\n\n```text\nToken\n\nComponent\n\nState\n\nBreakpoint\n\nConstraint\n```\n\n实现网站。\n\n---\n\n# 最终质量标准\n\n如果最后的结果仍然主要由：\n\n```text\n简洁\n高级\n现代\n科技\n极简\n舒服\n```\n\n等形容词组成，则任务失败。\n\n高质量结果应该主要由以下内容构成：\n\n```text\n数据\n规则\nToken\n组件\n状态\n参数\n结构\n依赖\n约束\n证据\n```\n\n最终形成的不是一份“审美报告”，而是一套：\n\n> 可观察、可追踪、可量化、可治理、可复用、可生成、可验证的 Design System 数据资产。\n";</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

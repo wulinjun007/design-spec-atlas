@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTD 美团设计系统 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>MTD 美团设计系统</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:20;background:#111925"></span><span style="flex:20;background:#ffffff"></span><span style="flex:20;background:#000000"></span><span style="flex:20;background:#b8babe"></span><span style="flex:20;background:#656a72"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#111925;color:#fff">MT</span>
+      <div class="dhead-t">
+        <h1>MTD 美团设计系统</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 90</span>
+          <span class="org">美团</span>
+          <span class="chip">本地生活/外卖/企业软件</span>
+          <span class="kv">正文 <b>13.3k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 关键判读：文本/深色体系统一收敛于 #111925（藏青黑） 及其透明度阶梯（0.3/0.35/0.45/0.65/0.85/1，共 6 档）——即&quot;黑&quot;不是纯黑而是带蓝调的 #111925，Confidence: …</p>
+        <div class="topics"><span class="chip chip-t">MTD 美团设计系统<i>90</i></span><span class="chip chip-t">美团移动业务组件模式<i>89.35</i></span><span class="chip chip-t">美团表单与数据展示规范<i>88.7</i></span><span class="chip chip-t">美团配送实时状态体验参考<i>88.05</i></span><span class="chip chip-t">美团外卖交易流程参考<i>87.4</i></span><span class="chip chip-t">美团商家端B端模式参考<i>86.75</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://mtd.meituan.com/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-026-美团·MTD 美团设计系统-design-system.md</code> · 总目录编号 CN-026</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#111925" title="点击复制 #111925"><span style="background:#111925"></span><i>#111925</i></button><button class="swatch" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff"></span><i>#ffffff</i></button><button class="swatch" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000"></span><i>#000000</i></button><button class="swatch" data-hex="#b8babe" title="点击复制 #b8babe"><span style="background:#b8babe"></span><i>#b8babe</i></button><button class="swatch" data-hex="#656a72" title="点击复制 #656a72"><span style="background:#656a72"></span><i>#656a72</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#111925" title="点击复制 #111925"><span style="background:#111925;border:1px solid rgba(0,0,0,.08)"></span><i>#111925</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#b8babe" title="点击复制 #b8babe"><span style="background:#b8babe;border:1px solid rgba(0,0,0,.08)"></span><i>#b8babe</i></button><button class="swatch sw-sm" data-hex="#656a72" title="点击复制 #656a72"><span style="background:#656a72;border:1px solid rgba(0,0,0,.08)"></span><i>#656a72</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#111925"></i>#111925</b></span><span class="kv">文字 <b><i class="cdot" style="background:#ffd100"></i>#ffd100</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:26px">52px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:26px">72px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">PingFang</span><span class="chip">Helvetica Neue</span><span class="chip">Inter</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:9px"></b><i>9px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span><span class="spacechip"><b style="width:56px"></b><i>35px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:16px"></b><i>10px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">组件条目 <b>≈34</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-026-美团-mtd-美团设计系统-设计系统逆向提取" class="lv1">CN-026 美团·MTD 美团设计系统 · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-14-总聚类-14" class="lv2">01 Raw Color（Top 14，总聚类 14）</a><a href="#02-gradients-svg-资源型背景" class="lv2">02 Gradients（SVG 资源型背景）</a><a href="#03-raw-typography" class="lv2">03 Raw Typography</a><a href="#04-raw-spacing" class="lv2">04 Raw Spacing</a><a href="#05-radius-border-shadow" class="lv2">05 Radius / Border / Shadow</a><a href="#06-站方-token-root-变量" class="lv2">06 站方 Token（:root 变量）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#07-token-candidates" class="lv2">07 Token Candidates</a><a href="#08-color-system" class="lv2">08 Color System</a><a href="#09-typography-scale" class="lv2">09 Typography Scale</a><a href="#10-spacing-system" class="lv2">10 Spacing System</a><a href="#11-component-inventory" class="lv2">11 Component Inventory</a><a href="#12-状态矩阵-hover-探针实测" class="lv2">12 状态矩阵（Hover 探针实测）</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#13-governance" class="lv2">13 Governance</a><a href="#14-design-debt" class="lv2">14 Design Debt</a><a href="#15-design-principles" class="lv2">15 Design Principles</a><a href="#16-design-dna" class="lv2">16 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#17-figma-variables-可直接建-collection" class="lv2">17 Figma Variables（可直接建 Collection）</a><a href="#18-component-schema-核心组件-primary-button" class="lv2">18 Component Schema（核心组件：Primary Button）</a><a href="#19-code-mapping" class="lv2">19 Code Mapping</a><a href="#20-reconstruction-sheet" class="lv2">20 Reconstruction Sheet</a><a href="#21-qa-复刻可行性" class="lv2">21 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol-受限说明" class="lv1">阶段 5 · 背景效果提取（BG Protocol）· 受限说明</a><a href="#受限结论" class="lv2">受限结论</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-026-美团-mtd-美团设计系统-设计系统逆向提取">CN-026 美团·MTD 美团设计系统 · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://mtd.meituan.com/ · <a href="https://www.meituan.com/" target="_blank" rel="noopener">https://www.meituan.com/</a> · 美团 · 本地生活/外卖/企业软件 · 中国 · 学习分值 90 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（primary-desktop 登录墙 + secondary-desktop 美团官网）· 证据档案 dsx400工作区/sites/CN-026/raw/ 体系识别：<strong>自研样式，无站方 Token 层</strong>（cssVars 总数 0，无 --sd/--meituan 类命名空间）；字体栈 PingFang SC + Helvetica Neue 原生栈而非 webfont；按钮/输入/卡片形态为通用自研风格，与 Ant/TDengine 等开源体系无命名证据关联。Confidence: High（vars=0 为直接证据）。MTD 设计系统站本体因 SSO 登录墙<strong>未采到任何页面</strong>。</p></blockquote>
+<blockquote><p><strong>受限声明</strong>：① primary（mtd.meituan.com）desktop/mobile 均被重定向至 <code class="ic">ssosv.sankuai.com/sson/login</code>（HTTP 200 但为登录墙，标注 login-wall），MTD 规范内容 0 采获；② 站方 <code class="ic">:root</code> 变量 0 条。有效证据来自 SSO 登录页（按钮/输入/悬停探针）与 secondary 美团官网首页（导航/卡片/页脚）。本报告对有实证的章节照常输出，其余写 Unknown。</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td>ssosv.sankuai.com/sson/login?client_id=c09bbe00f8…</td><td>200</td><td><strong>login-wall</strong>，MTD 原页未达</td></tr><tr><td>primary</td><td>mobile 390</td><td>同上</td><td>200</td><td><strong>login-wall</strong></td></tr><tr><td>secondary</td><td>desktop 1440</td><td><a href="https://www.meituan.com/" target="_blank" rel="noopener">https://www.meituan.com/</a></td><td>200</td><td>美团企业官网首页，正常渲染</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-14-总聚类-14">01 Raw Color（Top 14，总聚类 14）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#111925</td><td>1</td><td>268</td><td>62.3</td><td>ink/dark-surface（深藏青墨色）</td><td>17.65/1.19</td></tr><tr><td>#000000</td><td>0.7</td><td>62</td><td>14.4</td><td>overlay/scrim</td><td>21/1</td></tr><tr><td>#656a72</td><td>1</td><td>33</td><td>7.7</td><td>中性灰（次级文本候选）</td><td>5.44/3.86</td></tr><tr><td>#b8babe</td><td>1</td><td>21</td><td>4.9</td><td>浅灰（占位符候选）</td><td>1.94/10.81</td></tr><tr><td>#ffffff</td><td>1</td><td>10</td><td>2.3</td><td>surface-light</td><td>1/21</td></tr><tr><td>#111925</td><td>0.85</td><td>9</td><td>2.1</td><td>overlay/scrim</td><td>17.65/1.19</td></tr><tr><td>#0f1925</td><td>0.65</td><td>7</td><td>1.6</td><td>overlay/scrim</td><td>17.71/1.19</td></tr><tr><td>#000000</td><td>0.9</td><td>4</td><td>0.9</td><td>overlay/scrim</td><td>21/1</td></tr><tr><td>#333333</td><td>1</td><td>4</td><td>0.9</td><td>ink/dark-surface</td><td>12.63/1.66</td></tr><tr><td>#111925</td><td>0.45</td><td>4</td><td>0.9</td><td>overlay/scrim</td><td>17.65/1.19</td></tr><tr><td>#000000</td><td>1</td><td>3</td><td>0.7</td><td>ink/dark-surface</td><td>21/1</td></tr><tr><td>#111925</td><td>0.35</td><td>3</td><td>0.7</td><td>overlay/scrim</td><td>17.65/1.19</td></tr><tr><td>#111925</td><td>0.3</td><td>1</td><td>0.2</td><td>overlay/scrim</td><td>17.65/1.19</td></tr><tr><td>#ffd100</td><td>1</td><td>1</td><td>0.2</td><td><strong>tint（美团品牌黄）</strong></td><td>1.46/14.37</td></tr></tbody></table></div>
+<ul><li>关键判读：文本/深色体系统一收敛于 <strong>#111925（藏青黑）</strong> 及其透明度阶梯（0.3/0.35/0.45/0.65/0.85/1，共 6 档）——即&quot;黑&quot;不是纯黑而是带蓝调的 #111925，Confidence: High。品牌黄 #ffd100 虽仅 0.2% 面积，但出现在主 CTA 按钮底色与 1px 描边（Borders 表 ×2），为<strong>最高权重交互色</strong>，Confidence: High。</li></ul>
+<h2 id="02-gradients-svg-资源型背景">02 Gradients（SVG 资源型背景）</h2>
+<ul><li><code class="ic">halfbg2.svg</code> ×1（官网首屏黄色弧形半幕布，截图可见）· <code class="ic">left-trans.svg</code> ×1 · <code class="ic">right2.svg</code> ×1 · base64 PNG ×1</li><li>形态：品牌黄的大面积装饰性背景以 SVG 资源引入而非 CSS gradient 函数，Confidence: High（截图首屏弧形黄白渐变即此实现）。</li></ul>
+<h2 id="03-raw-typography">03 Raw Typography</h2>
+<ul><li>Families：PingFang SC×344 · Helvetica Neue×67 · PingFangSC-Regular×8 · iconfont×4 · mtdicon×3 · MTTiJ×1 —— <strong>系统字体栈（苹方 + Helvetica Neue），无 webfont</strong>；自有图标字体 <code class="ic">mtdicon</code>/<code class="ic">MTTiJ</code> 存在（MTD 体系符号），Confidence: High</li><li>Weights：400×396 · 500×34 —— 仅两档，中黑 500 用于按钮与强调，Confidence: High</li><li>字号频次：</li></ul>
+<div class="twrap"><table><thead><tr><th>Size</th><th>Count</th><th>Grade</th><th>截图对应（Inferred）</th></tr></thead><tbody><tr><td>16px</td><td>257</td><td>Common</td><td>正文默认（官网段落）</td></tr><tr><td>14px</td><td>89</td><td>Common</td><td>按钮文字/导航（按钮实测 14px）</td></tr><tr><td>0px</td><td>43</td><td>Occasional</td><td>iconfont 节点（字号失效样本）</td></tr><tr><td>12px</td><td>18</td><td>Rare</td><td>辅助说明</td></tr><tr><td>24px</td><td>11</td><td>Rare</td><td>卡片标题（登录卡&quot;登录您的账号&quot;级）</td></tr><tr><td>20px</td><td>9</td><td>Rare</td><td>副标题（官网黄色幕布上副题级）</td></tr><tr><td>52px</td><td>1</td><td>Rare</td><td>Hero 主标题&quot;美团是一家科技零售公司&quot;</td></tr><tr><td>28px</td><td>1</td><td>Rare</td><td>区块标题</td></tr><tr><td>22px</td><td>1</td><td>Rare</td><td>—</td></tr></tbody></table></div>
+<ul><li>LineHeights：24px×254 · 21px×40 · 22px×32 · 20px×22 · 32px×11 · 28px×8 · 12px×8 · 16px×6 · 30px×5 · 72px×1（52px Hero 配 72px 行高）</li></ul>
+<h2 id="04-raw-spacing">04 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th></th><th>Padding clusters(±2px)</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>360</td><td></td><td>0px</td><td>35</td></tr><tr><td>0px 8px</td><td>8</td><td></td><td>20px</td><td>8</td></tr><tr><td>0px 10px</td><td>8</td><td></td><td>310px（首屏顶部推入）</td><td>8</td></tr><tr><td>310px 0px 0px</td><td>8</td><td></td><td>4px</td><td>4</td></tr><tr><td>20px</td><td>8</td><td></td><td>8px</td><td>2</td></tr><tr><td>0px 16px / 0px 12px / 8px</td><td>2+2+2</td><td></td><td>13px</td><td>2</td></tr><tr><td>16px 48px</td><td>1</td><td></td><td>16px</td><td>2</td></tr><tr><td>35px 43px</td><td>1</td><td></td><td>24px</td><td>2</td></tr><tr><td>140px/80px/60px/16px 0px 0px</td><td>各1</td><td></td><td>32px/35px/40px/48px</td><td>各1</td></tr></tbody></table></div>
+<ul><li>Gap clusters：<strong>空</strong>（未检出）。</li><li>网格判定：有效档位 4/8/12/16/20/24/32/48 全部为 4 的倍数 → <strong>4pt 网格</strong>，Confidence: Medium（聚类样本 n 小，但档位整齐）。</li></ul>
+<h2 id="05-radius-border-shadow">05 Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th><th></th><th>Radius clusters(±3px)</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>399</td><td></td><td>5px</td><td>23</td></tr><tr><td>3px</td><td>8</td><td></td><td>16px</td><td>8</td></tr><tr><td>16px</td><td>8</td><td></td><td></td><td></td></tr><tr><td>6px</td><td>7（按钮实测 6px）</td><td></td><td></td><td></td></tr><tr><td>9px</td><td>2（输入框实测 9px）</td><td></td><td></td><td></td></tr><tr><td>8px / 4px / 12px</td><td>2/2/1</td><td></td><td></td><td></td></tr><tr><td>0px 32px 32px 0px</td><td>1（右侧单侧大圆角横幅）</td><td></td><td></td><td></td></tr></tbody></table></div>
+<ul><li>判读：控件小圆角簇 3-6px（按钮 6px 为准），卡片大圆角 16px，输入框独用 9px——<strong>输入框圆角(9) &gt; 按钮(6) 是本站特征</strong>（截图登录卡可见），Confidence: High。</li><li>Borders：<code class="ic">1px solid #111925 @ 0.15</code>×2（输入框）· <code class="ic">@ 0.1</code>×2 · <code class="ic">@ 0.2</code>×2（墨色三级透明描边）· <code class="ic">1px solid #ffd100</code>×2（品牌黄描边）· <code class="ic">1px solid #e7e8e9</code>×1（浅灰描边）· <code class="ic">1px solid #ffffff</code>×2 · 18px 透明×8</li><li>Shadows（3 档全集）：<ul><li><code class="ic">rgba(0,0,0,0.06) 0 4px 10px</code> ×2 —— 卡片常态</li><li><code class="ic">rgba(0,0,0,0.1) 0 4px 12px</code> ×1 —— 轻悬浮</li><li><code class="ic">rgba(0,0,0,0.12) 0 20px 40px</code> ×1 —— 登录白卡大浮层（截图）</li></ol></li></ul>
+<h2 id="06-站方-token-root-变量">06 站方 Token（:root 变量）</h2>
+<ul><li><strong>总变量数 0 → Not Observed</strong>。全站为直接值写法，无语义变量层。</li></ul>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="07-token-candidates">07 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-ink</td><td>#111925</td><td>#111925（藏青墨）</td><td>High</td></tr><tr><td>color-ink-85/65/45/35/30</td><td>#111925 透明度阶梯</td><td>合并为 text-strong/text/…/text-disabled 4 档</td><td>Medium</td></tr><tr><td>color-brand</td><td>#ffd100</td><td>#ffd100</td><td>High</td></tr><tr><td>color-text-secondary</td><td>#656a72</td><td>#656a72</td><td>Medium</td></tr><tr><td>color-text-placeholder</td><td>#b8babe</td><td>#b8babe</td><td>Medium</td></tr><tr><td>color-border</td><td>#111925@0.1-0.2 / #e7e8e9</td><td>三档灰线并一档 + 保留</td><td>Medium</td></tr><tr><td>radius-control</td><td>6px</td><td>6px</td><td>High</td></tr><tr><td>radius-card</td><td>16px</td><td>16px</td><td>High</td></tr><tr><td>radius-input</td><td>9px</td><td>9px</td><td>Medium</td></tr><tr><td>space-unit</td><td>4pt（4/8/12/16/20/24/32/48）</td><td>space-1…space-12</td><td>Medium</td></tr><tr><td>shadow-card</td><td>0 4px 10px rgba(0,0,0,.06)</td><td>elevation-1</td><td>High</td></tr><tr><td>shadow-overlay</td><td>0 20px 40px rgba(0,0,0,.12)</td><td>elevation-3</td><td>Medium</td></tr><tr><td>font-button</td><td>14px/500</td><td>同</td><td>High</td></tr></tbody></table></div>
+<h2 id="08-color-system">08 Color System</h2>
+<ul><li>Primitive：#111925 / #656a72 / #b8babe / #e7e8e9 / #ffd100 / #ffffff / #333333</li><li>Semantic（Observed→映射）：<ul><li>bg = #ffffff；surface = #ffffff（登录卡）；dark-surface/scrim = #111925（Cookie 横幅即深底白字，截图证实）</li><li>text = #111925；text-secondary = #656a72；text-placeholder = #b8babe；text-inverse = #ffffff</li><li>border = #111925@0.1/0.15/0.2（同色透明三档）+ #e7e8e9</li><li>action = #ffd100（主 CTA 底色，深色文字 rgba(0,0,0,0.7)）</li><li>success/warning/error = <strong>Unknown</strong>（采样未含反馈组件；折扣标签红粉色仅出现在截图图片素材内，非 UI 取证）</li></ol></li><li>Component 层：button=#ffd100/黑字、input=白底+墨色15%描边、cookie-banner=#111925 反白——其余 Unknown。</li></ul>
+<h2 id="09-typography-scale">09 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Token</th><th>Size</th><th>Weight</th><th>LH</th><th>用途</th><th>Confidence</th></tr></thead><tbody><tr><td>Display</td><td>—</td><td>52px</td><td>400~500</td><td>72px</td><td>官网 Hero 主标</td><td>Medium（n=1）</td></tr><tr><td>H2</td><td>—</td><td>28px</td><td>—</td><td>40px</td><td>区块标题</td><td>Low（n=1）</td></tr><tr><td>H3/Card Title</td><td>—</td><td>24px</td><td>500</td><td>32px</td><td>登录卡标题</td><td>Medium</td></tr><tr><td>Subhead</td><td>—</td><td>20px</td><td>400</td><td>30px</td><td>副标题</td><td>Low</td></tr><tr><td>Body</td><td>—</td><td>16px</td><td>400</td><td>24px</td><td>正文默认</td><td>High</td></tr><tr><td>Body-S/Button</td><td>—</td><td>14px</td><td>400/500</td><td>21px</td><td>按钮/导航</td><td>High</td></tr><tr><td>Caption</td><td>—</td><td>12px</td><td>400</td><td>16px</td><td>辅助注</td><td>Medium</td></tr></tbody></table></div>
+<h2 id="10-spacing-system">10 Spacing System</h2>
+<ul><li>判定：<strong>4pt 网格</strong>（见 §04），建议档位表：space-1=4 / space-2=8 / space-3=12 / space-4=16 / space-5=20 / space-6=24 / space-8=32 / space-12=48；首屏顶部特殊值 310px（Hero 推入）不进 Token。Confidence: Medium。</li></ul>
+<h2 id="11-component-inventory">11 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>类别</th><th>Observed 数量</th><th>形态（截图+DATA.md）</th></tr></thead><tbody><tr><td>顶部导航</td><td>1</td><td>白底黑字横排菜单，激活项黄色短下划线条（官网&quot;首页&quot;），含下拉箭头</td></tr><tr><td>主按钮</td><td>2</td><td>#ffd100 底、h48、radius 6px、14px/500、黑字 rgba(0,0,0,.7)；空输入时呈淡黄禁用态（截图）</td></tr><tr><td>输入框</td><td>2</td><td>h48、白底、radius 9px、1px #111925@0.15 描边、灰占位符</td></tr><tr><td>白色浮层卡</td><td>1</td><td>登录卡 radius 16px + 大投影 0 20px 40px/.12</td></tr><tr><td>内容卡片流</td><td>1</td><td>官网&quot;最新动态&quot;三列卡（评分卡/食安卡/图片卡），radius 16px，含黄色胶囊(外送/自取)、红色折扣标、绿色徽章</td></tr><tr><td>胶囊按钮/标签</td><td>2+</td><td>黄色胶囊&quot;外送&quot;、描边胶囊&quot;查看全部 &gt;&quot;</td></tr><tr><td>Cookie 横幅</td><td>1</td><td>#111925 深底反白 + 白色实心钮 + 描边钮</td></tr><tr><td>表格/分页/模态</td><td>Not Observed</td><td></td></tr></tbody></table></div>
+<h2 id="12-状态矩阵-hover-探针实测">12 状态矩阵（Hover 探针实测）</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>bg</th><th>color</th><th>其他</th><th>结论</th></tr></thead><tbody><tr><td>默认</td><td>rgb(255,209,0)</td><td>rgba(0,0,0,0.7)</td><td>shadow none, transform none, radius 6px</td><td>基准</td></tr><tr><td>hover 后</td><td>rgb(255,209,0)（不变）</td><td>rgba(0,0,0,0.7)（不变）</td><td><strong>opacity 1 → 0.7</strong></td><td>品牌黄按钮 hover 以整钮降透明度反馈，无位移/阴影变化</td></tr></tbody></table></div>
+<ul><li>Confidence: High（analysis.json hover 实测 changed:true）。Input focus 态、按钮 active/disabled/disabled 样式值：Not Observed（截图可见淡黄禁用视觉，数值未探针）。</li></ul>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="13-governance">13 Governance</h2>
+<ul><li><strong>Keep</strong>：#111925 单一墨色 + 透明度阶梯替代多灰值（治理良好）；品牌黄严格限定在 CTA/描边/胶囊；4pt 间距档。</li><li><strong>Merge</strong>：radius 出现 3/4/6/8/9/12/16 七种值，建议收敛为 6（控件）/16（卡片）两主档 + 9（输入）或统一输入至 6；墨色透明度 6 档收敛为 3-4 档语义档。</li><li><strong>Normalize</strong>：#333333(4) 与 #111925 体系并存、#0f1925@0.65 与 #111925@0.65 近邻——并档至 #111925；描边色 #111925@0.1/0.15/0.2 三档语义化。</li><li>全站 0 变量 → 直接值硬编码普遍，改版需全局替换，见 §14。</li></ul>
+<h2 id="14-design-debt">14 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>零 Token 层</td><td>cssVars 总数 0</td><td>High</td><td>建 :root 语义变量（§18 已给建议值）</td></tr><tr><td>MTD 官网 SSO 登录墙</td><td>primary 两视口均 login-wall</td><td>High（对本项目）</td><td>补采 MTD 公开文档页/携带票据重采</td></tr><tr><td>圆角 7 种值并存</td><td>Radius raw 表</td><td>Medium</td><td>收敛为 6/9/16</td></tr><tr><td>字号 0px 样本 43 个</td><td>Typography 表（iconfont 节点）</td><td>Low</td><td>图标字体字号显式化</td></tr><tr><td>输入框 9px 与按钮 6px 圆角不一致</td><td>§05</td><td>Low</td><td>明确是否刻意（视觉补偿）或统一</td></tr></tbody></table></div>
+<h2 id="15-design-principles">15 Design Principles</h2>
+<ol><li><strong>品牌黄即行动色</strong>：#ffd100 只出现在 CTA、激活指示与关键描边，面积 &lt;1% 但主导点击决策（Evidence：Buttons 表 + 官网截图黄色胶囊/下划线）· Confidence: High</li><li><strong>藏青墨代替纯黑</strong>：全站深色统一 #111925，文字、深底、描边同源（Evidence：色彩表 62.3% + Cookie 横幅截图）· Confidence: High</li><li><strong>系统字体优先</strong>：PingFang SC/Helvetica Neue 原生栈，仅 500/400 两字重，性能与中文渲染优先（Evidence：Typography families）· Confidence: High</li><li><strong>轻描边 + 低强度阴影分层</strong>：1px 同色透明描边 + 0.06-0.12 低透明度阴影，无重边框（Evidence：Borders/Shadows 全集）· Confidence: High</li><li><strong>4pt 间距节奏</strong>（Evidence：§04 档位全为 4 的倍数）· Confidence: Medium</li><li><strong>装饰背景资源化</strong>：品牌黄弧形背景用 SVG 资源而非 CSS 渐变（Evidence：Gradients 表）· Confidence: Medium</li></ol>
+<h2 id="16-design-dna">16 Design DNA</h2>
+<pre class="code"><code>Color:       墨 #111925(+透明度阶梯) / 纸 #FFFFFF / 品牌黄 #ffd100(仅CTA) / 次灰 #656a72 / 占位 #b8babe / 线 #111925@0.1-0.2 &amp; #e7e8e9
+Typography:  PingFang SC + Helvetica Neue；52/72 Hero、24/32 卡题、16/24 正文、14/21 按钮(500)、12/16 注
+Spacing:     4pt 网格 4/8/12/16/20/24/32/48；Hero 顶推 310px；gap 未检出
+Radius:      控件 6px / 输入 9px / 卡片 16px / 横幅单侧 32px
+Layout:      desktop 白底通栏 + 内容三列卡；导航白底黑字黄短杠；MaxWidth 未检出 Unknown
+Component:   主钮=黄底黑字 h48 r6；输入=h48 r9 细描边；浮层卡=r16 大投影；深底横幅=墨底反白
+Interaction: 黄钮 hover=整体 opacity .7；无位移无阴影动画；其余态 Not Observed
+Motion:      未检出 transition 值 → Unknown
+Content:     中文使命句式（&quot;零售+科技&quot;&quot;帮大家吃得更好，生活更好&quot;）；书法体品牌语作图使用
+Brand:       美团黄 + 深墨双色制；MTD 图标字体 mtdicon；规范本体未采到 Unknown</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="17-figma-variables-可直接建-collection">17 Figma Variables（可直接建 Collection）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th><th>类型</th></tr></thead><tbody><tr><td>brand/yellow</td><td>#ffd100</td><td>color</td></tr><tr><td>ink/900</td><td>#111925</td><td>color</td></tr><tr><td>ink/70</td><td>rgba(0,0,0,.7)（按钮文字）</td><td>color</td></tr><tr><td>ink/85·65·45·35·30</td><td>#111925 各透明度</td><td>color</td></tr><tr><td>text/secondary</td><td>#656a72</td><td>color</td></tr><tr><td>text/placeholder</td><td>#b8babe</td><td>color</td></tr><tr><td>border/ink-15</td><td>rgba(17,25,37,.15)</td><td>color</td></tr><tr><td>border/gray</td><td>#e7e8e9</td><td>color</td></tr><tr><td>surface/base · surface/card</td><td>#ffffff</td><td>color</td></tr><tr><td>radius/control · /input · /card</td><td>6 · 9 · 16</td><td>number</td></tr><tr><td>space/1…12</td><td>4/8/12/16/20/24/32/48</td><td>number</td></tr><tr><td>shadow/e1·e2·e3</td><td>0 4px 10px .06 / 0 4px 12px .1 / 0 20px 40px .12</td><td>string</td></tr><tr><td>text/button</td><td>14/21 Medium</td><td>string</td></tr></tbody></table></div>
+<h2 id="18-component-schema-核心组件-primary-button">18 Component Schema（核心组件：Primary Button）</h2>
+<ul><li>Component Set：Button / Property <code class="ic">State</code>=Default·Hover(Opacity70)·Disabled(淡黄填充)·Focus(Not Observed)；Property <code class="ic">Size</code>=L(48)（其余尺寸未观察）</li><li>结构：Frame(h48, radius 6, fill brand/yellow, pad 0×12) → Text(14px, w500, ink/70)</li><li>Input 同构：Frame(h48, r9, stroke ink/15, fill white) → Placeholder Text(#b8babe)</li></ul>
+<h2 id="19-code-mapping">19 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --brand:#ffd100; --ink:#111925;
+  --ink-85:rgba(17,25,37,.85); --ink-65:rgba(17,25,37,.65);
+  --ink-45:rgba(17,25,37,.45); --ink-15:rgba(17,25,37,.15);
+  --text-2:#656a72; --text-3:#b8babe; --line:#e7e8e9;
+  --r-ctl:6px; --r-input:9px; --r-card:16px;
+  --sh-1:0 4px 10px rgba(0,0,0,.06); --sh-3:0 20px 40px rgba(0,0,0,.12);
+  --font:&quot;PingFang SC&quot;,&quot;Helvetica Neue&quot;,sans-serif;
+}
+.btn-primary{background:var(--brand);color:rgba(0,0,0,.7);height:48px;border-radius:6px;font:500 14px/21px var(--font);transition:opacity .2s}
+.btn-primary:hover{opacity:.7}</code></pre>
+<p>Tailwind 要点：黄=bg-[#ffd100]；墨=text-[#111925]；圆角 rounded-md(6)/rounded-[9px]/rounded-2xl(16)；间距走默认 4pt scale（p-1=4 … p-12=48 完全同构，无需扩展）。</p>
+<h2 id="20-reconstruction-sheet">20 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390；断点 max-width 768px（n=3）</td></tr><tr><td>导航</td><td>白底，黑字 14-16px，激活项 #ffd100 下划线短条</td></tr><tr><td>Hero</td><td>黄色 SVG 弧形幕布（halfbg2.svg），52px/72px 黑标 + 20px 灰副题 + 16/24 正文</td></tr><tr><td>按钮</td><td>#ffd100 / h48 / r6 / 14px·500 / padding 0 12px / hover opacity .7</td></tr><tr><td>Input</td><td>h48 / r9 / 白底 / 1px #111925@0.15</td></tr><tr><td>卡片</td><td>r16 / shadow 0 4px 10px .06；浮层卡 shadow 0 20px 40px .12</td></tr><tr><td>深横幅</td><td>#111925 底 + #fff 文字</td></tr><tr><td>间距</td><td>4pt：4/8/12/16/20/24/32/48</td></tr><tr><td>动效</td><td>仅 hover 透明度；时长未检出 Unknown</td></tr><tr><td>MTD 规范内容</td><td>Unknown（SSO 登录墙，0 页采获）</td></tr></tbody></table></div>
+<h2 id="21-qa-复刻可行性">21 QA / 复刻可行性</h2>
+<ul><li>Token 层：色彩/圆角/间距/阴影均有实测值，可复刻，可行性 High。</li><li>组件层：Button/Input/Nav/Card/Cookie 横幅可复刻；Table/Modal/反馈组件 Not Observed，可行性 Medium。</li><li>断点：仅 768px 一档被检出，移动端布局证据缺失（mobile 采样落在登录墙）。</li><li>风险：① 本报告不含 MTD 设计系统本体任何规范；② 官网卡片内彩色标签（红/绿）来自运营素材，不宜当 UI Token。</li><li><strong>补采建议</strong>：① 携带 SSO 会话重采 mtd.meituan.com 全部规范页；② 对美团官网 footer/二屏补采；③ 补 input focus 与按钮 disabled 探针；④ 采集 768px 以下真实移动布局。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol-受限说明">阶段 5 · 背景效果提取（BG Protocol）· 受限说明</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-026/raw/bg.json</code> · 演示代码：<strong>未生成（SSO 墙，无可复刻对象）</strong></p></blockquote>
+<h2 id="受限结论">受限结论</h2>
+<ul><li><strong>采样落在 SSO 登录墙</strong>：finalUrl 为 ssosv.sankuai.com/sson/login（client_id=c09bbe00），bg.json 采集到的是美团统一登录页背景，<strong>不是 MTD 设计系统站点的背景</strong>。</li><li>已测量（登录墙页面）：<ul><li>纯色底：html/body rgb(255,255,255)；主容器 div.layout-page-wrap 纯色 rgb(255,209,0)（美团黄），rect 1440×900，position:relative（initial.layers[0]）。</li><li>其余全空：<code class="ic">pseudo=[]</code>、<code class="ic">canvases=[]</code>、<code class="ic">videos=[]</code>、<code class="ic">keyframes=[]</code>、<code class="ic">mouseLayers=[]</code>、<code class="ic">scrollLayers=[]</code>、无 backgroundImage/backdropFilter/animation。</li></ol></li><li>登录墙截图目测另有白色点阵圆斑与浅黄大圆装饰（brand 装饰素材），但探针图层枚举未捕获对应 CSS 图层（疑似位图/内联 SVG）→ <strong>存在性无法以 bg.json 证实，列为 Unknown，不写入效果清单</strong>。</li><li>二级 URL www.meituan.com 另有截图（secondary-desktop-hero.png），未跑背景探针 → 无参数证据。</li><li><strong>不写 demo</strong>：登录页背景不具复用价值，MTD 站点本体背景未采到。</li><li><strong>复采建议</strong>：① 携带 SSO 会话重采 mtd.meituan.com；② 对 www.meituan.com 首页补跑背景探针（登录墙之外的公开页面）。</li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-025.html">‹ OPPO Design Center</a>
+    <a class="pn-a pn-r" href="sites/CN-027.html">Zent ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-026","title":"MTD 美团设计系统","palette":["#111925","#ffffff","#000000","#b8babe","#656a72"],"fonts":["PingFang","Helvetica Neue","Inter"],"radii":["6px","16px","9px","4px","3px","12px","32px","5px"],"spaces":["16px","8px","20px","48px","35px","2px","10px","4px","12px","13px"],"dark":true,"canvas":"#111925","ink":"#ffd100"};
+window.DSA_MD="# CN-026 美团·MTD 美团设计系统 · 设计系统逆向提取\n\n> 目标：https://mtd.meituan.com/ · https://www.meituan.com/ · 美团 · 本地生活/外卖/企业软件 · 中国 · 学习分值 90\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（primary-desktop 登录墙 + secondary-desktop 美团官网）· 证据档案 dsx400工作区/sites/CN-026/raw/\n> 体系识别：**自研样式，无站方 Token 层**（cssVars 总数 0，无 --sd/--meituan 类命名空间）；字体栈 PingFang SC + Helvetica Neue 原生栈而非 webfont；按钮/输入/卡片形态为通用自研风格，与 Ant/TDengine 等开源体系无命名证据关联。Confidence: High（vars=0 为直接证据）。MTD 设计系统站本体因 SSO 登录墙**未采到任何页面**。\n\n> **受限声明**：① primary（mtd.meituan.com）desktop/mobile 均被重定向至 `ssosv.sankuai.com/sson/login`（HTTP 200 但为登录墙，标注 login-wall），MTD 规范内容 0 采获；② 站方 `:root` 变量 0 条。有效证据来自 SSO 登录页（按钮/输入/悬停探针）与 secondary 美团官网首页（导航/卡片/页脚）。本报告对有实证的章节照常输出，其余写 Unknown。\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | ssosv.sankuai.com/sson/login?client_id=c09bbe00f8… | 200 | **login-wall**，MTD 原页未达 |\n| primary | mobile 390 | 同上 | 200 | **login-wall** |\n| secondary | desktop 1440 | https://www.meituan.com/ | 200 | 美团企业官网首页，正常渲染 |\n\n## 01 Raw Color（Top 14，总聚类 14）\n\n| HEX | Alpha | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|---|\n| #111925 | 1 | 268 | 62.3 | ink/dark-surface（深藏青墨色） | 17.65/1.19 |\n| #000000 | 0.7 | 62 | 14.4 | overlay/scrim | 21/1 |\n| #656a72 | 1 | 33 | 7.7 | 中性灰（次级文本候选） | 5.44/3.86 |\n| #b8babe | 1 | 21 | 4.9 | 浅灰（占位符候选） | 1.94/10.81 |\n| #ffffff | 1 | 10 | 2.3 | surface-light | 1/21 |\n| #111925 | 0.85 | 9 | 2.1 | overlay/scrim | 17.65/1.19 |\n| #0f1925 | 0.65 | 7 | 1.6 | overlay/scrim | 17.71/1.19 |\n| #000000 | 0.9 | 4 | 0.9 | overlay/scrim | 21/1 |\n| #333333 | 1 | 4 | 0.9 | ink/dark-surface | 12.63/1.66 |\n| #111925 | 0.45 | 4 | 0.9 | overlay/scrim | 17.65/1.19 |\n| #000000 | 1 | 3 | 0.7 | ink/dark-surface | 21/1 |\n| #111925 | 0.35 | 3 | 0.7 | overlay/scrim | 17.65/1.19 |\n| #111925 | 0.3 | 1 | 0.2 | overlay/scrim | 17.65/1.19 |\n| #ffd100 | 1 | 1 | 0.2 | **tint（美团品牌黄）** | 1.46/14.37 |\n\n- 关键判读：文本/深色体系统一收敛于 **#111925（藏青黑）** 及其透明度阶梯（0.3/0.35/0.45/0.65/0.85/1，共 6 档）——即\"黑\"不是纯黑而是带蓝调的 #111925，Confidence: High。品牌黄 #ffd100 虽仅 0.2% 面积，但出现在主 CTA 按钮底色与 1px 描边（Borders 表 ×2），为**最高权重交互色**，Confidence: High。\n\n## 02 Gradients（SVG 资源型背景）\n\n- `halfbg2.svg` ×1（官网首屏黄色弧形半幕布，截图可见）· `left-trans.svg` ×1 · `right2.svg` ×1 · base64 PNG ×1\n- 形态：品牌黄的大面积装饰性背景以 SVG 资源引入而非 CSS gradient 函数，Confidence: High（截图首屏弧形黄白渐变即此实现）。\n\n## 03 Raw Typography\n\n- Families：PingFang SC×344 · Helvetica Neue×67 · PingFangSC-Regular×8 · iconfont×4 · mtdicon×3 · MTTiJ×1 —— **系统字体栈（苹方 + Helvetica Neue），无 webfont**；自有图标字体 `mtdicon`/`MTTiJ` 存在（MTD 体系符号），Confidence: High\n- Weights：400×396 · 500×34 —— 仅两档，中黑 500 用于按钮与强调，Confidence: High\n- 字号频次：\n\n| Size | Count | Grade | 截图对应（Inferred） |\n|---|---|---|---|\n| 16px | 257 | Common | 正文默认（官网段落） |\n| 14px | 89 | Common | 按钮文字/导航（按钮实测 14px） |\n| 0px | 43 | Occasional | iconfont 节点（字号失效样本） |\n| 12px | 18 | Rare | 辅助说明 |\n| 24px | 11 | Rare | 卡片标题（登录卡\"登录您的账号\"级） |\n| 20px | 9 | Rare | 副标题（官网黄色幕布上副题级） |\n| 52px | 1 | Rare | Hero 主标题\"美团是一家科技零售公司\" |\n| 28px | 1 | Rare | 区块标题 |\n| 22px | 1 | Rare | — |\n\n- LineHeights：24px×254 · 21px×40 · 22px×32 · 20px×22 · 32px×11 · 28px×8 · 12px×8 · 16px×6 · 30px×5 · 72px×1（52px Hero 配 72px 行高）\n\n## 04 Raw Spacing\n\n| Padding raw | Count | | Padding clusters(±2px) | Count |\n|---|---|---|---|---|\n| 0 | 360 | | 0px | 35 |\n| 0px 8px | 8 | | 20px | 8 |\n| 0px 10px | 8 | | 310px（首屏顶部推入） | 8 |\n| 310px 0px 0px | 8 | | 4px | 4 |\n| 20px | 8 | | 8px | 2 |\n| 0px 16px / 0px 12px / 8px | 2+2+2 | | 13px | 2 |\n| 16px 48px | 1 | | 16px | 2 |\n| 35px 43px | 1 | | 24px | 2 |\n| 140px/80px/60px/16px 0px 0px | 各1 | | 32px/35px/40px/48px | 各1 |\n\n- Gap clusters：**空**（未检出）。\n- 网格判定：有效档位 4/8/12/16/20/24/32/48 全部为 4 的倍数 → **4pt 网格**，Confidence: Medium（聚类样本 n 小，但档位整齐）。\n\n## 05 Radius / Border / Shadow\n\n| Radius raw | Count | | Radius clusters(±3px) | Count |\n|---|---|---|---|---|\n| 0 | 399 | | 5px | 23 |\n| 3px | 8 | | 16px | 8 |\n| 16px | 8 | | | |\n| 6px | 7（按钮实测 6px） | | | |\n| 9px | 2（输入框实测 9px） | | | |\n| 8px / 4px / 12px | 2/2/1 | | | |\n| 0px 32px 32px 0px | 1（右侧单侧大圆角横幅） | | | |\n\n- 判读：控件小圆角簇 3-6px（按钮 6px 为准），卡片大圆角 16px，输入框独用 9px——**输入框圆角(9) > 按钮(6) 是本站特征**（截图登录卡可见），Confidence: High。\n- Borders：`1px solid #111925 @ 0.15`×2（输入框）· `@ 0.1`×2 · `@ 0.2`×2（墨色三级透明描边）· `1px solid #ffd100`×2（品牌黄描边）· `1px solid #e7e8e9`×1（浅灰描边）· `1px solid #ffffff`×2 · 18px 透明×8\n- Shadows（3 档全集）：\n  - `rgba(0,0,0,0.06) 0 4px 10px` ×2 —— 卡片常态\n  - `rgba(0,0,0,0.1) 0 4px 12px` ×1 —— 轻悬浮\n  - `rgba(0,0,0,0.12) 0 20px 40px` ×1 —— 登录白卡大浮层（截图）\n\n## 06 站方 Token（:root 变量）\n\n- **总变量数 0 → Not Observed**。全站为直接值写法，无语义变量层。\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 07 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-ink | #111925 | #111925（藏青墨） | High |\n| color-ink-85/65/45/35/30 | #111925 透明度阶梯 | 合并为 text-strong/text/…/text-disabled 4 档 | Medium |\n| color-brand | #ffd100 | #ffd100 | High |\n| color-text-secondary | #656a72 | #656a72 | Medium |\n| color-text-placeholder | #b8babe | #b8babe | Medium |\n| color-border | #111925@0.1-0.2 / #e7e8e9 | 三档灰线并一档 + 保留 | Medium |\n| radius-control | 6px | 6px | High |\n| radius-card | 16px | 16px | High |\n| radius-input | 9px | 9px | Medium |\n| space-unit | 4pt（4/8/12/16/20/24/32/48） | space-1…space-12 | Medium |\n| shadow-card | 0 4px 10px rgba(0,0,0,.06) | elevation-1 | High |\n| shadow-overlay | 0 20px 40px rgba(0,0,0,.12) | elevation-3 | Medium |\n| font-button | 14px/500 | 同 | High |\n\n## 08 Color System\n\n- Primitive：#111925 / #656a72 / #b8babe / #e7e8e9 / #ffd100 / #ffffff / #333333\n- Semantic（Observed→映射）：\n  - bg = #ffffff；surface = #ffffff（登录卡）；dark-surface/scrim = #111925（Cookie 横幅即深底白字，截图证实）\n  - text = #111925；text-secondary = #656a72；text-placeholder = #b8babe；text-inverse = #ffffff\n  - border = #111925@0.1/0.15/0.2（同色透明三档）+ #e7e8e9\n  - action = #ffd100（主 CTA 底色，深色文字 rgba(0,0,0,0.7)）\n  - success/warning/error = **Unknown**（采样未含反馈组件；折扣标签红粉色仅出现在截图图片素材内，非 UI 取证）\n- Component 层：button=#ffd100/黑字、input=白底+墨色15%描边、cookie-banner=#111925 反白——其余 Unknown。\n\n## 09 Typography Scale\n\n| 档位 | Token | Size | Weight | LH | 用途 | Confidence |\n|---|---|---|---|---|---|---|\n| Display | — | 52px | 400~500 | 72px | 官网 Hero 主标 | Medium（n=1） |\n| H2 | — | 28px | — | 40px | 区块标题 | Low（n=1） |\n| H3/Card Title | — | 24px | 500 | 32px | 登录卡标题 | Medium |\n| Subhead | — | 20px | 400 | 30px | 副标题 | Low |\n| Body | — | 16px | 400 | 24px | 正文默认 | High |\n| Body-S/Button | — | 14px | 400/500 | 21px | 按钮/导航 | High |\n| Caption | — | 12px | 400 | 16px | 辅助注 | Medium |\n\n## 10 Spacing System\n\n- 判定：**4pt 网格**（见 §04），建议档位表：space-1=4 / space-2=8 / space-3=12 / space-4=16 / space-5=20 / space-6=24 / space-8=32 / space-12=48；首屏顶部特殊值 310px（Hero 推入）不进 Token。Confidence: Medium。\n\n## 11 Component Inventory\n\n| 类别 | Observed 数量 | 形态（截图+DATA.md） |\n|---|---|---|\n| 顶部导航 | 1 | 白底黑字横排菜单，激活项黄色短下划线条（官网\"首页\"），含下拉箭头 |\n| 主按钮 | 2 | #ffd100 底、h48、radius 6px、14px/500、黑字 rgba(0,0,0,.7)；空输入时呈淡黄禁用态（截图） |\n| 输入框 | 2 | h48、白底、radius 9px、1px #111925@0.15 描边、灰占位符 |\n| 白色浮层卡 | 1 | 登录卡 radius 16px + 大投影 0 20px 40px/.12 |\n| 内容卡片流 | 1 | 官网\"最新动态\"三列卡（评分卡/食安卡/图片卡），radius 16px，含黄色胶囊(外送/自取)、红色折扣标、绿色徽章 |\n| 胶囊按钮/标签 | 2+ | 黄色胶囊\"外送\"、描边胶囊\"查看全部 >\" |\n| Cookie 横幅 | 1 | #111925 深底反白 + 白色实心钮 + 描边钮 |\n| 表格/分页/模态 | Not Observed |\n\n## 12 状态矩阵（Hover 探针实测）\n\n| 状态 | bg | color | 其他 | 结论 |\n|---|---|---|---|---|\n| 默认 | rgb(255,209,0) | rgba(0,0,0,0.7) | shadow none, transform none, radius 6px | 基准 |\n| hover 后 | rgb(255,209,0)（不变） | rgba(0,0,0,0.7)（不变） | **opacity 1 → 0.7** | 品牌黄按钮 hover 以整钮降透明度反馈，无位移/阴影变化 |\n\n- Confidence: High（analysis.json hover 实测 changed:true）。Input focus 态、按钮 active/disabled/disabled 样式值：Not Observed（截图可见淡黄禁用视觉，数值未探针）。\n\n# 阶段 3 · 治理与 Design System\n\n## 13 Governance\n\n- **Keep**：#111925 单一墨色 + 透明度阶梯替代多灰值（治理良好）；品牌黄严格限定在 CTA/描边/胶囊；4pt 间距档。\n- **Merge**：radius 出现 3/4/6/8/9/12/16 七种值，建议收敛为 6（控件）/16（卡片）两主档 + 9（输入）或统一输入至 6；墨色透明度 6 档收敛为 3-4 档语义档。\n- **Normalize**：#333333(4) 与 #111925 体系并存、#0f1925@0.65 与 #111925@0.65 近邻——并档至 #111925；描边色 #111925@0.1/0.15/0.2 三档语义化。\n- 全站 0 变量 → 直接值硬编码普遍，改版需全局替换，见 §14。\n\n## 14 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 零 Token 层 | cssVars 总数 0 | High | 建 :root 语义变量（§18 已给建议值） |\n| MTD 官网 SSO 登录墙 | primary 两视口均 login-wall | High（对本项目） | 补采 MTD 公开文档页/携带票据重采 |\n| 圆角 7 种值并存 | Radius raw 表 | Medium | 收敛为 6/9/16 |\n| 字号 0px 样本 43 个 | Typography 表（iconfont 节点） | Low | 图标字体字号显式化 |\n| 输入框 9px 与按钮 6px 圆角不一致 | §05 | Low | 明确是否刻意（视觉补偿）或统一 |\n\n## 15 Design Principles\n\n1. **品牌黄即行动色**：#ffd100 只出现在 CTA、激活指示与关键描边，面积 <1% 但主导点击决策（Evidence：Buttons 表 + 官网截图黄色胶囊/下划线）· Confidence: High\n2. **藏青墨代替纯黑**：全站深色统一 #111925，文字、深底、描边同源（Evidence：色彩表 62.3% + Cookie 横幅截图）· Confidence: High\n3. **系统字体优先**：PingFang SC/Helvetica Neue 原生栈，仅 500/400 两字重，性能与中文渲染优先（Evidence：Typography families）· Confidence: High\n4. **轻描边 + 低强度阴影分层**：1px 同色透明描边 + 0.06-0.12 低透明度阴影，无重边框（Evidence：Borders/Shadows 全集）· Confidence: High\n5. **4pt 间距节奏**（Evidence：§04 档位全为 4 的倍数）· Confidence: Medium\n6. **装饰背景资源化**：品牌黄弧形背景用 SVG 资源而非 CSS 渐变（Evidence：Gradients 表）· Confidence: Medium\n\n## 16 Design DNA\n\n```\nColor:       墨 #111925(+透明度阶梯) / 纸 #FFFFFF / 品牌黄 #ffd100(仅CTA) / 次灰 #656a72 / 占位 #b8babe / 线 #111925@0.1-0.2 & #e7e8e9\nTypography:  PingFang SC + Helvetica Neue；52/72 Hero、24/32 卡题、16/24 正文、14/21 按钮(500)、12/16 注\nSpacing:     4pt 网格 4/8/12/16/20/24/32/48；Hero 顶推 310px；gap 未检出\nRadius:      控件 6px / 输入 9px / 卡片 16px / 横幅单侧 32px\nLayout:      desktop 白底通栏 + 内容三列卡；导航白底黑字黄短杠；MaxWidth 未检出 Unknown\nComponent:   主钮=黄底黑字 h48 r6；输入=h48 r9 细描边；浮层卡=r16 大投影；深底横幅=墨底反白\nInteraction: 黄钮 hover=整体 opacity .7；无位移无阴影动画；其余态 Not Observed\nMotion:      未检出 transition 值 → Unknown\nContent:     中文使命句式（\"零售+科技\"\"帮大家吃得更好，生活更好\"）；书法体品牌语作图使用\nBrand:       美团黄 + 深墨双色制；MTD 图标字体 mtdicon；规范本体未采到 Unknown\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 17 Figma Variables（可直接建 Collection）\n\n| 变量 | 值 | 类型 |\n|---|---|---|\n| brand/yellow | #ffd100 | color |\n| ink/900 | #111925 | color |\n| ink/70 | rgba(0,0,0,.7)（按钮文字） | color |\n| ink/85·65·45·35·30 | #111925 各透明度 | color |\n| text/secondary | #656a72 | color |\n| text/placeholder | #b8babe | color |\n| border/ink-15 | rgba(17,25,37,.15) | color |\n| border/gray | #e7e8e9 | color |\n| surface/base · surface/card | #ffffff | color |\n| radius/control · /input · /card | 6 · 9 · 16 | number |\n| space/1…12 | 4/8/12/16/20/24/32/48 | number |\n| shadow/e1·e2·e3 | 0 4px 10px .06 / 0 4px 12px .1 / 0 20px 40px .12 | string |\n| text/button | 14/21 Medium | string |\n\n## 18 Component Schema（核心组件：Primary Button）\n\n- Component Set：Button / Property `State`=Default·Hover(Opacity70)·Disabled(淡黄填充)·Focus(Not Observed)；Property `Size`=L(48)（其余尺寸未观察）\n- 结构：Frame(h48, radius 6, fill brand/yellow, pad 0×12) → Text(14px, w500, ink/70)\n- Input 同构：Frame(h48, r9, stroke ink/15, fill white) → Placeholder Text(#b8babe)\n\n## 19 Code Mapping\n\n```css\n:root{\n  --brand:#ffd100; --ink:#111925;\n  --ink-85:rgba(17,25,37,.85); --ink-65:rgba(17,25,37,.65);\n  --ink-45:rgba(17,25,37,.45); --ink-15:rgba(17,25,37,.15);\n  --text-2:#656a72; --text-3:#b8babe; --line:#e7e8e9;\n  --r-ctl:6px; --r-input:9px; --r-card:16px;\n  --sh-1:0 4px 10px rgba(0,0,0,.06); --sh-3:0 20px 40px rgba(0,0,0,.12);\n  --font:\"PingFang SC\",\"Helvetica Neue\",sans-serif;\n}\n.btn-primary{background:var(--brand);color:rgba(0,0,0,.7);height:48px;border-radius:6px;font:500 14px/21px var(--font);transition:opacity .2s}\n.btn-primary:hover{opacity:.7}\n```\nTailwind 要点：黄=bg-[#ffd100]；墨=text-[#111925]；圆角 rounded-md(6)/rounded-[9px]/rounded-2xl(16)；间距走默认 4pt scale（p-1=4 … p-12=48 完全同构，无需扩展）。\n\n## 20 Reconstruction Sheet\n\n| 项 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390；断点 max-width 768px（n=3） |\n| 导航 | 白底，黑字 14-16px，激活项 #ffd100 下划线短条 |\n| Hero | 黄色 SVG 弧形幕布（halfbg2.svg），52px/72px 黑标 + 20px 灰副题 + 16/24 正文 |\n| 按钮 | #ffd100 / h48 / r6 / 14px·500 / padding 0 12px / hover opacity .7 |\n| Input | h48 / r9 / 白底 / 1px #111925@0.15 |\n| 卡片 | r16 / shadow 0 4px 10px .06；浮层卡 shadow 0 20px 40px .12 |\n| 深横幅 | #111925 底 + #fff 文字 |\n| 间距 | 4pt：4/8/12/16/20/24/32/48 |\n| 动效 | 仅 hover 透明度；时长未检出 Unknown |\n| MTD 规范内容 | Unknown（SSO 登录墙，0 页采获） |\n\n## 21 QA / 复刻可行性\n\n- Token 层：色彩/圆角/间距/阴影均有实测值，可复刻，可行性 High。\n- 组件层：Button/Input/Nav/Card/Cookie 横幅可复刻；Table/Modal/反馈组件 Not Observed，可行性 Medium。\n- 断点：仅 768px 一档被检出，移动端布局证据缺失（mobile 采样落在登录墙）。\n- 风险：① 本报告不含 MTD 设计系统本体任何规范；② 官网卡片内彩色标签（红/绿）来自运营素材，不宜当 UI Token。\n- **补采建议**：① 携带 SSO 会话重采 mtd.meituan.com 全部规范页；② 对美团官网 footer/二屏补采；③ 补 input focus 与按钮 disabled 探针；④ 采集 768px 以下真实移动布局。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）· 受限说明\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-026/raw/bg.json` · 演示代码：**未生成（SSO 墙，无可复刻对象）**\n\n## 受限结论\n- **采样落在 SSO 登录墙**：finalUrl 为 ssosv.sankuai.com/sson/login（client_id=c09bbe00），bg.json 采集到的是美团统一登录页背景，**不是 MTD 设计系统站点的背景**。\n- 已测量（登录墙页面）：\n  - 纯色底：html/body rgb(255,255,255)；主容器 div.layout-page-wrap 纯色 rgb(255,209,0)（美团黄），rect 1440×900，position:relative（initial.layers[0]）。\n  - 其余全空：`pseudo=[]`、`canvases=[]`、`videos=[]`、`keyframes=[]`、`mouseLayers=[]`、`scrollLayers=[]`、无 backgroundImage/backdropFilter/animation。\n- 登录墙截图目测另有白色点阵圆斑与浅黄大圆装饰（brand 装饰素材），但探针图层枚举未捕获对应 CSS 图层（疑似位图/内联 SVG）→ **存在性无法以 bg.json 证实，列为 Unknown，不写入效果清单**。\n- 二级 URL www.meituan.com 另有截图（secondary-desktop-hero.png），未跑背景探针 → 无参数证据。\n- **不写 demo**：登录页背景不具复用价值，MTD 站点本体背景未采到。\n- **复采建议**：① 携带 SSO 会话重采 mtd.meituan.com；② 对 www.meituan.com 首页补跑背景探针（登录墙之外的公开页面）。\n";
+window.DSA_NEIGH={"prev":{"id":"CN-025","title":"OPPO Design Center"},"next":{"id":"CN-027","title":"Zent"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

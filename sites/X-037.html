@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>vidIQ · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>vidIQ</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:50;background:#139dff"></span><span style="flex:50;background:#2574f5"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#139dff;color:#fff">vi</span>
+      <div class="dhead-t">
+        <h1>vidIQ</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>49.5k 字</b></span>
+        </div>
+        <p class="dhead-sum">- High：官方页面或官方品牌资料直接支持。…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://vidiq.com/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>vidIQ-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#139dff" title="点击复制 #139dff"><span style="background:#139dff"></span><i>#139dff</i></button><button class="swatch" data-hex="#2574f5" title="点击复制 #2574f5"><span style="background:#2574f5"></span><i>#2574f5</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#f7f7f7" title="点击复制 #f7f7f7"><span style="background:#f7f7f7;border:1px solid rgba(0,0,0,.08)"></span><i>#f7f7f7</i></button><button class="swatch sw-sm" data-hex="#0a0d15" title="点击复制 #0a0d15"><span style="background:#0a0d15;border:1px solid rgba(0,0,0,.08)"></span><i>#0a0d15</i></button><button class="swatch sw-sm" data-hex="#111620" title="点击复制 #111620"><span style="background:#111620;border:1px solid rgba(0,0,0,.08)"></span><i>#111620</i></button><button class="swatch sw-sm" data-hex="#171d29" title="点击复制 #171d29"><span style="background:#171d29;border:1px solid rgba(0,0,0,.08)"></span><i>#171d29</i></button><button class="swatch sw-sm" data-hex="#202735" title="点击复制 #202735"><span style="background:#202735;border:1px solid rgba(0,0,0,.08)"></span><i>#202735</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#f7f7f7"></i>#f7f7f7</b></span><span class="kv">文字 <b><i class="cdot" style="background:#0a0d15"></i>#0a0d15</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Segoe UI</span></div></div>
+    
+    
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">动效 <b>160ms / 240ms / 480ms</b></span><span class="kv">组件条目 <b>≈38</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#vidiq-网站设计系统逆向提取" class="lv1">vidIQ 网站设计系统逆向提取</a><a href="#0-证据等级与本次执行边界" class="lv2">0. 证据等级与本次执行边界</a><a href="#阶段-1-采样-raw-data" class="lv1">阶段 1：采样 + Raw Data</a><a href="#1-page-inventory-页面样本库" class="lv2">1. Page Inventory 页面样本库</a><a href="#2-design-language-dna" class="lv2">2. Design Language DNA</a><a href="#3-visual-language" class="lv2">3. Visual Language</a><a href="#3-1-官方可确认-brand-colors" class="lv2">3.1 官方可确认 Brand Colors</a><a href="#3-2-视觉签名-visual-signature" class="lv2">3.2 视觉签名 Visual Signature</a><a href="#3-3-color-raw-database" class="lv2">3.3 Color Raw Database</a><a href="#3-4-semantic-color-状态事实" class="lv2">3.4 Semantic Color 状态事实</a><a href="#3-5-typography-raw-database" class="lv2">3.5 Typography Raw Database</a><a href="#3-6-spacing-radius-shadow-raw-data" class="lv2">3.6 Spacing / Radius / Shadow Raw Data</a><a href="#4-layout-information-architecture-raw-data" class="lv2">4. Layout / Information Architecture Raw Data</a><a href="#4-1-marketing-ia" class="lv2">4.1 Marketing IA</a><a href="#4-2-product-app-ia-2026-new-dashboard" class="lv2">4.2 Product App IA（2026 New Dashboard）</a><a href="#4-3-dashboard-content-hierarchy" class="lv2">4.3 Dashboard Content Hierarchy</a><a href="#5-content-design-raw-data" class="lv2">5. Content Design Raw Data</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2：组件与 Token 聚类</a><a href="#6-component-inventory" class="lv2">6. Component Inventory</a><a href="#6-1-marketing-components" class="lv2">6.1 Marketing Components</a><a href="#6-2-product-components" class="lv2">6.2 Product Components</a><a href="#7-component-anatomy" class="lv2">7. Component Anatomy</a><a href="#8-variant-size-state-property-matrix" class="lv2">8. Variant / Size / State / Property Matrix</a><a href="#9-state-matrix" class="lv2">9. State Matrix</a><a href="#10-token-candidate-clustering" class="lv2">10. Token Candidate Clustering</a><a href="#10-1-color-candidates" class="lv2">10.1 Color Candidates</a><a href="#10-2-semantic-token-candidates" class="lv2">10.2 Semantic Token Candidates</a><a href="#10-3-spacing-candidate-clustering" class="lv2">10.3 Spacing Candidate Clustering</a><a href="#10-4-radius-candidate-clustering" class="lv2">10.4 Radius Candidate Clustering</a><a href="#10-5-typography-candidate" class="lv2">10.5 Typography Candidate</a><a href="#阶段-3-治理-design-system" class="lv1">阶段 3：治理 + Design System</a><a href="#11-governance-rules" class="lv2">11. Governance Rules</a><a href="#12-final-color-system" class="lv2">12. Final Color System</a><a href="#13-typography-system" class="lv2">13. Typography System</a><a href="#14-spacing-system" class="lv2">14. Spacing System</a><a href="#15-grid-layout-system" class="lv2">15. Grid &amp; Layout System</a><a href="#16-responsive-system" class="lv2">16. Responsive System</a><a href="#17-icon-system" class="lv2">17. Icon System</a><a href="#18-interaction-language" class="lv2">18. Interaction Language</a><a href="#19-motion-system" class="lv2">19. Motion System</a><a href="#20-localization" class="lv2">20. Localization</a><a href="#21-accessibility" class="lv2">21. Accessibility</a><a href="#22-pattern-library" class="lv2">22. Pattern Library</a><a href="#23-page-templates" class="lv2">23. Page Templates</a><a href="#24-design-system-debt-risk" class="lv2">24. Design System Debt / Risk</a><a href="#25-design-principles-治理后" class="lv2">25. Design Principles（治理后）</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4：Figma / Code / Playground</a><a href="#26-figma-design-system-architecture" class="lv2">26. Figma Design System Architecture</a><a href="#27-figma-variables" class="lv2">27. Figma Variables</a><a href="#28-figma-component-schema" class="lv2">28. Figma Component Schema</a><a href="#28-1-button" class="lv2">28.1 Button</a><a href="#28-2-nav-item" class="lv2">28.2 Nav Item</a><a href="#28-3-tabs" class="lv2">28.3 Tabs</a><a href="#28-4-pricing-card" class="lv2">28.4 Pricing Card</a><a href="#28-5-keyword-score" class="lv2">28.5 Keyword Score</a><a href="#28-6-insight-card" class="lv2">28.6 Insight Card</a><a href="#29-naming-convention" class="lv2">29. Naming Convention</a><a href="#30-code-mapping" class="lv2">30. Code Mapping</a><a href="#30-1-css-variables" class="lv2">30.1 CSS Variables</a><a href="#30-2-base-surface" class="lv2">30.2 Base Surface</a><a href="#30-3-primary-button" class="lv2">30.3 Primary Button</a><a href="#30-4-tailwind-mapping-recommended" class="lv2">30.4 Tailwind Mapping（Recommended）</a><a href="#31-component-playground" class="lv2">31. Component Playground</a><a href="#32-component-overview-page" class="lv2">32. Component Overview Page</a><a href="#33-stress-test" class="lv2">33. Stress Test</a><a href="#34-qa-checklist" class="lv2">34. QA Checklist</a><a href="#35-reconstruction-sheet-网站复刻参数表" class="lv1">35. Reconstruction Sheet 网站复刻参数表</a><a href="#36-design-dna-10-条即可延展新页面" class="lv1">36. Design DNA — 10 条即可延展新页面</a><a href="#37-实施优先级" class="lv1">37. 实施优先级</a><a href="#p0-可以直接使用" class="lv2">P0 — 可以直接使用</a><a href="#p1-需要一次浏览器实测后锁定" class="lv2">P1 — 需要一次浏览器实测后锁定</a><a href="#p2-需要登录-真实账户数据才能完整验证" class="lv2">P2 — 需要登录/真实账户数据才能完整验证</a><a href="#38-后续-1-1-实测补充表" class="lv1">38. 后续 1:1 实测补充表</a><a href="#39-sources-evidence-appendix" class="lv1">39. Sources / Evidence Appendix</a><a href="#official-vidiq-pages" class="lv2">Official vidIQ pages</a><a href="#official-help-center" class="lv2">Official Help Center</a><a href="#official-brand-evidence" class="lv2">Official Brand Evidence</a><a href="#supplemental-visual-references" class="lv2">Supplemental visual references</a><a href="#40-最终结论" class="lv1">40. 最终结论</a></nav></aside>
+    <article class="mdoc"><h1 id="vidiq-网站设计系统逆向提取">vidIQ 网站设计系统逆向提取</h1>
+<blockquote><p>目标网站：https://vidiq.com/   采样日期：2026-10-02   输出版本：V1.0   执行框架：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」   依据：《网站设计系统逆向提取总控指令 V2.0》</p></blockquote>
+<hr>
+<h2 id="0-证据等级与本次执行边界">0. 证据等级与本次执行边界</h2>
+<h3 id="0-1-证据分类">0.1 证据分类</h3>
+<div class="twrap"><table><thead><tr><th>标记</th><th>含义</th><th>本文使用方式</th></tr></thead><tbody><tr><td><strong>Observed</strong></td><td>公开页面、官方帮助中心、官方 Brand Kit 中直接可确认</td><td>可作为真实站点事实</td></tr><tr><td><strong>Inferred</strong></td><td>多页面/截图反复出现后推导出的规律</td><td>可用于复刻，但需保留验证标记</td></tr><tr><td><strong>Recommended</strong></td><td>为了治理、Figma 建库和代码落地而给出的建议值</td><td>不是原站实测值</td></tr><tr><td><strong>Unknown</strong></td><td>当前公开证据不足</td><td>禁止补造</td></tr></tbody></table></div>
+<h3 id="0-2-置信度">0.2 置信度</h3>
+<ul><li><strong>High</strong>：官方页面或官方品牌资料直接支持。</li><li><strong>Medium</strong>：多个公开页面/当前截图一致，但未能读取 DOM/CSS 原始值。</li><li><strong>Low</strong>：仅从单一视觉样本估计。</li></ul>
+<h3 id="0-3-本次限制">0.3 本次限制</h3>
+<ol><li><code class="ic">vidiq.com</code> 首页通过文本抓取存在 403，当前只能使用搜索引擎抓取到的公开页面快照、官方帮助中心、官方 Partner Brand Kit 与公开图片证据。</li><li>本次未强制登录，也未进入用户私有 Dashboard，因此不会把未观察到的 hover、focus、loading、error 等状态写成“已实测”。</li><li>无法直接读取完整 DOM / computed style，因此<strong>字体家族、精确字号、精确间距、精确圆角、阴影、动画 duration/easing、断点</strong>等均不能冒充原站实测。</li><li>公开页面存在动态内容与 A/B/缓存差异，例如创作者数量、评分、增长倍数、部分价格信息会在不同抓取快照中变化。对这些内容应当采用“动态数据组件”，而不是硬编码设计规范。</li><li>第三方截图仅用于补充视觉印象，不作为品牌规范权威来源；品牌色以官方 2026 Creator Brand Kit 为准。</li></ol>
+<hr>
+<h1 id="阶段-1-采样-raw-data">阶段 1：采样 + Raw Data</h1>
+<h2 id="1-page-inventory-页面样本库">1. Page Inventory 页面样本库</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>Page Name</th><th>URL / Evidence</th><th>Page Type</th><th>Product Area</th><th>Device</th><th>Evidence</th><th>Confidence</th></tr></thead><tbody><tr><td>PAGE-001</td><td>Marketing Home</td><td><a href="https://vidiq.com/" target="_blank" rel="noopener">https://vidiq.com/</a></td><td>Landing</td><td>Marketing</td><td>Desktop</td><td>Observed（公开快照）</td><td>High</td></tr><tr><td>PAGE-002</td><td>Features Overview</td><td><a href="https://vidiq.com/features/" target="_blank" rel="noopener">https://vidiq.com/features/</a></td><td>Feature Index</td><td>Marketing</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-003</td><td>Pricing &amp; Plans</td><td><a href="https://vidiq.com/plans/" target="_blank" rel="noopener">https://vidiq.com/plans/</a></td><td>Pricing</td><td>Marketing</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-004</td><td>Sign Up</td><td><a href="https://vidiq.com/signup/" target="_blank" rel="noopener">https://vidiq.com/signup/</a></td><td>Auth / Form</td><td>Account</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-005</td><td>Daily Ideas</td><td><a href="https://vidiq.com/features/daily-ideas/" target="_blank" rel="noopener">https://vidiq.com/features/daily-ideas/</a></td><td>Feature Detail</td><td>Product Marketing</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-006</td><td>AI Coach</td><td><a href="https://vidiq.com/features/ai-youtube-coach/" target="_blank" rel="noopener">https://vidiq.com/features/ai-youtube-coach/</a></td><td>Feature Detail</td><td>AI</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-007</td><td>Keyword Research</td><td><a href="https://vidiq.com/features/keyword-tools/" target="_blank" rel="noopener">https://vidiq.com/features/keyword-tools/</a></td><td>Feature Detail</td><td>Research</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-008</td><td>Competitors</td><td><a href="https://vidiq.com/features/competitors/" target="_blank" rel="noopener">https://vidiq.com/features/competitors/</a></td><td>Feature Detail</td><td>Analytics</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-009</td><td>Browser Extension</td><td><a href="https://vidiq.com/extension/" target="_blank" rel="noopener">https://vidiq.com/extension/</a></td><td>Feature Detail</td><td>Extension</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-010</td><td>Thumbnail Maker</td><td><a href="https://vidiq.com/youtube-thumbnail-maker/" target="_blank" rel="noopener">https://vidiq.com/youtube-thumbnail-maker/</a></td><td>Tool Landing + Form</td><td>Create</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-011</td><td>Optimize</td><td><a href="https://vidiq.com/features/optimize/" target="_blank" rel="noopener">https://vidiq.com/features/optimize/</a></td><td>Feature Detail</td><td>Optimization</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-012</td><td>New Dashboard</td><td>app.vidiq.com + Help Center “Navigating Your New Dashboard”</td><td>Dashboard</td><td>Product</td><td>Desktop</td><td>Observed（结构）</td><td>High</td></tr><tr><td>PAGE-013</td><td>Keyword Research App</td><td>Help Center “Keywords Research”</td><td>Search / Data Tool</td><td>Product</td><td>Desktop</td><td>Observed（结构/语义状态）</td><td>High</td></tr><tr><td>PAGE-014</td><td>Competitors App</td><td>Help Center “Competitors”</td><td>Analytics / Compare</td><td>Product</td><td>Desktop</td><td>Observed（结构/交互）</td><td>High</td></tr><tr><td>PAGE-015</td><td>Creator Brand Kit</td><td><a href="https://partners.vidiq.com/" target="_blank" rel="noopener">https://partners.vidiq.com/</a></td><td>Brand Assets</td><td>Brand</td><td>Desktop</td><td>Observed</td><td>High</td></tr><tr><td>PAGE-016</td><td>ChatGPT / MCP Landing</td><td><a href="https://vidiq.com/chatgpt/" target="_blank" rel="noopener">https://vidiq.com/chatgpt/</a></td><td>Landing</td><td>Integration</td><td>Desktop</td><td>Observed</td><td>High</td></tr></tbody></table></div>
+<h3 id="1-1-核心页面覆盖判断">1.1 核心页面覆盖判断</h3>
+<p>当前公开样本已经覆盖：</p>
+<ul><li>首页 / Landing</li><li>核心功能总览</li><li>多个 Feature Detail</li><li>Pricing</li><li>Sign-up Form</li><li>Dashboard 信息架构</li><li>Search / Research</li><li>Analytics / Compare</li><li>AI Chat</li><li>Tool Form（Thumbnail Maker）</li><li>Browser Extension</li><li>Brand Assets</li></ul>
+<p>当前未充分覆盖：</p>
+<ul><li>登录后的 Settings 视觉细节</li><li>Modal / Overlay 的完整状态</li><li>Loading / Skeleton</li><li>Empty / Error</li><li>Mobile Web 真实断点状态</li><li>Tablet</li><li>RTL</li><li>键盘 Focus 可视状态</li></ul>
+<p>这些全部保持 <strong>Unknown</strong>。</p>
+<hr>
+<h2 id="2-design-language-dna">2. Design Language DNA</h2>
+<h3 id="2-1-设计语言总结">2.1 设计语言总结</h3>
+<pre class="code"><code>Design Language =
+Dark Creator Intelligence
++
+Data-backed Action
++
+AI-first Productivity
++
+High-contrast Conversion</code></pre>
+<h3 id="2-2-证据拆解">2.2 证据拆解</h3>
+<div class="twrap"><table><thead><tr><th>维度</th><th>判断</th><th>Evidence</th><th>Evidence Class</th><th>Confidence</th></tr></thead><tbody><tr><td>Professional / Casual</td><td>偏 Professional，但文案保留 Creator 社群语气</td><td>PAGE-001 / 002 / 005 / 006</td><td>Inferred</td><td>High</td></tr><tr><td>Rational / Emotional</td><td>理性数据为骨架，增长结果与创作者案例提供情绪推动</td><td>PAGE-001 / 003 / 008</td><td>Inferred</td><td>High</td></tr><tr><td>Premium / Accessible</td><td>基础工具强调 Free；高级功能用 Boost / Max / Coaching 分层</td><td>PAGE-003</td><td>Observed</td><td>High</td></tr><tr><td>Product-led / Brand-led</td><td>明显 Product-led，几乎每个 section 都围绕工具能力和产品截图</td><td>PAGE-001 / 002 / 005–011</td><td>Observed</td><td>High</td></tr><tr><td>Dense / Spacious</td><td>Marketing 较宽松；App 数据页较密集</td><td>PAGE-001 vs PAGE-012–014</td><td>Inferred</td><td>Medium</td></tr><tr><td>Serious / Playful</td><td>主结构严肃，局部使用 New、Most Popular、成就/增长等轻激励</td><td>PAGE-001 / 003 / 012</td><td>Inferred</td><td>Medium</td></tr><tr><td>Technical / Human</td><td>技术与数据是证据，人类 Coach / Creator Stories 提供人性化层</td><td>PAGE-001 / 003 / 006</td><td>Observed</td><td>High</td></tr><tr><td>Quiet / Expressive</td><td>深色背景偏克制，主 CTA 蓝色形成强表达</td><td>PAGE-001 / 003 / 010</td><td>Inferred</td><td>Medium</td></tr></tbody></table></div>
+<h3 id="2-3-品牌原则-逆向">2.3 品牌原则（逆向）</h3>
+<ol><li><strong>先给增长结果，再解释工具。</strong></li><li><strong>每个核心能力尽量以“可执行动作”命名，而不是抽象概念。</strong></li><li><strong>重要 CTA 始终使用高饱和品牌蓝形成单一视觉焦点。</strong></li><li><strong>产品截图、数据、分数、案例，是营销信息的主要可信度来源。</strong></li><li><strong>AI 不是单独的装饰标签，而是被嵌入研究、优化、生成、教练等任务流。</strong></li><li><strong>复杂功能通过 card / tab / filter / segmented control 降低扫描成本。</strong></li><li><strong>公开营销页面强调低门槛 Free；深层能力再通过计划分级。</strong></li><li><strong>视觉上以深色 Ink 为底，蓝色作为行动色，Off-white 作为高对比信息色。</strong></li></ol>
+<hr>
+<h2 id="3-visual-language">3. Visual Language</h2>
+<h2 id="3-1-官方可确认-brand-colors">3.1 官方可确认 Brand Colors</h2>
+<p>来自 vidIQ 2026 Creator Brand Kit：</p>
+<div class="twrap"><table><thead><tr><th>Raw Name</th><th style="text-align:right">HEX</th><th>原始用途</th><th>Evidence Class</th><th>Confidence</th></tr></thead><tbody><tr><td>Primary Blue</td><td style="text-align:right"><code class="ic">#2574F5</code></td><td>主要品牌色 / CTA / 强调</td><td>Observed</td><td>High</td></tr><tr><td>Ink</td><td style="text-align:right"><code class="ic">#0A0D15</code></td><td>深色背景 / 官方 Dark Preview</td><td>Observed</td><td>High</td></tr><tr><td>Off-white</td><td style="text-align:right"><code class="ic">#F7F7F7</code></td><td>浅色文字 / 高对比表面</td><td>Observed</td><td>High</td></tr><tr><td>Secondary Cyan</td><td style="text-align:right"><code class="ic">#139DFF</code></td><td>Accent only</td><td>Observed</td><td>High</td></tr></tbody></table></div>
+<blockquote><p><strong>重要：</strong> Secondary Cyan 在官方资料中明确标为 <strong>accent only</strong>，不建议与 Primary Blue 平级滥用。</p></blockquote>
+<h2 id="3-2-视觉签名-visual-signature">3.2 视觉签名 Visual Signature</h2>
+<p>如果去掉 Logo，仍可通过以下特征识别 vidIQ 风格：</p>
+<ul><li>深墨黑 / 深蓝黑大面积背景。</li><li>大号白色粗体 Sans 标题。</li><li>极高对比的明亮蓝色主 CTA。</li><li>次级信息多用降低不透明度的浅灰白。</li><li>产品能力以深色 Card、Screenshot Frame、Tab、Metric 展示。</li><li>AI / Analytics 类界面大量使用数据卡片、数值、分数、趋势、缩略图。</li><li>Marketing section 常用“标题 + 解释 + CTA + 产品画面”的重复节奏。</li><li>卡片通常靠表面明度、描边或轻微阴影区分，而不是重拟物。</li></ul>
+<p>Evidence: PAGE-001 / 003 / 006 / 010 / 012   Confidence: Medium（视觉规律明确，但未读取 computed style）</p>
+<h2 id="3-3-color-raw-database">3.3 Color Raw Database</h2>
+<h3 id="observed">Observed</h3>
+<div class="twrap"><table><thead><tr><th>Value</th><th style="text-align:right">Count</th><th>Source</th><th>Category</th><th>Note</th></tr></thead><tbody><tr><td><code class="ic">#2574F5</code></td><td style="text-align:right">1 official token</td><td>PAGE-015</td><td>Brand Primary</td><td>Exact</td></tr><tr><td><code class="ic">#0A0D15</code></td><td style="text-align:right">1 official token</td><td>PAGE-015</td><td>Ink / Dark BG</td><td>Exact</td></tr><tr><td><code class="ic">#F7F7F7</code></td><td style="text-align:right">1 official token</td><td>PAGE-015</td><td>Off-white</td><td>Exact</td></tr><tr><td><code class="ic">#139DFF</code></td><td style="text-align:right">1 official token</td><td>PAGE-015</td><td>Accent</td><td>Exact; accent only</td></tr></tbody></table></div>
+<h3 id="unknown-not-measured">Unknown / Not Measured</h3>
+<p>以下值当前不能写成原站事实：</p>
+<ul><li>Marketing Card surface</li><li>Border neutral</li><li>Disabled color</li><li>Link hover</li><li>Focus ring</li><li>Error exact HEX</li><li>Warning exact HEX</li><li>Success exact HEX</li><li>Overlay alpha</li><li>Gradient stops</li></ul>
+<h2 id="3-4-semantic-color-状态事实">3.4 Semantic Color 状态事实</h2>
+<p>Keyword Research 官方帮助说明明确使用以下分段语义：</p>
+<div class="twrap"><table><thead><tr><th style="text-align:right">Score Range</th><th>Semantic Label</th><th>Observed Color Name</th><th>Exact HEX</th></tr></thead><tbody><tr><td style="text-align:right">0–19</td><td>Very Low</td><td>Red</td><td>Unknown</td></tr><tr><td style="text-align:right">20–39</td><td>Low</td><td>Orange</td><td>Unknown</td></tr><tr><td style="text-align:right">40–59</td><td>Medium</td><td>Yellow</td><td>Unknown</td></tr><tr><td style="text-align:right">60–79</td><td>High</td><td>Lime Green</td><td>Unknown</td></tr><tr><td style="text-align:right">80–100</td><td>Very High</td><td>Green</td><td>Unknown</td></tr></tbody></table></div>
+<p>Evidence: PAGE-013   Evidence Class: Observed   Confidence: High</p>
+<h2 id="3-5-typography-raw-database">3.5 Typography Raw Database</h2>
+<h3 id="observed-2">Observed</h3>
+<ul><li>页面使用现代 Sans-serif 字体形态。</li><li>Hero 标题使用非常强的字号层级和粗字重。</li><li>正文、辅助说明、按钮标签都维持高可读性 Sans。</li><li>Dashboard 包含数值型信息，需要 tabular / numeric 表达能力。</li></ul>
+<h3 id="unknown">Unknown</h3>
+<ul><li>精确 font-family</li><li>font variable axes</li><li>精确 letter-spacing</li><li>精确 line-height</li><li>是否使用独立 Display face</li></ul>
+<h3 id="visual-estimate-不可当原站实测">Visual Estimate（不可当原站实测）</h3>
+<div class="twrap"><table><thead><tr><th>Role</th><th style="text-align:right">Visual Estimate</th><th>Confidence</th></tr></thead><tbody><tr><td>Hero Display</td><td style="text-align:right">56–72 px / Bold–ExtraBold</td><td>Low</td></tr><tr><td>H1</td><td style="text-align:right">48–64 px / Bold</td><td>Low</td></tr><tr><td>H2</td><td style="text-align:right">36–48 px / Bold</td><td>Low</td></tr><tr><td>H3</td><td style="text-align:right">24–32 px / Semibold/Bold</td><td>Low</td></tr><tr><td>Body Large</td><td style="text-align:right">18–20 px</td><td>Low</td></tr><tr><td>Body</td><td style="text-align:right">16 px</td><td>Low</td></tr><tr><td>Small / Label</td><td style="text-align:right">13–14 px</td><td>Low</td></tr><tr><td>Button</td><td style="text-align:right">14–16 px / Semibold</td><td>Low</td></tr></tbody></table></div>
+<h2 id="3-6-spacing-radius-shadow-raw-data">3.6 Spacing / Radius / Shadow Raw Data</h2>
+<p>当前无法通过公开文本读取精确值，因此：</p>
+<pre class="code"><code>Observed Value = Unknown
+Governed Value = 可在阶段 3 推荐</code></pre>
+<p>从截图只能确认：</p>
+<ul><li>卡片存在中等圆角。</li><li>CTA 为明显圆角矩形 / 接近 pill 的语言。</li><li>Section 间距明显大于组件内部间距。</li><li>Pricing / Feature 卡片内部采用多级纵向 gap。</li><li>深色背景中的层级主要靠 surface + border/contrast，而非重阴影。</li></ul>
+<p>Evidence Class: Inferred / Visual Estimate   Confidence: Medium–Low</p>
+<hr>
+<h2 id="4-layout-information-architecture-raw-data">4. Layout / Information Architecture Raw Data</h2>
+<h2 id="4-1-marketing-ia">4.1 Marketing IA</h2>
+<pre class="code"><code>Global Header
+├─ Logo
+├─ Features
+├─ Free AI Tools
+├─ Coaching
+├─ Top YouTube Channels
+├─ Resources
+├─ Browser Extension
+├─ Pricing
+└─ Sign Up / CTA
+
+Home
+├─ Hero
+│  ├─ Main value proposition
+│  ├─ Supporting copy
+│  └─ Google Sign-up CTA
+├─ Social proof / Creator strip
+├─ Product metrics
+├─ Core tool showcase (7 capability categories)
+├─ YouTube / Instagram platform section
+├─ Browser Extension section
+├─ Creator results / testimonials
+├─ Enterprise section
+├─ Pricing
+├─ Final CTA
+└─ Footer</code></pre>
+<p>Evidence: PAGE-001 / PAGE-002   Confidence: High</p>
+<h2 id="4-2-product-app-ia-2026-new-dashboard">4.2 Product App IA（2026 New Dashboard）</h2>
+<pre class="code"><code>Left Sidebar
+├─ Home / Feed
+├─ Optimize
+├─ Chat / New Chat / AI Coach
+├─ Research
+├─ More Tools
+│  ├─ Daily Ideas
+│  ├─ Competitors
+│  ├─ Subscribers
+│  ├─ Learn
+│  ├─ Create
+│  ├─ Thumbnails
+│  ├─ Clipping
+│  ├─ Scriptwriter
+│  └─ Generate
+├─ History
+└─ Account / Avatar (bottom-left)
+   ├─ Plans
+   ├─ Account Settings
+   ├─ Channel Settings
+   ├─ Affiliate Center
+   ├─ Help
+   ├─ Language Selector
+   ├─ Dark Mode Toggle
+   ├─ Logout
+   └─ Channels</code></pre>
+<p>Evidence: PAGE-012   Evidence Class: Observed   Confidence: High</p>
+<h2 id="4-3-dashboard-content-hierarchy">4.3 Dashboard Content Hierarchy</h2>
+<pre class="code"><code>Page Header / Channel Context
+↓
+Primary Health Metrics
+- Subscribers
+- Views
+↓
+Insight Feed
+- Recent uploads
+- Niche trends
+- Growth opportunities
+- Title suggestions
+- Thumbnail suggestions
+- Trending keywords
+- Outlier videos
+↓
+Action per card</code></pre>
+<p><strong>核心模式：Metric → Insight → Action。</strong></p>
+<p>Evidence: PAGE-012   Confidence: High</p>
+<hr>
+<h2 id="5-content-design-raw-data">5. Content Design Raw Data</h2>
+<h3 id="5-1-文案语气">5.1 文案语气</h3>
+<pre class="code"><code>Direct
++
+Benefit-led
++
+Creator-friendly
++
+Action-oriented</code></pre>
+<p>典型结构：</p>
+<ul><li>“Get More Views &amp; Subscribers on YouTube” → 结果导向。</li><li>“Start Optimizing Free” → 动作 + 低门槛。</li><li>“Find Winning Keywords” → 任务结果命名。</li><li>“Discover Winning Ideas” → 任务结果命名。</li><li>“Start growing your channel today” → 直接 CTA。</li></ul>
+<h3 id="5-2-内容规则-observed">5.2 内容规则（Observed）</h3>
+<ul><li>CTA 以动词开头。</li><li>Feature 名称尽量短，通常 2–4 个词。</li><li>Tool description 通常 1–2 句说明直接价值。</li><li>数字 proof 使用“大数字 + 短标签”。</li><li>Pricing 先讲计划价值，再列能力清单。</li><li>AI Coach 区分 Fast / Deep Thinking / Max 等能力层级。</li></ul>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2：组件与 Token 聚类</h1>
+<h2 id="6-component-inventory">6. Component Inventory</h2>
+<h2 id="6-1-marketing-components">6.1 Marketing Components</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Category</th><th>Observed Pages</th><th style="text-align:right">Coverage</th><th>Confidence</th></tr></thead><tbody><tr><td>NAV-001</td><td>Global Header</td><td>Navigation</td><td>PAGE-001/002/003/009/010</td><td style="text-align:right">High</td><td>Medium</td></tr><tr><td>BTN-001</td><td>Primary CTA</td><td>Action</td><td>PAGE-001–011</td><td style="text-align:right">Very High</td><td>High</td></tr><tr><td>BTN-002</td><td>Secondary / Text CTA</td><td>Action</td><td>PAGE-001/002/003/009</td><td style="text-align:right">High</td><td>High</td></tr><tr><td>HERO-001</td><td>Marketing Hero</td><td>Content</td><td>PAGE-001/005/006/009/010/011</td><td style="text-align:right">High</td><td>High</td></tr><tr><td>STAT-001</td><td>Proof Metric</td><td>Data Display</td><td>PAGE-001</td><td style="text-align:right">Medium</td><td>High</td></tr><tr><td>TAB-001</td><td>Capability Tabs / Category Selector</td><td>Navigation</td><td>PAGE-001</td><td style="text-align:right">Medium</td><td>High</td></tr><tr><td>CARD-001</td><td>Feature Card / Section Card</td><td>Data Display</td><td>PAGE-001/002/005–011</td><td style="text-align:right">Very High</td><td>High</td></tr><tr><td>CARD-002</td><td>Pricing Plan Card</td><td>Data Display</td><td>PAGE-003/001</td><td style="text-align:right">Medium</td><td>High</td></tr><tr><td>SEG-001</td><td>Monthly / Yearly Segmented Control</td><td>Input / Navigation</td><td>PAGE-003</td><td style="text-align:right">Low</td><td>High</td></tr><tr><td>BADGE-001</td><td>New / Most Popular / Most Powerful</td><td>Data Display</td><td>PAGE-001/003</td><td style="text-align:right">Medium</td><td>High</td></tr><tr><td>TEST-001</td><td>Creator Testimonial</td><td>Content</td><td>PAGE-001/005/006/008</td><td style="text-align:right">High</td><td>High</td></tr><tr><td>LOGO-001</td><td>Customer Logo Strip</td><td>Content</td><td>PAGE-001/003</td><td style="text-align:right">Medium</td><td>High</td></tr><tr><td>FORM-001</td><td>Sign-up Form</td><td>Input</td><td>PAGE-004</td><td style="text-align:right">Low</td><td>High</td></tr><tr><td>UPLOAD-001</td><td>Thumbnail Maker Input</td><td>Input</td><td>PAGE-010</td><td style="text-align:right">Low</td><td>High</td></tr><tr><td>FOOT-001</td><td>Global Footer</td><td>Navigation</td><td>PAGE-001/004/feature pages</td><td style="text-align:right">High</td><td>High</td></tr></tbody></table></div>
+<h2 id="6-2-product-components">6.2 Product Components</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Category</th><th>Evidence</th><th style="text-align:right">Coverage</th><th>Confidence</th></tr></thead><tbody><tr><td>NAV-002</td><td>App Sidebar</td><td>Navigation</td><td>PAGE-012</td><td style="text-align:right">Foundation</td><td>High</td></tr><tr><td>NAV-003</td><td>Account Popover Menu</td><td>Overlay</td><td>PAGE-012</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>CARD-003</td><td>Insight Card</td><td>Data Display / Action</td><td>PAGE-012</td><td style="text-align:right">Foundation</td><td>High</td></tr><tr><td>METRIC-001</td><td>KPI Metric Card</td><td>Data Display</td><td>PAGE-012/014</td><td style="text-align:right">Foundation</td><td>High</td></tr><tr><td>SEARCH-001</td><td>Search / Keyword Input</td><td>Input</td><td>PAGE-013/014</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>TAB-002</td><td>Research Result Tabs</td><td>Navigation</td><td>PAGE-013</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>FILTER-001</td><td>Time Range Filter</td><td>Input</td><td>PAGE-013/014</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>FILTER-002</td><td>Metric Filter</td><td>Input</td><td>PAGE-014</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>TABLE-001</td><td>Data / Keyword List</td><td>Data Display</td><td>PAGE-013/014</td><td style="text-align:right">Common</td><td>High</td></tr><tr><td>SCORE-001</td><td>Keyword Score</td><td>Data Display</td><td>PAGE-013</td><td style="text-align:right">Product Common</td><td>High</td></tr><tr><td>CHART-001</td><td>Performance Chart</td><td>Data Display</td><td>PAGE-014</td><td style="text-align:right">Product Common</td><td>High</td></tr><tr><td>CHAT-001</td><td>AI Coach Conversation</td><td>AI / Input</td><td>PAGE-006/012</td><td style="text-align:right">Foundation</td><td>High</td></tr><tr><td>HIST-001</td><td>History List</td><td>Navigation / Data</td><td>PAGE-012</td><td style="text-align:right">Common</td><td>High</td></tr></tbody></table></div>
+<hr>
+<h2 id="7-component-anatomy">7. Component Anatomy</h2>
+<h3 id="7-1-btn-001-primary-cta">7.1 BTN-001 Primary CTA</h3>
+<pre class="code"><code>Button / Primary
+└─ Container
+   ├─ Leading Slot (optional)
+   │  └─ Icon / Provider mark
+   ├─ Label
+   └─ Trailing Slot (optional)
+      └─ Arrow / Icon</code></pre>
+<div class="twrap"><table><thead><tr><th>Node</th><th>Type</th><th>Required</th><th>Repeatable</th><th>Width</th><th>Height</th><th>Alignment</th></tr></thead><tbody><tr><td>Container</td><td>Frame</td><td>Yes</td><td>No</td><td>Hug / Fill</td><td>Fixed or Hug</td><td>Center</td></tr><tr><td>Leading Slot</td><td>Icon Slot</td><td>No</td><td>No</td><td>Fixed</td><td>Fixed</td><td>Center</td></tr><tr><td>Label</td><td>Text</td><td>Yes</td><td>No</td><td>Hug</td><td>Hug</td><td>Center</td></tr><tr><td>Trailing Slot</td><td>Icon Slot</td><td>No</td><td>No</td><td>Fixed</td><td>Fixed</td><td>Center</td></tr></tbody></table></div>
+<p>Observed:</p>
+<ul><li>Primary action uses brand blue.</li><li>White/off-white label.</li><li>Google signup variant contains provider mark.</li><li>Often rounded rectangle / pill-like.</li></ul>
+<p>Unknown:</p>
+<ul><li>Exact min-height, padding, radius, hover, pressed, focus.</li></ul>
+<h3 id="7-2-card-002-pricing-plan-card">7.2 CARD-002 Pricing Plan Card</h3>
+<pre class="code"><code>Pricing Card
+├─ Badge (optional)
+├─ Plan Name
+├─ Value Proposition
+├─ Channel Selector (optional)
+├─ Price
+├─ Billing Note
+├─ Primary CTA
+└─ Feature List
+   └─ Feature Row × N
+      ├─ Check / Icon
+      └─ Label</code></pre>
+<p>Observed variants:</p>
+<ul><li>Free</li><li>Boost</li><li>Max</li><li>Enterprise / Coaching 为独立高级方案区块</li></ul>
+<p>Properties:</p>
+<ul><li>Featured = True/False</li><li>Badge = None / Most Popular / Most Powerful</li><li>Billing = Monthly / Yearly</li><li>ChannelCount = 1 / 2 / 3（部分计划）</li></ul>
+<h3 id="7-3-nav-002-app-sidebar">7.3 NAV-002 App Sidebar</h3>
+<pre class="code"><code>App Sidebar
+├─ Brand / Channel Context
+├─ Primary Nav Group
+│  └─ Nav Item × N
+├─ Expandable More Tools
+├─ History
+└─ Account Trigger (bottom)</code></pre>
+<p>Nav Item anatomy:</p>
+<pre class="code"><code>Nav Item
+├─ Icon
+├─ Label
+└─ Indicator / Badge (optional)</code></pre>
+<p>State:</p>
+<ul><li>Default</li><li>Selected</li><li>Expanded（More Tools）</li><li>Collapsed（若存在，当前未观察）</li></ul>
+<h3 id="7-4-card-003-insight-card">7.4 CARD-003 Insight Card</h3>
+<pre class="code"><code>Insight Card
+├─ Category / Context
+├─ Insight Title
+├─ Supporting Evidence
+├─ Optional Media / Thumbnail / Metric
+└─ Action</code></pre>
+<p>Pattern:</p>
+<pre class="code"><code>Signal → Explanation → Next Action</code></pre>
+<h3 id="7-5-search-001-research-search">7.5 SEARCH-001 Research Search</h3>
+<pre class="code"><code>Search
+├─ Search Icon
+├─ Text Input
+├─ Clear (optional)
+└─ Submit / Enter trigger</code></pre>
+<p>Observed behavior:</p>
+<ul><li>输入 keyword 后 Enter/Return 触发研究。</li><li>结果进入 score + tabbed datasets。</li></ul>
+<h3 id="7-6-score-001-keyword-score">7.6 SCORE-001 Keyword Score</h3>
+<pre class="code"><code>Keyword Score
+├─ Numeric Value / Range
+├─ Semantic Label
+└─ Semantic Color</code></pre>
+<p>Observed semantic state:</p>
+<ul><li>Very Low / Low / Medium / High / Very High</li></ul>
+<h3 id="7-7-tab-002-research-tabs">7.7 TAB-002 Research Tabs</h3>
+<p>Observed tabs：</p>
+<ul><li>Related Keywords</li><li>Matching Terms</li><li>Questions</li></ul>
+<p>State：</p>
+<ul><li>Default</li><li>Selected</li></ul>
+<h3 id="7-8-filter-001-filter-002">7.8 FILTER-001 / FILTER-002</h3>
+<p>Competitors observed filters：</p>
+<ul><li>Time range: 30 days / 60 days / 12 months</li><li>Metric: Views / Subscribers / Public Videos / Average Daily Views / Average Subscribers/Day / Average Public Videos/Day</li><li>Representation: Total / Cumulative / Daily</li></ul>
+<p>Keyword observed filters：</p>
+<ul><li>Topic</li><li>Language</li><li>Timeframe: Today / This week / This month</li></ul>
+<h3 id="7-9-chat-001-ai-coach">7.9 CHAT-001 AI Coach</h3>
+<pre class="code"><code>AI Coach
+├─ Conversation Header / Mode
+├─ Suggested Prompts / Starter Cards
+├─ Message Stream
+├─ Tool / Insight Blocks
+└─ Composer
+   ├─ Input
+   ├─ Context / Mode
+   └─ Send</code></pre>
+<p>Observed modes：</p>
+<ul><li>Fast Mode</li><li>Deep Thinking</li><li>Max Mode（higher plan）</li></ul>
+<h3 id="7-10-upload-001-thumbnail-maker-input">7.10 UPLOAD-001 Thumbnail Maker Input</h3>
+<pre class="code"><code>Thumbnail Maker Start
+├─ Input mode
+│  ├─ Description
+│  ├─ YouTube URL
+│  └─ Video Upload
+├─ Optional reference material
+│  ├─ Video
+│  └─ Reference image
+└─ Generate CTA</code></pre>
+<p>Observed constraints：</p>
+<ul><li>Video: MP4 / WebM / MOV up to 200 MB</li><li>Reference image supported</li><li>Product communicates ownership/copyright reminder</li></ul>
+<hr>
+<h2 id="8-variant-size-state-property-matrix">8. Variant / Size / State / Property Matrix</h2>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Variant</th><th>Size</th><th>State</th><th>Property</th><th>Evidence</th></tr></thead><tbody><tr><td>BTN-001</td><td>Primary / Provider</td><td>Unknown</td><td>Default observed; Hover/Pressed/Focus Unknown</td><td>LeadingIcon / TrailingIcon / FullWidth</td><td>PAGE-001/004</td></tr><tr><td>BTN-002</td><td>Secondary / Text</td><td>Unknown</td><td>Default observed</td><td>Icon optional</td><td>PAGE-001/003</td></tr><tr><td>CARD-002</td><td>Free / Boost / Max</td><td>N/A</td><td>Default / Featured</td><td>Badge / Billing / ChannelCount</td><td>PAGE-003</td></tr><tr><td>SEG-001</td><td>Billing</td><td>N/A</td><td>Monthly / Yearly selected</td><td>Selection</td><td>PAGE-003</td></tr><tr><td>NAV-002</td><td>Primary / Expandable</td><td>N/A</td><td>Default / Selected / Expanded</td><td>Icon / Badge</td><td>PAGE-012</td></tr><tr><td>TAB-002</td><td>Research</td><td>N/A</td><td>Default / Selected</td><td>Label</td><td>PAGE-013</td></tr><tr><td>SCORE-001</td><td>5 score bands</td><td>N/A</td><td>Value-driven</td><td>Score / Label / Color</td><td>PAGE-013</td></tr><tr><td>FILTER-001</td><td>Time / Topic / Language</td><td>N/A</td><td>Default / Selected</td><td>Value</td><td>PAGE-013/014</td></tr><tr><td>CHAT-001</td><td>Fast / Deep / Max</td><td>N/A</td><td>Idle / Conversation; Loading Unknown</td><td>Mode / Prompt / Context</td><td>PAGE-006</td></tr></tbody></table></div>
+<hr>
+<h2 id="9-state-matrix">9. State Matrix</h2>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody><tr><td>BTN-001</td><td>Observed</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>N/A</td><td>Not Observed</td><td>Not Observed</td><td>N/A</td></tr><tr><td>BTN-002</td><td>Observed</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>N/A</td><td>Not Observed</td><td>N/A</td><td>N/A</td></tr><tr><td>SEG-001</td><td>Observed</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>Observed</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>NAV-002 Item</td><td>Observed</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>Observed</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>TAB-002</td><td>Observed</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>Observed</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>SEARCH-001</td><td>Observed</td><td>N/A</td><td>N/A</td><td>Not Observed</td><td>Input active implied</td><td>Not Observed</td><td>Research trigger implied</td><td>“-” score state observed when data unavailable</td></tr><tr><td>CHAT-001</td><td>Observed</td><td>N/A</td><td>N/A</td><td>Not Observed</td><td>Mode selected observed</td><td>Plan-limited implied</td><td>Not Observed</td><td>Not Observed</td></tr></tbody></table></div>
+<blockquote><p>任何 Not Observed 都不要在 Figma 里伪装为原站复刻；可以在“Recommended Extension”中补齐，但必须分层。</p></blockquote>
+<hr>
+<h2 id="10-token-candidate-clustering">10. Token Candidate Clustering</h2>
+<h2 id="10-1-color-candidates">10.1 Color Candidates</h2>
+<pre class="code"><code>Observed:
+#2574F5 → Primary Blue
+#0A0D15 → Ink
+#F7F7F7 → Off-white
+#139DFF → Secondary Cyan</code></pre>
+<p>Governed Candidate：</p>
+<pre class="code"><code>brand.primary      = #2574F5
+brand.ink          = #0A0D15
+brand.offwhite     = #F7F7F7
+brand.accent.cyan  = #139DFF</code></pre>
+<p>Confidence: High</p>
+<h2 id="10-2-semantic-token-candidates">10.2 Semantic Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Semantic Token</th><th>Candidate</th><th>Basis</th><th>Evidence Class</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">color.bg.brand-dark</code></td><td><code class="ic">#0A0D15</code></td><td>Official Ink</td><td>Observed → Semantic</td><td>High</td></tr><tr><td><code class="ic">color.text.on-dark</code></td><td><code class="ic">#F7F7F7</code></td><td>Official Off-white</td><td>Observed → Semantic</td><td>High</td></tr><tr><td><code class="ic">color.action.primary</code></td><td><code class="ic">#2574F5</code></td><td>Official Primary Blue + CTA visuals</td><td>Inferred</td><td>High</td></tr><tr><td><code class="ic">color.accent.info</code></td><td><code class="ic">#139DFF</code></td><td>Official Cyan; accent only</td><td>Observed → Semantic</td><td>High</td></tr><tr><td><code class="ic">color.text.secondary.on-dark</code></td><td><code class="ic">rgba(247,247,247,.68)</code></td><td>Governance for visual match</td><td>Recommended</td><td>Medium</td></tr><tr><td><code class="ic">color.surface.dark.1</code></td><td><code class="ic">#111620</code></td><td>Derived dark surface</td><td>Recommended</td><td>Medium</td></tr><tr><td><code class="ic">color.surface.dark.2</code></td><td><code class="ic">#171D29</code></td><td>Derived elevated surface</td><td>Recommended</td><td>Medium</td></tr><tr><td><code class="ic">color.border.dark</code></td><td><code class="ic">rgba(247,247,247,.10)</code></td><td>Derived subtle divider</td><td>Recommended</td><td>Medium</td></tr></tbody></table></div>
+<h2 id="10-3-spacing-candidate-clustering">10.3 Spacing Candidate Clustering</h2>
+<p><strong>原始 px 未实测。</strong> 为便于复刻与组件生产，推荐以 4 px base、8 px 为主要节奏：</p>
+<pre class="code"><code>space.0 = 0
+space.1 = 4
+space.2 = 8
+space.3 = 12
+space.4 = 16
+space.5 = 20
+space.6 = 24
+space.8 = 32
+space.10 = 40
+space.12 = 48
+space.16 = 64
+space.20 = 80
+space.24 = 96
+space.32 = 128</code></pre>
+<p>Evidence Class: Recommended   Confidence: N/A（治理值，不是原站实测）</p>
+<h2 id="10-4-radius-candidate-clustering">10.4 Radius Candidate Clustering</h2>
+<pre class="code"><code>radius.sm   = 8
+radius.md   = 12
+radius.lg   = 16
+radius.xl   = 20
+radius.pill = 9999</code></pre>
+<p>用途建议：</p>
+<ul><li>CTA：pill 或 <code class="ic">radius.lg</code> 以上。</li><li>Card：<code class="ic">radius.md</code> / <code class="ic">radius.lg</code>。</li><li>Chip/Badge：<code class="ic">radius.pill</code>。</li><li>Input：<code class="ic">radius.md</code>。</li></ul>
+<p>Evidence Class: Recommended based on visual pattern   Confidence: Low–Medium</p>
+<h2 id="10-5-typography-candidate">10.5 Typography Candidate</h2>
+<p>精确字体 Unknown，因此建议不把 Inter 写成 Observed。为了复刻稳定性，可用：</p>
+<pre class="code"><code>font.family.sans = Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif</code></pre>
+<p>Recommended scale：</p>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">Size</th><th style="text-align:right">Line Height</th><th style="text-align:right">Weight</th><th>Usage</th></tr></thead><tbody><tr><td><code class="ic">type.display.xl</code></td><td style="text-align:right">72</td><td style="text-align:right">1.05</td><td style="text-align:right">750–800</td><td>Large hero</td></tr><tr><td><code class="ic">type.display.lg</code></td><td style="text-align:right">56</td><td style="text-align:right">1.08</td><td style="text-align:right">700–800</td><td>Hero</td></tr><tr><td><code class="ic">type.h1</code></td><td style="text-align:right">48</td><td style="text-align:right">1.10</td><td style="text-align:right">700</td><td>Page title</td></tr><tr><td><code class="ic">type.h2</code></td><td style="text-align:right">40</td><td style="text-align:right">1.15</td><td style="text-align:right">700</td><td>Section title</td></tr><tr><td><code class="ic">type.h3</code></td><td style="text-align:right">32</td><td style="text-align:right">1.20</td><td style="text-align:right">650–700</td><td>Card/feature title</td></tr><tr><td><code class="ic">type.title</code></td><td style="text-align:right">24</td><td style="text-align:right">1.25</td><td style="text-align:right">650</td><td>Card header</td></tr><tr><td><code class="ic">type.body.lg</code></td><td style="text-align:right">18</td><td style="text-align:right">1.55</td><td style="text-align:right">400</td><td>Lead copy</td></tr><tr><td><code class="ic">type.body</code></td><td style="text-align:right">16</td><td style="text-align:right">1.55</td><td style="text-align:right">400</td><td>Body</td></tr><tr><td><code class="ic">type.label</code></td><td style="text-align:right">14</td><td style="text-align:right">1.35</td><td style="text-align:right">600</td><td>Control</td></tr><tr><td><code class="ic">type.caption</code></td><td style="text-align:right">12</td><td style="text-align:right">1.35</td><td style="text-align:right">500</td><td>Meta</td></tr></tbody></table></div>
+<p>Evidence Class: Recommended   Do not label as original vidIQ measurements.</p>
+<hr>
+<h1 id="阶段-3-治理-design-system">阶段 3：治理 + Design System</h1>
+<h2 id="11-governance-rules">11. Governance Rules</h2>
+<h3 id="11-1-keep">11.1 Keep</h3>
+<ul><li>Primary CTA 蓝色高对比规则。</li><li>Marketing 暗色基底。</li><li>Feature 以 action/result 命名。</li><li>App Sidebar 作为产品主导航。</li><li>Metric → Insight → Action 的 Feed Card 模式。</li><li>Research 采用 Search + Tabs + Score + Filter + Data List 组合。</li><li>Pricing 采用 segmented billing + plan cards。</li><li>AI Coach 采用 Mode + Conversation + Composer 架构。</li></ul>
+<h3 id="11-2-merge">11.2 Merge</h3>
+<p>建议统一：</p>
+<ol><li><strong>所有 Marketing CTA → Button Base</strong><ol><li>Variant: Primary / Secondary / Ghost / Provider</li><li>Size: M / L</li><li>LeadingIcon / TrailingIcon</li></ol></li></ol>
+<ol><li><strong>所有 Chip / New / Most Popular / Most Powerful → Badge Base</strong><ol><li>Semantic: Neutral / Brand / Highlight</li></ol></li></ol>
+<ol><li><strong>Monthly/Yearly、Channel Count、Time Range → Segmented Control Base</strong><ol><li>统一 selected indicator，不为每一处建立独立组件。</li></ol></li></ol>
+<ol><li><strong>Research Tabs / Capability Tabs → Tabs Base</strong><ol><li>Marketing 可作为 Large Variant，Product 为 Compact Variant。</li></ol></li></ol>
+<ol><li><strong>Feature Card / Insight Card</strong><ol><li>不建议强制合并为同一视觉组件。</li><li>可以共享 <code class="ic">Surface</code> / <code class="ic">Card Base</code> primitive。</li><li>业务层分别保留 Marketing Feature Card 和 Product Insight Card。</li></ol></li></ol>
+<h3 id="11-3-split">11.3 Split</h3>
+<p>以下应保持独立：</p>
+<ul><li>Pricing Card 与普通 Feature Card：结构、比较逻辑、CTA 与 feature list 明显不同。</li><li>AI Coach Message / Insight Block 与普通 Card：交互和流式内容不同。</li><li>Keyword Score：具备独立 5 档语义颜色模型，应保留专用组件。</li></ul>
+<h3 id="11-4-normalize">11.4 Normalize</h3>
+<p>推荐治理：</p>
+<ul><li>所有 dark surface 使用 2–3 级 surface token，避免每个页面自定义深灰。</li><li>CTA height/padding 限制在 M/L 两档。</li><li>Badge 高度、水平 padding、圆角统一。</li><li>Section vertical rhythm 统一到 64 / 96 / 128 三档。</li><li>所有 Product Filter 使用统一 segmented/select control。</li><li>Product 数值默认使用 tabular nums。</li></ul>
+<hr>
+<h2 id="12-final-color-system">12. Final Color System</h2>
+<h3 id="12-1-primitive">12.1 Primitive</h3>
+<h4 id="official-observed">Official / Observed</h4>
+<pre class="code"><code>--blue-600: #2574F5;
+--cyan-500: #139DFF;
+--ink-950: #0A0D15;
+--white-050: #F7F7F7;</code></pre>
+<h4 id="recommended-neutrals-for-reconstruction">Recommended neutrals for reconstruction</h4>
+<pre class="code"><code>--ink-900: #111620;
+--ink-850: #171D29;
+--ink-800: #202735;
+--white-a68: rgba(247,247,247,.68);
+--white-a48: rgba(247,247,247,.48);
+--white-a12: rgba(247,247,247,.12);
+--white-a08: rgba(247,247,247,.08);</code></pre>
+<h3 id="12-2-semantic">12.2 Semantic</h3>
+<pre class="code"><code>--color-bg-page: var(--ink-950);
+--color-bg-surface: var(--ink-900);
+--color-bg-elevated: var(--ink-850);
+--color-text-primary: var(--white-050);
+--color-text-secondary: var(--white-a68);
+--color-text-muted: var(--white-a48);
+--color-border-default: var(--white-a12);
+--color-border-subtle: var(--white-a08);
+--color-action-primary: var(--blue-600);
+--color-accent-info: var(--cyan-500);</code></pre>
+<h3 id="12-3-component-token">12.3 Component Token</h3>
+<pre class="code"><code>--button-primary-bg: var(--color-action-primary);
+--button-primary-text: var(--color-text-primary);
+--card-bg: var(--color-bg-surface);
+--card-border: var(--color-border-default);
+--nav-selected-bg: rgba(37,116,245,.14);
+--nav-selected-text: var(--color-text-primary);
+--focus-ring: rgba(19,157,255,.55);</code></pre>
+<blockquote><p><code class="ic">focus-ring</code> 是 Recommended，不是 observed。</p></blockquote>
+<hr>
+<h2 id="13-typography-system">13. Typography System</h2>
+<h3 id="13-1-governed-roles">13.1 Governed Roles</h3>
+<pre class="code"><code>Display XL
+Display LG
+H1
+H2
+H3
+Title
+Body Large
+Body
+Label
+Caption
+Numeric</code></pre>
+<h3 id="13-2-figma-naming">13.2 Figma Naming</h3>
+<pre class="code"><code>Typography / Display / XL
+Typography / Display / LG
+Typography / Heading / H1
+Typography / Heading / H2
+Typography / Heading / H3
+Typography / Body / Large
+Typography / Body / Default
+Typography / Label / Default
+Typography / Caption / Default
+Typography / Numeric / KPI</code></pre>
+<h3 id="13-3-number-style">13.3 Number style</h3>
+<p>Product analytics should use:</p>
+<pre class="code"><code>font-variant-numeric: tabular-nums;</code></pre>
+<p>Recommended for：</p>
+<ul><li>Views</li><li>Subscribers</li><li>Scores</li><li>VPH</li><li>Prices</li><li>Growth deltas</li></ul>
+<hr>
+<h2 id="14-spacing-system">14. Spacing System</h2>
+<h3 id="14-1-governed-scale">14.1 Governed Scale</h3>
+<p>Primary rhythm：8 px   Base：4 px</p>
+<p>Recommended use：</p>
+<div class="twrap"><table><thead><tr><th>Context</th><th>Token</th></tr></thead><tbody><tr><td>Icon ↔ Label</td><td><code class="ic">space.2</code> / 8</td></tr><tr><td>Inline control gap</td><td><code class="ic">space.2–3</code> / 8–12</td></tr><tr><td>Input horizontal padding</td><td><code class="ic">space.4</code> / 16</td></tr><tr><td>Button horizontal padding</td><td><code class="ic">space.5–6</code> / 20–24</td></tr><tr><td>Card internal compact gap</td><td><code class="ic">space.3–4</code> / 12–16</td></tr><tr><td>Card internal section gap</td><td><code class="ic">space.6–8</code> / 24–32</td></tr><tr><td>Grid gap</td><td><code class="ic">space.6–8</code> / 24–32</td></tr><tr><td>Section gap</td><td><code class="ic">space.16–32</code> / 64–128</td></tr></tbody></table></div>
+<hr>
+<h2 id="15-grid-layout-system">15. Grid &amp; Layout System</h2>
+<blockquote><p>以下为 Recommended Reconstruction，不是 DOM 实测。</p></blockquote>
+<h3 id="15-1-marketing-desktop">15.1 Marketing Desktop</h3>
+<pre class="code"><code>Canvas: fluid
+Max content width: 1200–1280 px
+Columns: 12
+Gutter: 24–32 px
+Page margin:
+- ≥1280: 32 px+
+- 768–1279: 24 px
+- &lt;768: 16–20 px</code></pre>
+<h3 id="15-2-product-desktop">15.2 Product Desktop</h3>
+<pre class="code"><code>App shell:
+- Sidebar: fixed/controlled width
+- Main: fill
+- Optional secondary panel: contextual
+
+Content:
+- Data pages prefer full-width dense grid
+- Chat pages may use centered max-width conversation column
+- Cards can use 2–4 column responsive grid</code></pre>
+<h3 id="15-3-recommended-breakpoints">15.3 Recommended Breakpoints</h3>
+<pre class="code"><code>sm: 640
+md: 768
+lg: 1024
+xl: 1280
+2xl: 1536</code></pre>
+<p>Evidence Class: Recommended   Reason: exact site breakpoints not measured; compatible with detected Tailwind-like implementation patterns.</p>
+<hr>
+<h2 id="16-responsive-system">16. Responsive System</h2>
+<h3 id="16-1-observed-facts">16.1 Observed Facts</h3>
+<ul><li>vidIQ 同时有 Web App、Mobile App、Browser Extension，官方明确说明不同设备/载体布局不同。</li><li>Mobile App 的 Keyword / Competitor filter 集合和 Web App 不完全相同。</li></ul>
+<h3 id="16-2-recommended-web-behavior">16.2 Recommended Web Behavior</h3>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead><tbody><tr><td>Header nav</td><td>Inline</td><td>Collapse partial</td><td>Drawer / Menu</td></tr><tr><td>Hero</td><td>Large centered/two-column</td><td>Reduced</td><td>Single column</td></tr><tr><td>Feature carousel/tabs</td><td>Horizontal</td><td>Scrollable</td><td>Horizontal scroll / stacked</td></tr><tr><td>Pricing cards</td><td>3 columns</td><td>2/1 columns</td><td>1 column</td></tr><tr><td>App sidebar</td><td>Fixed</td><td>Collapsible</td><td>Drawer / bottom nav alternative</td></tr><tr><td>Data table</td><td>Full</td><td>Horizontal scroll</td><td>Card/list adaptation</td></tr><tr><td>Filter group</td><td>Inline</td><td>Wrap</td><td>Scroll / sheet</td></tr><tr><td>KPI cards</td><td>4-up / 2-up</td><td>2-up</td><td>1–2 up</td></tr></tbody></table></div>
+<p>Evidence Class: Recommended   Do not claim these are measured original breakpoints.</p>
+<hr>
+<h2 id="17-icon-system">17. Icon System</h2>
+<h3 id="observed-inferred">Observed / Inferred</h3>
+<ul><li>Product tool navigation大量依赖 icon + label。</li><li>Marketing CTA 可使用 trailing arrow。</li><li>Feature list、score、status 使用功能型 icon。</li><li>Product screenshot 视觉上偏简洁线性/小面积实心 icon。</li></ul>
+<h3 id="recommended">Recommended</h3>
+<pre class="code"><code>Icon 16: compact status / inline
+Icon 20: default control
+Icon 24: nav / button
+Icon 32+: feature / decorative</code></pre>
+<p>Rules：</p>
+<ul><li>UI icons 优先 currentColor。</li><li>Stroke icon 建议统一 1.75–2 px optical weight。</li><li>不使用颜色作为唯一状态信息。</li><li>Keyword score 同时显示数字/文字标签 + 颜色。</li></ul>
+<hr>
+<h2 id="18-interaction-language">18. Interaction Language</h2>
+<pre class="code"><code>Interaction Principle =
+Direct Action
++
+Persistent Context
++
+Data Feedback
++
+Low-friction Drill-down</code></pre>
+<h3 id="observed-patterns">Observed patterns</h3>
+<ol><li>Search 输入后 Enter 触发研究。</li><li>Tabs 在同一任务中切换 Related / Matching / Questions。</li><li>Filters 用于时间、语言、Topic、Metric、Representation。</li><li>Competitor 数据允许 sort/filter。</li><li>Feed Card 直接给下一步 action。</li><li>AI Coach 使用 mode 深度切换。</li><li>Account Menu 汇总主题、语言、频道、计划、帮助等全局设置。</li><li>Dark Mode Toggle 已存在于产品设置入口。</li></ol>
+<h3 id="recommended-feedback-hierarchy">Recommended feedback hierarchy</h3>
+<pre class="code"><code>Hover → subtle surface/opacity
+Pressed → small contrast/scale change
+Selected → blue tint + high-contrast text
+Focus → cyan/blue ring
+Loading → inline/progress, avoid layout jump
+Error → icon + text + semantic color</code></pre>
+<p>上述状态样式为 Recommended。</p>
+<hr>
+<h2 id="19-motion-system">19. Motion System</h2>
+<h3 id="observed-3">Observed</h3>
+<p>官方 Brand Kit 提供一个 <strong>4-second animated logo reveal</strong>，使用 subtle brand-blue sweep；这只能证明品牌 motion 可以使用克制的蓝色扫光，不代表整个产品都使用 4 秒动画。</p>
+<h3 id="recommended-motion-tokens">Recommended Motion Tokens</h3>
+<pre class="code"><code>motion.fast   = 120–160ms
+motion.normal = 180–240ms
+motion.slow   = 320–480ms</code></pre>
+<pre class="code"><code>Easing UI: cubic-bezier(.2,.8,.2,1)
+Easing Exit: cubic-bezier(.4,0,1,1)</code></pre>
+<p>Rules：</p>
+<ul><li>Button / Tab / Nav：fast。</li><li>Popover / dropdown：normal。</li><li>Modal / page-level reveal：normal–slow。</li><li>不把品牌 4s Logo animation 用于常规 UI transition。</li><li>支持 <code class="ic">prefers-reduced-motion</code>。</li></ul>
+<p>Evidence Class: Recommended except official brand motion duration.</p>
+<hr>
+<h2 id="20-localization">20. Localization</h2>
+<h3 id="20-1-observed">20.1 Observed</h3>
+<ul><li>官网存在至少英语、越南语、俄语等本地化页面证据。</li><li>App Account Menu 有 Language Selector。</li><li>Clipping 工具明确支持多种语言选择（包括 German / English / Spanish / French / Italian / Portuguese / Vietnamese / Turkish / Russian / Hindi / Japanese）。</li></ul>
+<h3 id="20-2-unknown">20.2 Unknown</h3>
+<ul><li>Marketing 全站是否完整支持 German / Thai / Chinese / Arabic。</li><li>RTL 镜像规则未观察。</li><li>Arabic typography 未观察。</li></ul>
+<h3 id="20-3-recommended-localization-rules">20.3 Recommended Localization Rules</h3>
+<pre class="code"><code>Text expansion budget: +30%
+Buttons: Hug + min-width, avoid fixed label width
+Tabs: horizontal scroll before severe compression
+Cards: height grows with content
+Metrics: numeric area no wrap
+Title: max 2–3 lines by context
+Body: no fixed height</code></pre>
+<p>RTL：</p>
+<ul><li>当前标记 <code class="ic">Unknown / To Validate</code>。</li><li>如果未来支持 Arabic：必须验证 sidebar、chevrons、back/forward icons、chart axis、number direction。</li></ul>
+<hr>
+<h2 id="21-accessibility">21. Accessibility</h2>
+<h3 id="observed-4">Observed</h3>
+<p>公开页面文本语义结构较清晰；具体 contrast ratio、focus ring、ARIA 未实测。</p>
+<h3 id="recommended-qa">Recommended QA</h3>
+<ul><li>Primary blue <code class="ic">#2574F5</code> + Off-white <code class="ic">#F7F7F7</code> 需在具体字号/字重下做 WCAG contrast 校验。</li><li>所有 CTA 最小点击高度建议 ≥44 px。</li><li>Icon-only controls 必须 aria-label / tooltip。</li><li>Selected tab 不能只靠蓝色，需要 indicator / weight / aria-selected。</li><li>Score 不能只靠红绿颜色，需要 numeric + label。</li><li>Keyboard focus 永远可见。</li><li><code class="ic">prefers-reduced-motion</code>。</li></ul>
+<hr>
+<h2 id="22-pattern-library">22. Pattern Library</h2>
+<h3 id="pat-001-marketing-feature-story">PAT-001 Marketing Feature Story</h3>
+<pre class="code"><code>Eyebrow / Label
+↓
+Headline
+↓
+Benefit Copy
+↓
+CTA
+↓
+Product Screenshot / Demo</code></pre>
+<p>Use：PAGE-005–011</p>
+<h3 id="pat-002-research-pattern">PAT-002 Research Pattern</h3>
+<pre class="code"><code>Search
+↓
+Overview Score
+↓
+Tabs
+↓
+Filter / Sort
+↓
+Data List
+↓
+Select / Save / Export Action</code></pre>
+<p>Use：PAGE-013</p>
+<h3 id="pat-003-competitor-analysis">PAT-003 Competitor Analysis</h3>
+<pre class="code"><code>Competitor Context
+↓
+Top Videos
+↓
+Sort + Time Filter
+↓
+Compare Performance
+↓
+Metric + Representation Filters
+↓
+Charts
+↓
+Channel Stats</code></pre>
+<p>Use：PAGE-014</p>
+<h3 id="pat-004-insight-feed">PAT-004 Insight Feed</h3>
+<pre class="code"><code>Channel Health
+↓
+Insight Cards
+↓
+One Action per Card</code></pre>
+<p>Use：PAGE-012</p>
+<h3 id="pat-005-ai-coach">PAT-005 AI Coach</h3>
+<pre class="code"><code>Mode
+↓
+Prompt Starters
+↓
+Conversation
+↓
+Data-backed Answer / Tool Blocks
+↓
+Next Prompt</code></pre>
+<p>Use：PAGE-006 / PAGE-012</p>
+<h3 id="pat-006-pricing">PAT-006 Pricing</h3>
+<pre class="code"><code>Billing Toggle
+↓
+Plan Cards
+↓
+Featured Plan Badge
+↓
+Feature Comparison
+↓
+Enterprise / Coaching Upsell
+↓
+FAQ</code></pre>
+<p>Use：PAGE-003</p>
+<hr>
+<h2 id="23-page-templates">23. Page Templates</h2>
+<h3 id="tmp-001-landing">TMP-001 Landing</h3>
+<pre class="code"><code>Header
+Hero
+Proof
+Feature Story × N
+Testimonials / Results
+Pricing / Conversion
+Footer</code></pre>
+<h3 id="tmp-002-feature-detail">TMP-002 Feature Detail</h3>
+<pre class="code"><code>Header
+Feature Hero
+Product Screenshot
+Benefits / Explanation × N
+Proof / Testimonials
+Cross-feature navigation
+Final CTA
+Footer</code></pre>
+<h3 id="tmp-003-tool-landing">TMP-003 Tool Landing</h3>
+<pre class="code"><code>Header
+Tool Hero
+Interactive Input
+3-step Explanation
+Detailed Feature Modules
+Examples / Styles
+Education Content
+CTA
+Footer</code></pre>
+<h3 id="tmp-004-product-dashboard">TMP-004 Product Dashboard</h3>
+<pre class="code"><code>Sidebar
+Page Header / Context
+KPI
+Feed / Main Task
+Optional Filters / Secondary Actions
+Account Trigger</code></pre>
+<h3 id="tmp-005-research-analytics">TMP-005 Research / Analytics</h3>
+<pre class="code"><code>Sidebar
+Search / Entity Context
+Score/KPI
+Tabs
+Filters
+Table / Cards / Chart
+Bulk Action / Export</code></pre>
+<hr>
+<h2 id="24-design-system-debt-risk">24. Design System Debt / Risk</h2>
+<div class="twrap"><table><thead><tr><th>Issue</th><th>Type</th><th>Evidence</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>Homepage public snapshots expose different creator counts / ratings / growth multiples</td><td>Dynamic content / crawl variation</td><td>PAGE-001</td><td>Low</td><td>Treat as data slots, not fixed copy</td></tr><tr><td>Pricing snippets can expose placeholder/variant values in crawled results</td><td>Dynamic/A-B/SSR edge</td><td>PAGE-003</td><td>Medium</td><td>UI must support loading/fallback pricing state</td></tr><tr><td>App nav naming appears to evolve（Discover vs Research / New Chat vs Chat）</td><td>Information architecture evolution</td><td>PAGE-012–014</td><td>Medium</td><td>Separate route ID from visible label</td></tr><tr><td>Marketing and App likely use different density systems</td><td>Cross-surface divergence</td><td>PAGE-001 vs 012</td><td>Medium</td><td>Share foundations, not force identical components</td></tr><tr><td>Light/Dark mode product exists, but public marketing study primarily dark</td><td>Theme coverage gap</td><td>PAGE-012</td><td>Medium</td><td>Build theme modes; light tokens require separate verification</td></tr><tr><td>Exact DOM spacing/type/radius not measured</td><td>Evidence gap</td><td>Whole study</td><td>High for pixel-perfect clone</td><td>Keep Recommended separate; re-measure before 1:1 build</td></tr></tbody></table></div>
+<hr>
+<h2 id="25-design-principles-治理后">25. Design Principles（治理后）</h2>
+<h3 id="01-one-dominant-cta-per-decision-area">01 — One dominant CTA per decision area</h3>
+<p>每个 Hero / Pricing Card / Tool Start 区域保持一个最高优先级动作。</p>
+<p>Evidence: PAGE-001 / 003 / 010   Confidence: High</p>
+<h3 id="02-brand-blue-means-action">02 — Brand blue means action</h3>
+<p><code class="ic">#2574F5</code> 用于主要动作，不作为大面积无意义装饰。</p>
+<p>Evidence: PAGE-015 + visual samples   Confidence: High</p>
+<h3 id="03-cyan-is-an-accent-not-a-second-primary">03 — Cyan is an accent, not a second primary</h3>
+<p><code class="ic">#139DFF</code> 只用于 accent / info / small highlight。</p>
+<p>Evidence: PAGE-015 official guide   Confidence: High</p>
+<h3 id="04-data-must-lead-to-action">04 — Data must lead to action</h3>
+<p>产品数据不是“看板终点”，应连接到下一步优化动作。</p>
+<p>Evidence: PAGE-012–014   Confidence: High</p>
+<h3 id="05-tool-names-describe-jobs-to-be-done">05 — Tool names describe jobs-to-be-done</h3>
+<p>使用 Optimize、Research、Daily Ideas、Competitors、Thumbnails、Clipping 等动作/结果命名。</p>
+<p>Evidence: PAGE-002 / 012   Confidence: High</p>
+<h3 id="06-dark-surfaces-carry-product-complexity">06 — Dark surfaces carry product complexity</h3>
+<p>深色 Ink + 轻分层 surface 承载 AI / Analytics 复杂信息。</p>
+<p>Evidence: PAGE-001 / screenshots / brand kit   Confidence: Medium</p>
+<h3 id="07-use-progressive-disclosure-for-large-toolsets">07 — Use progressive disclosure for large toolsets</h3>
+<p>主 sidebar 只展示高频入口，更多工具放 More Tools。</p>
+<p>Evidence: PAGE-012   Confidence: High</p>
+<h3 id="08-distinguish-plan-entitlement-from-component-state">08 — Distinguish plan entitlement from component state</h3>
+<p>Free/Boost/Max 是业务权限，不要混入 Button state / component size。</p>
+<p>Evidence: PAGE-003 / 006   Confidence: High</p>
+<h3 id="09-semantic-score-must-be-redundant">09 — Semantic score must be redundant</h3>
+<p>颜色 + 数值 + 文本标签共同表达优劣，不只依赖颜色。</p>
+<p>Evidence: PAGE-013   Confidence: High</p>
+<h3 id="10-marketing-spacious-product-dense">10 — Marketing spacious, Product dense</h3>
+<p>品牌页用较大节奏讲价值；App 用更紧凑的 card/grid 提升扫描效率。</p>
+<p>Evidence: PAGE-001 vs 012–014   Confidence: Medium</p>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4：Figma / Code / Playground</h1>
+<h2 id="26-figma-design-system-architecture">26. Figma Design System Architecture</h2>
+<pre class="code"><code>vidIQ / Design System
+
+00 Foundations
+├─ Color
+├─ Typography
+├─ Spacing
+├─ Radius
+├─ Border
+├─ Elevation
+├─ Icon
+├─ Motion
+└─ Grid
+
+01 Primitives
+├─ Surface
+├─ Stack
+├─ Inline
+├─ Divider
+├─ Icon Container
+└─ Text
+
+02 Components
+├─ Navigation
+│  ├─ Header
+│  ├─ App Sidebar
+│  ├─ Nav Item
+│  ├─ Tabs
+│  └─ Segmented Control
+├─ Action
+│  ├─ Button
+│  ├─ Icon Button
+│  └─ Text Link
+├─ Input
+│  ├─ Text Input
+│  ├─ Search
+│  ├─ Select
+│  ├─ Filter
+│  └─ Upload
+├─ Data Display
+│  ├─ Card Base
+│  ├─ KPI
+│  ├─ Badge
+│  ├─ Score
+│  ├─ Table
+│  └─ Chart Container
+├─ Feedback
+│  ├─ Alert
+│  ├─ Toast
+│  ├─ Loading
+│  └─ Empty
+└─ Overlay
+   ├─ Popover
+   ├─ Modal
+   └─ Account Menu
+
+03 Product Components
+├─ Insight Card
+├─ Pricing Card
+├─ AI Coach Composer
+├─ AI Tool Block
+├─ Keyword Result Row
+├─ Competitor Video Card
+└─ Thumbnail Start Panel
+
+04 Patterns
+├─ Marketing Feature Story
+├─ Research
+├─ Competitor Analysis
+├─ Insight Feed
+├─ AI Coach
+└─ Pricing
+
+05 Templates
+├─ Landing
+├─ Feature Detail
+├─ Tool Landing
+├─ Dashboard
+└─ Research / Analytics
+
+06 Playground
+└─ Component Overview + Stress Test</code></pre>
+<hr>
+<h2 id="27-figma-variables">27. Figma Variables</h2>
+<h3 id="27-1-collection-color-brand">27.1 Collection — Color / Brand</h3>
+<pre class="code"><code>brand/primary       #2574F5
+brand/ink           #0A0D15
+brand/off-white     #F7F7F7
+brand/cyan          #139DFF</code></pre>
+<h3 id="27-2-collection-color-semantic">27.2 Collection — Color / Semantic</h3>
+<p>Dark mode：</p>
+<pre class="code"><code>color/bg/page             → brand/ink
+color/bg/surface          → recommended neutral
+color/bg/elevated         → recommended neutral
+color/text/primary        → brand/off-white
+color/text/secondary      → off-white alpha
+color/border/default      → off-white alpha
+color/action/primary      → brand/primary
+color/accent/info         → brand/cyan</code></pre>
+<p>Light mode：</p>
+<pre class="code"><code>To Verify</code></pre>
+<blockquote><p>不要因为产品有 Dark Mode Toggle 就自行反推完整 Light Palette。</p></blockquote>
+<h3 id="27-3-collection-number-spacing">27.3 Collection — Number / Spacing</h3>
+<pre class="code"><code>space/0   0
+space/50  4
+space/100 8
+space/150 12
+space/200 16
+space/300 24
+space/400 32
+space/600 48
+space/800 64
+space/1200 96
+space/1600 128</code></pre>
+<h3 id="27-4-radius">27.4 Radius</h3>
+<pre class="code"><code>radius/sm 8
+radius/md 12
+radius/lg 16
+radius/xl 20
+radius/full 9999</code></pre>
+<hr>
+<h2 id="28-figma-component-schema">28. Figma Component Schema</h2>
+<h2 id="28-1-button">28.1 Button</h2>
+<pre class="code"><code>Component Set: Button
+
+Properties:
+Variant
+- Primary
+- Secondary
+- Ghost
+- Provider
+
+Size
+- M
+- L
+
+State
+- Default
+- Hover [Recommended]
+- Pressed [Recommended]
+- Focus [Recommended]
+- Disabled [Recommended]
+- Loading [Recommended]
+
+LeadingIcon
+- Boolean
+
+TrailingIcon
+- Boolean
+
+FullWidth
+- Boolean
+
+Label
+- Text</code></pre>
+<h3 id="auto-layout">Auto Layout</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Hug / Fill
+Height: Fixed by Size
+Alignment: Center
+Distribution: Center
+Gap: space/100–150
+Padding X: space/250–300</code></pre>
+<h2 id="28-2-nav-item">28.2 Nav Item</h2>
+<pre class="code"><code>Component Set: Navigation / App / Item
+
+Properties:
+State = Default / Selected
+Expanded = Boolean
+Badge = Boolean
+Icon = Instance swap
+Label = Text</code></pre>
+<h2 id="28-3-tabs">28.3 Tabs</h2>
+<pre class="code"><code>Component Set: Tabs / Item
+
+Properties:
+Context = Marketing / Product
+State = Default / Selected / Hover [Recommended]
+Icon = Optional
+Label = Text</code></pre>
+<h2 id="28-4-pricing-card">28.4 Pricing Card</h2>
+<pre class="code"><code>Component Set: Pricing / Plan Card
+
+Properties:
+Plan = Free / Boost / Max
+Featured = Boolean
+Badge = None / Popular / Powerful
+Billing = Monthly / Yearly
+ChannelCount = 1 / 2 / 3 / None
+CTA Label = Text
+Feature Count = Composition</code></pre>
+<h2 id="28-5-keyword-score">28.5 Keyword Score</h2>
+<pre class="code"><code>Component Set: Data / Keyword Score
+
+Properties:
+Band = Very Low / Low / Medium / High / Very High
+Value = Number/Text
+ShowLabel = Boolean</code></pre>
+<h2 id="28-6-insight-card">28.6 Insight Card</h2>
+<pre class="code"><code>Component: Product / Insight Card
+
+Properties:
+Type = Performance / Upload / Trend / Growth / Title / Thumbnail / Keyword / Outlier
+Media = Boolean
+Metric = Boolean
+Action = Boolean</code></pre>
+<hr>
+<h2 id="29-naming-convention">29. Naming Convention</h2>
+<h3 id="components">Components</h3>
+<pre class="code"><code>Button / Primary / L
+Button / Provider / Google / L
+Navigation / App Sidebar / Item
+Navigation / Tabs / Item
+Data / KPI / Default
+Data / Keyword Score / High
+Product / Insight Card / Trend
+Product / Pricing Card / Boost
+AI / Coach / Composer</code></pre>
+<h3 id="variables">Variables</h3>
+<pre class="code"><code>color/brand/primary
+color/brand/ink
+color/text/primary
+color/text/secondary
+color/bg/page
+color/bg/surface
+color/action/primary
+space/100
+space/200
+radius/md
+motion/fast</code></pre>
+<hr>
+<h2 id="30-code-mapping">30. Code Mapping</h2>
+<h2 id="30-1-css-variables">30.1 CSS Variables</h2>
+<pre class="code"><code>:root {
+  /* Official brand values */
+  --viq-brand-primary: #2574F5;
+  --viq-brand-ink: #0A0D15;
+  --viq-brand-offwhite: #F7F7F7;
+  --viq-brand-cyan: #139DFF;
+
+  /* Governed reconstruction values */
+  --viq-surface-1: #111620;
+  --viq-surface-2: #171D29;
+  --viq-border: rgba(247, 247, 247, 0.12);
+  --viq-text-primary: var(--viq-brand-offwhite);
+  --viq-text-secondary: rgba(247, 247, 247, 0.68);
+  --viq-text-muted: rgba(247, 247, 247, 0.48);
+
+  --viq-space-1: 4px;
+  --viq-space-2: 8px;
+  --viq-space-3: 12px;
+  --viq-space-4: 16px;
+  --viq-space-6: 24px;
+  --viq-space-8: 32px;
+  --viq-space-12: 48px;
+  --viq-space-16: 64px;
+  --viq-space-24: 96px;
+  --viq-space-32: 128px;
+
+  --viq-radius-sm: 8px;
+  --viq-radius-md: 12px;
+  --viq-radius-lg: 16px;
+  --viq-radius-xl: 20px;
+  --viq-radius-pill: 9999px;
+
+  --viq-motion-fast: 140ms;
+  --viq-motion-normal: 220ms;
+  --viq-motion-slow: 400ms;
+}</code></pre>
+<blockquote><p>除四个 official brand values 外，其余均为 governed reconstruction values。</p></blockquote>
+<h2 id="30-2-base-surface">30.2 Base Surface</h2>
+<pre class="code"><code>.viq-page {
+  background: var(--viq-brand-ink);
+  color: var(--viq-text-primary);
+}
+
+.viq-card {
+  background: var(--viq-surface-1);
+  border: 1px solid var(--viq-border);
+  border-radius: var(--viq-radius-lg);
+}</code></pre>
+<h2 id="30-3-primary-button">30.3 Primary Button</h2>
+<pre class="code"><code>.viq-button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--viq-brand-primary);
+  color: var(--viq-brand-offwhite);
+  font-weight: 650;
+  transition:
+    filter var(--viq-motion-fast),
+    transform var(--viq-motion-fast),
+    box-shadow var(--viq-motion-fast);
+}
+
+.viq-button-primary:hover {
+  filter: brightness(1.06);
+}
+
+.viq-button-primary:active {
+  transform: translateY(1px);
+}
+
+.viq-button-primary:focus-visible {
+  outline: 3px solid rgba(19,157,255,.55);
+  outline-offset: 3px;
+}</code></pre>
+<p>Hover / active / focus 为 Recommended 补全。</p>
+<h2 id="30-4-tailwind-mapping-recommended">30.4 Tailwind Mapping（Recommended）</h2>
+<pre class="code"><code>// conceptual mapping
+colors: {
+  viq: {
+    blue: '#2574F5',
+    cyan: '#139DFF',
+    ink: '#0A0D15',
+    offwhite: '#F7F7F7',
+    surface1: '#111620',
+    surface2: '#171D29',
+  }
+}</code></pre>
+<h3 id="technology-note">Technology note</h3>
+<p>第三方 2026 技术检测结果显示 vidiq.com 使用 Next.js / React，并检测到 Tailwind CSS 与 Bootstrap。该信息属于外部技术探测，置信度 <strong>Medium</strong>，不能直接推出具体 token 值。</p>
+<hr>
+<h2 id="31-component-playground">31. Component Playground</h2>
+<p>建议建立 <code class="ic">/playground</code> 或 Storybook-like 页面：</p>
+<h3 id="31-1-global-controls">31.1 Global Controls</h3>
+<pre class="code"><code>Theme: Dark / Light(To Verify)
+Viewport: 1440 / 1280 / 1024 / 768 / 390
+Language: EN / VI / RU / DE stress / AR stress
+Density: Marketing / Product</code></pre>
+<h3 id="31-2-button-playground">31.2 Button Playground</h3>
+<p>Controls：</p>
+<ul><li>Variant</li><li>Size</li><li>State</li><li>Text</li><li>Leading Icon</li><li>Trailing Icon</li><li>Full Width</li><li>Disabled</li><li>Loading</li><li>Container Width</li><li>Language</li></ul>
+<h3 id="31-3-card-playground">31.3 Card Playground</h3>
+<p>Controls：</p>
+<ul><li>Card Type</li><li>Content Length</li><li>Media</li><li>Metric</li><li>CTA</li><li>Badge</li><li>Width</li><li>Theme</li></ul>
+<h3 id="31-4-score-playground">31.4 Score Playground</h3>
+<p>Controls：</p>
+<ul><li>Score 0–100</li><li>Show numeric</li><li>Show label</li><li>Compact / Default</li><li>Dark / Light</li></ul>
+<hr>
+<h2 id="32-component-overview-page">32. Component Overview Page</h2>
+<p>必须平铺：</p>
+<pre class="code"><code>Button
+- All Variants
+- All Sizes
+- All States
+
+Navigation
+- All Item States
+- Sidebar expanded
+- Account menu
+
+Tabs
+- Marketing
+- Product
+- Selected / Default
+
+Pricing Card
+- Free / Boost / Max
+- Monthly / Yearly
+- Featured / Normal
+
+Keyword Score
+- Very Low / Low / Medium / High / Very High
+
+Insight Card
+- All insight types</code></pre>
+<hr>
+<h2 id="33-stress-test">33. Stress Test</h2>
+<div class="twrap"><table><thead><tr><th>Test</th><th>Button</th><th>Pricing Card</th><th>Tab</th><th>Insight Card</th><th>Keyword Row</th></tr></thead><tbody><tr><td>Short text</td><td>Pass expected</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Long text</td><td>Verify</td><td>Verify</td><td>Risk</td><td>Verify</td><td>Verify</td></tr><tr><td>Very long text</td><td>Risk</td><td>Risk</td><td>Fail unless scroll</td><td>Risk</td><td>Risk</td></tr><tr><td>No icon</td><td>Pass</td><td>N/A</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Leading icon</td><td>Pass</td><td>N/A</td><td>Optional</td><td>Optional</td><td>Optional</td></tr><tr><td>Loading</td><td>Recommended</td><td>N/A</td><td>N/A</td><td>Recommended</td><td>Recommended</td></tr><tr><td>Disabled</td><td>Recommended</td><td>Plan state</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>Narrow width</td><td>Verify</td><td>Stack</td><td>Scroll</td><td>Stack</td><td>Card/scroll</td></tr><tr><td>English</td><td>Baseline</td><td>Baseline</td><td>Baseline</td><td>Baseline</td><td>Baseline</td></tr><tr><td>German</td><td>Stress +30%</td><td>Stress</td><td>High risk</td><td>Stress</td><td>Stress</td></tr><tr><td>Thai</td><td>Stress line-height</td><td>Stress</td><td>Verify</td><td>Stress</td><td>Stress</td></tr><tr><td>Arabic</td><td>RTL Unknown</td><td>RTL Unknown</td><td>RTL Unknown</td><td>RTL Unknown</td><td>RTL Unknown</td></tr></tbody></table></div>
+<hr>
+<h2 id="34-qa-checklist">34. QA Checklist</h2>
+<h3 id="foundation">Foundation</h3>
+<ul><li>☐ 官方四个品牌色未被改写。</li><li>☐ Secondary Cyan 没有被误当作第二主色大面积使用。</li><li>☐ Recommended neutral 与 Observed brand token 在变量命名中区分。</li><li>☐ Typography family 未伪装成原站实测。</li><li>☐ Spacing/radius 标明 governed reconstruction。</li></ul>
+<h3 id="components-2">Components</h3>
+<ul><li>☐ Button variant/state/property 分离。</li><li>☐ Pricing Plan 不是 Button state。</li><li>☐ Insight Card 与 Feature Card 不被强制合并。</li><li>☐ Score 5 个 band 完整。</li><li>☐ Sidebar selected 状态可识别。</li><li>☐ Filter / Tabs / Segmented control 的职责明确。</li></ul>
+<h3 id="layout">Layout</h3>
+<ul><li>☐ Marketing 与 Product density 分开。</li><li>☐ Auto Layout 可以完成内容扩展。</li><li>☐ 卡片不依赖固定高度。</li><li>☐ 表格存在窄屏 fallback。</li></ul>
+<h3 id="responsive">Responsive</h3>
+<ul><li>☐ 390 / 768 / 1024 / 1280 / 1440 验证。</li><li>☐ Pricing 卡片无水平溢出。</li><li>☐ Tabs 支持 scroll/wrap 策略。</li><li>☐ Sidebar 窄屏有替代导航。</li></ul>
+<h3 id="localization">Localization</h3>
+<ul><li>☐ +30% text expansion。</li><li>☐ German 长词。</li><li>☐ Thai line-height。</li><li>☐ Arabic RTL（若支持）。</li><li>☐ 数字、货币、日期格式不写死。</li></ul>
+<h3 id="accessibility">Accessibility</h3>
+<ul><li>☐ 44px hit area。</li><li>☐ Visible focus。</li><li>☐ Score 非单纯红绿。</li><li>☐ Contrast check。</li><li>☐ Reduced motion。</li><li>☐ Icon button accessible name。</li></ul>
+<h3 id="governance">Governance</h3>
+<ul><li>☐ 路由 ID 与 nav label 分离，允许 IA 改名。</li><li>☐ 动态统计值不硬编码进组件。</li><li>☐ Price 支持 loading / unavailable / localized currency。</li><li>☐ Marketing experiment 不污染 core product component。</li></ul>
+<hr>
+<h1 id="35-reconstruction-sheet-网站复刻参数表">35. Reconstruction Sheet 网站复刻参数表</h1>
+<blockquote><p>表中 <strong>Observed</strong> 为可确认值；<strong>Recommended</strong> 为当前重建建议。</p></blockquote>
+<div class="twrap"><table><thead><tr><th>Dimension</th><th>Value</th><th>Class</th><th>Confidence</th></tr></thead><tbody><tr><td>Canvas</td><td>Fluid Web</td><td>Recommended</td><td>Medium</td></tr><tr><td>Max Width</td><td>1200–1280 px</td><td>Recommended</td><td>Low</td></tr><tr><td>Grid</td><td>12 columns</td><td>Recommended</td><td>Low</td></tr><tr><td>Gutter</td><td>24–32 px</td><td>Recommended</td><td>Low</td></tr><tr><td>Page Margin Desktop</td><td>24–32 px+</td><td>Recommended</td><td>Low</td></tr><tr><td>Page Margin Mobile</td><td>16–20 px</td><td>Recommended</td><td>Low</td></tr><tr><td>Breakpoints</td><td>640 / 768 / 1024 / 1280 / 1536</td><td>Recommended</td><td>Low</td></tr><tr><td>Primary Blue</td><td><code class="ic">#2574F5</code></td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Ink</td><td><code class="ic">#0A0D15</code></td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Off-white</td><td><code class="ic">#F7F7F7</code></td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Secondary Cyan</td><td><code class="ic">#139DFF</code></td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Cyan Role</td><td>Accent only</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Font Family</td><td>Unknown</td><td>Unknown</td><td>—</td></tr><tr><td>Reconstruction Font</td><td>Inter/system sans</td><td>Recommended</td><td>—</td></tr><tr><td>Body</td><td>16 px</td><td>Recommended</td><td>Low</td></tr><tr><td>Button Label</td><td>14–16 / Semibold</td><td>Recommended</td><td>Low</td></tr><tr><td>Hero</td><td>56–72 / Bold</td><td>Visual Estimate</td><td>Low</td></tr><tr><td>Spacing Base</td><td>4 px</td><td>Recommended</td><td>—</td></tr><tr><td>Main Rhythm</td><td>8 px</td><td>Recommended</td><td>—</td></tr><tr><td>Card Radius</td><td>12–16 px</td><td>Recommended</td><td>Low</td></tr><tr><td>CTA Radius</td><td>16–9999 px</td><td>Recommended</td><td>Low</td></tr><tr><td>Border</td><td>1 px subtle alpha</td><td>Recommended</td><td>Medium</td></tr><tr><td>Shadow</td><td>Minimal / subtle</td><td>Inferred</td><td>Medium</td></tr><tr><td>Primary Button</td><td>Blue bg + Off-white text</td><td>Inferred from official palette + visuals</td><td>High</td></tr><tr><td>App Sidebar</td><td>Left primary navigation</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Dark Mode</td><td>Available in Account Menu</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Research Tabs</td><td>Related / Matching / Questions</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Score Bands</td><td>5 semantic levels</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Pricing Toggle</td><td>Monthly / Yearly</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>AI Coach Modes</td><td>Fast / Deep / Max</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr><tr><td>Motion UI</td><td>140 / 220 / 400 ms</td><td>Recommended</td><td>—</td></tr><tr><td>Brand Motion</td><td>4s logo reveal, subtle brand-blue sweep</td><td><strong>Observed</strong></td><td><strong>High</strong></td></tr></tbody></table></div>
+<hr>
+<h1 id="36-design-dna-10-条即可延展新页面">36. Design DNA — 10 条即可延展新页面</h1>
+<ol><li><strong>Color</strong>：以 <code class="ic">#0A0D15</code> 为暗色基底，<code class="ic">#F7F7F7</code> 为主文字，<code class="ic">#2574F5</code> 为主行动色；<code class="ic">#139DFF</code> 只做 accent。</li><li><strong>Typography</strong>：大标题高对比、粗字重、短行；正文简洁，数字信息有独立层级。</li><li><strong>Spacing</strong>：Marketing 用大 section rhythm，Product 用紧凑 card/grid；内部遵循 4/8 px 体系治理。</li><li><strong>Radius</strong>：卡片中等圆角，CTA 更圆；不要大量混入尖角硬盒。</li><li><strong>Layout</strong>：Marketing 以 Hero + Feature Story 重复节奏；App 以 Sidebar + Main Task 为基础骨架。</li><li><strong>Component</strong>：复杂工具依赖 Card、Tab、Filter、Segmented、Metric、Table，而不是堆砌独立页面特例。</li><li><strong>Interaction</strong>：每个数据结果尽量连接下一步行动；selected 状态必须清楚。</li><li><strong>Motion</strong>：UI motion 快、克制；品牌动画可以更慢，但不能把品牌片头节奏复制到交互控件。</li><li><strong>Content</strong>：Feature 名称使用动作/结果语言；CTA 动词开头；把 AI 能力放进具体工作流。</li><li><strong>Brand</strong>：可信度来自“真实数据 + 产品界面 + 创作者结果”，不是抽象科技装饰。</li></ol>
+<hr>
+<h1 id="37-实施优先级">37. 实施优先级</h1>
+<h2 id="p0-可以直接使用">P0 — 可以直接使用</h2>
+<ul><li>Official Brand Colors</li><li>Dark Marketing Foundation</li><li>Primary CTA semantic role</li><li>App Sidebar IA</li><li>Research / Competitor / AI Coach information architecture</li><li>Component taxonomy</li><li>Figma variable structure</li><li>Design DNA</li></ul>
+<h2 id="p1-需要一次浏览器实测后锁定">P1 — 需要一次浏览器实测后锁定</h2>
+<ul><li>Exact font-family</li><li>Exact typography scale</li><li>Exact card/button/input dimensions</li><li>Exact radius scale</li><li>Exact spacing scale</li><li>Header height</li><li>Sidebar width</li><li>Grid max-width / gutter</li><li>Border alpha</li><li>Hover / focus / pressed state</li><li>Motion duration/easing</li></ul>
+<h2 id="p2-需要登录-真实账户数据才能完整验证">P2 — 需要登录/真实账户数据才能完整验证</h2>
+<ul><li>Dashboard empty state</li><li>Dashboard loading/skeleton</li><li>AI Coach streaming/loading/error</li><li>Plan-locked components</li><li>Tool generation progress</li><li>Modal / Popover full variants</li><li>Permission / channel connection state</li><li>Multi-channel states</li></ul>
+<hr>
+<h1 id="38-后续-1-1-实测补充表">38. 后续 1:1 实测补充表</h1>
+<p>当未来可以读取真实 DOM / CSS 时，只需要补这张表，不要重做全文：</p>
+<div class="twrap"><table><thead><tr><th>Measurement</th><th>Target</th><th>Current</th><th>Next Action</th></tr></thead><tbody><tr><td>Font family</td><td>body / heading / numeric</td><td>Unknown</td><td>computed style</td></tr><tr><td>Hero font-size</td><td>PAGE-001</td><td>Visual Estimate</td><td>measure</td></tr><tr><td>Button height</td><td>BTN-001</td><td>Recommended 48</td><td>measure</td></tr><tr><td>Button radius</td><td>BTN-001</td><td>Recommended pill</td><td>measure</td></tr><tr><td>Card radius</td><td>CARD-001/002/003</td><td>Recommended 12–16</td><td>measure</td></tr><tr><td>Header height</td><td>NAV-001</td><td>Unknown</td><td>measure</td></tr><tr><td>Sidebar width</td><td>NAV-002</td><td>Unknown</td><td>measure after login</td></tr><tr><td>Content max width</td><td>Marketing</td><td>1200–1280 Recommended</td><td>measure</td></tr><tr><td>Main gutter</td><td>Marketing</td><td>24–32 Recommended</td><td>measure</td></tr><tr><td>Breakpoints</td><td>Site-wide</td><td>Recommended</td><td>viewport sweep</td></tr><tr><td>Hover colors</td><td>Buttons/Nav/Tabs</td><td>Unknown</td><td>state capture</td></tr><tr><td>Focus ring</td><td>Inputs/Buttons</td><td>Unknown</td><td>keyboard test</td></tr><tr><td>Motion duration</td><td>UI transitions</td><td>Recommended</td><td>DevTools animation</td></tr><tr><td>Shadow</td><td>Card/Popover</td><td>Unknown</td><td>computed style</td></tr></tbody></table></div>
+<hr>
+<h1 id="39-sources-evidence-appendix">39. Sources / Evidence Appendix</h1>
+<h2 id="official-vidiq-pages">Official vidIQ pages</h2>
+<ul><li><a href="https://vidiq.com/" target="_blank" rel="noopener">https://vidiq.com/</a></li><li><a href="https://vidiq.com/features/" target="_blank" rel="noopener">https://vidiq.com/features/</a></li><li><a href="https://vidiq.com/plans/" target="_blank" rel="noopener">https://vidiq.com/plans/</a></li><li><a href="https://vidiq.com/signup/" target="_blank" rel="noopener">https://vidiq.com/signup/</a></li><li><a href="https://vidiq.com/features/daily-ideas/" target="_blank" rel="noopener">https://vidiq.com/features/daily-ideas/</a></li><li><a href="https://vidiq.com/features/ai-youtube-coach/" target="_blank" rel="noopener">https://vidiq.com/features/ai-youtube-coach/</a></li><li><a href="https://vidiq.com/features/keyword-tools/" target="_blank" rel="noopener">https://vidiq.com/features/keyword-tools/</a></li><li><a href="https://vidiq.com/features/competitors/" target="_blank" rel="noopener">https://vidiq.com/features/competitors/</a></li><li><a href="https://vidiq.com/extension/" target="_blank" rel="noopener">https://vidiq.com/extension/</a></li><li><a href="https://vidiq.com/youtube-thumbnail-maker/" target="_blank" rel="noopener">https://vidiq.com/youtube-thumbnail-maker/</a></li><li><a href="https://vidiq.com/features/optimize/" target="_blank" rel="noopener">https://vidiq.com/features/optimize/</a></li><li><a href="https://vidiq.com/chatgpt/" target="_blank" rel="noopener">https://vidiq.com/chatgpt/</a></li></ul>
+<h2 id="official-help-center">Official Help Center</h2>
+<ul><li>Navigating Your New Dashboard</li><li>Getting started with vidIQ</li><li>Keywords Research</li><li>Competitors</li><li>AI Coach</li><li>Personalized and Customized Video Ideas</li><li>Thumbnails</li><li>vidIQ Extension Overview</li><li>Features &amp; Credits by Plan</li></ul>
+<h2 id="official-brand-evidence">Official Brand Evidence</h2>
+<ul><li><a href="https://partners.vidiq.com/" target="_blank" rel="noopener">https://partners.vidiq.com/</a></li><li>Creator Brand Kit usage guide, updated 2026-07-23<ul><li>Primary Blue <code class="ic">#2574F5</code></li><li>Ink <code class="ic">#0A0D15</code></li><li>Off-white <code class="ic">#F7F7F7</code></li><li>Secondary Cyan <code class="ic">#139DFF</code> — accent only</li><li>Animated logo title: 4 seconds, subtle brand-blue sweep</li></ol></li></ul>
+<h2 id="supplemental-visual-references">Supplemental visual references</h2>
+<ul><li>Current/near-current public screenshots surfaced in 2026 search results were used only for visual pattern confirmation.</li><li>Third-party screenshots are <strong>not</strong> authoritative sources for exact CSS/token values.</li></ul>
+<hr>
+<h1 id="40-最终结论">40. 最终结论</h1>
+<p>当前已经能够建立一套<strong>可用于开发和 Figma 治理的 vidIQ 风格骨架</strong>，其中品牌色、信息架构、核心组件、产品模式和主要内容语言有较强证据支持。</p>
+<p>需要特别保留的边界是：</p>
+<pre class="code"><code>Official Brand Values
+≠
+Visual Estimate
+≠
+Governed Reconstruction Values</code></pre>
+<p>因此本文件可以直接用于：</p>
+<ul><li>新页面风格延展</li><li>Design Token 初始化</li><li>Figma Variables / Components 结构搭建</li><li>前端主题变量初始化</li><li>Playground / Storybook 结构搭建</li><li>后续 1:1 实测的基准清单</li></ul>
+<p>但如果目标是“像素级复刻当前 vidIQ.com”，仍需要补一次真实浏览器 DOM / computed style / responsive sweep 实测；在完成前，不应把本文中明确标记为 Recommended 的 px 值当作 vidIQ 官方原始参数。</p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-036.html">‹ Seedance AI</a>
+    <a class="pn-a pn-r" href="sites/X-038.html">偷师 · AI 提示词反推工具 ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-037","title":"vidIQ","palette":["#139dff","#2574f5"],"fonts":["Inter","Segoe UI"],"radii":[],"spaces":[],"dark":false,"canvas":"#f7f7f7","ink":"#0a0d15"};
+window.DSA_MD="# vidIQ 网站设计系统逆向提取\n\n> 目标网站：https://vidiq.com/  \n> 采样日期：2026-10-02  \n> 输出版本：V1.0  \n> 执行框架：阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」  \n> 依据：《网站设计系统逆向提取总控指令 V2.0》\n\n---\n\n## 0. 证据等级与本次执行边界\n\n### 0.1 证据分类\n\n| 标记 | 含义 | 本文使用方式 |\n|---|---|---|\n| **Observed** | 公开页面、官方帮助中心、官方 Brand Kit 中直接可确认 | 可作为真实站点事实 |\n| **Inferred** | 多页面/截图反复出现后推导出的规律 | 可用于复刻，但需保留验证标记 |\n| **Recommended** | 为了治理、Figma 建库和代码落地而给出的建议值 | 不是原站实测值 |\n| **Unknown** | 当前公开证据不足 | 禁止补造 |\n\n### 0.2 置信度\n\n- **High**：官方页面或官方品牌资料直接支持。\n- **Medium**：多个公开页面/当前截图一致，但未能读取 DOM/CSS 原始值。\n- **Low**：仅从单一视觉样本估计。\n\n### 0.3 本次限制\n\n1. `vidiq.com` 首页通过文本抓取存在 403，当前只能使用搜索引擎抓取到的公开页面快照、官方帮助中心、官方 Partner Brand Kit 与公开图片证据。\n2. 本次未强制登录，也未进入用户私有 Dashboard，因此不会把未观察到的 hover、focus、loading、error 等状态写成“已实测”。\n3. 无法直接读取完整 DOM / computed style，因此**字体家族、精确字号、精确间距、精确圆角、阴影、动画 duration/easing、断点**等均不能冒充原站实测。\n4. 公开页面存在动态内容与 A/B/缓存差异，例如创作者数量、评分、增长倍数、部分价格信息会在不同抓取快照中变化。对这些内容应当采用“动态数据组件”，而不是硬编码设计规范。\n5. 第三方截图仅用于补充视觉印象，不作为品牌规范权威来源；品牌色以官方 2026 Creator Brand Kit 为准。\n\n---\n\n# 阶段 1：采样 + Raw Data\n\n## 1. Page Inventory 页面样本库\n\n| Page ID | Page Name | URL / Evidence | Page Type | Product Area | Device | Evidence | Confidence |\n|---|---|---|---|---|---|---|---|\n| PAGE-001 | Marketing Home | https://vidiq.com/ | Landing | Marketing | Desktop | Observed（公开快照） | High |\n| PAGE-002 | Features Overview | https://vidiq.com/features/ | Feature Index | Marketing | Desktop | Observed | High |\n| PAGE-003 | Pricing & Plans | https://vidiq.com/plans/ | Pricing | Marketing | Desktop | Observed | High |\n| PAGE-004 | Sign Up | https://vidiq.com/signup/ | Auth / Form | Account | Desktop | Observed | High |\n| PAGE-005 | Daily Ideas | https://vidiq.com/features/daily-ideas/ | Feature Detail | Product Marketing | Desktop | Observed | High |\n| PAGE-006 | AI Coach | https://vidiq.com/features/ai-youtube-coach/ | Feature Detail | AI | Desktop | Observed | High |\n| PAGE-007 | Keyword Research | https://vidiq.com/features/keyword-tools/ | Feature Detail | Research | Desktop | Observed | High |\n| PAGE-008 | Competitors | https://vidiq.com/features/competitors/ | Feature Detail | Analytics | Desktop | Observed | High |\n| PAGE-009 | Browser Extension | https://vidiq.com/extension/ | Feature Detail | Extension | Desktop | Observed | High |\n| PAGE-010 | Thumbnail Maker | https://vidiq.com/youtube-thumbnail-maker/ | Tool Landing + Form | Create | Desktop | Observed | High |\n| PAGE-011 | Optimize | https://vidiq.com/features/optimize/ | Feature Detail | Optimization | Desktop | Observed | High |\n| PAGE-012 | New Dashboard | app.vidiq.com + Help Center “Navigating Your New Dashboard” | Dashboard | Product | Desktop | Observed（结构） | High |\n| PAGE-013 | Keyword Research App | Help Center “Keywords Research” | Search / Data Tool | Product | Desktop | Observed（结构/语义状态） | High |\n| PAGE-014 | Competitors App | Help Center “Competitors” | Analytics / Compare | Product | Desktop | Observed（结构/交互） | High |\n| PAGE-015 | Creator Brand Kit | https://partners.vidiq.com/ | Brand Assets | Brand | Desktop | Observed | High |\n| PAGE-016 | ChatGPT / MCP Landing | https://vidiq.com/chatgpt/ | Landing | Integration | Desktop | Observed | High |\n\n### 1.1 核心页面覆盖判断\n\n当前公开样本已经覆盖：\n\n- 首页 / Landing\n- 核心功能总览\n- 多个 Feature Detail\n- Pricing\n- Sign-up Form\n- Dashboard 信息架构\n- Search / Research\n- Analytics / Compare\n- AI Chat\n- Tool Form（Thumbnail Maker）\n- Browser Extension\n- Brand Assets\n\n当前未充分覆盖：\n\n- 登录后的 Settings 视觉细节\n- Modal / Overlay 的完整状态\n- Loading / Skeleton\n- Empty / Error\n- Mobile Web 真实断点状态\n- Tablet\n- RTL\n- 键盘 Focus 可视状态\n\n这些全部保持 **Unknown**。\n\n---\n\n## 2. Design Language DNA\n\n### 2.1 设计语言总结\n\n```text\nDesign Language =\nDark Creator Intelligence\n+\nData-backed Action\n+\nAI-first Productivity\n+\nHigh-contrast Conversion\n```\n\n### 2.2 证据拆解\n\n| 维度 | 判断 | Evidence | Evidence Class | Confidence |\n|---|---|---|---|---|\n| Professional / Casual | 偏 Professional，但文案保留 Creator 社群语气 | PAGE-001 / 002 / 005 / 006 | Inferred | High |\n| Rational / Emotional | 理性数据为骨架，增长结果与创作者案例提供情绪推动 | PAGE-001 / 003 / 008 | Inferred | High |\n| Premium / Accessible | 基础工具强调 Free；高级功能用 Boost / Max / Coaching 分层 | PAGE-003 | Observed | High |\n| Product-led / Brand-led | 明显 Product-led，几乎每个 section 都围绕工具能力和产品截图 | PAGE-001 / 002 / 005–011 | Observed | High |\n| Dense / Spacious | Marketing 较宽松；App 数据页较密集 | PAGE-001 vs PAGE-012–014 | Inferred | Medium |\n| Serious / Playful | 主结构严肃，局部使用 New、Most Popular、成就/增长等轻激励 | PAGE-001 / 003 / 012 | Inferred | Medium |\n| Technical / Human | 技术与数据是证据，人类 Coach / Creator Stories 提供人性化层 | PAGE-001 / 003 / 006 | Observed | High |\n| Quiet / Expressive | 深色背景偏克制，主 CTA 蓝色形成强表达 | PAGE-001 / 003 / 010 | Inferred | Medium |\n\n### 2.3 品牌原则（逆向）\n\n1. **先给增长结果，再解释工具。**\n2. **每个核心能力尽量以“可执行动作”命名，而不是抽象概念。**\n3. **重要 CTA 始终使用高饱和品牌蓝形成单一视觉焦点。**\n4. **产品截图、数据、分数、案例，是营销信息的主要可信度来源。**\n5. **AI 不是单独的装饰标签，而是被嵌入研究、优化、生成、教练等任务流。**\n6. **复杂功能通过 card / tab / filter / segmented control 降低扫描成本。**\n7. **公开营销页面强调低门槛 Free；深层能力再通过计划分级。**\n8. **视觉上以深色 Ink 为底，蓝色作为行动色，Off-white 作为高对比信息色。**\n\n---\n\n## 3. Visual Language\n\n## 3.1 官方可确认 Brand Colors\n\n来自 vidIQ 2026 Creator Brand Kit：\n\n| Raw Name | HEX | 原始用途 | Evidence Class | Confidence |\n|---|---:|---|---|---|\n| Primary Blue | `#2574F5` | 主要品牌色 / CTA / 强调 | Observed | High |\n| Ink | `#0A0D15` | 深色背景 / 官方 Dark Preview | Observed | High |\n| Off-white | `#F7F7F7` | 浅色文字 / 高对比表面 | Observed | High |\n| Secondary Cyan | `#139DFF` | Accent only | Observed | High |\n\n> **重要：** Secondary Cyan 在官方资料中明确标为 **accent only**，不建议与 Primary Blue 平级滥用。\n\n## 3.2 视觉签名 Visual Signature\n\n如果去掉 Logo，仍可通过以下特征识别 vidIQ 风格：\n\n- 深墨黑 / 深蓝黑大面积背景。\n- 大号白色粗体 Sans 标题。\n- 极高对比的明亮蓝色主 CTA。\n- 次级信息多用降低不透明度的浅灰白。\n- 产品能力以深色 Card、Screenshot Frame、Tab、Metric 展示。\n- AI / Analytics 类界面大量使用数据卡片、数值、分数、趋势、缩略图。\n- Marketing section 常用“标题 + 解释 + CTA + 产品画面”的重复节奏。\n- 卡片通常靠表面明度、描边或轻微阴影区分，而不是重拟物。\n\nEvidence: PAGE-001 / 003 / 006 / 010 / 012  \nConfidence: Medium（视觉规律明确，但未读取 computed style）\n\n## 3.3 Color Raw Database\n\n### Observed\n\n| Value | Count | Source | Category | Note |\n|---|---:|---|---|---|\n| `#2574F5` | 1 official token | PAGE-015 | Brand Primary | Exact |\n| `#0A0D15` | 1 official token | PAGE-015 | Ink / Dark BG | Exact |\n| `#F7F7F7` | 1 official token | PAGE-015 | Off-white | Exact |\n| `#139DFF` | 1 official token | PAGE-015 | Accent | Exact; accent only |\n\n### Unknown / Not Measured\n\n以下值当前不能写成原站事实：\n\n- Marketing Card surface\n- Border neutral\n- Disabled color\n- Link hover\n- Focus ring\n- Error exact HEX\n- Warning exact HEX\n- Success exact HEX\n- Overlay alpha\n- Gradient stops\n\n## 3.4 Semantic Color 状态事实\n\nKeyword Research 官方帮助说明明确使用以下分段语义：\n\n| Score Range | Semantic Label | Observed Color Name | Exact HEX |\n|---:|---|---|---|\n| 0–19 | Very Low | Red | Unknown |\n| 20–39 | Low | Orange | Unknown |\n| 40–59 | Medium | Yellow | Unknown |\n| 60–79 | High | Lime Green | Unknown |\n| 80–100 | Very High | Green | Unknown |\n\nEvidence: PAGE-013  \nEvidence Class: Observed  \nConfidence: High\n\n## 3.5 Typography Raw Database\n\n### Observed\n\n- 页面使用现代 Sans-serif 字体形态。\n- Hero 标题使用非常强的字号层级和粗字重。\n- 正文、辅助说明、按钮标签都维持高可读性 Sans。\n- Dashboard 包含数值型信息，需要 tabular / numeric 表达能力。\n\n### Unknown\n\n- 精确 font-family\n- font variable axes\n- 精确 letter-spacing\n- 精确 line-height\n- 是否使用独立 Display face\n\n### Visual Estimate（不可当原站实测）\n\n| Role | Visual Estimate | Confidence |\n|---|---:|---|\n| Hero Display | 56–72 px / Bold–ExtraBold | Low |\n| H1 | 48–64 px / Bold | Low |\n| H2 | 36–48 px / Bold | Low |\n| H3 | 24–32 px / Semibold/Bold | Low |\n| Body Large | 18–20 px | Low |\n| Body | 16 px | Low |\n| Small / Label | 13–14 px | Low |\n| Button | 14–16 px / Semibold | Low |\n\n## 3.6 Spacing / Radius / Shadow Raw Data\n\n当前无法通过公开文本读取精确值，因此：\n\n```text\nObserved Value = Unknown\nGoverned Value = 可在阶段 3 推荐\n```\n\n从截图只能确认：\n\n- 卡片存在中等圆角。\n- CTA 为明显圆角矩形 / 接近 pill 的语言。\n- Section 间距明显大于组件内部间距。\n- Pricing / Feature 卡片内部采用多级纵向 gap。\n- 深色背景中的层级主要靠 surface + border/contrast，而非重阴影。\n\nEvidence Class: Inferred / Visual Estimate  \nConfidence: Medium–Low\n\n---\n\n## 4. Layout / Information Architecture Raw Data\n\n## 4.1 Marketing IA\n\n```text\nGlobal Header\n├─ Logo\n├─ Features\n├─ Free AI Tools\n├─ Coaching\n├─ Top YouTube Channels\n├─ Resources\n├─ Browser Extension\n├─ Pricing\n└─ Sign Up / CTA\n\nHome\n├─ Hero\n│  ├─ Main value proposition\n│  ├─ Supporting copy\n│  └─ Google Sign-up CTA\n├─ Social proof / Creator strip\n├─ Product metrics\n├─ Core tool showcase (7 capability categories)\n├─ YouTube / Instagram platform section\n├─ Browser Extension section\n├─ Creator results / testimonials\n├─ Enterprise section\n├─ Pricing\n├─ Final CTA\n└─ Footer\n```\n\nEvidence: PAGE-001 / PAGE-002  \nConfidence: High\n\n## 4.2 Product App IA（2026 New Dashboard）\n\n```text\nLeft Sidebar\n├─ Home / Feed\n├─ Optimize\n├─ Chat / New Chat / AI Coach\n├─ Research\n├─ More Tools\n│  ├─ Daily Ideas\n│  ├─ Competitors\n│  ├─ Subscribers\n│  ├─ Learn\n│  ├─ Create\n│  ├─ Thumbnails\n│  ├─ Clipping\n│  ├─ Scriptwriter\n│  └─ Generate\n├─ History\n└─ Account / Avatar (bottom-left)\n   ├─ Plans\n   ├─ Account Settings\n   ├─ Channel Settings\n   ├─ Affiliate Center\n   ├─ Help\n   ├─ Language Selector\n   ├─ Dark Mode Toggle\n   ├─ Logout\n   └─ Channels\n```\n\nEvidence: PAGE-012  \nEvidence Class: Observed  \nConfidence: High\n\n## 4.3 Dashboard Content Hierarchy\n\n```text\nPage Header / Channel Context\n↓\nPrimary Health Metrics\n- Subscribers\n- Views\n↓\nInsight Feed\n- Recent uploads\n- Niche trends\n- Growth opportunities\n- Title suggestions\n- Thumbnail suggestions\n- Trending keywords\n- Outlier videos\n↓\nAction per card\n```\n\n**核心模式：Metric → Insight → Action。**\n\nEvidence: PAGE-012  \nConfidence: High\n\n---\n\n## 5. Content Design Raw Data\n\n### 5.1 文案语气\n\n```text\nDirect\n+\nBenefit-led\n+\nCreator-friendly\n+\nAction-oriented\n```\n\n典型结构：\n\n- “Get More Views & Subscribers on YouTube” → 结果导向。\n- “Start Optimizing Free” → 动作 + 低门槛。\n- “Find Winning Keywords” → 任务结果命名。\n- “Discover Winning Ideas” → 任务结果命名。\n- “Start growing your channel today” → 直接 CTA。\n\n### 5.2 内容规则（Observed）\n\n- CTA 以动词开头。\n- Feature 名称尽量短，通常 2–4 个词。\n- Tool description 通常 1–2 句说明直接价值。\n- 数字 proof 使用“大数字 + 短标签”。\n- Pricing 先讲计划价值，再列能力清单。\n- AI Coach 区分 Fast / Deep Thinking / Max 等能力层级。\n\n---\n\n# 阶段 2：组件与 Token 聚类\n\n## 6. Component Inventory\n\n## 6.1 Marketing Components\n\n| ID | Component | Category | Observed Pages | Coverage | Confidence |\n|---|---|---|---|---:|---|\n| NAV-001 | Global Header | Navigation | PAGE-001/002/003/009/010 | High | Medium |\n| BTN-001 | Primary CTA | Action | PAGE-001–011 | Very High | High |\n| BTN-002 | Secondary / Text CTA | Action | PAGE-001/002/003/009 | High | High |\n| HERO-001 | Marketing Hero | Content | PAGE-001/005/006/009/010/011 | High | High |\n| STAT-001 | Proof Metric | Data Display | PAGE-001 | Medium | High |\n| TAB-001 | Capability Tabs / Category Selector | Navigation | PAGE-001 | Medium | High |\n| CARD-001 | Feature Card / Section Card | Data Display | PAGE-001/002/005–011 | Very High | High |\n| CARD-002 | Pricing Plan Card | Data Display | PAGE-003/001 | Medium | High |\n| SEG-001 | Monthly / Yearly Segmented Control | Input / Navigation | PAGE-003 | Low | High |\n| BADGE-001 | New / Most Popular / Most Powerful | Data Display | PAGE-001/003 | Medium | High |\n| TEST-001 | Creator Testimonial | Content | PAGE-001/005/006/008 | High | High |\n| LOGO-001 | Customer Logo Strip | Content | PAGE-001/003 | Medium | High |\n| FORM-001 | Sign-up Form | Input | PAGE-004 | Low | High |\n| UPLOAD-001 | Thumbnail Maker Input | Input | PAGE-010 | Low | High |\n| FOOT-001 | Global Footer | Navigation | PAGE-001/004/feature pages | High | High |\n\n## 6.2 Product Components\n\n| ID | Component | Category | Evidence | Coverage | Confidence |\n|---|---|---|---|---:|---|\n| NAV-002 | App Sidebar | Navigation | PAGE-012 | Foundation | High |\n| NAV-003 | Account Popover Menu | Overlay | PAGE-012 | Common | High |\n| CARD-003 | Insight Card | Data Display / Action | PAGE-012 | Foundation | High |\n| METRIC-001 | KPI Metric Card | Data Display | PAGE-012/014 | Foundation | High |\n| SEARCH-001 | Search / Keyword Input | Input | PAGE-013/014 | Common | High |\n| TAB-002 | Research Result Tabs | Navigation | PAGE-013 | Common | High |\n| FILTER-001 | Time Range Filter | Input | PAGE-013/014 | Common | High |\n| FILTER-002 | Metric Filter | Input | PAGE-014 | Common | High |\n| TABLE-001 | Data / Keyword List | Data Display | PAGE-013/014 | Common | High |\n| SCORE-001 | Keyword Score | Data Display | PAGE-013 | Product Common | High |\n| CHART-001 | Performance Chart | Data Display | PAGE-014 | Product Common | High |\n| CHAT-001 | AI Coach Conversation | AI / Input | PAGE-006/012 | Foundation | High |\n| HIST-001 | History List | Navigation / Data | PAGE-012 | Common | High |\n\n---\n\n## 7. Component Anatomy\n\n### 7.1 BTN-001 Primary CTA\n\n```text\nButton / Primary\n└─ Container\n   ├─ Leading Slot (optional)\n   │  └─ Icon / Provider mark\n   ├─ Label\n   └─ Trailing Slot (optional)\n      └─ Arrow / Icon\n```\n\n| Node | Type | Required | Repeatable | Width | Height | Alignment |\n|---|---|---|---|---|---|---|\n| Container | Frame | Yes | No | Hug / Fill | Fixed or Hug | Center |\n| Leading Slot | Icon Slot | No | No | Fixed | Fixed | Center |\n| Label | Text | Yes | No | Hug | Hug | Center |\n| Trailing Slot | Icon Slot | No | No | Fixed | Fixed | Center |\n\nObserved:\n- Primary action uses brand blue.\n- White/off-white label.\n- Google signup variant contains provider mark.\n- Often rounded rectangle / pill-like.\n\nUnknown:\n- Exact min-height, padding, radius, hover, pressed, focus.\n\n### 7.2 CARD-002 Pricing Plan Card\n\n```text\nPricing Card\n├─ Badge (optional)\n├─ Plan Name\n├─ Value Proposition\n├─ Channel Selector (optional)\n├─ Price\n├─ Billing Note\n├─ Primary CTA\n└─ Feature List\n   └─ Feature Row × N\n      ├─ Check / Icon\n      └─ Label\n```\n\nObserved variants:\n- Free\n- Boost\n- Max\n- Enterprise / Coaching 为独立高级方案区块\n\nProperties:\n- Featured = True/False\n- Badge = None / Most Popular / Most Powerful\n- Billing = Monthly / Yearly\n- ChannelCount = 1 / 2 / 3（部分计划）\n\n### 7.3 NAV-002 App Sidebar\n\n```text\nApp Sidebar\n├─ Brand / Channel Context\n├─ Primary Nav Group\n│  └─ Nav Item × N\n├─ Expandable More Tools\n├─ History\n└─ Account Trigger (bottom)\n```\n\nNav Item anatomy:\n\n```text\nNav Item\n├─ Icon\n├─ Label\n└─ Indicator / Badge (optional)\n```\n\nState:\n- Default\n- Selected\n- Expanded（More Tools）\n- Collapsed（若存在，当前未观察）\n\n### 7.4 CARD-003 Insight Card\n\n```text\nInsight Card\n├─ Category / Context\n├─ Insight Title\n├─ Supporting Evidence\n├─ Optional Media / Thumbnail / Metric\n└─ Action\n```\n\nPattern:\n\n```text\nSignal → Explanation → Next Action\n```\n\n### 7.5 SEARCH-001 Research Search\n\n```text\nSearch\n├─ Search Icon\n├─ Text Input\n├─ Clear (optional)\n└─ Submit / Enter trigger\n```\n\nObserved behavior:\n- 输入 keyword 后 Enter/Return 触发研究。\n- 结果进入 score + tabbed datasets。\n\n### 7.6 SCORE-001 Keyword Score\n\n```text\nKeyword Score\n├─ Numeric Value / Range\n├─ Semantic Label\n└─ Semantic Color\n```\n\nObserved semantic state:\n- Very Low / Low / Medium / High / Very High\n\n### 7.7 TAB-002 Research Tabs\n\nObserved tabs：\n- Related Keywords\n- Matching Terms\n- Questions\n\nState：\n- Default\n- Selected\n\n### 7.8 FILTER-001 / FILTER-002\n\nCompetitors observed filters：\n\n- Time range: 30 days / 60 days / 12 months\n- Metric: Views / Subscribers / Public Videos / Average Daily Views / Average Subscribers/Day / Average Public Videos/Day\n- Representation: Total / Cumulative / Daily\n\nKeyword observed filters：\n\n- Topic\n- Language\n- Timeframe: Today / This week / This month\n\n### 7.9 CHAT-001 AI Coach\n\n```text\nAI Coach\n├─ Conversation Header / Mode\n├─ Suggested Prompts / Starter Cards\n├─ Message Stream\n├─ Tool / Insight Blocks\n└─ Composer\n   ├─ Input\n   ├─ Context / Mode\n   └─ Send\n```\n\nObserved modes：\n- Fast Mode\n- Deep Thinking\n- Max Mode（higher plan）\n\n### 7.10 UPLOAD-001 Thumbnail Maker Input\n\n```text\nThumbnail Maker Start\n├─ Input mode\n│  ├─ Description\n│  ├─ YouTube URL\n│  └─ Video Upload\n├─ Optional reference material\n│  ├─ Video\n│  └─ Reference image\n└─ Generate CTA\n```\n\nObserved constraints：\n- Video: MP4 / WebM / MOV up to 200 MB\n- Reference image supported\n- Product communicates ownership/copyright reminder\n\n---\n\n## 8. Variant / Size / State / Property Matrix\n\n| Component | Variant | Size | State | Property | Evidence |\n|---|---|---|---|---|---|\n| BTN-001 | Primary / Provider | Unknown | Default observed; Hover/Pressed/Focus Unknown | LeadingIcon / TrailingIcon / FullWidth | PAGE-001/004 |\n| BTN-002 | Secondary / Text | Unknown | Default observed | Icon optional | PAGE-001/003 |\n| CARD-002 | Free / Boost / Max | N/A | Default / Featured | Badge / Billing / ChannelCount | PAGE-003 |\n| SEG-001 | Billing | N/A | Monthly / Yearly selected | Selection | PAGE-003 |\n| NAV-002 | Primary / Expandable | N/A | Default / Selected / Expanded | Icon / Badge | PAGE-012 |\n| TAB-002 | Research | N/A | Default / Selected | Label | PAGE-013 |\n| SCORE-001 | 5 score bands | N/A | Value-driven | Score / Label / Color | PAGE-013 |\n| FILTER-001 | Time / Topic / Language | N/A | Default / Selected | Value | PAGE-013/014 |\n| CHAT-001 | Fast / Deep / Max | N/A | Idle / Conversation; Loading Unknown | Mode / Prompt / Context | PAGE-006 |\n\n---\n\n## 9. State Matrix\n\n| Component | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n| BTN-001 | Observed | Not Observed | Not Observed | Not Observed | N/A | Not Observed | Not Observed | N/A |\n| BTN-002 | Observed | Not Observed | Not Observed | Not Observed | N/A | Not Observed | N/A | N/A |\n| SEG-001 | Observed | Not Observed | Not Observed | Not Observed | Observed | N/A | N/A | N/A |\n| NAV-002 Item | Observed | Not Observed | Not Observed | Not Observed | Observed | N/A | N/A | N/A |\n| TAB-002 | Observed | Not Observed | Not Observed | Not Observed | Observed | N/A | N/A | N/A |\n| SEARCH-001 | Observed | N/A | N/A | Not Observed | Input active implied | Not Observed | Research trigger implied | “-” score state observed when data unavailable |\n| CHAT-001 | Observed | N/A | N/A | Not Observed | Mode selected observed | Plan-limited implied | Not Observed | Not Observed |\n\n> 任何 Not Observed 都不要在 Figma 里伪装为原站复刻；可以在“Recommended Extension”中补齐，但必须分层。\n\n---\n\n## 10. Token Candidate Clustering\n\n## 10.1 Color Candidates\n\n```text\nObserved:\n#2574F5 → Primary Blue\n#0A0D15 → Ink\n#F7F7F7 → Off-white\n#139DFF → Secondary Cyan\n```\n\nGoverned Candidate：\n\n```text\nbrand.primary      = #2574F5\nbrand.ink          = #0A0D15\nbrand.offwhite     = #F7F7F7\nbrand.accent.cyan  = #139DFF\n```\n\nConfidence: High\n\n## 10.2 Semantic Token Candidates\n\n| Semantic Token | Candidate | Basis | Evidence Class | Confidence |\n|---|---|---|---|---|\n| `color.bg.brand-dark` | `#0A0D15` | Official Ink | Observed → Semantic | High |\n| `color.text.on-dark` | `#F7F7F7` | Official Off-white | Observed → Semantic | High |\n| `color.action.primary` | `#2574F5` | Official Primary Blue + CTA visuals | Inferred | High |\n| `color.accent.info` | `#139DFF` | Official Cyan; accent only | Observed → Semantic | High |\n| `color.text.secondary.on-dark` | `rgba(247,247,247,.68)` | Governance for visual match | Recommended | Medium |\n| `color.surface.dark.1` | `#111620` | Derived dark surface | Recommended | Medium |\n| `color.surface.dark.2` | `#171D29` | Derived elevated surface | Recommended | Medium |\n| `color.border.dark` | `rgba(247,247,247,.10)` | Derived subtle divider | Recommended | Medium |\n\n## 10.3 Spacing Candidate Clustering\n\n**原始 px 未实测。** 为便于复刻与组件生产，推荐以 4 px base、8 px 为主要节奏：\n\n```text\nspace.0 = 0\nspace.1 = 4\nspace.2 = 8\nspace.3 = 12\nspace.4 = 16\nspace.5 = 20\nspace.6 = 24\nspace.8 = 32\nspace.10 = 40\nspace.12 = 48\nspace.16 = 64\nspace.20 = 80\nspace.24 = 96\nspace.32 = 128\n```\n\nEvidence Class: Recommended  \nConfidence: N/A（治理值，不是原站实测）\n\n## 10.4 Radius Candidate Clustering\n\n```text\nradius.sm   = 8\nradius.md   = 12\nradius.lg   = 16\nradius.xl   = 20\nradius.pill = 9999\n```\n\n用途建议：\n- CTA：pill 或 `radius.lg` 以上。\n- Card：`radius.md` / `radius.lg`。\n- Chip/Badge：`radius.pill`。\n- Input：`radius.md`。\n\nEvidence Class: Recommended based on visual pattern  \nConfidence: Low–Medium\n\n## 10.5 Typography Candidate\n\n精确字体 Unknown，因此建议不把 Inter 写成 Observed。为了复刻稳定性，可用：\n\n```text\nfont.family.sans = Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif\n```\n\nRecommended scale：\n\n| Token | Size | Line Height | Weight | Usage |\n|---|---:|---:|---:|---|\n| `type.display.xl` | 72 | 1.05 | 750–800 | Large hero |\n| `type.display.lg` | 56 | 1.08 | 700–800 | Hero |\n| `type.h1` | 48 | 1.10 | 700 | Page title |\n| `type.h2` | 40 | 1.15 | 700 | Section title |\n| `type.h3` | 32 | 1.20 | 650–700 | Card/feature title |\n| `type.title` | 24 | 1.25 | 650 | Card header |\n| `type.body.lg` | 18 | 1.55 | 400 | Lead copy |\n| `type.body` | 16 | 1.55 | 400 | Body |\n| `type.label` | 14 | 1.35 | 600 | Control |\n| `type.caption` | 12 | 1.35 | 500 | Meta |\n\nEvidence Class: Recommended  \nDo not label as original vidIQ measurements.\n\n---\n\n# 阶段 3：治理 + Design System\n\n## 11. Governance Rules\n\n### 11.1 Keep\n\n- Primary CTA 蓝色高对比规则。\n- Marketing 暗色基底。\n- Feature 以 action/result 命名。\n- App Sidebar 作为产品主导航。\n- Metric → Insight → Action 的 Feed Card 模式。\n- Research 采用 Search + Tabs + Score + Filter + Data List 组合。\n- Pricing 采用 segmented billing + plan cards。\n- AI Coach 采用 Mode + Conversation + Composer 架构。\n\n### 11.2 Merge\n\n建议统一：\n\n1. **所有 Marketing CTA → Button Base**\n   - Variant: Primary / Secondary / Ghost / Provider\n   - Size: M / L\n   - LeadingIcon / TrailingIcon\n\n2. **所有 Chip / New / Most Popular / Most Powerful → Badge Base**\n   - Semantic: Neutral / Brand / Highlight\n\n3. **Monthly/Yearly、Channel Count、Time Range → Segmented Control Base**\n   - 统一 selected indicator，不为每一处建立独立组件。\n\n4. **Research Tabs / Capability Tabs → Tabs Base**\n   - Marketing 可作为 Large Variant，Product 为 Compact Variant。\n\n5. **Feature Card / Insight Card**\n   - 不建议强制合并为同一视觉组件。\n   - 可以共享 `Surface` / `Card Base` primitive。\n   - 业务层分别保留 Marketing Feature Card 和 Product Insight Card。\n\n### 11.3 Split\n\n以下应保持独立：\n\n- Pricing Card 与普通 Feature Card：结构、比较逻辑、CTA 与 feature list 明显不同。\n- AI Coach Message / Insight Block 与普通 Card：交互和流式内容不同。\n- Keyword Score：具备独立 5 档语义颜色模型，应保留专用组件。\n\n### 11.4 Normalize\n\n推荐治理：\n\n- 所有 dark surface 使用 2–3 级 surface token，避免每个页面自定义深灰。\n- CTA height/padding 限制在 M/L 两档。\n- Badge 高度、水平 padding、圆角统一。\n- Section vertical rhythm 统一到 64 / 96 / 128 三档。\n- 所有 Product Filter 使用统一 segmented/select control。\n- Product 数值默认使用 tabular nums。\n\n---\n\n## 12. Final Color System\n\n### 12.1 Primitive\n\n#### Official / Observed\n\n```css\n--blue-600: #2574F5;\n--cyan-500: #139DFF;\n--ink-950: #0A0D15;\n--white-050: #F7F7F7;\n```\n\n#### Recommended neutrals for reconstruction\n\n```css\n--ink-900: #111620;\n--ink-850: #171D29;\n--ink-800: #202735;\n--white-a68: rgba(247,247,247,.68);\n--white-a48: rgba(247,247,247,.48);\n--white-a12: rgba(247,247,247,.12);\n--white-a08: rgba(247,247,247,.08);\n```\n\n### 12.2 Semantic\n\n```css\n--color-bg-page: var(--ink-950);\n--color-bg-surface: var(--ink-900);\n--color-bg-elevated: var(--ink-850);\n--color-text-primary: var(--white-050);\n--color-text-secondary: var(--white-a68);\n--color-text-muted: var(--white-a48);\n--color-border-default: var(--white-a12);\n--color-border-subtle: var(--white-a08);\n--color-action-primary: var(--blue-600);\n--color-accent-info: var(--cyan-500);\n```\n\n### 12.3 Component Token\n\n```css\n--button-primary-bg: var(--color-action-primary);\n--button-primary-text: var(--color-text-primary);\n--card-bg: var(--color-bg-surface);\n--card-border: var(--color-border-default);\n--nav-selected-bg: rgba(37,116,245,.14);\n--nav-selected-text: var(--color-text-primary);\n--focus-ring: rgba(19,157,255,.55);\n```\n\n> `focus-ring` 是 Recommended，不是 observed。\n\n---\n\n## 13. Typography System\n\n### 13.1 Governed Roles\n\n```text\nDisplay XL\nDisplay LG\nH1\nH2\nH3\nTitle\nBody Large\nBody\nLabel\nCaption\nNumeric\n```\n\n### 13.2 Figma Naming\n\n```text\nTypography / Display / XL\nTypography / Display / LG\nTypography / Heading / H1\nTypography / Heading / H2\nTypography / Heading / H3\nTypography / Body / Large\nTypography / Body / Default\nTypography / Label / Default\nTypography / Caption / Default\nTypography / Numeric / KPI\n```\n\n### 13.3 Number style\n\nProduct analytics should use:\n\n```css\nfont-variant-numeric: tabular-nums;\n```\n\nRecommended for：\n- Views\n- Subscribers\n- Scores\n- VPH\n- Prices\n- Growth deltas\n\n---\n\n## 14. Spacing System\n\n### 14.1 Governed Scale\n\nPrimary rhythm：8 px  \nBase：4 px\n\nRecommended use：\n\n| Context | Token |\n|---|---|\n| Icon ↔ Label | `space.2` / 8 |\n| Inline control gap | `space.2–3` / 8–12 |\n| Input horizontal padding | `space.4` / 16 |\n| Button horizontal padding | `space.5–6` / 20–24 |\n| Card internal compact gap | `space.3–4` / 12–16 |\n| Card internal section gap | `space.6–8` / 24–32 |\n| Grid gap | `space.6–8` / 24–32 |\n| Section gap | `space.16–32` / 64–128 |\n\n---\n\n## 15. Grid & Layout System\n\n> 以下为 Recommended Reconstruction，不是 DOM 实测。\n\n### 15.1 Marketing Desktop\n\n```text\nCanvas: fluid\nMax content width: 1200–1280 px\nColumns: 12\nGutter: 24–32 px\nPage margin:\n- ≥1280: 32 px+\n- 768–1279: 24 px\n- <768: 16–20 px\n```\n\n### 15.2 Product Desktop\n\n```text\nApp shell:\n- Sidebar: fixed/controlled width\n- Main: fill\n- Optional secondary panel: contextual\n\nContent:\n- Data pages prefer full-width dense grid\n- Chat pages may use centered max-width conversation column\n- Cards can use 2–4 column responsive grid\n```\n\n### 15.3 Recommended Breakpoints\n\n```text\nsm: 640\nmd: 768\nlg: 1024\nxl: 1280\n2xl: 1536\n```\n\nEvidence Class: Recommended  \nReason: exact site breakpoints not measured; compatible with detected Tailwind-like implementation patterns.\n\n---\n\n## 16. Responsive System\n\n### 16.1 Observed Facts\n\n- vidIQ 同时有 Web App、Mobile App、Browser Extension，官方明确说明不同设备/载体布局不同。\n- Mobile App 的 Keyword / Competitor filter 集合和 Web App 不完全相同。\n\n### 16.2 Recommended Web Behavior\n\n| Component | Desktop | Tablet | Mobile |\n|---|---|---|---|\n| Header nav | Inline | Collapse partial | Drawer / Menu |\n| Hero | Large centered/two-column | Reduced | Single column |\n| Feature carousel/tabs | Horizontal | Scrollable | Horizontal scroll / stacked |\n| Pricing cards | 3 columns | 2/1 columns | 1 column |\n| App sidebar | Fixed | Collapsible | Drawer / bottom nav alternative |\n| Data table | Full | Horizontal scroll | Card/list adaptation |\n| Filter group | Inline | Wrap | Scroll / sheet |\n| KPI cards | 4-up / 2-up | 2-up | 1–2 up |\n\nEvidence Class: Recommended  \nDo not claim these are measured original breakpoints.\n\n---\n\n## 17. Icon System\n\n### Observed / Inferred\n\n- Product tool navigation大量依赖 icon + label。\n- Marketing CTA 可使用 trailing arrow。\n- Feature list、score、status 使用功能型 icon。\n- Product screenshot 视觉上偏简洁线性/小面积实心 icon。\n\n### Recommended\n\n```text\nIcon 16: compact status / inline\nIcon 20: default control\nIcon 24: nav / button\nIcon 32+: feature / decorative\n```\n\nRules：\n\n- UI icons 优先 currentColor。\n- Stroke icon 建议统一 1.75–2 px optical weight。\n- 不使用颜色作为唯一状态信息。\n- Keyword score 同时显示数字/文字标签 + 颜色。\n\n---\n\n## 18. Interaction Language\n\n```text\nInteraction Principle =\nDirect Action\n+\nPersistent Context\n+\nData Feedback\n+\nLow-friction Drill-down\n```\n\n### Observed patterns\n\n1. Search 输入后 Enter 触发研究。\n2. Tabs 在同一任务中切换 Related / Matching / Questions。\n3. Filters 用于时间、语言、Topic、Metric、Representation。\n4. Competitor 数据允许 sort/filter。\n5. Feed Card 直接给下一步 action。\n6. AI Coach 使用 mode 深度切换。\n7. Account Menu 汇总主题、语言、频道、计划、帮助等全局设置。\n8. Dark Mode Toggle 已存在于产品设置入口。\n\n### Recommended feedback hierarchy\n\n```text\nHover → subtle surface/opacity\nPressed → small contrast/scale change\nSelected → blue tint + high-contrast text\nFocus → cyan/blue ring\nLoading → inline/progress, avoid layout jump\nError → icon + text + semantic color\n```\n\n上述状态样式为 Recommended。\n\n---\n\n## 19. Motion System\n\n### Observed\n\n官方 Brand Kit 提供一个 **4-second animated logo reveal**，使用 subtle brand-blue sweep；这只能证明品牌 motion 可以使用克制的蓝色扫光，不代表整个产品都使用 4 秒动画。\n\n### Recommended Motion Tokens\n\n```text\nmotion.fast   = 120–160ms\nmotion.normal = 180–240ms\nmotion.slow   = 320–480ms\n```\n\n```text\nEasing UI: cubic-bezier(.2,.8,.2,1)\nEasing Exit: cubic-bezier(.4,0,1,1)\n```\n\nRules：\n- Button / Tab / Nav：fast。\n- Popover / dropdown：normal。\n- Modal / page-level reveal：normal–slow。\n- 不把品牌 4s Logo animation 用于常规 UI transition。\n- 支持 `prefers-reduced-motion`。\n\nEvidence Class: Recommended except official brand motion duration.\n\n---\n\n## 20. Localization\n\n### 20.1 Observed\n\n- 官网存在至少英语、越南语、俄语等本地化页面证据。\n- App Account Menu 有 Language Selector。\n- Clipping 工具明确支持多种语言选择（包括 German / English / Spanish / French / Italian / Portuguese / Vietnamese / Turkish / Russian / Hindi / Japanese）。\n\n### 20.2 Unknown\n\n- Marketing 全站是否完整支持 German / Thai / Chinese / Arabic。\n- RTL 镜像规则未观察。\n- Arabic typography 未观察。\n\n### 20.3 Recommended Localization Rules\n\n```text\nText expansion budget: +30%\nButtons: Hug + min-width, avoid fixed label width\nTabs: horizontal scroll before severe compression\nCards: height grows with content\nMetrics: numeric area no wrap\nTitle: max 2–3 lines by context\nBody: no fixed height\n```\n\nRTL：\n- 当前标记 `Unknown / To Validate`。\n- 如果未来支持 Arabic：必须验证 sidebar、chevrons、back/forward icons、chart axis、number direction。\n\n---\n\n## 21. Accessibility\n\n### Observed\n\n公开页面文本语义结构较清晰；具体 contrast ratio、focus ring、ARIA 未实测。\n\n### Recommended QA\n\n- Primary blue `#2574F5` + Off-white `#F7F7F7` 需在具体字号/字重下做 WCAG contrast 校验。\n- 所有 CTA 最小点击高度建议 ≥44 px。\n- Icon-only controls 必须 aria-label / tooltip。\n- Selected tab 不能只靠蓝色，需要 indicator / weight / aria-selected。\n- Score 不能只靠红绿颜色，需要 numeric + label。\n- Keyboard focus 永远可见。\n- `prefers-reduced-motion`。\n\n---\n\n## 22. Pattern Library\n\n### PAT-001 Marketing Feature Story\n\n```text\nEyebrow / Label\n↓\nHeadline\n↓\nBenefit Copy\n↓\nCTA\n↓\nProduct Screenshot / Demo\n```\n\nUse：PAGE-005–011\n\n### PAT-002 Research Pattern\n\n```text\nSearch\n↓\nOverview Score\n↓\nTabs\n↓\nFilter / Sort\n↓\nData List\n↓\nSelect / Save / Export Action\n```\n\nUse：PAGE-013\n\n### PAT-003 Competitor Analysis\n\n```text\nCompetitor Context\n↓\nTop Videos\n↓\nSort + Time Filter\n↓\nCompare Performance\n↓\nMetric + Representation Filters\n↓\nCharts\n↓\nChannel Stats\n```\n\nUse：PAGE-014\n\n### PAT-004 Insight Feed\n\n```text\nChannel Health\n↓\nInsight Cards\n↓\nOne Action per Card\n```\n\nUse：PAGE-012\n\n### PAT-005 AI Coach\n\n```text\nMode\n↓\nPrompt Starters\n↓\nConversation\n↓\nData-backed Answer / Tool Blocks\n↓\nNext Prompt\n```\n\nUse：PAGE-006 / PAGE-012\n\n### PAT-006 Pricing\n\n```text\nBilling Toggle\n↓\nPlan Cards\n↓\nFeatured Plan Badge\n↓\nFeature Comparison\n↓\nEnterprise / Coaching Upsell\n↓\nFAQ\n```\n\nUse：PAGE-003\n\n---\n\n## 23. Page Templates\n\n### TMP-001 Landing\n\n```text\nHeader\nHero\nProof\nFeature Story × N\nTestimonials / Results\nPricing / Conversion\nFooter\n```\n\n### TMP-002 Feature Detail\n\n```text\nHeader\nFeature Hero\nProduct Screenshot\nBenefits / Explanation × N\nProof / Testimonials\nCross-feature navigation\nFinal CTA\nFooter\n```\n\n### TMP-003 Tool Landing\n\n```text\nHeader\nTool Hero\nInteractive Input\n3-step Explanation\nDetailed Feature Modules\nExamples / Styles\nEducation Content\nCTA\nFooter\n```\n\n### TMP-004 Product Dashboard\n\n```text\nSidebar\nPage Header / Context\nKPI\nFeed / Main Task\nOptional Filters / Secondary Actions\nAccount Trigger\n```\n\n### TMP-005 Research / Analytics\n\n```text\nSidebar\nSearch / Entity Context\nScore/KPI\nTabs\nFilters\nTable / Cards / Chart\nBulk Action / Export\n```\n\n---\n\n## 24. Design System Debt / Risk\n\n| Issue | Type | Evidence | Severity | Action |\n|---|---|---|---|---|\n| Homepage public snapshots expose different creator counts / ratings / growth multiples | Dynamic content / crawl variation | PAGE-001 | Low | Treat as data slots, not fixed copy |\n| Pricing snippets can expose placeholder/variant values in crawled results | Dynamic/A-B/SSR edge | PAGE-003 | Medium | UI must support loading/fallback pricing state |\n| App nav naming appears to evolve（Discover vs Research / New Chat vs Chat） | Information architecture evolution | PAGE-012–014 | Medium | Separate route ID from visible label |\n| Marketing and App likely use different density systems | Cross-surface divergence | PAGE-001 vs 012 | Medium | Share foundations, not force identical components |\n| Light/Dark mode product exists, but public marketing study primarily dark | Theme coverage gap | PAGE-012 | Medium | Build theme modes; light tokens require separate verification |\n| Exact DOM spacing/type/radius not measured | Evidence gap | Whole study | High for pixel-perfect clone | Keep Recommended separate; re-measure before 1:1 build |\n\n---\n\n## 25. Design Principles（治理后）\n\n### 01 — One dominant CTA per decision area\n每个 Hero / Pricing Card / Tool Start 区域保持一个最高优先级动作。\n\nEvidence: PAGE-001 / 003 / 010  \nConfidence: High\n\n### 02 — Brand blue means action\n`#2574F5` 用于主要动作，不作为大面积无意义装饰。\n\nEvidence: PAGE-015 + visual samples  \nConfidence: High\n\n### 03 — Cyan is an accent, not a second primary\n`#139DFF` 只用于 accent / info / small highlight。\n\nEvidence: PAGE-015 official guide  \nConfidence: High\n\n### 04 — Data must lead to action\n产品数据不是“看板终点”，应连接到下一步优化动作。\n\nEvidence: PAGE-012–014  \nConfidence: High\n\n### 05 — Tool names describe jobs-to-be-done\n使用 Optimize、Research、Daily Ideas、Competitors、Thumbnails、Clipping 等动作/结果命名。\n\nEvidence: PAGE-002 / 012  \nConfidence: High\n\n### 06 — Dark surfaces carry product complexity\n深色 Ink + 轻分层 surface 承载 AI / Analytics 复杂信息。\n\nEvidence: PAGE-001 / screenshots / brand kit  \nConfidence: Medium\n\n### 07 — Use progressive disclosure for large toolsets\n主 sidebar 只展示高频入口，更多工具放 More Tools。\n\nEvidence: PAGE-012  \nConfidence: High\n\n### 08 — Distinguish plan entitlement from component state\nFree/Boost/Max 是业务权限，不要混入 Button state / component size。\n\nEvidence: PAGE-003 / 006  \nConfidence: High\n\n### 09 — Semantic score must be redundant\n颜色 + 数值 + 文本标签共同表达优劣，不只依赖颜色。\n\nEvidence: PAGE-013  \nConfidence: High\n\n### 10 — Marketing spacious, Product dense\n品牌页用较大节奏讲价值；App 用更紧凑的 card/grid 提升扫描效率。\n\nEvidence: PAGE-001 vs 012–014  \nConfidence: Medium\n\n---\n\n# 阶段 4：Figma / Code / Playground\n\n## 26. Figma Design System Architecture\n\n```text\nvidIQ / Design System\n\n00 Foundations\n├─ Color\n├─ Typography\n├─ Spacing\n├─ Radius\n├─ Border\n├─ Elevation\n├─ Icon\n├─ Motion\n└─ Grid\n\n01 Primitives\n├─ Surface\n├─ Stack\n├─ Inline\n├─ Divider\n├─ Icon Container\n└─ Text\n\n02 Components\n├─ Navigation\n│  ├─ Header\n│  ├─ App Sidebar\n│  ├─ Nav Item\n│  ├─ Tabs\n│  └─ Segmented Control\n├─ Action\n│  ├─ Button\n│  ├─ Icon Button\n│  └─ Text Link\n├─ Input\n│  ├─ Text Input\n│  ├─ Search\n│  ├─ Select\n│  ├─ Filter\n│  └─ Upload\n├─ Data Display\n│  ├─ Card Base\n│  ├─ KPI\n│  ├─ Badge\n│  ├─ Score\n│  ├─ Table\n│  └─ Chart Container\n├─ Feedback\n│  ├─ Alert\n│  ├─ Toast\n│  ├─ Loading\n│  └─ Empty\n└─ Overlay\n   ├─ Popover\n   ├─ Modal\n   └─ Account Menu\n\n03 Product Components\n├─ Insight Card\n├─ Pricing Card\n├─ AI Coach Composer\n├─ AI Tool Block\n├─ Keyword Result Row\n├─ Competitor Video Card\n└─ Thumbnail Start Panel\n\n04 Patterns\n├─ Marketing Feature Story\n├─ Research\n├─ Competitor Analysis\n├─ Insight Feed\n├─ AI Coach\n└─ Pricing\n\n05 Templates\n├─ Landing\n├─ Feature Detail\n├─ Tool Landing\n├─ Dashboard\n└─ Research / Analytics\n\n06 Playground\n└─ Component Overview + Stress Test\n```\n\n---\n\n## 27. Figma Variables\n\n### 27.1 Collection — Color / Brand\n\n```text\nbrand/primary       #2574F5\nbrand/ink           #0A0D15\nbrand/off-white     #F7F7F7\nbrand/cyan          #139DFF\n```\n\n### 27.2 Collection — Color / Semantic\n\nDark mode：\n\n```text\ncolor/bg/page             → brand/ink\ncolor/bg/surface          → recommended neutral\ncolor/bg/elevated         → recommended neutral\ncolor/text/primary        → brand/off-white\ncolor/text/secondary      → off-white alpha\ncolor/border/default      → off-white alpha\ncolor/action/primary      → brand/primary\ncolor/accent/info         → brand/cyan\n```\n\nLight mode：\n\n```text\nTo Verify\n```\n\n> 不要因为产品有 Dark Mode Toggle 就自行反推完整 Light Palette。\n\n### 27.3 Collection — Number / Spacing\n\n```text\nspace/0   0\nspace/50  4\nspace/100 8\nspace/150 12\nspace/200 16\nspace/300 24\nspace/400 32\nspace/600 48\nspace/800 64\nspace/1200 96\nspace/1600 128\n```\n\n### 27.4 Radius\n\n```text\nradius/sm 8\nradius/md 12\nradius/lg 16\nradius/xl 20\nradius/full 9999\n```\n\n---\n\n## 28. Figma Component Schema\n\n## 28.1 Button\n\n```text\nComponent Set: Button\n\nProperties:\nVariant\n- Primary\n- Secondary\n- Ghost\n- Provider\n\nSize\n- M\n- L\n\nState\n- Default\n- Hover [Recommended]\n- Pressed [Recommended]\n- Focus [Recommended]\n- Disabled [Recommended]\n- Loading [Recommended]\n\nLeadingIcon\n- Boolean\n\nTrailingIcon\n- Boolean\n\nFullWidth\n- Boolean\n\nLabel\n- Text\n```\n\n### Auto Layout\n\n```text\nDirection: Horizontal\nWidth: Hug / Fill\nHeight: Fixed by Size\nAlignment: Center\nDistribution: Center\nGap: space/100–150\nPadding X: space/250–300\n```\n\n## 28.2 Nav Item\n\n```text\nComponent Set: Navigation / App / Item\n\nProperties:\nState = Default / Selected\nExpanded = Boolean\nBadge = Boolean\nIcon = Instance swap\nLabel = Text\n```\n\n## 28.3 Tabs\n\n```text\nComponent Set: Tabs / Item\n\nProperties:\nContext = Marketing / Product\nState = Default / Selected / Hover [Recommended]\nIcon = Optional\nLabel = Text\n```\n\n## 28.4 Pricing Card\n\n```text\nComponent Set: Pricing / Plan Card\n\nProperties:\nPlan = Free / Boost / Max\nFeatured = Boolean\nBadge = None / Popular / Powerful\nBilling = Monthly / Yearly\nChannelCount = 1 / 2 / 3 / None\nCTA Label = Text\nFeature Count = Composition\n```\n\n## 28.5 Keyword Score\n\n```text\nComponent Set: Data / Keyword Score\n\nProperties:\nBand = Very Low / Low / Medium / High / Very High\nValue = Number/Text\nShowLabel = Boolean\n```\n\n## 28.6 Insight Card\n\n```text\nComponent: Product / Insight Card\n\nProperties:\nType = Performance / Upload / Trend / Growth / Title / Thumbnail / Keyword / Outlier\nMedia = Boolean\nMetric = Boolean\nAction = Boolean\n```\n\n---\n\n## 29. Naming Convention\n\n### Components\n\n```text\nButton / Primary / L\nButton / Provider / Google / L\nNavigation / App Sidebar / Item\nNavigation / Tabs / Item\nData / KPI / Default\nData / Keyword Score / High\nProduct / Insight Card / Trend\nProduct / Pricing Card / Boost\nAI / Coach / Composer\n```\n\n### Variables\n\n```text\ncolor/brand/primary\ncolor/brand/ink\ncolor/text/primary\ncolor/text/secondary\ncolor/bg/page\ncolor/bg/surface\ncolor/action/primary\nspace/100\nspace/200\nradius/md\nmotion/fast\n```\n\n---\n\n## 30. Code Mapping\n\n## 30.1 CSS Variables\n\n```css\n:root {\n  /* Official brand values */\n  --viq-brand-primary: #2574F5;\n  --viq-brand-ink: #0A0D15;\n  --viq-brand-offwhite: #F7F7F7;\n  --viq-brand-cyan: #139DFF;\n\n  /* Governed reconstruction values */\n  --viq-surface-1: #111620;\n  --viq-surface-2: #171D29;\n  --viq-border: rgba(247, 247, 247, 0.12);\n  --viq-text-primary: var(--viq-brand-offwhite);\n  --viq-text-secondary: rgba(247, 247, 247, 0.68);\n  --viq-text-muted: rgba(247, 247, 247, 0.48);\n\n  --viq-space-1: 4px;\n  --viq-space-2: 8px;\n  --viq-space-3: 12px;\n  --viq-space-4: 16px;\n  --viq-space-6: 24px;\n  --viq-space-8: 32px;\n  --viq-space-12: 48px;\n  --viq-space-16: 64px;\n  --viq-space-24: 96px;\n  --viq-space-32: 128px;\n\n  --viq-radius-sm: 8px;\n  --viq-radius-md: 12px;\n  --viq-radius-lg: 16px;\n  --viq-radius-xl: 20px;\n  --viq-radius-pill: 9999px;\n\n  --viq-motion-fast: 140ms;\n  --viq-motion-normal: 220ms;\n  --viq-motion-slow: 400ms;\n}\n```\n\n> 除四个 official brand values 外，其余均为 governed reconstruction values。\n\n## 30.2 Base Surface\n\n```css\n.viq-page {\n  background: var(--viq-brand-ink);\n  color: var(--viq-text-primary);\n}\n\n.viq-card {\n  background: var(--viq-surface-1);\n  border: 1px solid var(--viq-border);\n  border-radius: var(--viq-radius-lg);\n}\n```\n\n## 30.3 Primary Button\n\n```css\n.viq-button-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-height: 48px;\n  padding: 0 24px;\n  border: 0;\n  border-radius: 9999px;\n  background: var(--viq-brand-primary);\n  color: var(--viq-brand-offwhite);\n  font-weight: 650;\n  transition:\n    filter var(--viq-motion-fast),\n    transform var(--viq-motion-fast),\n    box-shadow var(--viq-motion-fast);\n}\n\n.viq-button-primary:hover {\n  filter: brightness(1.06);\n}\n\n.viq-button-primary:active {\n  transform: translateY(1px);\n}\n\n.viq-button-primary:focus-visible {\n  outline: 3px solid rgba(19,157,255,.55);\n  outline-offset: 3px;\n}\n```\n\nHover / active / focus 为 Recommended 补全。\n\n## 30.4 Tailwind Mapping（Recommended）\n\n```js\n// conceptual mapping\ncolors: {\n  viq: {\n    blue: '#2574F5',\n    cyan: '#139DFF',\n    ink: '#0A0D15',\n    offwhite: '#F7F7F7',\n    surface1: '#111620',\n    surface2: '#171D29',\n  }\n}\n```\n\n### Technology note\n\n第三方 2026 技术检测结果显示 vidiq.com 使用 Next.js / React，并检测到 Tailwind CSS 与 Bootstrap。该信息属于外部技术探测，置信度 **Medium**，不能直接推出具体 token 值。\n\n---\n\n## 31. Component Playground\n\n建议建立 `/playground` 或 Storybook-like 页面：\n\n### 31.1 Global Controls\n\n```text\nTheme: Dark / Light(To Verify)\nViewport: 1440 / 1280 / 1024 / 768 / 390\nLanguage: EN / VI / RU / DE stress / AR stress\nDensity: Marketing / Product\n```\n\n### 31.2 Button Playground\n\nControls：\n\n- Variant\n- Size\n- State\n- Text\n- Leading Icon\n- Trailing Icon\n- Full Width\n- Disabled\n- Loading\n- Container Width\n- Language\n\n### 31.3 Card Playground\n\nControls：\n\n- Card Type\n- Content Length\n- Media\n- Metric\n- CTA\n- Badge\n- Width\n- Theme\n\n### 31.4 Score Playground\n\nControls：\n\n- Score 0–100\n- Show numeric\n- Show label\n- Compact / Default\n- Dark / Light\n\n---\n\n## 32. Component Overview Page\n\n必须平铺：\n\n```text\nButton\n- All Variants\n- All Sizes\n- All States\n\nNavigation\n- All Item States\n- Sidebar expanded\n- Account menu\n\nTabs\n- Marketing\n- Product\n- Selected / Default\n\nPricing Card\n- Free / Boost / Max\n- Monthly / Yearly\n- Featured / Normal\n\nKeyword Score\n- Very Low / Low / Medium / High / Very High\n\nInsight Card\n- All insight types\n```\n\n---\n\n## 33. Stress Test\n\n| Test | Button | Pricing Card | Tab | Insight Card | Keyword Row |\n|---|---|---|---|---|---|\n| Short text | Pass expected | Pass | Pass | Pass | Pass |\n| Long text | Verify | Verify | Risk | Verify | Verify |\n| Very long text | Risk | Risk | Fail unless scroll | Risk | Risk |\n| No icon | Pass | N/A | Pass | Pass | Pass |\n| Leading icon | Pass | N/A | Optional | Optional | Optional |\n| Loading | Recommended | N/A | N/A | Recommended | Recommended |\n| Disabled | Recommended | Plan state | N/A | N/A | N/A |\n| Narrow width | Verify | Stack | Scroll | Stack | Card/scroll |\n| English | Baseline | Baseline | Baseline | Baseline | Baseline |\n| German | Stress +30% | Stress | High risk | Stress | Stress |\n| Thai | Stress line-height | Stress | Verify | Stress | Stress |\n| Arabic | RTL Unknown | RTL Unknown | RTL Unknown | RTL Unknown | RTL Unknown |\n\n---\n\n## 34. QA Checklist\n\n### Foundation\n\n- [ ] 官方四个品牌色未被改写。\n- [ ] Secondary Cyan 没有被误当作第二主色大面积使用。\n- [ ] Recommended neutral 与 Observed brand token 在变量命名中区分。\n- [ ] Typography family 未伪装成原站实测。\n- [ ] Spacing/radius 标明 governed reconstruction。\n\n### Components\n\n- [ ] Button variant/state/property 分离。\n- [ ] Pricing Plan 不是 Button state。\n- [ ] Insight Card 与 Feature Card 不被强制合并。\n- [ ] Score 5 个 band 完整。\n- [ ] Sidebar selected 状态可识别。\n- [ ] Filter / Tabs / Segmented control 的职责明确。\n\n### Layout\n\n- [ ] Marketing 与 Product density 分开。\n- [ ] Auto Layout 可以完成内容扩展。\n- [ ] 卡片不依赖固定高度。\n- [ ] 表格存在窄屏 fallback。\n\n### Responsive\n\n- [ ] 390 / 768 / 1024 / 1280 / 1440 验证。\n- [ ] Pricing 卡片无水平溢出。\n- [ ] Tabs 支持 scroll/wrap 策略。\n- [ ] Sidebar 窄屏有替代导航。\n\n### Localization\n\n- [ ] +30% text expansion。\n- [ ] German 长词。\n- [ ] Thai line-height。\n- [ ] Arabic RTL（若支持）。\n- [ ] 数字、货币、日期格式不写死。\n\n### Accessibility\n\n- [ ] 44px hit area。\n- [ ] Visible focus。\n- [ ] Score 非单纯红绿。\n- [ ] Contrast check。\n- [ ] Reduced motion。\n- [ ] Icon button accessible name。\n\n### Governance\n\n- [ ] 路由 ID 与 nav label 分离，允许 IA 改名。\n- [ ] 动态统计值不硬编码进组件。\n- [ ] Price 支持 loading / unavailable / localized currency。\n- [ ] Marketing experiment 不污染 core product component。\n\n---\n\n# 35. Reconstruction Sheet 网站复刻参数表\n\n> 表中 **Observed** 为可确认值；**Recommended** 为当前重建建议。\n\n| Dimension | Value | Class | Confidence |\n|---|---|---|---|\n| Canvas | Fluid Web | Recommended | Medium |\n| Max Width | 1200–1280 px | Recommended | Low |\n| Grid | 12 columns | Recommended | Low |\n| Gutter | 24–32 px | Recommended | Low |\n| Page Margin Desktop | 24–32 px+ | Recommended | Low |\n| Page Margin Mobile | 16–20 px | Recommended | Low |\n| Breakpoints | 640 / 768 / 1024 / 1280 / 1536 | Recommended | Low |\n| Primary Blue | `#2574F5` | **Observed** | **High** |\n| Ink | `#0A0D15` | **Observed** | **High** |\n| Off-white | `#F7F7F7` | **Observed** | **High** |\n| Secondary Cyan | `#139DFF` | **Observed** | **High** |\n| Cyan Role | Accent only | **Observed** | **High** |\n| Font Family | Unknown | Unknown | — |\n| Reconstruction Font | Inter/system sans | Recommended | — |\n| Body | 16 px | Recommended | Low |\n| Button Label | 14–16 / Semibold | Recommended | Low |\n| Hero | 56–72 / Bold | Visual Estimate | Low |\n| Spacing Base | 4 px | Recommended | — |\n| Main Rhythm | 8 px | Recommended | — |\n| Card Radius | 12–16 px | Recommended | Low |\n| CTA Radius | 16–9999 px | Recommended | Low |\n| Border | 1 px subtle alpha | Recommended | Medium |\n| Shadow | Minimal / subtle | Inferred | Medium |\n| Primary Button | Blue bg + Off-white text | Inferred from official palette + visuals | High |\n| App Sidebar | Left primary navigation | **Observed** | **High** |\n| Dark Mode | Available in Account Menu | **Observed** | **High** |\n| Research Tabs | Related / Matching / Questions | **Observed** | **High** |\n| Score Bands | 5 semantic levels | **Observed** | **High** |\n| Pricing Toggle | Monthly / Yearly | **Observed** | **High** |\n| AI Coach Modes | Fast / Deep / Max | **Observed** | **High** |\n| Motion UI | 140 / 220 / 400 ms | Recommended | — |\n| Brand Motion | 4s logo reveal, subtle brand-blue sweep | **Observed** | **High** |\n\n---\n\n# 36. Design DNA — 10 条即可延展新页面\n\n1. **Color**：以 `#0A0D15` 为暗色基底，`#F7F7F7` 为主文字，`#2574F5` 为主行动色；`#139DFF` 只做 accent。\n2. **Typography**：大标题高对比、粗字重、短行；正文简洁，数字信息有独立层级。\n3. **Spacing**：Marketing 用大 section rhythm，Product 用紧凑 card/grid；内部遵循 4/8 px 体系治理。\n4. **Radius**：卡片中等圆角，CTA 更圆；不要大量混入尖角硬盒。\n5. **Layout**：Marketing 以 Hero + Feature Story 重复节奏；App 以 Sidebar + Main Task 为基础骨架。\n6. **Component**：复杂工具依赖 Card、Tab、Filter、Segmented、Metric、Table，而不是堆砌独立页面特例。\n7. **Interaction**：每个数据结果尽量连接下一步行动；selected 状态必须清楚。\n8. **Motion**：UI motion 快、克制；品牌动画可以更慢，但不能把品牌片头节奏复制到交互控件。\n9. **Content**：Feature 名称使用动作/结果语言；CTA 动词开头；把 AI 能力放进具体工作流。\n10. **Brand**：可信度来自“真实数据 + 产品界面 + 创作者结果”，不是抽象科技装饰。\n\n---\n\n# 37. 实施优先级\n\n## P0 — 可以直接使用\n\n- Official Brand Colors\n- Dark Marketing Foundation\n- Primary CTA semantic role\n- App Sidebar IA\n- Research / Competitor / AI Coach information architecture\n- Component taxonomy\n- Figma variable structure\n- Design DNA\n\n## P1 — 需要一次浏览器实测后锁定\n\n- Exact font-family\n- Exact typography scale\n- Exact card/button/input dimensions\n- Exact radius scale\n- Exact spacing scale\n- Header height\n- Sidebar width\n- Grid max-width / gutter\n- Border alpha\n- Hover / focus / pressed state\n- Motion duration/easing\n\n## P2 — 需要登录/真实账户数据才能完整验证\n\n- Dashboard empty state\n- Dashboard loading/skeleton\n- AI Coach streaming/loading/error\n- Plan-locked components\n- Tool generation progress\n- Modal / Popover full variants\n- Permission / channel connection state\n- Multi-channel states\n\n---\n\n# 38. 后续 1:1 实测补充表\n\n当未来可以读取真实 DOM / CSS 时，只需要补这张表，不要重做全文：\n\n| Measurement | Target | Current | Next Action |\n|---|---|---|---|\n| Font family | body / heading / numeric | Unknown | computed style |\n| Hero font-size | PAGE-001 | Visual Estimate | measure |\n| Button height | BTN-001 | Recommended 48 | measure |\n| Button radius | BTN-001 | Recommended pill | measure |\n| Card radius | CARD-001/002/003 | Recommended 12–16 | measure |\n| Header height | NAV-001 | Unknown | measure |\n| Sidebar width | NAV-002 | Unknown | measure after login |\n| Content max width | Marketing | 1200–1280 Recommended | measure |\n| Main gutter | Marketing | 24–32 Recommended | measure |\n| Breakpoints | Site-wide | Recommended | viewport sweep |\n| Hover colors | Buttons/Nav/Tabs | Unknown | state capture |\n| Focus ring | Inputs/Buttons | Unknown | keyboard test |\n| Motion duration | UI transitions | Recommended | DevTools animation |\n| Shadow | Card/Popover | Unknown | computed style |\n\n---\n\n# 39. Sources / Evidence Appendix\n\n## Official vidIQ pages\n\n- https://vidiq.com/\n- https://vidiq.com/features/\n- https://vidiq.com/plans/\n- https://vidiq.com/signup/\n- https://vidiq.com/features/daily-ideas/\n- https://vidiq.com/features/ai-youtube-coach/\n- https://vidiq.com/features/keyword-tools/\n- https://vidiq.com/features/competitors/\n- https://vidiq.com/extension/\n- https://vidiq.com/youtube-thumbnail-maker/\n- https://vidiq.com/features/optimize/\n- https://vidiq.com/chatgpt/\n\n## Official Help Center\n\n- Navigating Your New Dashboard\n- Getting started with vidIQ\n- Keywords Research\n- Competitors\n- AI Coach\n- Personalized and Customized Video Ideas\n- Thumbnails\n- vidIQ Extension Overview\n- Features & Credits by Plan\n\n## Official Brand Evidence\n\n- https://partners.vidiq.com/\n- Creator Brand Kit usage guide, updated 2026-07-23\n  - Primary Blue `#2574F5`\n  - Ink `#0A0D15`\n  - Off-white `#F7F7F7`\n  - Secondary Cyan `#139DFF` — accent only\n  - Animated logo title: 4 seconds, subtle brand-blue sweep\n\n## Supplemental visual references\n\n- Current/near-current public screenshots surfaced in 2026 search results were used only for visual pattern confirmation.\n- Third-party screenshots are **not** authoritative sources for exact CSS/token values.\n\n---\n\n# 40. 最终结论\n\n当前已经能够建立一套**可用于开发和 Figma 治理的 vidIQ 风格骨架**，其中品牌色、信息架构、核心组件、产品模式和主要内容语言有较强证据支持。\n\n需要特别保留的边界是：\n\n```text\nOfficial Brand Values\n≠\nVisual Estimate\n≠\nGoverned Reconstruction Values\n```\n\n因此本文件可以直接用于：\n\n- 新页面风格延展\n- Design Token 初始化\n- Figma Variables / Components 结构搭建\n- 前端主题变量初始化\n- Playground / Storybook 结构搭建\n- 后续 1:1 实测的基准清单\n\n但如果目标是“像素级复刻当前 vidIQ.com”，仍需要补一次真实浏览器 DOM / computed style / responsive sweep 实测；在完成前，不应把本文中明确标记为 Recommended 的 px 值当作 vidIQ 官方原始参数。\n\n";
+window.DSA_NEIGH={"prev":{"id":"X-036","title":"Seedance AI"},"next":{"id":"X-038","title":"偷师 · AI 提示词反推工具"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

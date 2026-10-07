@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tone of Voice · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Tone of Voice</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#112231"></span><span style="flex:16.666666666666668;background:#d0fff4"></span><span style="flex:16.666666666666668;background:#dffff7"></span><span style="flex:16.666666666666668;background:#ffe0f4"></span><span style="flex:16.666666666666668;background:#e8fbff"></span><span style="flex:16.666666666666668;background:#392a63"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#112231;color:#fff">To</span>
+      <div class="dhead-t">
+        <h1>Tone of Voice</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-css">CSS级</span>
+          <span class="score">★ 75.5</span>
+          <span class="org">Monzo</span>
+          <span class="chip">金融/银行</span>
+          <span class="kv">正文 <b>8.9k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 字族：MonzoSansText×28 · MonzoSansDisplay×23 · Maison Neue Web×5 · Maison Neue Mono Web×3 · inherit×2 · monospa…</p>
+        <div class="topics"><span class="chip chip-t">Tone of Voice<i>75.5</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://monzo.com/tone-of-voice/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-187-Tone of Voice-design-system.md</code> · 总目录编号 GL-187</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#112231" title="点击复制 #112231"><span style="background:#112231"></span><i>#112231</i></button><button class="swatch" data-hex="#d0fff4" title="点击复制 #d0fff4"><span style="background:#d0fff4"></span><i>#d0fff4</i></button><button class="swatch" data-hex="#dffff7" title="点击复制 #dffff7"><span style="background:#dffff7"></span><i>#dffff7</i></button><button class="swatch" data-hex="#ffe0f4" title="点击复制 #ffe0f4"><span style="background:#ffe0f4"></span><i>#ffe0f4</i></button><button class="swatch" data-hex="#e8fbff" title="点击复制 #e8fbff"><span style="background:#e8fbff"></span><i>#e8fbff</i></button><button class="swatch" data-hex="#392a63" title="点击复制 #392a63"><span style="background:#392a63"></span><i>#392a63</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#f5fffd" title="点击复制 #f5fffd"><span style="background:#f5fffd;border:1px solid rgba(0,0,0,.08)"></span><i>#f5fffd</i></button><button class="swatch sw-sm" data-hex="#f2fffe" title="点击复制 #f2fffe"><span style="background:#f2fffe;border:1px solid rgba(0,0,0,.08)"></span><i>#f2fffe</i></button><button class="swatch sw-sm" data-hex="#e3e2e4" title="点击复制 #e3e2e4"><span style="background:#e3e2e4;border:1px solid rgba(0,0,0,.08)"></span><i>#e3e2e4</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#112231"></i>#112231</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f5fffd"></i>#f5fffd</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">52px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:12px">12px</span></div></div>
+    
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:5px"></b><i>5px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>32px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:102.4px"></b><i>64px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span></div></div>
+    
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-187-tone-of-voice-设计规范提取-css-级受限报告" class="lv1">GL-187 Tone of Voice · 设计规范提取（CSS 级受限报告）</a><a href="#阶段-1-css-实证-raw-data" class="lv1">阶段 1 · CSS 实证 Raw Data</a><a href="#01-站方-design-tokens-root-变量实证-共-24-个-下列为-top-24" class="lv2">01 站方 Design Tokens（:root 变量实证，共 24 个，下列为 Top 24）</a><a href="#02-色彩频次-top-20" class="lv2">02 色彩频次（Top 20）</a><a href="#03-字体" class="lv2">03 字体</a><a href="#04-字号频次" class="lv2">04 字号频次</a><a href="#05-字重-行高" class="lv2">05 字重 / 行高</a><a href="#06-圆角频次" class="lv2">06 圆角频次</a><a href="#07-间距频次-padding-margin-gap-首值" class="lv2">07 间距频次（padding/margin/gap 首值）</a><a href="#08-阴影-边框" class="lv2">08 阴影 / 边框</a><a href="#09-断点与媒体查询-top-10" class="lv2">09 断点与媒体查询（Top 10）</a><a href="#10-动效时长" class="lv2">10 动效时长</a><a href="#10b-背景效果证据-bg-protocol-css-级" class="lv2">10b 背景效果证据（BG Protocol · CSS 级）</a><a href="#阶段-2-token-candidates-仅-css-可证部分" class="lv1">阶段 2 · Token Candidates（仅 CSS 可证部分）</a><a href="#11-色彩聚类-容差-10" class="lv2">11 色彩聚类（容差 10）</a><a href="#12-圆角聚类" class="lv2">12 圆角聚类</a><a href="#13-component-inventory" class="lv2">13 Component Inventory</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#14-governance-漂移证据" class="lv2">14 Governance（漂移证据）</a><a href="#15-design-principles-仅-css-可证" class="lv2">15 Design Principles（仅 CSS 可证）</a><a href="#16-design-dna-受限版" class="lv2">16 Design DNA（受限版）</a><a href="#阶段-4-figma-code-受限" class="lv1">阶段 4 · Figma / Code（受限）</a><a href="#17-figma-variables-可建部分" class="lv2">17 Figma Variables（可建部分）</a><a href="#18-code-mapping-root-变量整表可复制" class="lv2">18 Code Mapping（:root 变量整表可复制）</a><a href="#19-qa-复刻可行性" class="lv2">19 QA / 复刻可行性</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-187-tone-of-voice-设计规范提取-css-级受限报告">GL-187 Tone of Voice · 设计规范提取（CSS 级受限报告）</h1>
+<blockquote><p>目标：<code class="ic">https://monzo.com/tone-of-voice</code> · Monzo · 金融/银行 · 金融/银行 · 学习分值 75.5 ⚠️ <strong>采样等级：CSS 静态抓取（无渲染）</strong>——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 <strong>Unknown</strong>，按 V2.0 §3 纪律不作推断。 采样：2026-10-02 · HTTP 200 · CSS 949KB（5 个文件 + 0 个内联块）· :root 变量 24 个</p></blockquote>
+<h1 id="阶段-1-css-实证-raw-data">阶段 1 · CSS 实证 Raw Data</h1>
+<h2 id="01-站方-design-tokens-root-变量实证-共-24-个-下列为-top-24">01 站方 Design Tokens（:root 变量实证，共 24 个，下列为 Top 24）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th></tr></thead><tbody><tr><td><code class="ic">--font-stack-title</code></td><td><code class="ic">&quot;MonzoSansDisplay&quot;,sans-serif</code></td></tr><tr><td><code class="ic">--font-stack-body</code></td><td><code class="ic">&quot;MonzoSansText&quot;,sans-serif</code></td></tr><tr><td><code class="ic">--step--2</code></td><td><code class="ic">clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem)</code></td></tr><tr><td><code class="ic">--step--1</code></td><td><code class="ic">clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)</code></td></tr><tr><td><code class="ic">--step-0</code></td><td><code class="ic">clamp(1rem,1rem + 0vw,1rem)</code></td></tr><tr><td><code class="ic">--step-1</code></td><td><code class="ic">clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)</code></td></tr><tr><td><code class="ic">--step-2</code></td><td><code class="ic">clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)</code></td></tr><tr><td><code class="ic">--step-3</code></td><td><code class="ic">clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)</code></td></tr><tr><td><code class="ic">--step-4</code></td><td><code class="ic">clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)</code></td></tr><tr><td><code class="ic">--step-5</code></td><td><code class="ic">clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)</code></td></tr><tr><td><code class="ic">--step-6</code></td><td><code class="ic">clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)</code></td></tr><tr><td><code class="ic">--text-billboard</code></td><td><code class="ic">var(--step-6)</code></td></tr><tr><td><code class="ic">--text-heading-1</code></td><td><code class="ic">var(--step-5)</code></td></tr><tr><td><code class="ic">--text-heading-2</code></td><td><code class="ic">var(--step-4)</code></td></tr><tr><td><code class="ic">--text-heading-3</code></td><td><code class="ic">var(--step-3)</code></td></tr><tr><td><code class="ic">--text-heading-4</code></td><td><code class="ic">var(--step-2)</code></td></tr><tr><td><code class="ic">--text-heading-5</code></td><td><code class="ic">var(--step-1)</code></td></tr><tr><td><code class="ic">--text-body-large</code></td><td><code class="ic">var(--step-1)</code></td></tr><tr><td><code class="ic">--text-body</code></td><td><code class="ic">var(--step-0)</code></td></tr><tr><td><code class="ic">--text-body-small</code></td><td><code class="ic">var(--step--1)</code></td></tr><tr><td><code class="ic">--text-body-xsmall</code></td><td><code class="ic">var(--step--1)</code></td></tr><tr><td><code class="ic">--default-line-height</code></td><td><code class="ic">1.4</code></td></tr><tr><td><code class="ic">--default-font-stack</code></td><td><code class="ic">var(--font-stack-body)</code></td></tr><tr><td><code class="ic">--reach-dialog</code></td><td><code class="ic">1</code></td></tr></tbody></table></div>
+<h2 id="02-色彩频次-top-20">02 色彩频次（Top 20）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">次数</th><th>明暗属性</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td style="text-align:right">274</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">091723</code></td><td style="text-align:right">183</td><td>深底·高饱和</td></tr><tr><td><code class="ic">F2F8F3</code></td><td style="text-align:right">114</td><td>深底·高饱和</td></tr><tr><td><code class="ic">218FB7</code></td><td style="text-align:right">107</td><td>中性·高饱和</td></tr><tr><td><code class="ic">112231</code></td><td style="text-align:right">88</td><td>深底·高饱和</td></tr><tr><td><code class="ic">000000</code></td><td style="text-align:right">86</td><td>深底</td></tr><tr><td><code class="ic">FF4F40</code></td><td style="text-align:right">46</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">2EAFC0</code></td><td style="text-align:right">46</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">016B83</code></td><td style="text-align:right">37</td><td>中性·高饱和</td></tr><tr><td><code class="ic">D9FF6F</code></td><td style="text-align:right">34</td><td>中性·高饱和</td></tr><tr><td><code class="ic">009ACE</code></td><td style="text-align:right">31</td><td>中性·高饱和</td></tr><tr><td><code class="ic">2C3A43</code></td><td style="text-align:right">26</td><td>中性·高饱和</td></tr><tr><td><code class="ic">3B4C54</code></td><td style="text-align:right">23</td><td>中性·高饱和</td></tr><tr><td><code class="ic">BBF6E2</code></td><td style="text-align:right">19</td><td>中性·高饱和</td></tr><tr><td><code class="ic">AEB5A7</code></td><td style="text-align:right">18</td><td>中性·高饱和</td></tr><tr><td><code class="ic">FF945A</code></td><td style="text-align:right">17</td><td>中性·高饱和</td></tr><tr><td><code class="ic">99AF73</code></td><td style="text-align:right">16</td><td>中性·高饱和</td></tr><tr><td><code class="ic">C9D0C6</code></td><td style="text-align:right">15</td><td>深底·高饱和</td></tr><tr><td><code class="ic">EBE3E4</code></td><td style="text-align:right">15</td><td>深底·高饱和</td></tr><tr><td><code class="ic">FFD7F0</code></td><td style="text-align:right">14</td><td>中性·高饱和</td></tr></tbody></table></div>
+<h2 id="03-字体">03 字体</h2>
+<ul><li>字族：MonzoSansText×28 · MonzoSansDisplay×23 · Maison Neue Web×5 · Maison Neue Mono Web×3 · inherit×2 · monospace×2 · Oldschool×1</li><li>@font-face：'Oldschool' | w:800 · 'MonzoSansDisplay' | w:800 · 'MonzoSansDisplay' | w:700 · 'MonzoSansDisplay' | w:400 · 'MonzoSansDisplay' | w:500 · 'MonzoSansDisplay' | w:600 · 'MonzoSansText' | w:700 · 'MonzoSansText' | w:400</li><li>var() 字族引用：var(--font-stack-title) · var(--font-stack-body) · var(--default-font-stack) · var(--font-stack-title · var(--font-family-monzo-sans-display · var(--font-family-display)</li></ul>
+<h2 id="04-字号频次">04 字号频次</h2>
+<p>16px×72 · 14px×24 · 18px×22 · 24px×20 · 52px×11 · 20px×10 · 28px×9 · 12px×9 · 32px×6 · 44px×3 · 36px×3 · 64px×3 · 46px×2 · 48px×2</p>
+<h2 id="05-字重-行高">05 字重 / 行高</h2>
+<ul><li>字重：400×47 · 500×22 · 600×134 · 700×54 · 800×22 · 000×1 · bold×1</li><li>行高：0×1 · 1×1 · 1.5×6 · 22px×5 · 24px×3 · 1.15×2 · 1.4×2 · 12px×2 · 48px×1 · 20px×1</li></ul>
+<h2 id="06-圆角频次">06 圆角频次</h2>
+<p>0×4 · 1rem×24 · 50%×20 · 64px×17 · 16px×13 · 100px×12 · 8px×12 · 5px 5px×12 · 100%×11 · 3px×10 · 4px×10 · 1.25rem×10 · 1.875rem×9 · 0 0×8</p>
+<h2 id="07-间距频次-padding-margin-gap-首值">07 间距频次（padding/margin/gap 首值）</h2>
+<ul><li>padding：16px×92 · 8px×54 · 24px×43 · 32px×41 · 64px×25 · 4px×22 · 48px×20 · 12px×8 · 40px×5 · 10px×4 · 6px×4 · 11px×3</li><li>margin：8px×45 · -1px×21 · 16px×17 · 32px×8 · 24px×7 · -4px×6 · 48px×5 · 64px×2 · 4px×2 · 0px×1</li><li>gap：16px×91 · 8px×58 · 24px×29 · 32px×17 · 12px×14 · 48px×10 · 4px×9 · 64px×7 · 10px×6 · 20px×6</li></ul>
+<h2 id="08-阴影-边框">08 阴影 / 边框</h2>
+<ul><li>边框：1px solid×103 · 2px solid×23 · 8px solid×4 · 3px solid×3 · 1px dashed×2</li><li>阴影 Top3：<code class="ic">0 4px 12px 0 rgba(0,0,0,.16)</code>×6 · <code class="ic">var(--elevation-level3-box-shadow)</code>×3 · <code class="ic">0px 2px 8px rgba(0,0,0,.16)</code>×2</li></ul>
+<h2 id="09-断点与媒体查询-top-10">09 断点与媒体查询（Top 10）</h2>
+<p><code class="ic">screen and (min-width:90rem)</code>×297</p>
+<ul><li><code class="ic">screen and (min-width:51.25rem)</code>×248</li><li><code class="ic">screen and (min-width:65.0625rem)</code>×87</li><li><code class="ic">screen and (min-width:48.0625rem)</code>×78</li><li><code class="ic">screen and (min-width:30.0625rem)</code>×72</li><li><code class="ic">(prefers-reduced-motion:no-preference)</code>×52</li><li><code class="ic">screen and (max-width:30rem)</code>×45</li><li><code class="ic">screen and (max-width:48rem)</code>×37</li><li><code class="ic">screen and (max-width:51.25rem)</code>×35</li><li><code class="ic">screen and (max-width:38.5rem)</code>×24</li></ul>
+<h2 id="10-动效时长">10 动效时长</h2>
+<p>3s×34 · 2s×16 · 1s×9 · 5s×9 · 25s×5 · 35s×3 · 05s×1 · 4s×1 · 0s×1</p>
+<h2 id="10b-背景效果证据-bg-protocol-css-级">10b 背景效果证据（BG Protocol · CSS 级）</h2>
+<p><strong>背景载体分类计数</strong>（声明次数）：conic×1 · url×32 · linear×73 · radial×4</p>
+<ul><li>渐变原始值 Top 8：</li></ul>
+<pre class="code"><code>/* ×10 */ background-image: linear-gradient(135deg,#d0fff4,#f5fffd,#dffff7);
+/* ×10 */ background-image: linear-gradient(135deg,#ffe0f4,#f2fffe,#e8fbff);
+/* ×10 */ background-image: linear-gradient(300.83deg,#112231,#392a63);
+/* ×3 */ background-image: linear-gradient(119.81deg,#0a4456,#112231);
+/* ×3 */ background-image: linear-gradient(90deg,rgba(0,0,0,.5),#000);
+/* ×3 */ background-image: linear-gradient(180deg,#000,rgba(0,0,0,.5));
+/* ×2 */ background-image: linear-gradient(to top,var(--alpha-navy-60) 0,var(--alpha-navy-60) 53%,var(--alpha-navy-0) 100%);
+/* ×2 */ background-image: linear-gradient(to right,#218fb7 var(--slider-percentage),#e3e2e4 var(--slider-percentage,0));</code></pre>
+<ul><li>backdrop-filter：blur(0)×10 · blur(8px)×6 · blur(10px)×6 · blur(20px)×4 · blur(40px)×4 · blur(25px)×2 · blur(2px)×2 · blur(5px)×2</li><li>@keyframes（触及背景/变换/滤镜）：reveal(transform+opacity) · RevealInView_reveal__AqI33(transform+opacity) · LoadingIndicator_spin__R3reU(transform) · Dialog_slide-up-from-bottom__fTybb(transform) · Dialog_slide-down-to-bottom__IaASz(transform) · Dialog_slide-down-from-top__xcLuU(transform) · Dialog_slide-up-to-top__2bglz(transform) · Dialog_fade-in__H8_ns(opacity) · Dialog_fade-out__ed0nG(opacity) · CardCarouselAnimation_rotate__Fcd9M(transform) · CardCarouselAnimation_scale__6BAAV(transform) · FloatingHeartAnimation_flutter-left__gseaI(transform+opacity) 等 35 个</li><li>⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 <strong>Unknown</strong>（需渲染采样，见 Playbook）。</li></ul>
+<h1 id="阶段-2-token-candidates-仅-css-可证部分">阶段 2 · Token Candidates（仅 CSS 可证部分）</h1>
+<h2 id="11-色彩聚类-容差-10">11 色彩聚类（容差 10）</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>聚合原始值</th><th style="text-align:right">总次数</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td>FFFFFF / DFFFF7</td><td style="text-align:right">284</td></tr><tr><td><code class="ic">091723</code></td><td>091723</td><td style="text-align:right">183</td></tr><tr><td><code class="ic">F2F8F3</code></td><td>F2F8F3</td><td style="text-align:right">114</td></tr><tr><td><code class="ic">218FB7</code></td><td>218FB7 / D0FFF4</td><td style="text-align:right">117</td></tr><tr><td><code class="ic">112231</code></td><td>112231</td><td style="text-align:right">88</td></tr><tr><td><code class="ic">000000</code></td><td>000000 / 707070</td><td style="text-align:right">88</td></tr><tr><td><code class="ic">FF4F40</code></td><td>FF4F40 / 2EAFC0</td><td style="text-align:right">92</td></tr><tr><td><code class="ic">016B83</code></td><td>016B83</td><td style="text-align:right">37</td></tr><tr><td><code class="ic">D9FF6F</code></td><td>D9FF6F</td><td style="text-align:right">34</td></tr><tr><td><code class="ic">009ACE</code></td><td>009ACE</td><td style="text-align:right">31</td></tr><tr><td><code class="ic">2C3A43</code></td><td>2C3A43</td><td style="text-align:right">26</td></tr><tr><td><code class="ic">3B4C54</code></td><td>3B4C54</td><td style="text-align:right">23</td></tr></tbody></table></div>
+<h2 id="12-圆角聚类">12 圆角聚类</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>原始值</th><th style="text-align:right">次数</th></tr></thead><tbody><tr><td>2px</td><td>0/0 0/1rem/1.25rem/1.5rem/1.875rem/2rem/3px/4px/5px 5px/6px</td><td style="text-align:right">92</td></tr><tr><td>8px</td><td>8px/8px 8px</td><td style="text-align:right">14</td></tr><tr><td>10px</td><td>10px</td><td style="text-align:right">1</td></tr><tr><td>12px</td><td>12px</td><td style="text-align:right">2</td></tr><tr><td>16px</td><td>16px</td><td style="text-align:right">13</td></tr><tr><td>24px</td><td>24px/25%</td><td style="text-align:right">8</td></tr><tr><td>32px</td><td>32px/32px 32px</td><td style="text-align:right">10</td></tr><tr><td>34px</td><td>34px</td><td style="text-align:right">4</td></tr></tbody></table></div>
+<h2 id="13-component-inventory">13 Component Inventory</h2>
+<p><strong>Unknown</strong> —— CSS 级采样无法判定组件形态。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="14-governance-漂移证据">14 Governance（漂移证据）</h2>
+<ul><li>色彩近邻档并存 4 组（如 FFFFFF/DFFFF7）→ Normalize 到单一 Token + alpha</li><li>圆角近邻值并存 → 归一到半径档位</li><li>站方 :root 变量体系已建立（24 个），复刻应直接采用其变量名</li></ul>
+<h2 id="15-design-principles-仅-css-可证">15 Design Principles（仅 CSS 可证）</h2>
+<ol><li>响应式成体系：24 类视口条件查询。Confidence: High</li></ol>
+<h2 id="16-design-dna-受限版">16 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color 主底 FFFFFF（浅底·高饱和，频次 284）
+02 Type 主字族 MonzoSansText
+03 Scale 主字号 16px（其余 23 档）
+04 Radius 主档 2px
+06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）</code></pre>
+<h1 id="阶段-4-figma-code-受限">阶段 4 · Figma / Code（受限）</h1>
+<h2 id="17-figma-variables-可建部分">17 Figma Variables（可建部分）</h2>
+<pre class="code"><code>Collection: GL-187/css-evidence
+  color/ffffff=FFFFFF
+  color/091723=091723
+  color/f2f8f3=F2F8F3
+  color/218fb7=218FB7
+  color/112231=112231
+  color/000000=000000
+  color/ff4f40=FF4F40
+  color/016b83=016B83
+  radius/1=2px
+  radius/2=8px
+  radius/3=16px
+  radius/4=32px
+  radius/5=24px
+  font=MonzoSansText, MonzoSansDisplay, Maison Neue Web</code></pre>
+<h2 id="18-code-mapping-root-变量整表可复制">18 Code Mapping（:root 变量整表可复制）</h2>
+<pre class="code"><code>:root{
+  --font-stack-title: &quot;MonzoSansDisplay&quot;,sans-serif;
+  --font-stack-body: &quot;MonzoSansText&quot;,sans-serif;
+  --step--2: clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem);
+  --step--1: clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem);
+  --step-0: clamp(1rem,1rem + 0vw,1rem);
+  --step-1: clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem);
+  --step-2: clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem);
+  --step-3: clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem);
+  --step-4: clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem);
+  --step-5: clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem);
+  --step-6: clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem);
+  --text-billboard: var(--step-6);
+  --text-heading-1: var(--step-5);
+  --text-heading-2: var(--step-4);
+  --text-heading-3: var(--step-3);
+  --text-heading-4: var(--step-2);
+  --text-heading-5: var(--step-1);
+  --text-body-large: var(--step-1);
+  --text-body: var(--step-0);
+  --text-body-small: var(--step--1);
+  --text-body-xsmall: var(--step--1);
+  --default-line-height: 1.4;
+  --default-font-stack: var(--font-stack-body);
+  --reach-dialog: 1;
+}</code></pre>
+<h2 id="19-qa-复刻可行性">19 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（CSS 实证）</td><td>✅ 可用</td></tr><tr><td>组件/状态/交互层</td><td>❌ Unknown（需渲染采样）</td></tr><tr><td>升级路径</td><td>按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-187 → 按模板补写</td></tr></tbody></table></div>
+<hr>
+<p><em>证据档案：<code class="ic">~/.zcode/workspace/default/dsx400/raw-b/GL-187.json</code> · 采样时间 2026-10-02T11:54 · 目录专题：Tone of Voice</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-186.html">‹ MongoDB Design System</a>
+    <a class="pn-a pn-r" href="sites/GL-188.html">Morningstar Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-187","title":"Tone of Voice","palette":["#112231","#d0fff4","#dffff7","#ffe0f4","#e8fbff","#392a63"],"fonts":[],"radii":["8px","5px","32px","16px","3px","4px","10px","12px"],"spaces":["4px","16px","8px","24px","32px","64px","48px","12px","10px","40px"],"dark":true,"canvas":"#112231","ink":"#f5fffd"};
+window.DSA_MD="# GL-187 Tone of Voice · 设计规范提取（CSS 级受限报告）\n\n> 目标：`https://monzo.com/tone-of-voice` · Monzo · 金融/银行 · 金融/银行 · 学习分值 75.5\n> ⚠️ **采样等级：CSS 静态抓取（无渲染）**——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 **Unknown**，按 V2.0 §3 纪律不作推断。\n> 采样：2026-10-02 · HTTP 200 · CSS 949KB（5 个文件 + 0 个内联块）· :root 变量 24 个\n\n# 阶段 1 · CSS 实证 Raw Data\n\n## 01 站方 Design Tokens（:root 变量实证，共 24 个，下列为 Top 24）\n\n| 变量 | 值 |\n|---|---|\n| `--font-stack-title` | `\"MonzoSansDisplay\",sans-serif` |\n| `--font-stack-body` | `\"MonzoSansText\",sans-serif` |\n| `--step--2` | `clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem)` |\n| `--step--1` | `clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)` |\n| `--step-0` | `clamp(1rem,1rem + 0vw,1rem)` |\n| `--step-1` | `clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)` |\n| `--step-2` | `clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)` |\n| `--step-3` | `clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)` |\n| `--step-4` | `clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)` |\n| `--step-5` | `clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)` |\n| `--step-6` | `clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)` |\n| `--text-billboard` | `var(--step-6)` |\n| `--text-heading-1` | `var(--step-5)` |\n| `--text-heading-2` | `var(--step-4)` |\n| `--text-heading-3` | `var(--step-3)` |\n| `--text-heading-4` | `var(--step-2)` |\n| `--text-heading-5` | `var(--step-1)` |\n| `--text-body-large` | `var(--step-1)` |\n| `--text-body` | `var(--step-0)` |\n| `--text-body-small` | `var(--step--1)` |\n| `--text-body-xsmall` | `var(--step--1)` |\n| `--default-line-height` | `1.4` |\n| `--default-font-stack` | `var(--font-stack-body)` |\n| `--reach-dialog` | `1` |\n\n## 02 色彩频次（Top 20）\n\n| HEX | 次数 | 明暗属性 |\n|---|---:|---|\n| `FFFFFF` | 274 | 浅底·高饱和 |\n| `091723` | 183 | 深底·高饱和 |\n| `F2F8F3` | 114 | 深底·高饱和 |\n| `218FB7` | 107 | 中性·高饱和 |\n| `112231` | 88 | 深底·高饱和 |\n| `000000` | 86 | 深底 |\n| `FF4F40` | 46 | 浅底·高饱和 |\n| `2EAFC0` | 46 | 浅底·高饱和 |\n| `016B83` | 37 | 中性·高饱和 |\n| `D9FF6F` | 34 | 中性·高饱和 |\n| `009ACE` | 31 | 中性·高饱和 |\n| `2C3A43` | 26 | 中性·高饱和 |\n| `3B4C54` | 23 | 中性·高饱和 |\n| `BBF6E2` | 19 | 中性·高饱和 |\n| `AEB5A7` | 18 | 中性·高饱和 |\n| `FF945A` | 17 | 中性·高饱和 |\n| `99AF73` | 16 | 中性·高饱和 |\n| `C9D0C6` | 15 | 深底·高饱和 |\n| `EBE3E4` | 15 | 深底·高饱和 |\n| `FFD7F0` | 14 | 中性·高饱和 |\n\n## 03 字体\n\n- 字族：MonzoSansText×28 · MonzoSansDisplay×23 · Maison Neue Web×5 · Maison Neue Mono Web×3 · inherit×2 · monospace×2 · Oldschool×1\n- @font-face：'Oldschool' | w:800 · 'MonzoSansDisplay' | w:800 · 'MonzoSansDisplay' | w:700 · 'MonzoSansDisplay' | w:400 · 'MonzoSansDisplay' | w:500 · 'MonzoSansDisplay' | w:600 · 'MonzoSansText' | w:700 · 'MonzoSansText' | w:400\n- var() 字族引用：var(--font-stack-title) · var(--font-stack-body) · var(--default-font-stack) · var(--font-stack-title · var(--font-family-monzo-sans-display · var(--font-family-display)\n\n## 04 字号频次\n\n16px×72 · 14px×24 · 18px×22 · 24px×20 · 52px×11 · 20px×10 · 28px×9 · 12px×9 · 32px×6 · 44px×3 · 36px×3 · 64px×3 · 46px×2 · 48px×2\n\n## 05 字重 / 行高\n\n- 字重：400×47 · 500×22 · 600×134 · 700×54 · 800×22 · 000×1 · bold×1\n- 行高：0×1 · 1×1 · 1.5×6 · 22px×5 · 24px×3 · 1.15×2 · 1.4×2 · 12px×2 · 48px×1 · 20px×1\n\n## 06 圆角频次\n\n0×4 · 1rem×24 · 50%×20 · 64px×17 · 16px×13 · 100px×12 · 8px×12 · 5px 5px×12 · 100%×11 · 3px×10 · 4px×10 · 1.25rem×10 · 1.875rem×9 · 0 0×8\n\n## 07 间距频次（padding/margin/gap 首值）\n\n- padding：16px×92 · 8px×54 · 24px×43 · 32px×41 · 64px×25 · 4px×22 · 48px×20 · 12px×8 · 40px×5 · 10px×4 · 6px×4 · 11px×3\n- margin：8px×45 · -1px×21 · 16px×17 · 32px×8 · 24px×7 · -4px×6 · 48px×5 · 64px×2 · 4px×2 · 0px×1\n- gap：16px×91 · 8px×58 · 24px×29 · 32px×17 · 12px×14 · 48px×10 · 4px×9 · 64px×7 · 10px×6 · 20px×6\n\n## 08 阴影 / 边框\n\n- 边框：1px solid×103 · 2px solid×23 · 8px solid×4 · 3px solid×3 · 1px dashed×2\n- 阴影 Top3：`0 4px 12px 0 rgba(0,0,0,.16)`×6 · `var(--elevation-level3-box-shadow)`×3 · `0px 2px 8px rgba(0,0,0,.16)`×2\n\n## 09 断点与媒体查询（Top 10）\n\n`screen and (min-width:90rem)`×297\n- `screen and (min-width:51.25rem)`×248\n- `screen and (min-width:65.0625rem)`×87\n- `screen and (min-width:48.0625rem)`×78\n- `screen and (min-width:30.0625rem)`×72\n- `(prefers-reduced-motion:no-preference)`×52\n- `screen and (max-width:30rem)`×45\n- `screen and (max-width:48rem)`×37\n- `screen and (max-width:51.25rem)`×35\n- `screen and (max-width:38.5rem)`×24\n\n## 10 动效时长\n\n3s×34 · 2s×16 · 1s×9 · 5s×9 · 25s×5 · 35s×3 · 05s×1 · 4s×1 · 0s×1\n\n## 10b 背景效果证据（BG Protocol · CSS 级）\n\n**背景载体分类计数**（声明次数）：conic×1 · url×32 · linear×73 · radial×4\n- 渐变原始值 Top 8：\n\n```css\n/* ×10 */ background-image: linear-gradient(135deg,#d0fff4,#f5fffd,#dffff7);\n/* ×10 */ background-image: linear-gradient(135deg,#ffe0f4,#f2fffe,#e8fbff);\n/* ×10 */ background-image: linear-gradient(300.83deg,#112231,#392a63);\n/* ×3 */ background-image: linear-gradient(119.81deg,#0a4456,#112231);\n/* ×3 */ background-image: linear-gradient(90deg,rgba(0,0,0,.5),#000);\n/* ×3 */ background-image: linear-gradient(180deg,#000,rgba(0,0,0,.5));\n/* ×2 */ background-image: linear-gradient(to top,var(--alpha-navy-60) 0,var(--alpha-navy-60) 53%,var(--alpha-navy-0) 100%);\n/* ×2 */ background-image: linear-gradient(to right,#218fb7 var(--slider-percentage),#e3e2e4 var(--slider-percentage,0));\n```\n- backdrop-filter：blur(0)×10 · blur(8px)×6 · blur(10px)×6 · blur(20px)×4 · blur(40px)×4 · blur(25px)×2 · blur(2px)×2 · blur(5px)×2\n- @keyframes（触及背景/变换/滤镜）：reveal(transform+opacity) · RevealInView_reveal__AqI33(transform+opacity) · LoadingIndicator_spin__R3reU(transform) · Dialog_slide-up-from-bottom__fTybb(transform) · Dialog_slide-down-to-bottom__IaASz(transform) · Dialog_slide-down-from-top__xcLuU(transform) · Dialog_slide-up-to-top__2bglz(transform) · Dialog_fade-in__H8_ns(opacity) · Dialog_fade-out__ed0nG(opacity) · CardCarouselAnimation_rotate__Fcd9M(transform) · CardCarouselAnimation_scale__6BAAV(transform) · FloatingHeartAnimation_flutter-left__gseaI(transform+opacity) 等 35 个\n- ⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 **Unknown**（需渲染采样，见 Playbook）。\n\n# 阶段 2 · Token Candidates（仅 CSS 可证部分）\n\n## 11 色彩聚类（容差 10）\n\n| Recommended | 聚合原始值 | 总次数 |\n|---|---|---:|\n| `FFFFFF` | FFFFFF / DFFFF7 | 284 |\n| `091723` | 091723 | 183 |\n| `F2F8F3` | F2F8F3 | 114 |\n| `218FB7` | 218FB7 / D0FFF4 | 117 |\n| `112231` | 112231 | 88 |\n| `000000` | 000000 / 707070 | 88 |\n| `FF4F40` | FF4F40 / 2EAFC0 | 92 |\n| `016B83` | 016B83 | 37 |\n| `D9FF6F` | D9FF6F | 34 |\n| `009ACE` | 009ACE | 31 |\n| `2C3A43` | 2C3A43 | 26 |\n| `3B4C54` | 3B4C54 | 23 |\n\n## 12 圆角聚类\n\n| Recommended | 原始值 | 次数 |\n|---|---|---:|\n| 2px | 0/0 0/1rem/1.25rem/1.5rem/1.875rem/2rem/3px/4px/5px 5px/6px | 92 |\n| 8px | 8px/8px 8px | 14 |\n| 10px | 10px | 1 |\n| 12px | 12px | 2 |\n| 16px | 16px | 13 |\n| 24px | 24px/25% | 8 |\n| 32px | 32px/32px 32px | 10 |\n| 34px | 34px | 4 |\n\n## 13 Component Inventory\n\n**Unknown** —— CSS 级采样无法判定组件形态。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 14 Governance（漂移证据）\n\n- 色彩近邻档并存 4 组（如 FFFFFF/DFFFF7）→ Normalize 到单一 Token + alpha\n- 圆角近邻值并存 → 归一到半径档位\n- 站方 :root 变量体系已建立（24 个），复刻应直接采用其变量名\n\n## 15 Design Principles（仅 CSS 可证）\n\n3. 响应式成体系：24 类视口条件查询。Confidence: High\n\n## 16 Design DNA（受限版）\n\n```\n01 Color 主底 FFFFFF（浅底·高饱和，频次 284）\n02 Type 主字族 MonzoSansText\n03 Scale 主字号 16px（其余 23 档）\n04 Radius 主档 2px\n06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）\n```\n\n# 阶段 4 · Figma / Code（受限）\n\n## 17 Figma Variables（可建部分）\n\n```\nCollection: GL-187/css-evidence\n  color/ffffff=FFFFFF\n  color/091723=091723\n  color/f2f8f3=F2F8F3\n  color/218fb7=218FB7\n  color/112231=112231\n  color/000000=000000\n  color/ff4f40=FF4F40\n  color/016b83=016B83\n  radius/1=2px\n  radius/2=8px\n  radius/3=16px\n  radius/4=32px\n  radius/5=24px\n  font=MonzoSansText, MonzoSansDisplay, Maison Neue Web\n```\n\n## 18 Code Mapping（:root 变量整表可复制）\n\n```css\n:root{\n  --font-stack-title: \"MonzoSansDisplay\",sans-serif;\n  --font-stack-body: \"MonzoSansText\",sans-serif;\n  --step--2: clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem);\n  --step--1: clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem);\n  --step-0: clamp(1rem,1rem + 0vw,1rem);\n  --step-1: clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem);\n  --step-2: clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem);\n  --step-3: clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem);\n  --step-4: clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem);\n  --step-5: clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem);\n  --step-6: clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem);\n  --text-billboard: var(--step-6);\n  --text-heading-1: var(--step-5);\n  --text-heading-2: var(--step-4);\n  --text-heading-3: var(--step-3);\n  --text-heading-4: var(--step-2);\n  --text-heading-5: var(--step-1);\n  --text-body-large: var(--step-1);\n  --text-body: var(--step-0);\n  --text-body-small: var(--step--1);\n  --text-body-xsmall: var(--step--1);\n  --default-line-height: 1.4;\n  --default-font-stack: var(--font-stack-body);\n  --reach-dialog: 1;\n}\n```\n\n## 19 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（CSS 实证） | ✅ 可用 |\n| 组件/状态/交互层 | ❌ Unknown（需渲染采样） |\n| 升级路径 | 按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-187 → 按模板补写 |\n\n---\n*证据档案：`~/.zcode/workspace/default/dsx400/raw-b/GL-187.json` · 采样时间 2026-10-02T11:54 · 目录专题：Tone of Voice*";
+window.DSA_NEIGH={"prev":{"id":"GL-186","title":"MongoDB Design System"},"next":{"id":"GL-188","title":"Morningstar Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

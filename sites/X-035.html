@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniMax H3 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>MiniMax H3</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#69fba7"></span><span style="flex:16.666666666666668;background:#1ecb6b"></span><span style="flex:16.666666666666668;background:#ff9c90"></span><span style="flex:16.666666666666668;background:#dbffea"></span><span style="flex:16.666666666666668;background:#c9ffe0"></span><span style="flex:16.666666666666668;background:#7cffb2"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#69fba7;color:#1a1a1a">Mi</span>
+      <div class="dhead-t">
+        <h1>MiniMax H3</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>26.0k 字</b></span>
+        </div>
+        <p class="dhead-sum">页面内部区块（同页锚点导航，均按独立区域采样）：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://www.minimax.free/?ref=www.faxianai.com`" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>minimax-h3-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#69fba7" title="点击复制 #69fba7"><span style="background:#69fba7"></span><i>#69fba7</i></button><button class="swatch" data-hex="#1ecb6b" title="点击复制 #1ecb6b"><span style="background:#1ecb6b"></span><i>#1ecb6b</i></button><button class="swatch" data-hex="#ff9c90" title="点击复制 #ff9c90"><span style="background:#ff9c90"></span><i>#ff9c90</i></button><button class="swatch" data-hex="#dbffea" title="点击复制 #dbffea"><span style="background:#dbffea"></span><i>#dbffea</i></button><button class="swatch" data-hex="#c9ffe0" title="点击复制 #c9ffe0"><span style="background:#c9ffe0"></span><i>#c9ffe0</i></button><button class="swatch" data-hex="#7cffb2" title="点击复制 #7cffb2"><span style="background:#7cffb2"></span><i>#7cffb2</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#050706" title="点击复制 #050706"><span style="background:#050706;border:1px solid rgba(0,0,0,.08)"></span><i>#050706</i></button><button class="swatch sw-sm" data-hex="#0b0f0d" title="点击复制 #0b0f0d"><span style="background:#0b0f0d;border:1px solid rgba(0,0,0,.08)"></span><i>#0b0f0d</i></button><button class="swatch sw-sm" data-hex="#101612" title="点击复制 #101612"><span style="background:#101612;border:1px solid rgba(0,0,0,.08)"></span><i>#101612</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#050706"></i>#050706</b></span><span class="kv">文字 <b><i class="cdot" style="background:#f3f8f5"></i>#f3f8f5</b></span><span class="kv">明暗 <b>深色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:19px">19px</span><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:26px">66px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:13px">13px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:10px">10px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Noto Sans</span><span class="chip">Arial</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:14px"></b><i>14px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:153.60000000000002px"></b><i>120px</i></span><span class="spacechip"><b style="width:108.80000000000001px"></b><i>68px</i></span><span class="spacechip"><b style="width:86.4px"></b><i>54px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">动效 <b>150ms / 01ms</b></span><span class="kv">组件条目 <b>≈74</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#minimax-h3-网站设计系统逆向提取文档" class="lv1">MiniMax H3 网站设计系统逆向提取文档</a><a href="#0-项目概览" class="lv2">0. 项目概览</a><a href="#阶段-1-采样-raw-data" class="lv1">阶段 1 — 采样 + Raw Data</a><a href="#1-1-站点结构与路由-observed" class="lv2">1.1 站点结构与路由（Observed）</a><a href="#1-2-raw-color-values-原始颜色数据库" class="lv2">1.2 Raw Color Values（原始颜色数据库）</a><a href="#1-3-raw-typography-values-原始字体数据库" class="lv2">1.3 Raw Typography Values（原始字体数据库）</a><a href="#1-4-raw-spacing-values-原始间距数据库" class="lv2">1.4 Raw Spacing Values（原始间距数据库）</a><a href="#1-5-raw-geometry-radius-border-shadow-原始几何数据库" class="lv2">1.5 Raw Geometry / Radius / Border / Shadow（原始几何数据库）</a><a href="#1-6-raw-motion-values-原始动效数据库" class="lv2">1.6 Raw Motion Values（原始动效数据库）</a><a href="#1-7-design-language-dna-设计语言定性" class="lv2">1.7 Design Language DNA（设计语言定性）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 — 组件与 Token 聚类</a><a href="#2-1-component-inventory-组件清单-id-系统" class="lv2">2.1 Component Inventory（组件清单 + ID 系统）</a><a href="#2-2-组件解剖-component-anatomy" class="lv2">2.2 组件解剖（Component Anatomy）</a><a href="#2-3-token-candidate-聚类-token-candidates" class="lv2">2.3 Token Candidate 聚类（Token Candidates）</a><a href="#2-4-variant-size-state-property-变体-尺寸-状态-属性" class="lv2">2.4 Variant / Size / State / Property（变体、尺寸、状态、属性）</a><a href="#2-5-状态矩阵-state-matrix" class="lv2">2.5 状态矩阵（State Matrix）</a><a href="#2-6-状态转换-state-transition-observed-via-css" class="lv2">2.6 状态转换（State Transition，Observed via CSS）</a><a href="#2-7-依赖图-dependency-graph" class="lv2">2.7 依赖图（Dependency Graph）</a><a href="#2-8-布局约束-layout-constraints-核心组件" class="lv2">2.8 布局约束（Layout Constraints，核心组件）</a><a href="#2-9-内容约束-content-constraints" class="lv2">2.9 内容约束（Content Constraints）</a><a href="#2-10-图标系统-icon-system" class="lv2">2.10 图标系统（Icon System）</a><a href="#2-11-图像与媒体语言-image-media-language" class="lv2">2.11 图像与媒体语言（Image/Media Language）</a><a href="#2-12-本地化-localization-observed" class="lv2">2.12 本地化（Localization，Observed）</a></nav></aside>
+    <article class="mdoc"><h1 id="minimax-h3-网站设计系统逆向提取文档">MiniMax H3 网站设计系统逆向提取文档</h1>
+<blockquote><p>基于《网站设计系统逆向提取总控指令 V2.0》对 <code class="ic">https://www.minimax.free/?ref=www.faxianai.com</code> 进行系统性逆向工程。 提取方式：真实页面采样（浏览器渲染截图）+ HTML 源码 + CSS 样式表实测，非目测估计。 用途：网站复刻 / 新页面扩展 / Figma 建库 / 组件生成 / 设计审查 / 前端开发。</p></blockquote>
+<hr>
+<h2 id="0-项目概览">0. 项目概览</h2>
+<div class="twrap"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>网站名称</td><td>MiniMax H3（第三方推广落地页，域名 <code class="ic">www.minimax.free</code>）</td></tr><tr><td>网站 URL</td><td><a href="https://www.minimax.free/?ref=www.faxianai.com" target="_blank" rel="noopener">https://www.minimax.free/?ref=www.faxianai.com</a></td></tr><tr><td>页面性质</td><td><strong>单页营销落地页（One-page Landing）</strong>：Hero 生成器 + 产品介绍 + FAQ + Footer</td></tr><tr><td>技术栈</td><td>Next.js（App Router，SSR）+ 内联 CSS Modules + 原生 <code class="ic">&lt;details&gt;/&lt;summary&gt;</code>、SVG 图标</td></tr><tr><td>研究范围</td><td>全页 8 个区块 + 3 个交互浮层（语言菜单 / 格式面板 / 登录弹窗）</td></tr><tr><td>研究设备</td><td>Desktop（1280×960 实测）；Tablet/Mobile 依据 CSS 断点规则（@media ≤800px / ≤520px）推导</td></tr><tr><td>采样日期</td><td>2026-10-02</td></tr><tr><td>主题</td><td>Dark（<code class="ic">&lt;meta name=&quot;color-scheme&quot; content=&quot;dark&quot;&gt;</code>，theme-color <code class="ic">#050706</code>）</td></tr></tbody></table></div>
+<blockquote><p><strong>站点性质声明（Observed）</strong>：该域名并非 MiniMax 官方域（官方为 minimax.io / platform.minimax.io），页面标题为「MiniMax H3 最新官网入口」，页头含「PixPix 生成同款」「PixTV 生成同款」推广按钮与「登录/注册」入口，FAQ 中出现 PixPix 限时优惠表述。设计系统提取以页面实际呈现为准，不涉及品牌归属判断。</p></blockquote>
+<h3 id="0-1-证据分类约定">0.1 证据分类约定</h3>
+<div class="twrap"><table><thead><tr><th>标记</th><th>含义</th><th>本报告中来源</th></tr></thead><tbody><tr><td><strong>Observed</strong></td><td>页面/DOM/CSS 直接读取</td><td>minimax.css 实测值、HTML 结构、浏览器截图</td></tr><tr><td><strong>Inferred</strong></td><td>由重复规律推导</td><td>跨区块一致的样式归纳、CSS 规则推导</td></tr><tr><td><strong>Recommended</strong></td><td>治理后建议采用的规范</td><td>本报告 Token 化后的推荐值</td></tr><tr><td><strong>Unknown</strong></td><td>证据不足</td><td>明确标注，不补造</td></tr></tbody></table></div>
+<h3 id="0-2-采样页面清单-page-inventory">0.2 采样页面清单（Page Inventory）</h3>
+<div class="twrap"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Page ID</td><td>PAGE-001</td></tr><tr><td>Page Name</td><td>MiniMax H3 落地页（全页）</td></tr><tr><td>URL</td><td><a href="https://www.minimax.free/?ref=www.faxianai.com" target="_blank" rel="noopener">https://www.minimax.free/?ref=www.faxianai.com</a></td></tr><tr><td>Route</td><td><code class="ic">/</code>（锚点：#top / #create / #model / #workflow / #capabilities / #faq）</td></tr><tr><td>Page Type</td><td>Landing / Marketing</td></tr><tr><td>Product Area</td><td>AI 视频生成（文生视频、图生视频）</td></tr><tr><td>Device</td><td>Desktop（实测 1280×960）</td></tr><tr><td>Viewport</td><td>1280×960（首屏）</td></tr><tr><td>Theme</td><td>Dark</td></tr><tr><td>Screenshot ID</td><td>SCR-001（首屏 Hero）</td></tr><tr><td>Sample Date</td><td>2026-10-02</td></tr></tbody></table></div>
+<p>页面内部区块（同页锚点导航，均按独立区域采样）：</p>
+<div class="twrap"><table><thead><tr><th>区块 ID</th><th>区块名</th><th>锚点</th><th>证据</th></tr></thead><tbody><tr><td>SEC-01</td><td>Header（固定导航）</td><td>–</td><td>SCR-001/SCR-002</td></tr><tr><td>SEC-02</td><td>Hero（视频背景 + 生成面板）</td><td>#top / #create</td><td>SCR-001、SCR-002、SCR-008</td></tr><tr><td>SEC-03</td><td>The Model（模型介绍 + 装饰场景）</td><td>#model</td><td>SCR-003</td></tr><tr><td>SEC-04</td><td>Workflow（三种生成方式）</td><td>#workflow</td><td>SCR-004</td></tr><tr><td>SEC-05</td><td>Capabilities（四大能力）</td><td>#capabilities</td><td>SCR-005、SCR-006</td></tr><tr><td>SEC-06</td><td>Showreel（样片区）</td><td>–</td><td>SCR-006、SCR-007</td></tr><tr><td>SEC-07</td><td>Final CTA（底部行动号召）</td><td>–</td><td>SCR-008</td></tr><tr><td>SEC-08</td><td>FAQ（常见问题折叠）</td><td>#faq</td><td>SCR-009</td></tr><tr><td>SEC-09</td><td>Footer（页脚）</td><td>–</td><td>SCR-009</td></tr></tbody></table></div>
+<p>交互浮层采样：</p>
+<div class="twrap"><table><thead><tr><th>浮层</th><th>状态</th><th>证据</th></tr></thead><tbody><tr><td>Language Menu（语言菜单）</td><td>展开</td><td>SCR-LANG（11 种语言，简体中文选中）</td></tr><tr><td>Format Panel（比例/时长/分辨率面板）</td><td>展开</td><td>SCR-FMT（7 种比例，16:9 选中；时长 5s/10s/15s；2K）</td></tr><tr><td>Login Dialog（登录弹窗）</td><td>展开</td><td>SCR-DLG（邮箱 + 密码 + Cloudflare 验证 + 登录按钮）</td></tr></tbody></table></div>
+<blockquote><p><strong>Note</strong>：站点为单页结构，无独立列表页/详情页/搜索页/Dashboard/Settings 等页面类型；这些页面类型在本报告中标记为 <code class="ic">Not Applicable (单页营销站)</code>，不作为组件来源。</p></blockquote>
+<hr>
+<h1 id="阶段-1-采样-raw-data">阶段 1 — 采样 + Raw Data</h1>
+<blockquote><p>本阶段只记录，不治理。所有数值来自 <code class="ic">minimax.css</code>（31577 字节，全量读取）与 HTML 源码实测；截图用于视觉证据交叉验证。</p></blockquote>
+<h2 id="1-1-站点结构与路由-observed">1.1 站点结构与路由（Observed）</h2>
+<pre class="code"><code>/ (单页)
+├── Header (fixed, z-40, blur(14px))
+├── Hero ── 视频背景 + 网格叠加 + Prompt Shell（生成面板）
+│   ├── Prompt Textarea
+│   ├── Upload Reference (0/3张)
+│   ├── Format Picker（16:9 · 2K · 5s）
+│   └── Generate Button（免费生成）
+├── Section 01 / THE MODEL（模型舞台 + 装饰场景）
+├── Section 02 / WORKFLOW（3 卡片网格）
+├── Section 03 / CAPABILITIES（2×2 特性卡片）
+├── Section 04 / H3 SHOWREEL（大画幅样片）
+├── Final CTA（径向绿光 + 行动按钮）
+├── Section 05 / FAQ（4 条 details 折叠）
+└── Footer
+外部链接：/blog（同站）、platform.minimax.io/docs、minimax.io/blog</code></pre>
+<ul><li>导航为锚点跳转：#top / #create / #model / #workflow / #capabilities / #faq（Observed）</li><li><code class="ic">html { scroll-behavior: smooth }</code>（Observed）</li></ul>
+<h2 id="1-2-raw-color-values-原始颜色数据库">1.2 Raw Color Values（原始颜色数据库）</h2>
+<p>来源：<code class="ic">minimax.css</code> 逐条提取（Observed）。频率 = 该色值在 CSS 中出现的次数。</p>
+<h3 id="1-2-1-根变量-root-声明的-token-observed">1.2.1 根变量（:root 声明的 Token，Observed）</h3>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>值</th><th>语义（Observed 用途）</th></tr></thead><tbody><tr><td><code class="ic">--bg</code></td><td><code class="ic">#050706</code></td><td>页面背景（近黑，带微绿）</td></tr><tr><td><code class="ic">--panel</code></td><td><code class="ic">#0b0f0d</code></td><td>卡片/面板表面 1</td></tr><tr><td><code class="ic">--panel-2</code></td><td><code class="ic">#101612</code></td><td>控件表面 2（下拉触发器）</td></tr><tr><td><code class="ic">--line</code></td><td><code class="ic">#ffffff1a</code>（白 10%）</td><td>分隔线/描边默认</td></tr><tr><td><code class="ic">--muted</code></td><td><code class="ic">#8d9891</code></td><td>次级正文（灰绿）</td></tr><tr><td><code class="ic">--accent</code></td><td><code class="ic">#69fba7</code></td><td>强调绿（薄荷绿）</td></tr><tr><td><code class="ic">--accent-deep</code></td><td><code class="ic">#1ecb6b</code></td><td>强调深绿</td></tr><tr><td><code class="ic">--white</code></td><td><code class="ic">#f3f8f5</code></td><td>主文字（偏白绿）</td></tr></tbody></table></div>
+<h3 id="1-2-2-正文其他颜色-observed-按语义分组">1.2.2 正文其他颜色（Observed，按语义分组）</h3>
+<p><strong>文字色（Text）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th><th>频率</th></tr></thead><tbody><tr><td><code class="ic">#f3f8f5</code></td><td>主文字 / hero h1</td><td>3</td></tr><tr><td><code class="ic">#abb5af</code></td><td>导航链接</td><td>1</td></tr><tr><td><code class="ic">#c2cbc6</code></td><td>语言控件默认</td><td>1</td></tr><tr><td><code class="ic">#b9c3bd</code></td><td>格式下拉触发器</td><td>1</td></tr><tr><td><code class="ic">#aab4ae</code></td><td>格式选项</td><td>1</td></tr><tr><td><code class="ic">#aab3ae</code></td><td>上传按钮</td><td>1</td></tr><tr><td><code class="ic">#8d9891</code></td><td>区块说明文字（muted）</td><td>5</td></tr><tr><td><code class="ic">#8f9993</code> / <code class="ic">#98a39d</code> / <code class="ic">#a1aaa5</code> / <code class="ic">#b5beb9</code></td><td>卡片正文（逐卡片微差）</td><td>各 1</td></tr><tr><td><code class="ic">#d8dfdb</code></td><td>语言菜单项</td><td>1</td></tr><tr><td><code class="ic">#77827b</code></td><td>语言菜单小字</td><td>1</td></tr><tr><td><code class="ic">#68716c</code></td><td>提示词顶栏左侧</td><td>1</td></tr><tr><td><code class="ic">#59615d</code></td><td>textarea 占位符</td><td>1</td></tr><tr><td><code class="ic">#69736d</code> / <code class="ic">#737d77</code></td><td>页脚/统计标注</td><td>2</td></tr><tr><td><code class="ic">#59625d</code></td><td>步骤编号</td><td>1</td></tr><tr><td><code class="ic">#65706a</code></td><td>比例说明（ratio-pill）</td><td>1</td></tr><tr><td><code class="ic">#5c6560</code></td><td>禁用态上传按钮</td><td>1</td></tr><tr><td><code class="ic">#717b75</code></td><td>FAQ 图标</td><td>1</td></tr><tr><td><code class="ic">#ff9c90</code></td><td>表单错误（珊瑚红）</td><td>1</td></tr><tr><td><code class="ic">#ffffffb8</code> / <code class="ic">#ffffffad</code> / <code class="ic">#ffffff6b</code></td><td>媒体角标（白 72%/68%/42%）</td><td>3</td></tr></tbody></table></div>
+<p><strong>反色/按钮文字（on-accent）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">#041109</code></td><td>生成按钮文字（on accent）</td></tr><tr><td><code class="ic">#06110a</code></td><td>播放按钮文字</td></tr><tr><td><code class="ic">#061109</code></td><td>弹窗图标文字</td></tr><tr><td><code class="ic">#031008</code></td><td>::selection 文字色</td></tr></tbody></table></div>
+<p><strong>表面色（Surface）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th><th>频率</th></tr></thead><tbody><tr><td><code class="ic">#0b0f0d</code></td><td>panel / 语言菜单 / 弹窗背景</td><td>3</td></tr><tr><td><code class="ic">#101612</code></td><td>下拉触发器背景</td><td>1</td></tr><tr><td><code class="ic">#0e1410</code></td><td>格式选项背景</td><td>1</td></tr><tr><td><code class="ic">#121c16</code></td><td>选中项背景</td><td>2</td></tr><tr><td><code class="ic">#18221c</code></td><td>语言菜单 hover 背景</td><td>1</td></tr><tr><td><code class="ic">#263029</code></td><td>prompt-visual 装饰条</td><td>1</td></tr><tr><td><code class="ic">#0b100d</code></td><td>语言菜单/弹窗表面</td><td>2</td></tr><tr><td><code class="ic">#090d0b</code> / <code class="ic">#070a08</code> / <code class="ic">#060806</code> / <code class="ic">#070b09</code> / <code class="ic">#080b09</code> / <code class="ic">#0b0d0c</code></td><td>区块背景（showcase/媒体场景等）</td><td>6</td></tr><tr><td><code class="ic">#050806db</code></td><td>模型浮层卡（黑 86%）</td><td>1</td></tr><tr><td><code class="ic">#070a08e6</code></td><td>prompt-shell（黑 90%）</td><td>1</td></tr><tr><td><code class="ic">#080b09f5</code></td><td>语言触发器（黑 96%）</td><td>1</td></tr><tr><td><code class="ic">#050706db</code></td><td>header（黑 86%）</td><td>1</td></tr><tr><td><code class="ic">#000000c7</code></td><td>弹窗遮罩（黑 78%）</td><td>1</td></tr></tbody></table></div>
+<p><strong>强调色系（Accent 家族，Observed）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">#69fba7</code></td><td>主强调（文字、按钮底、选中态）</td></tr><tr><td><code class="ic">#1ecb6b</code></td><td>深强调（未在页面直接使用，仅 token 保留）</td></tr><tr><td><code class="ic">#eafff2</code> / <code class="ic">#dbffea</code> / <code class="ic">#c9ffe0</code> / <code class="ic">#7cffb2</code> / <code class="ic">#78dda1</code> / <code class="ic">#58e894</code> / <code class="ic">#167c43</code> / <code class="ic">#214c34</code> / <code class="ic">#06361c</code> / <code class="ic">#04110a</code> / <code class="ic">#102a1b</code> / <code class="ic">#001e10</code></td><td>装饰场景渐变（球体/波形/核心）</td></tr><tr><td><code class="ic">#69fba759</code>…<code class="ic">#69fba7a6</code></td><td>accent 边框透明度变体（35%–65%）</td></tr></tbody></table></div>
+<p><strong>边框/分隔（Border &amp; Line）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">#ffffff1a</code>（10%）</td><td>默认 line token</td></tr><tr><td><code class="ic">#ffffff12</code>（7%）</td><td>header 下边框</td></tr><tr><td><code class="ic">#ffffff21</code>（13%）</td><td>控件边框</td></tr><tr><td><code class="ic">#ffffff1f</code>（12%）</td><td>格式选项边框</td></tr><tr><td><code class="ic">#ffffff29</code>（16%）</td><td>浮层菜单边框</td></tr><tr><td><code class="ic">#ffffff2e</code>（18%）</td><td>prompt-shell 边框</td></tr><tr><td><code class="ic">#ffffff14</code>（8%）</td><td>hero 网格线</td></tr><tr><td><code class="ic">#ffffff0a</code>（4%）</td><td>装饰网格线</td></tr></tbody></table></div>
+<p><strong>阴影色（Shadow）</strong></p>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">#00000073</code>（45%）</td><td>prompt-shell 大投影</td></tr><tr><td><code class="ic">#000000a6</code>（65%）</td><td>格式面板投影</td></tr><tr><td><code class="ic">#00000094</code>（58%）</td><td>语言菜单投影</td></tr><tr><td><code class="ic">#000000b3</code>（70%）</td><td>弹窗投影</td></tr><tr><td><code class="ic">#0009</code>（60%）</td><td>h1 文字投影</td></tr><tr><td><code class="ic">#69fba747</code>（28%）</td><td>场景核心发光</td></tr></tbody></table></div>
+<h3 id="1-2-3-原始色值频率汇总-top-用量">1.2.3 原始色值频率汇总（Top 用量）</h3>
+<div class="twrap"><table><thead><tr><th>色值</th><th>出现次数</th><th>覆盖区块数</th><th>判定</th></tr></thead><tbody><tr><td><code class="ic">#69fba7</code>（accent）</td><td>34</td><td>全页</td><td><strong>Common</strong></td></tr><tr><td><code class="ic">#ffffff1a</code>（line）</td><td>9</td><td>全页</td><td>Common</td></tr><tr><td><code class="ic">#050706</code>（bg）</td><td>6</td><td>全页</td><td>Common</td></tr><tr><td><code class="ic">#0b0f0d</code>（panel）</td><td>5</td><td>卡片</td><td>Common</td></tr><tr><td><code class="ic">#8d9891</code>（muted）</td><td>5</td><td>说明文字</td><td>Common</td></tr><tr><td><code class="ic">#101612</code></td><td>3</td><td>控件</td><td>Occasional</td></tr><tr><td><code class="ic">#121c16</code> / <code class="ic">#0b100d</code></td><td>2-3</td><td>选中/浮层</td><td>Occasional</td></tr><tr><td>其余装饰色</td><td>1</td><td>单点</td><td>Rare/Outlier</td></tr></tbody></table></div>
+<h2 id="1-3-raw-typography-values-原始字体数据库">1.3 Raw Typography Values（原始字体数据库）</h2>
+<h3 id="1-3-1-字体族-observed">1.3.1 字体族（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>字体</th><th>类型</th><th>来源</th></tr></thead><tbody><tr><td><strong>Geist</strong>（100–900 可变字重）</td><td>正文字体（sans）</td><td>@font-face ×6 unicode-range 分包 + Fallback(Arial)</td></tr><tr><td><strong>Geist Mono</strong>（100–900 可变）</td><td>等宽字体（标注/数字/微标签）</td><td>@font-face ×6 + Fallback</td></tr><tr><td>系统回退</td><td><code class="ic">system-ui, sans-serif…</code></td><td><code class="ic">--font-sans</code></td></tr></tbody></table></div>
+<blockquote><p>中文字符渲染：Geist 不含中文，实测中文由系统字体回退渲染（Observed：截图中文正常显示，CSS 无中文字体声明，标记为 <strong>Inferred</strong>：中文 fallback 依赖系统默认中文字体）。无 Noto Sans SC 等显式中文字体加载（Observed）。</p></blockquote>
+<h3 id="1-3-2-字号原始值-observed-含上下文">1.3.2 字号原始值（Observed，含上下文）</h3>
+<div class="twrap"><table><thead><tr><th>字号</th><th>用途</th><th>字体</th><th>字重</th><th>行高</th><th>频率</th></tr></thead><tbody><tr><td><code class="ic">clamp(42px,6vw,76px)</code></td><td>Hero H1</td><td>Geist</td><td>默认(继承~650+)</td><td>1</td><td>1</td></tr><tr><td><code class="ic">clamp(36px,5vw,66px)</code></td><td>Section H2</td><td>Geist</td><td>–</td><td>1.06</td><td>1</td></tr><tr><td><code class="ic">clamp(40px,6vw,72px)</code></td><td>Final CTA H2</td><td>Geist</td><td>–</td><td>1.04</td><td>1</td></tr><tr><td><code class="ic">28px</code></td><td>Model 卡片 H3</td><td>Geist</td><td>–</td><td>–</td><td>1</td></tr><tr><td><code class="ic">24px</code></td><td>Dialog H2</td><td>Geist</td><td>–</td><td>–</td><td>1</td></tr><tr><td><code class="ic">19px</code></td><td>Feature H3</td><td>Geist</td><td>–</td><td>–</td><td>1</td></tr><tr><td><code class="ic">18px</code></td><td>Workflow H3</td><td>Geist</td><td>–</td><td>–</td><td>1</td></tr><tr><td><code class="ic">15px</code></td><td>Hero 副文案上限 / Stats 数字</td><td>Geist/Geist Mono</td><td>500</td><td>1.7 / –</td><td>2</td></tr><tr><td><code class="ic">14px</code></td><td>Split-heading 说明 / FAQ summary</td><td>Geist</td><td>–</td><td>–</td><td>2</td></tr><tr><td><code class="ic">13px</code></td><td>Brand / Hero 副文案下限 / FAQ 正文 / Model 正文 / CTA 按钮 / Dialog 正文</td><td>Geist</td><td>780(brand)</td><td>1.7–1.75</td><td>6</td></tr><tr><td><code class="ic">12px</code></td><td>Nav / 按钮 / 上传 / Feature 正文 / Workflow 正文</td><td>Geist</td><td>760(按钮)</td><td>1.7</td><td>7</td></tr><tr><td><code class="ic">11px</code></td><td>Footer / 分辨率选项 / 错误提示 / 次级按钮</td><td>Geist/Mono</td><td>–</td><td>–</td><td>4</td></tr><tr><td><code class="ic">10px</code></td><td>Eyebrow/Kicker / 格式选项 / 步骤编号 / 统计标注 / 图例</td><td>Geist Mono</td><td>600</td><td>1</td><td>8</td></tr><tr><td><code class="ic">9px</code></td><td>提示词顶栏 / 来源注释 / 页脚小字</td><td>Geist Mono</td><td>–</td><td>–</td><td>4</td></tr><tr><td><code class="ic">8px</code></td><td>媒体角标 / 场景标注 / 上传预览小字</td><td>Geist Mono</td><td>–</td><td>–</td><td>4</td></tr></tbody></table></div>
+<h3 id="1-3-3-行高-字距-转换-observed">1.3.3 行高 / 字距 / 转换（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>属性</th><th>观察值</th></tr></thead><tbody><tr><td>行高</td><td>1（标题）、1.04、1.06（大标题）、1.55（textarea）、1.6（来源）、1.7（正文）、1.75（卡片正文）、1.8（说明）</td></tr><tr><td>字距</td><td>无显式 letter-spacing 声明（Observed：全部为默认 0）</td></tr><tr><td>文本转换</td><td>无 text-transform；英文徽标用大写文本本身（如 &quot;2K&quot;、&quot;Stereo&quot;、&quot;OFFICIAL H3 OUTPUT&quot;）</td></tr><tr><td>文本对齐</td><td>标题左对齐；Hero 与 Final CTA 居中；媒体角标两端分布</td></tr><tr><td>换行</td><td>h1/h2 <code class="ic">text-wrap: balance</code>；段落 <code class="ic">text-wrap: pretty</code>（Observed）</td></tr></tbody></table></div>
+<h2 id="1-4-raw-spacing-values-原始间距数据库">1.4 Raw Spacing Values（原始间距数据库）</h2>
+<h3 id="1-4-1-页面级间距-observed">1.4.1 页面级间距（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>位置</th><th>值</th><th>来源</th></tr></thead><tbody><tr><td>内容容器宽</td><td><code class="ic">min(1180px, 100% - 40px)</code></td><td>.section</td></tr><tr><td>工作流/页脚内容宽</td><td><code class="ic">max(20px, 50% - 590px)</code>（= 1180px 居中）</td><td>.workflow/footer</td></tr><tr><td>Section 上下留白</td><td><code class="ic">120px</code>（≤800px 时 <code class="ic">84px</code>）</td><td>.section</td></tr><tr><td>Hero 顶部留白</td><td><code class="ic">210px</code>（≤800px <code class="ic">180px</code>）</td><td>.hero</td></tr><tr><td>Hero 底部</td><td><code class="ic">44px</code></td><td>.hero</td></tr><tr><td>Header 高度</td><td><code class="ic">68px</code>（≤800px <code class="ic">60px</code>）</td><td>.site-header</td></tr><tr><td>Header 水平内边距</td><td><code class="ic">clamp(20px, 4vw, 72px)</code></td><td>.site-header</td></tr><tr><td>Final CTA 上下</td><td><code class="ic">120px</code></td><td>.final-cta</td></tr><tr><td>Footer 高</td><td><code class="ic">min-height 220px</code>，<code class="ic">padding 54px</code></td><td>footer</td></tr></tbody></table></div>
+<h3 id="1-4-2-组件级间距-observed-全部出现值">1.4.2 组件级间距（Observed，全部出现值）</h3>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th><th>频率</th></tr></thead><tbody><tr><td><code class="ic">2px</code></td><td>brand-mark 间距 / language 菜单项内 gap</td><td>2</td></tr><tr><td><code class="ic">3px</code></td><td>stats 列内 gap</td><td>1</td></tr><tr><td><code class="ic">4px</code></td><td>–</td><td>0（未出现）</td></tr><tr><td><code class="ic">5px</code></td><td>语言菜单 padding / ratio-grid gap</td><td>2</td></tr><tr><td><code class="ic">6px</code></td><td>duration-grid gap</td><td>1</td></tr><tr><td><code class="ic">7px</code></td><td>eyebrow gap / upload preview gap / prompt gap</td><td>4</td></tr><tr><td><code class="ic">8px</code></td><td>prompt-actions gap / 生成按钮 gap / header-cta gap</td><td>3</td></tr><tr><td><code class="ic">9px</code></td><td>brand 内 gap / model li gap / media label</td><td>3</td></tr><tr><td><code class="ic">10px</code></td><td>prompt-actions gap / dialog-actions gap / result-visual gap / 步骤相关</td><td>4</td></tr><tr><td><code class="ic">11px</code></td><td>格式面板控件 padding-x</td><td>1</td></tr><tr><td><code class="ic">12px</code></td><td>feature-grid gap / resolution padding-x</td><td>2</td></tr><tr><td><code class="ic">13px</code></td><td>model li gap / faq p 行高相关</td><td>2</td></tr><tr><td><code class="ic">14px</code></td><td>prompt-shell padding / format-panel padding / header-cta padding</td><td>3</td></tr><tr><td><code class="ic">16px</code></td><td>textarea 顶部 padding / generate-button padding-x / 移动端 hero padding</td><td>3</td></tr><tr><td><code class="ic">18px</code></td><td>hero h1 上距 / showreel meta 顶部</td><td>2</td></tr><tr><td><code class="ic">20px</code></td><td>model h3 上距 / 页脚链接 / 卡片内列表 padding-top</td><td>3</td></tr><tr><td><code class="ic">22px</code></td><td>workflow article padding / feature-body padding / faq summary padding-y</td><td>3</td></tr><tr><td><code class="ic">24px</code></td><td>dialog-icon 下距</td><td>1</td></tr><tr><td><code class="ic">28px</code></td><td>prompt-shell 上距 / hero-stats 上距 / model-card 左右</td><td>3</td></tr><tr><td><code class="ic">30px</code></td><td>弹窗 padding / 步骤编号下距 / dialog 按钮 padding</td><td>3</td></tr><tr><td><code class="ic">32px</code></td><td>Final CTA 标题下距</td><td>1</td></tr><tr><td><code class="ic">34px</code></td><td>model-copy-card padding / stats padding-x</td><td>2</td></tr><tr><td><code class="ic">54px</code></td><td>footer padding / split-heading 下距(margin)</td><td>2</td></tr><tr><td><code class="ic">80px</code></td><td>split-heading gap</td><td>1</td></tr></tbody></table></div>
+<h3 id="1-4-3-间距频率判定">1.4.3 间距频率判定</h3>
+<div class="twrap"><table><thead><tr><th>值</th><th>次数</th><th>判定</th></tr></thead><tbody><tr><td>7/8/9/10/12/14/16/22/28/30</td><td>≥3</td><td>Common（8pt 系为主，混入 10/30 等半阶值）</td></tr><tr><td>2/3/5/6/11/13/18/20/24/32/34/54</td><td>1–2</td><td>Occasional</td></tr><tr><td>4</td><td>0</td><td>未使用</td></tr></tbody></table></div>
+<blockquote><p><strong>原始观察</strong>：站点间距以 <strong>8 的倍数为主轴（8/16/24/32/40/48/64）</strong>，同时混入非 8pt 值（6/10/14/18/22/30/34/54），判定为「8pt 主导 + 自定义微调」混合系统（Inferred）。</p></blockquote>
+<h2 id="1-5-raw-geometry-radius-border-shadow-原始几何数据库">1.5 Raw Geometry / Radius / Border / Shadow（原始几何数据库）</h2>
+<h3 id="1-5-1-radius-原始值-observed">1.5.1 Radius 原始值（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>值</th><th>用途</th><th>频率</th></tr></thead><tbody><tr><td><code class="ic">0</code>（直角）</td><td>所有按钮 / 卡片 / 输入框 / 弹窗 / 面板</td><td>全站默认</td></tr><tr><td><code class="ic">14px</code></td><td>生成结果图 / 登录 iframe 容器</td><td>2</td></tr><tr><td><code class="ic">50%</code></td><td>播放按钮 / 弹窗关闭钮 / 场景核心</td><td>3</td></tr><tr><td><code class="ic">999px</code></td><td>装饰光环（ambient ring）</td><td>1</td></tr><tr><td><code class="ic">46% 46% 42% 42%</code></td><td>面部场景椭圆</td><td>1</td></tr></tbody></table></div>
+<blockquote><p><strong>关键发现（Observed）</strong>：该站点几乎全面采用<strong>直角（radius=0）</strong>设计——按钮、卡片、输入框、下拉、弹窗全部直角；仅媒体缩略图 14px 圆角与圆形装饰/操作钮例外。</p></blockquote>
+<h3 id="1-5-2-border-原始值-observed">1.5.2 Border 原始值（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>属性</th><th>值</th></tr></thead><tbody><tr><td>宽度</td><td>全部 <code class="ic">1px</code></td></tr><tr><td>默认色</td><td><code class="ic">var(--line)</code> = <code class="ic">rgba(255,255,255,0.10)</code></td></tr><tr><td>标题/浮层</td><td><code class="ic">rgba(255,255,255,0.12–0.18)</code></td></tr><tr><td>强调态</td><td><code class="ic">rgba(105,251,167,0.35–0.65)</code></td></tr><tr><td>Focus ring</td><td><code class="ic">outline: 2px solid var(--accent)</code> + <code class="ic">outline-offset: 2–3px</code></td></tr><tr><td>分隔线</td><td>1px 顶部/底部（workflow、faq、footer、prompt-actions）</td></tr></tbody></table></div>
+<h3 id="1-5-3-shadow-elevation-原始值-observed">1.5.3 Shadow / Elevation 原始值（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>层级</th><th>值</th><th>载体</th></tr></thead><tbody><tr><td>e0</td><td>无阴影，1px 描边</td><td>页面所有静态卡片</td></tr><tr><td>e1</td><td><code class="ic">0 18px 50px rgba(0,0,0,.58)</code></td><td>语言菜单</td></tr><tr><td>e2</td><td><code class="ic">0 24px 70px rgba(0,0,0,.65)</code></td><td>格式面板</td></tr><tr><td>e3</td><td><code class="ic">0 28px 80px rgba(0,0,0,.45)</code></td><td>prompt-shell（生成面板）</td></tr><tr><td>e4</td><td><code class="ic">0 24px 90px rgba(0,0,0,.70)</code></td><td>弹窗</td></tr><tr><td>glow</td><td><code class="ic">0 0 80px rgba(105,251,167,.28)</code></td><td>装饰场景核心</td></tr><tr><td>text</td><td><code class="ic">0 2px 26px rgba(0,0,0,.60)</code></td><td>Hero H1 文字阴影</td></tr></tbody></table></div>
+<h3 id="1-5-4-控件尺寸原始值-observed">1.5.4 控件尺寸原始值（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>控件</th><th>高度</th><th>宽度</th></tr></thead><tbody><tr><td>语言触发器</td><td>36px</td><td>190px（≥800px）</td></tr><tr><td>格式触发器</td><td>min-height 38px</td><td>auto（hug）</td></tr><tr><td>分辨率选项</td><td>40px</td><td>填充</td></tr><tr><td>弹窗按钮</td><td>min-height 42px</td><td>hug，padding 0 15px</td></tr><tr><td>弹窗图标</td><td>44px</td><td>44px</td></tr><tr><td>格式选项</td><td>min-height 46px</td><td>网格单元格</td></tr><tr><td>语言菜单项</td><td>min-height 46px</td><td>230px 菜单</td></tr><tr><td>上传预览图</td><td>34×34px</td><td>–</td></tr><tr><td>生成按钮</td><td>auto（padding 11px 16px ≈ 38px）</td><td>hug</td></tr><tr><td>Header CTA</td><td>auto（padding 9px 14px ≈ 34px）</td><td>hug</td></tr><tr><td>播放按钮</td><td>66px（showreel 82px）</td><td>66/82px</td></tr></tbody></table></div>
+<h2 id="1-6-raw-motion-values-原始动效数据库">1.6 Raw Motion Values（原始动效数据库）</h2>
+<div class="twrap"><table><thead><tr><th>属性</th><th>值</th><th>用途</th></tr></thead><tbody><tr><td>默认时长</td><td><code class="ic">150ms</code>（--default-transition-duration）</td><td>全站过渡</td></tr><tr><td>默认缓动</td><td><code class="ic">cubic-bezier(.4, 0, .2, 1)</code>（ease-out 系）</td><td>全站过渡</td></tr><tr><td>按钮 hover</td><td><code class="ic">opacity:.9</code> + <code class="ic">translateY(-1px)</code>，150ms</td><td>生成按钮</td></tr><tr><td>FAQ 展开</td><td>图标 <code class="ic">rotate(180deg)</code>，150ms</td><td>details 折叠</td></tr><tr><td>弹窗</td><td>fade（opacity）+ <code class="ic">scale(.98)</code>，150ms</td><td>backdrop + popup</td></tr><tr><td>环境光点</td><td><code class="ic">drift</code> 5s ease-in-out infinite alternate（位移 -60px,80px + opacity .4）</td><td>hero 装饰</td></tr><tr><td>音频波形</td><td><code class="ic">pulse</code> 2s ease-in-out infinite alternate（opacity .5）</td><td>场景装饰</td></tr><tr><td>滚动</td><td>smooth（<code class="ic">scroll-behavior:smooth</code>）</td><td>锚点导航</td></tr><tr><td>减弱动效</td><td><code class="ic">prefers-reduced-motion: reduce</code> 全量降至 0.01ms</td><td>可访问性</td></tr></tbody></table></div>
+<h2 id="1-7-design-language-dna-设计语言定性">1.7 Design Language DNA（设计语言定性）</h2>
+<blockquote><p>以下判断均有视觉证据（Observed）。</p></blockquote>
+<div class="twrap"><table><thead><tr><th>维度</th><th>判定</th><th>证据</th></tr></thead><tbody><tr><td>Professional / Casual</td><td><strong>Professional（产品驱动）</strong></td><td>生成面板为主要交互；营销文案技术化（&quot;Text, image, video and audio references&quot;）</td></tr><tr><td>Rational / Emotional</td><td><strong>Rational + 轻微 Tech-Emotional</strong></td><td>参数化标注（2K/4-15s/Stereo）；但 hero 使用爬行动物眼部特写视频 + 绿色光晕营造&quot;生物科技&quot;氛围</td></tr><tr><td>Premium / Accessible</td><td><strong>Premium（深色暗调）</strong></td><td>近黑背景 + 高对比绿强调；大面积负空间</td></tr><tr><td>Product-led / Brand-led</td><td><strong>Product-led</strong></td><td>首屏即产品生成器，品牌叙事后置</td></tr><tr><td>Dense / Spacious</td><td><strong>Spacious</strong></td><td>section 间距 120px；标题字号 66-76px</td></tr><tr><td>Serious / Playful</td><td><strong>Serious + 科技未来感</strong></td><td>无插画/拟人化；装饰为抽象网格、光环、波形</td></tr><tr><td>Technical / Human</td><td><strong>Technical</strong></td><td>Geist Mono 标注遍布（编号、规格、角标）</td></tr><tr><td>Quiet / Expressive</td><td><strong>Quiet-Expressive</strong></td><td>大面积黑底安静；绿色强调点 + 装饰光效表达品牌</td></tr></tbody></table></div>
+<pre class="code"><code>Design Language =
+Deep-Tech Mono-Labeled（等宽标注语言）
++ Neon-Accent on Void（黑底单强调色）
++ Cinematic Media（影视级视频样片）
++ Generative Product Core（生成器即主界面）</code></pre>
+<p><strong>Evidence:</strong> PAGE-001（SCR-001 首屏生成面板 + 视频背景；SCR-004 工作流 Mono 编号；SCR-009 FAQ 直角列表）</p>
+<p><strong>Confidence:</strong> High（单页采样，标注为 Potential Product-specific Exception 边界内）</p>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 — 组件与 Token 聚类</h1>
+<h2 id="2-1-component-inventory-组件清单-id-系统">2.1 Component Inventory（组件清单 + ID 系统）</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>名称</th><th>分类</th><th>子类</th><th>频率</th><th>页覆盖率</th><th>置信度</th></tr></thead><tbody><tr><td>NAV-001</td><td>Site Header</td><td>Navigation</td><td>Header/Sticky</td><td>1（全页固定）</td><td>100%</td><td>High</td></tr><tr><td>NAV-002</td><td>Language Selector</td><td>Navigation</td><td>Dropdown</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>NAV-003</td><td>Header CTA（PixPix/PixTV/登录）</td><td>Action</td><td>Button-Ghost</td><td>3</td><td>100%</td><td>High</td></tr><tr><td>HERO-001</td><td>Hero Section</td><td>Content</td><td>Hero</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>INPUT-001</td><td>Prompt Textarea</td><td>Input</td><td>Textarea</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>INPUT-002</td><td>Upload Reference</td><td>Input</td><td>File+List</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>INPUT-003</td><td>Format Picker</td><td>Input</td><td>Dropdown-Panel</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>BTN-001</td><td>Generate Button</td><td>Action</td><td>Button-Primary</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>STAT-001</td><td>Hero Stats（2K/4-15s/Stereo）</td><td>Data Display</td><td>Statistics</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>CARD-001</td><td>Model Copy Card（浮层卡）</td><td>Data Display</td><td>Card</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>CARD-002</td><td>Workflow Card</td><td>Data Display</td><td>Card</td><td>3</td><td>100%</td><td>High</td></tr><tr><td>CARD-003</td><td>Feature Card</td><td>Data Display</td><td>Card</td><td>4</td><td>100%</td><td>High</td></tr><tr><td>MEDIA-001</td><td>Media Scene（视频容器）</td><td>Media</td><td>Video/Image Stage</td><td>7</td><td>100%</td><td>High</td></tr><tr><td>VIS-001</td><td>Visual Scene（装饰场景）</td><td>Content</td><td>Illustration-Decorative</td><td>5</td><td>100%</td><td>High</td></tr><tr><td>CTA-001</td><td>Final CTA</td><td>Content</td><td>Call-to-Action</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>FAQ-001</td><td>FAQ Accordion</td><td>Content</td><td>Accordion</td><td>4 items</td><td>100%</td><td>High</td></tr><tr><td>FOOTER-001</td><td>Footer</td><td>Navigation</td><td>Footer</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>DIALOG-001</td><td>Login Dialog</td><td>Feedback</td><td>Modal</td><td>1</td><td>触发时</td><td>High</td></tr><tr><td>ALERT-001</td><td>Form Error</td><td>Feedback</td><td>Inline Error</td><td>1</td><td>触发时</td><td>High</td></tr><tr><td>MENU-001</td><td>Format Panel（浮层面板）</td><td>Input</td><td>Popover</td><td>1</td><td>100%</td><td>High</td></tr><tr><td>MENU-002</td><td>Language Menu</td><td>Navigation</td><td>Popover</td><td>1</td><td>100%</td><td>High</td></tr></tbody></table></div>
+<blockquote><p><strong>Observed Count</strong>：HTML 源码实测 13 个 <code class="ic">&lt;button&gt;</code>、6 个 <code class="ic">&lt;details&gt;/&lt;summary&gt;</code>、17 个 <code class="ic">&lt;svg&gt;</code>、7 个 <code class="ic">&lt;section&gt;</code>、1 个 <code class="ic">&lt;form&gt;</code>、1 个 <code class="ic">&lt;textarea&gt;</code>。</p></blockquote>
+<h2 id="2-2-组件解剖-component-anatomy">2.2 组件解剖（Component Anatomy）</h2>
+<h3 id="btn-001-generate-button">BTN-001 Generate Button</h3>
+<pre class="code"><code>Generate Button
+└─ Container (inline-flex, gap 8px)
+   ├─ Leading Slot
+   │  └─ Spinner (SVG, 仅 loading 时)
+   ├─ Content
+   │  └─ Label (12px, w760, #041109)
+   └─ Trailing Slot
+      └─ (无)</code></pre>
+<div class="twrap"><table><thead><tr><th>Node</th><th>Type</th><th>Required</th><th>Repeatable</th><th>宽/高</th><th>对齐</th></tr></thead><tbody><tr><td>Container</td><td>Flex</td><td>✓</td><td>–</td><td>Hug</td><td>center</td></tr><tr><td>Spinner</td><td>Icon</td><td>✗</td><td>–</td><td>–</td><td>leading</td></tr><tr><td>Label</td><td>Text</td><td>✓</td><td>–</td><td>Hug</td><td>center</td></tr></tbody></table></div>
+<h3 id="input-001-prompt-textarea">INPUT-001 Prompt Textarea</h3>
+<pre class="code"><code>Prompt Shell
+├─ Topline（9px Mono：合规提示 / 状态）
+├─ Textarea（84px 高，resize:none）
+└─ Actions
+   ├─ Upload 组（上传按钮 + 预览列表）
+   ├─ Ratio Pill（比例文字，≤520px 隐藏）
+   └─ Format Picker + Generate Button</code></pre>
+<div class="twrap"><table><thead><tr><th>Node</th><th>Type</th><th>Required</th><th>Repeatable</th></tr></thead><tbody><tr><td>Shell</td><td>Container</td><td>✓</td><td>–</td></tr><tr><td>Topline</td><td>Text</td><td>✓</td><td>–</td></tr><tr><td>Textarea</td><td>Text</td><td>✓</td><td>–</td></tr><tr><td>Actions</td><td>Container</td><td>✓</td><td>–</td></tr><tr><td>Upload</td><td>Composite</td><td>✓</td><td>–</td></tr><tr><td>Preview</td><td>Composite</td><td>✗</td><td>最多 3</td></tr></tbody></table></div>
+<h3 id="card-002-workflow-card">CARD-002 Workflow Card</h3>
+<pre class="code"><code>Workflow Card
+├─ Step-Num（10px Mono 编号 &quot;01&quot;）
+├─ Media Scene / Visual Scene（220px 高）
+└─ Body
+   ├─ H3（18px）
+   └─ P（12px, muted, lh 1.7）</code></pre>
+<h3 id="faq-001-accordion">FAQ-001 Accordion</h3>
+<pre class="code"><code>FAQ Item
+├─ Summary（14px，justify-between）
+│  ├─ Question
+│  └─ Chevron SVG（open 时 rotate 180deg）
+└─ Panel P（13px, muted, max-width 670px）</code></pre>
+<h3 id="dialog-001-login-dialog">DIALOG-001 Login Dialog</h3>
+<pre class="code"><code>Dialog
+├─ Backdrop（#000000c7, fixed inset 0）
+└─ Popup（460px, padding 30px, border accent 45%）
+   ├─ Icon（44px 绿块）
+   ├─ H2（24px）
+   ├─ P（13px #98a39d）
+   ├─ Fields（邮箱/密码 + Cloudflare）
+   └─ Actions
+      ├─ Secondary（描边）
+      └─ Primary（accent 底）</code></pre>
+<h2 id="2-3-token-candidate-聚类-token-candidates">2.3 Token Candidate 聚类（Token Candidates）</h2>
+<blockquote><p>规则：Raw → Cluster → Recommended，附频率、聚类理由、置信度。</p></blockquote>
+<h3 id="2-3-1-颜色-token-聚类">2.3.1 颜色 Token 聚类</h3>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th>Raw Values</th><th>Recommended</th><th>理由</th><th>Confidence</th></tr></thead><tbody><tr><td>color/bg/base</td><td><code class="ic">#050706</code></td><td><strong>#050706</strong></td><td>全站唯一背景</td><td>High</td></tr><tr><td>color/bg/surface</td><td><code class="ic">#0b0f0d</code> <code class="ic">#090d0b</code> <code class="ic">#0b0d0c</code></td><td><strong>#0b0f0d</strong></td><td>主卡片表面，偏差&lt;1%</td><td>High</td></tr><tr><td>color/bg/surface-2</td><td><code class="ic">#101612</code> <code class="ic">#0e1410</code></td><td><strong>#101612</strong></td><td>控件表面</td><td>High</td></tr><tr><td>color/bg/selected</td><td><code class="ic">#121c16</code> <code class="ic">#18221c</code>(hover)</td><td><strong>#121c16</strong></td><td>选中/悬停背景</td><td>Medium</td></tr><tr><td>color/text/primary</td><td><code class="ic">#f3f8f5</code></td><td><strong>#f3f8f5</strong></td><td>主文字</td><td>High</td></tr><tr><td>color/text/secondary</td><td><code class="ic">#8d9891</code> <code class="ic">#8f9993</code> <code class="ic">#98a39d</code> <code class="ic">#a1aaa5</code></td><td><strong>#8d9891</strong></td><td>次级文字统一</td><td>Medium</td></tr><tr><td>color/text/tertiary</td><td><code class="ic">#68716c</code> <code class="ic">#69736d</code> <code class="ic">#737d77</code> <code class="ic">#77827b</code> <code class="ic">#59615d</code></td><td><strong>#69736d</strong></td><td>辅助/占位/页脚</td><td>Medium</td></tr><tr><td>color/text/inverse</td><td><code class="ic">#041109</code></td><td><strong>#041109</strong></td><td>accent 底上的文字</td><td>High</td></tr><tr><td>color/text/error</td><td><code class="ic">#ff9c90</code></td><td><strong>#ff9c90</strong></td><td>错误提示</td><td>High</td></tr><tr><td>color/border/default</td><td><code class="ic">#ffffff1a</code></td><td><strong>#ffffff1a</strong></td><td>全局描边</td><td>High</td></tr><tr><td>color/border/strong</td><td><code class="ic">#ffffff21</code>–<code class="ic">#ffffff2e</code></td><td><strong>#ffffff29</strong></td><td>浮层/强调边框</td><td>Medium</td></tr><tr><td>color/border/accent</td><td><code class="ic">#69fba7</code> 33–65%</td><td><strong>#69fba766</strong></td><td>hover/选中描边</td><td>High</td></tr><tr><td>color/accent</td><td><code class="ic">#69fba7</code></td><td><strong>#69fba7</strong></td><td>单一品牌强调色</td><td>High</td></tr><tr><td>color/accent/deep</td><td><code class="ic">#1ecb6b</code></td><td><strong>#1ecb6b</strong></td><td>深强调（未启用）</td><td>Medium</td></tr><tr><td>color/overlay</td><td><code class="ic">#000000c7</code></td><td><strong>#000000c7</strong></td><td>弹窗遮罩</td><td>High</td></tr></tbody></table></div>
+<h3 id="2-3-2-字号-token-聚类">2.3.2 字号 Token 聚类</h3>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th>Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>text/display</td><td><code class="ic">clamp(40-42px,6vw,72-76px)</code></td><td><strong>Display = clamp(40px, 6vw, 72px)</strong>（统一大标题）</td><td>High</td></tr><tr><td>text/h2</td><td><code class="ic">clamp(36px,5vw,66px)</code></td><td><strong>H2 = clamp(36px, 5vw, 66px)</strong></td><td>High</td></tr><tr><td>text/h3</td><td><code class="ic">28px</code>（卡片） / <code class="ic">24px</code>（弹窗）</td><td><strong>H3 = 24px</strong>（弹窗） / <strong>CardTitle = 19px</strong></td><td>Medium</td></tr><tr><td>text/title</td><td><code class="ic">19px</code> <code class="ic">18px</code></td><td><strong>CardTitle = 19px</strong></td><td>Medium</td></tr><tr><td>text/body</td><td><code class="ic">13px</code> <code class="ic">14px</code></td><td><strong>Body = 14px</strong> / <strong>BodySmall = 13px</strong></td><td>Medium</td></tr><tr><td>text/caption</td><td><code class="ic">12px</code></td><td><strong>Caption = 12px</strong></td><td>High</td></tr><tr><td>text/label-mono</td><td><code class="ic">10px</code> <code class="ic">11px</code></td><td><strong>Label = 10px Mono</strong></td><td>High</td></tr><tr><td>text/meta</td><td><code class="ic">8px</code> <code class="ic">9px</code></td><td><strong>Meta = 8px Mono</strong>（角标）/ <strong>Note = 9px Mono</strong></td><td>Medium</td></tr></tbody></table></div>
+<h3 id="2-3-3-间距-token-聚类">2.3.3 间距 Token 聚类</h3>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th>Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>space/2</td><td><code class="ic">2</code> <code class="ic">3</code></td><td>2px</td><td>Medium</td></tr><tr><td>space/1</td><td><code class="ic">5</code> <code class="ic">6</code> <code class="ic">7</code></td><td>6px</td><td>Medium</td></tr><tr><td>space/2</td><td><code class="ic">8</code> <code class="ic">9</code> <code class="ic">10</code></td><td>8px</td><td>High</td></tr><tr><td>space/3</td><td><code class="ic">11</code> <code class="ic">12</code> <code class="ic">13</code> <code class="ic">14</code></td><td>12px</td><td>Medium</td></tr><tr><td>space/4</td><td><code class="ic">16</code> <code class="ic">18</code> <code class="ic">20</code></td><td>16px</td><td>High</td></tr><tr><td>space/5</td><td><code class="ic">22</code> <code class="ic">24</code> <code class="ic">28</code> <code class="ic">30</code></td><td>24px</td><td>Medium</td></tr><tr><td>space/6</td><td><code class="ic">32</code> <code class="ic">34</code></td><td>32px</td><td>Medium</td></tr><tr><td>space/8</td><td><code class="ic">54</code> <code class="ic">80</code></td><td>48px / 80px(section-gap 专用)</td><td>Medium</td></tr></tbody></table></div>
+<blockquote><p>治理建议：<strong>主基准 4/8pt 体系</strong>（2/4/6/8/12/16/24/32/48/64），原站的 10/14/18/22/30/34/54 视为非标值，收敛到 8pt 系（见阶段 3 债务表）。</p></blockquote>
+<h3 id="2-3-4-圆角-token-聚类">2.3.4 圆角 Token 聚类</h3>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th>Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>radius/none</td><td><code class="ic">0</code></td><td><strong>0px</strong>（按钮/卡片/输入/面板）</td><td>High</td></tr><tr><td>radius/media</td><td><code class="ic">14px</code></td><td><strong>14px</strong>（媒体容器）</td><td>Medium</td></tr><tr><td>radius/circle</td><td><code class="ic">50%</code> / <code class="ic">999px</code></td><td><strong>50%</strong>（播放/关闭钮、装饰）</td><td>High</td></tr></tbody></table></div>
+<h3 id="2-3-5-阴影-token-聚类">2.3.5 阴影 Token 聚类</h3>
+<div class="twrap"><table><thead><tr><th>Cluster</th><th>Recommended</th><th>对应原始值</th></tr></thead><tbody><tr><td>elevation/overlay</td><td><code class="ic">0 24px 90px rgba(0,0,0,.70)</code></td><td>dialog</td></tr><tr><td>elevation/panel</td><td><code class="ic">0 24px 70px rgba(0,0,0,.65)</code></td><td>format panel</td></tr><tr><td>elevation/menu</td><td><code class="ic">0 18px 50px rgba(0,0,0,.58)</code></td><td>language menu</td></tr><tr><td>elevation/shell</td><td><code class="ic">0 28px 80px rgba(0,0,0,.45)</code></td><td>prompt shell</td></tr><tr><td>glow/accent</td><td><code class="ic">0 0 80px rgba(105,251,167,.28)</code></td><td>装饰核心</td></tr></tbody></table></div>
+<h2 id="2-4-variant-size-state-property-变体-尺寸-状态-属性">2.4 Variant / Size / State / Property（变体、尺寸、状态、属性）</h2>
+<h3 id="2-4-1-按钮体系-observed">2.4.1 按钮体系（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>维度</th><th>值</th></tr></thead><tbody><tr><td>Variant</td><td><strong>Primary</strong>（accent 底 #69fba7、深色字 #041109）、<strong>Ghost/Outline</strong>（透明底 + 1px 白描边）、<strong>Text-link</strong>（导航/上传，无框）、<strong>Danger</strong>：未出现</td></tr><tr><td>Size</td><td>仅一种尺寸（≈38px 高，padding 11px 16px）；无 S/M/L 体系</td></tr><tr><td>State</td><td>Default / Hover（opacity .9 + 上移 1px）/ Focused（2px accent outline +3px offset）/ Disabled（opacity .78 + cursor wait）/ Loading（spinner 替换内容）</td></tr><tr><td>Property</td><td>LeadingIcon（生成按钮 loading spinner）；TrailingIcon（header CTA 箭头）；FullWidth（弹窗按钮 ≤520px 时 100%）</td></tr></tbody></table></div>
+<h3 id="2-4-2-输入体系-observed">2.4.2 输入体系（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>维度</th><th>值</th></tr></thead><tbody><tr><td>Variant</td><td>Textarea（prompt）、File Upload（参考图）、Dropdown（格式）、Select（语言）</td></tr><tr><td>Size</td><td>textarea 84px 高；upload 按钮 ~30px；format trigger 38px；language trigger 36px</td></tr><tr><td>State</td><td>Default / Hover（文字变白）/ Focused（2px accent outline）/ Disabled（upload 0/3 满时 #5c6560）/ Error（form-error #ff9c90）/ Selected（accent 色 + 深底）</td></tr></tbody></table></div>
+<h3 id="2-4-3-卡片体系-observed">2.4.3 卡片体系（Observed）</h3>
+<div class="twrap"><table><thead><tr><th>维度</th><th>值</th></tr></thead><tbody><tr><td>Variant</td><td>Model 浮层卡（blur 8px 背景）、Workflow 卡（3 列网格单元）、Feature 卡（2×2 网格单元）</td></tr><tr><td>结构差异</td><td>Model 卡：绝对定位浮层；Workflow/Feature：静态网格卡</td></tr></tbody></table></div>
+<h2 id="2-5-状态矩阵-state-matrix">2.5 状态矩阵（State Matrix）</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody><tr><td>Generate Button</td><td>accent 底</td><td>opacity .9, -1px</td><td>Not Observed</td><td>2px outline</td><td>–</td><td>opacity .78</td><td>spinner</td><td>–</td></tr><tr><td>Upload Button</td><td>灰字</td><td>白字</td><td>Not Observed</td><td>2px outline</td><td>–</td><td>#5c6560</td><td>–</td><td>–</td></tr><tr><td>Format Option</td><td>深底白边</td><td>白字+accent 边</td><td>Not Observed</td><td>2px outline</td><td>accent 字+深绿底</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Language Trigger</td><td>深底</td><td>accent 边</td><td>Not Observed</td><td>2px outline</td><td>accent 字</td><td>–</td><td>–</td><td>–</td></tr><tr><td>FAQ Summary</td><td>白字</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td><td>open: 图标 180°</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Dialog Buttons</td><td>描边/accent</td><td>Not Observed</td><td>Not Observed</td><td>2px outline</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Nav Link</td><td>灰绿</td><td>白字</td><td>Not Observed</td><td>Not Observed</td><td>无高亮（单页）</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Textarea</td><td>透明底</td><td>Not Observed</td><td>Not Observed</td><td>无 outline（内联）</td><td>–</td><td>–</td><td>–</td><td>错误下方提示</td></tr></tbody></table></div>
+<blockquote><p>大量 Pressed/部分 Hover 状态未在 CSS 中定义（Not Observed），治理时需补齐（见阶段 3）。</p></blockquote>
+<h2 id="2-6-状态转换-state-transition-observed-via-css">2.6 状态转换（State Transition，Observed via CSS）</h2>
+<pre class="code"><code>Generate Button
+Default → (Pointer Enter) Hover(opacity .9, translateY -1px)
+       → (Pointer Down) Pressed(未定义, Not Observed)
+       → (Focus via keyboard) Focused(outline 2px accent, offset 3px)
+       → (Disabled) opacity .78, cursor wait
+
+FAQ Item
+Closed → (Click summary) Open(chevron rotate 180deg, panel 展开)
+
+Dialog
+Closed → (Open) fade in 150ms + scale(.98)→1
+      → (Close) fade out 150ms</code></pre>
+<h2 id="2-7-依赖图-dependency-graph">2.7 依赖图（Dependency Graph）</h2>
+<pre class="code"><code>Hero Prompt Shell
+├─ Textarea (INPUT-001)
+├─ Upload (INPUT-002) → Preview Item
+├─ Format Picker (INPUT-003) → Format Panel (MENU-001)
+├─ Generate Button (BTN-001) → Spinner
+└─ Stats (STAT-001)
+
+Model Stage
+├─ Media Scene (MEDIA-001)
+├─ Visual Scene (VIS-001) → Scene Core / Ring / Noise
+└─ Model Copy Card (CARD-001)
+
+Capabilities
+└─ Feature Card (CARD-003) → Media Scene
+
+Dialog (DIALOG-001)
+├─ Backdrop → Overlay
+├─ Icon → Surface
+└─ Actions → Button Primary/Secondary
+
+Header (NAV-001)
+├─ Brand Mark（3 竖条 SVG 装饰）
+├─ Nav Links
+├─ Header CTA (NAV-003)
+└─ Language Selector (NAV-002) → Menu (MENU-002)</code></pre>
+<h2 id="2-8-布局约束-layout-constraints-核心组件">2.8 布局约束（Layout Constraints，核心组件）</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>宽度</th><th>高度</th><th>弹性</th><th>对齐/分布</th></tr></thead><tbody><tr><td>Header</td><td>Fill (100%)</td><td>Fixed 68px</td><td>固定</td><td>grid 1fr auto 1fr</td></tr><tr><td>Prompt Shell</td><td>Fixed <code class="ic">min(700px, 100vw-32px)</code></td><td>Hug</td><td>固定宽</td><td>居中</td></tr><tr><td>Generate Button</td><td>Hug</td><td>Hug</td><td>不可缩放</td><td>inline-flex center</td></tr><tr><td>Format Panel</td><td>Fixed 510px（≤520px 全宽贴底）</td><td>Hug, max scroll</td><td>固定宽</td><td>absolute right</td></tr><tr><td>Model Copy Card</td><td>Fixed 330px（≤800px 全宽 330px 高）</td><td>Fixed 浮层</td><td>–</td><td>absolute left 28px</td></tr><tr><td>Workflow Grid</td><td>Fill</td><td>–</td><td>3 列 → 1 列</td><td>1fr ×3</td></tr><tr><td>Feature Grid</td><td>Fill</td><td>–</td><td>2 列 → 1 列</td><td>1fr ×2</td></tr><tr><td>FAQ List</td><td>Fixed <code class="ic">min(800px,100%)</code></td><td>Hug</td><td>居中</td><td>单列</td></tr><tr><td>Dialog</td><td>Fixed <code class="ic">min(460px,100vw-32px)</code></td><td>Hug</td><td>–</td><td>居中 fixed</td></tr><tr><td>Footer</td><td>Fill</td><td>Min 220px</td><td>1fr auto → 1 列</td><td>两端分布</td></tr></tbody></table></div>
+<h2 id="2-9-内容约束-content-constraints">2.9 内容约束（Content Constraints）</h2>
+<div class="twrap"><table><thead><tr><th>元素</th><th>约束（Observed）</th></tr></thead><tbody><tr><td>Prompt</td><td>单条自然语言句；示例含主体+动作+镜头+氛围；textarea 84px 可多行</td></tr><tr><td>参考图</td><td>最多 3 张（JPG/PNG/WEBP），可单独移除；预览 34×34px 缩略 + 文件名截断（max-width 180px ellipsis）</td></tr><tr><td>标题</td><td><code class="ic">text-wrap: balance</code>，单行多行均可；Hero 最大 ~76px</td></tr><tr><td>规格标注</td><td>&quot;2K&quot; / &quot;4–15s&quot; / &quot;Stereo&quot; 固定格式，9-10px Mono</td></tr><tr><td>FAQ 答案</td><td>max-width 670px，13px，lh 1.75</td></tr><tr><td>合规提示</td><td>固定文案「禁止生成或者上传色情内容，一旦发现立即封号并记录所有信息」置顶于生成面板</td></tr><tr><td>数字/规格</td><td>统一 2K、4–15s、0/3 张、99.2% 等硬编码标注（Mono 字体）</td></tr></tbody></table></div>
+<h2 id="2-10-图标系统-icon-system">2.10 图标系统（Icon System）</h2>
+<div class="twrap"><table><thead><tr><th>属性</th><th>值（Observed）</th></tr></thead><tbody><tr><td>类型</td><td>Stroke SVG 内联（17 个 svg）</td></tr><tr><td>尺寸</td><td>弹窗图标 44×44（容器）、播放 66/82、关闭 34；常规图标 ~12-16px</td></tr><tr><td>色彩</td><td>继承 currentColor；默认灰绿 #717b75，强调处 accent</td></tr><tr><td>用途分类</td><td>导航（chevron）、操作（箭头→、关闭×、上传）、装饰（品牌 mark 3 竖条、场景波形）</td></tr><tr><td>特征</td><td>无独立图标库声明；全部手写内联 SVG</td></tr></tbody></table></div>
+<h2 id="2-11-图像与媒体语言-image-media-language">2.11 图像与媒体语言（Image/Media Language）</h2>
+<div class="twrap"><table><thead><tr><th>属性</th><th>值（Observed）</th></tr></thead><tbody><tr><td>Hero 背景</td><td>爬行动物眼部特写视频，<code class="ic">object-fit:cover</code>，opacity .84，叠 72px 网格 + 底部渐变遮罩</td></tr><tr><td>样片</td><td>官方 2K 视频，媒体容器 <code class="ic">min-height 270px</code>（feature 300px），底部渐变遮罩（64% 处起）</td></tr><tr><td>装饰场景</td><td>CSS 纯绘（radial-gradient 球体 + 网格透视 + SVG 噪点 + 光环），无位图</td></tr><tr><td>角标</td><td>8px Mono 白 72%，两端分布（如 &quot;OFFICIAL H3 OUTPUT / 2K&quot;）</td></tr><tr><td>遮罩</td><td>媒体底部 <code class="ic">linear-gradient(transparent 64%, rgba(0,0,0,.34))</code></td></tr><tr><td>Image Language</td><td><strong>影视级深色视频美学 + 低饱和生物微距 + 绿光点缀 + 等宽标注</strong></td></tr></tbody></table></div>
+<h2 id="2-12-本地化-localization-observed">2.12 本地化（Localization，Observed）</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>语言</td><td>语言菜单含 11 种：English、Deutsch、Español、Français、Português、日本語、한국어、Bahasa Indonesia、Bahasa Melayu、简体中文（当前选中）、繁體中文</td></tr><tr><td>当前语言</td><td>简体中文（页面中文文案实测）</td></tr><tr><td>RTL</td><td>无 RTL 样式声明（Observed）</td></tr><tr><td>文本长度</td><td>FAQ summary 等长文案无长度防护；英文切换时 Header CTA 等按钮宽度为 hug，存在溢出风险（Inferred）</td></tr><tr><td>Localization Risk</td><td><strong>Medium</strong>：hug 宽度按钮 + 无 wrap 规则，长语言（德文）可能撑破 Header grid 1fr auto 1fr</td></tr></tbody></table></div></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-034.html">‹ LibTV Design System</a>
+    <a class="pn-a pn-r" href="sites/X-036.html">Seedance AI ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-035","title":"MiniMax H3","palette":["#69fba7","#1ecb6b","#ff9c90","#dbffea","#c9ffe0","#7cffb2"],"fonts":["Inter","Noto Sans","Arial"],"radii":["14px"],"spaces":["32px","20px","120px","68px","54px","2px","6px","8px","12px","16px"],"dark":true,"canvas":"#050706","ink":"#f3f8f5"};
+window.DSA_MD="# MiniMax H3 网站设计系统逆向提取文档\n\n> 基于《网站设计系统逆向提取总控指令 V2.0》对 `https://www.minimax.free/?ref=www.faxianai.com` 进行系统性逆向工程。\n> 提取方式：真实页面采样（浏览器渲染截图）+ HTML 源码 + CSS 样式表实测，非目测估计。\n> 用途：网站复刻 / 新页面扩展 / Figma 建库 / 组件生成 / 设计审查 / 前端开发。\n\n---\n\n## 0. 项目概览\n\n| Field | Value |\n|---|---|\n| 网站名称 | MiniMax H3（第三方推广落地页，域名 `www.minimax.free`） |\n| 网站 URL | https://www.minimax.free/?ref=www.faxianai.com |\n| 页面性质 | **单页营销落地页（One-page Landing）**：Hero 生成器 + 产品介绍 + FAQ + Footer |\n| 技术栈 | Next.js（App Router，SSR）+ 内联 CSS Modules + 原生 `<details>/<summary>`、SVG 图标 |\n| 研究范围 | 全页 8 个区块 + 3 个交互浮层（语言菜单 / 格式面板 / 登录弹窗） |\n| 研究设备 | Desktop（1280×960 实测）；Tablet/Mobile 依据 CSS 断点规则（@media ≤800px / ≤520px）推导 |\n| 采样日期 | 2026-10-02 |\n| 主题 | Dark（`<meta name=\"color-scheme\" content=\"dark\">`，theme-color `#050706`） |\n\n> **站点性质声明（Observed）**：该域名并非 MiniMax 官方域（官方为 minimax.io / platform.minimax.io），页面标题为「MiniMax H3 最新官网入口」，页头含「PixPix 生成同款」「PixTV 生成同款」推广按钮与「登录/注册」入口，FAQ 中出现 PixPix 限时优惠表述。设计系统提取以页面实际呈现为准，不涉及品牌归属判断。\n\n### 0.1 证据分类约定\n\n| 标记 | 含义 | 本报告中来源 |\n|---|---|---|\n| **Observed** | 页面/DOM/CSS 直接读取 | minimax.css 实测值、HTML 结构、浏览器截图 |\n| **Inferred** | 由重复规律推导 | 跨区块一致的样式归纳、CSS 规则推导 |\n| **Recommended** | 治理后建议采用的规范 | 本报告 Token 化后的推荐值 |\n| **Unknown** | 证据不足 | 明确标注，不补造 |\n\n### 0.2 采样页面清单（Page Inventory）\n\n| Field | Value |\n|---|---|\n| Page ID | PAGE-001 |\n| Page Name | MiniMax H3 落地页（全页） |\n| URL | https://www.minimax.free/?ref=www.faxianai.com |\n| Route | `/`（锚点：#top / #create / #model / #workflow / #capabilities / #faq） |\n| Page Type | Landing / Marketing |\n| Product Area | AI 视频生成（文生视频、图生视频） |\n| Device | Desktop（实测 1280×960） |\n| Viewport | 1280×960（首屏） |\n| Theme | Dark |\n| Screenshot ID | SCR-001（首屏 Hero） |\n| Sample Date | 2026-10-02 |\n\n页面内部区块（同页锚点导航，均按独立区域采样）：\n\n| 区块 ID | 区块名 | 锚点 | 证据 |\n|---|---|---|---|\n| SEC-01 | Header（固定导航） | – | SCR-001/SCR-002 |\n| SEC-02 | Hero（视频背景 + 生成面板） | #top / #create | SCR-001、SCR-002、SCR-008 |\n| SEC-03 | The Model（模型介绍 + 装饰场景） | #model | SCR-003 |\n| SEC-04 | Workflow（三种生成方式） | #workflow | SCR-004 |\n| SEC-05 | Capabilities（四大能力） | #capabilities | SCR-005、SCR-006 |\n| SEC-06 | Showreel（样片区） | – | SCR-006、SCR-007 |\n| SEC-07 | Final CTA（底部行动号召） | – | SCR-008 |\n| SEC-08 | FAQ（常见问题折叠） | #faq | SCR-009 |\n| SEC-09 | Footer（页脚） | – | SCR-009 |\n\n交互浮层采样：\n\n| 浮层 | 状态 | 证据 |\n|---|---|---|\n| Language Menu（语言菜单） | 展开 | SCR-LANG（11 种语言，简体中文选中） |\n| Format Panel（比例/时长/分辨率面板） | 展开 | SCR-FMT（7 种比例，16:9 选中；时长 5s/10s/15s；2K） |\n| Login Dialog（登录弹窗） | 展开 | SCR-DLG（邮箱 + 密码 + Cloudflare 验证 + 登录按钮） |\n\n> **Note**：站点为单页结构，无独立列表页/详情页/搜索页/Dashboard/Settings 等页面类型；这些页面类型在本报告中标记为 `Not Applicable (单页营销站)`，不作为组件来源。\n\n---\n\n# 阶段 1 — 采样 + Raw Data\n\n> 本阶段只记录，不治理。所有数值来自 `minimax.css`（31577 字节，全量读取）与 HTML 源码实测；截图用于视觉证据交叉验证。\n\n## 1.1 站点结构与路由（Observed）\n\n```\n/ (单页)\n├── Header (fixed, z-40, blur(14px))\n├── Hero ── 视频背景 + 网格叠加 + Prompt Shell（生成面板）\n│   ├── Prompt Textarea\n│   ├── Upload Reference (0/3张)\n│   ├── Format Picker（16:9 · 2K · 5s）\n│   └── Generate Button（免费生成）\n├── Section 01 / THE MODEL（模型舞台 + 装饰场景）\n├── Section 02 / WORKFLOW（3 卡片网格）\n├── Section 03 / CAPABILITIES（2×2 特性卡片）\n├── Section 04 / H3 SHOWREEL（大画幅样片）\n├── Final CTA（径向绿光 + 行动按钮）\n├── Section 05 / FAQ（4 条 details 折叠）\n└── Footer\n外部链接：/blog（同站）、platform.minimax.io/docs、minimax.io/blog\n```\n\n- 导航为锚点跳转：#top / #create / #model / #workflow / #capabilities / #faq（Observed）\n- `html { scroll-behavior: smooth }`（Observed）\n\n## 1.2 Raw Color Values（原始颜色数据库）\n\n来源：`minimax.css` 逐条提取（Observed）。频率 = 该色值在 CSS 中出现的次数。\n\n### 1.2.1 根变量（:root 声明的 Token，Observed）\n\n| CSS 变量 | 值 | 语义（Observed 用途） |\n|---|---|---|\n| `--bg` | `#050706` | 页面背景（近黑，带微绿） |\n| `--panel` | `#0b0f0d` | 卡片/面板表面 1 |\n| `--panel-2` | `#101612` | 控件表面 2（下拉触发器） |\n| `--line` | `#ffffff1a`（白 10%） | 分隔线/描边默认 |\n| `--muted` | `#8d9891` | 次级正文（灰绿） |\n| `--accent` | `#69fba7` | 强调绿（薄荷绿） |\n| `--accent-deep` | `#1ecb6b` | 强调深绿 |\n| `--white` | `#f3f8f5` | 主文字（偏白绿） |\n\n### 1.2.2 正文其他颜色（Observed，按语义分组）\n\n**文字色（Text）**\n\n| 值 | 用途 | 频率 |\n|---|---|---|\n| `#f3f8f5` | 主文字 / hero h1 | 3 |\n| `#abb5af` | 导航链接 | 1 |\n| `#c2cbc6` | 语言控件默认 | 1 |\n| `#b9c3bd` | 格式下拉触发器 | 1 |\n| `#aab4ae` | 格式选项 | 1 |\n| `#aab3ae` | 上传按钮 | 1 |\n| `#8d9891` | 区块说明文字（muted） | 5 |\n| `#8f9993` / `#98a39d` / `#a1aaa5` / `#b5beb9` | 卡片正文（逐卡片微差） | 各 1 |\n| `#d8dfdb` | 语言菜单项 | 1 |\n| `#77827b` | 语言菜单小字 | 1 |\n| `#68716c` | 提示词顶栏左侧 | 1 |\n| `#59615d` | textarea 占位符 | 1 |\n| `#69736d` / `#737d77` | 页脚/统计标注 | 2 |\n| `#59625d` | 步骤编号 | 1 |\n| `#65706a` | 比例说明（ratio-pill） | 1 |\n| `#5c6560` | 禁用态上传按钮 | 1 |\n| `#717b75` | FAQ 图标 | 1 |\n| `#ff9c90` | 表单错误（珊瑚红） | 1 |\n| `#ffffffb8` / `#ffffffad` / `#ffffff6b` | 媒体角标（白 72%/68%/42%） | 3 |\n\n**反色/按钮文字（on-accent）**\n\n| 值 | 用途 |\n|---|---|\n| `#041109` | 生成按钮文字（on accent） |\n| `#06110a` | 播放按钮文字 |\n| `#061109` | 弹窗图标文字 |\n| `#031008` | ::selection 文字色 |\n\n**表面色（Surface）**\n\n| 值 | 用途 | 频率 |\n|---|---|---|\n| `#0b0f0d` | panel / 语言菜单 / 弹窗背景 | 3 |\n| `#101612` | 下拉触发器背景 | 1 |\n| `#0e1410` | 格式选项背景 | 1 |\n| `#121c16` | 选中项背景 | 2 |\n| `#18221c` | 语言菜单 hover 背景 | 1 |\n| `#263029` | prompt-visual 装饰条 | 1 |\n| `#0b100d` | 语言菜单/弹窗表面 | 2 |\n| `#090d0b` / `#070a08` / `#060806` / `#070b09` / `#080b09` / `#0b0d0c` | 区块背景（showcase/媒体场景等） | 6 |\n| `#050806db` | 模型浮层卡（黑 86%） | 1 |\n| `#070a08e6` | prompt-shell（黑 90%） | 1 |\n| `#080b09f5` | 语言触发器（黑 96%） | 1 |\n| `#050706db` | header（黑 86%） | 1 |\n| `#000000c7` | 弹窗遮罩（黑 78%） | 1 |\n\n**强调色系（Accent 家族，Observed）**\n\n| 值 | 用途 |\n|---|---|\n| `#69fba7` | 主强调（文字、按钮底、选中态） |\n| `#1ecb6b` | 深强调（未在页面直接使用，仅 token 保留） |\n| `#eafff2` / `#dbffea` / `#c9ffe0` / `#7cffb2` / `#78dda1` / `#58e894` / `#167c43` / `#214c34` / `#06361c` / `#04110a` / `#102a1b` / `#001e10` | 装饰场景渐变（球体/波形/核心） |\n| `#69fba759`…`#69fba7a6` | accent 边框透明度变体（35%–65%） |\n\n**边框/分隔（Border & Line）**\n\n| 值 | 用途 |\n|---|---|\n| `#ffffff1a`（10%） | 默认 line token |\n| `#ffffff12`（7%） | header 下边框 |\n| `#ffffff21`（13%） | 控件边框 |\n| `#ffffff1f`（12%） | 格式选项边框 |\n| `#ffffff29`（16%） | 浮层菜单边框 |\n| `#ffffff2e`（18%） | prompt-shell 边框 |\n| `#ffffff14`（8%） | hero 网格线 |\n| `#ffffff0a`（4%） | 装饰网格线 |\n\n**阴影色（Shadow）**\n\n| 值 | 用途 |\n|---|---|\n| `#00000073`（45%） | prompt-shell 大投影 |\n| `#000000a6`（65%） | 格式面板投影 |\n| `#00000094`（58%） | 语言菜单投影 |\n| `#000000b3`（70%） | 弹窗投影 |\n| `#0009`（60%） | h1 文字投影 |\n| `#69fba747`（28%） | 场景核心发光 |\n\n### 1.2.3 原始色值频率汇总（Top 用量）\n\n| 色值 | 出现次数 | 覆盖区块数 | 判定 |\n|---|---|---|---|\n| `#69fba7`（accent） | 34 | 全页 | **Common** |\n| `#ffffff1a`（line） | 9 | 全页 | Common |\n| `#050706`（bg） | 6 | 全页 | Common |\n| `#0b0f0d`（panel） | 5 | 卡片 | Common |\n| `#8d9891`（muted） | 5 | 说明文字 | Common |\n| `#101612` | 3 | 控件 | Occasional |\n| `#121c16` / `#0b100d` | 2-3 | 选中/浮层 | Occasional |\n| 其余装饰色 | 1 | 单点 | Rare/Outlier |\n\n## 1.3 Raw Typography Values（原始字体数据库）\n\n### 1.3.1 字体族（Observed）\n\n| 字体 | 类型 | 来源 |\n|---|---|---|\n| **Geist**（100–900 可变字重） | 正文字体（sans） | @font-face ×6 unicode-range 分包 + Fallback(Arial) |\n| **Geist Mono**（100–900 可变） | 等宽字体（标注/数字/微标签） | @font-face ×6 + Fallback |\n| 系统回退 | `system-ui, sans-serif…` | `--font-sans` |\n\n> 中文字符渲染：Geist 不含中文，实测中文由系统字体回退渲染（Observed：截图中文正常显示，CSS 无中文字体声明，标记为 **Inferred**：中文 fallback 依赖系统默认中文字体）。无 Noto Sans SC 等显式中文字体加载（Observed）。\n\n### 1.3.2 字号原始值（Observed，含上下文）\n\n| 字号 | 用途 | 字体 | 字重 | 行高 | 频率 |\n|---|---|---|---|---|---|\n| `clamp(42px,6vw,76px)` | Hero H1 | Geist | 默认(继承~650+) | 1 | 1 |\n| `clamp(36px,5vw,66px)` | Section H2 | Geist | – | 1.06 | 1 |\n| `clamp(40px,6vw,72px)` | Final CTA H2 | Geist | – | 1.04 | 1 |\n| `28px` | Model 卡片 H3 | Geist | – | – | 1 |\n| `24px` | Dialog H2 | Geist | – | – | 1 |\n| `19px` | Feature H3 | Geist | – | – | 1 |\n| `18px` | Workflow H3 | Geist | – | – | 1 |\n| `15px` | Hero 副文案上限 / Stats 数字 | Geist/Geist Mono | 500 | 1.7 / – | 2 |\n| `14px` | Split-heading 说明 / FAQ summary | Geist | – | – | 2 |\n| `13px` | Brand / Hero 副文案下限 / FAQ 正文 / Model 正文 / CTA 按钮 / Dialog 正文 | Geist | 780(brand) | 1.7–1.75 | 6 |\n| `12px` | Nav / 按钮 / 上传 / Feature 正文 / Workflow 正文 | Geist | 760(按钮) | 1.7 | 7 |\n| `11px` | Footer / 分辨率选项 / 错误提示 / 次级按钮 | Geist/Mono | – | – | 4 |\n| `10px` | Eyebrow/Kicker / 格式选项 / 步骤编号 / 统计标注 / 图例 | Geist Mono | 600 | 1 | 8 |\n| `9px` | 提示词顶栏 / 来源注释 / 页脚小字 | Geist Mono | – | – | 4 |\n| `8px` | 媒体角标 / 场景标注 / 上传预览小字 | Geist Mono | – | – | 4 |\n\n### 1.3.3 行高 / 字距 / 转换（Observed）\n\n| 属性 | 观察值 |\n|---|---|\n| 行高 | 1（标题）、1.04、1.06（大标题）、1.55（textarea）、1.6（来源）、1.7（正文）、1.75（卡片正文）、1.8（说明） |\n| 字距 | 无显式 letter-spacing 声明（Observed：全部为默认 0） |\n| 文本转换 | 无 text-transform；英文徽标用大写文本本身（如 \"2K\"、\"Stereo\"、\"OFFICIAL H3 OUTPUT\"） |\n| 文本对齐 | 标题左对齐；Hero 与 Final CTA 居中；媒体角标两端分布 |\n| 换行 | h1/h2 `text-wrap: balance`；段落 `text-wrap: pretty`（Observed） |\n\n## 1.4 Raw Spacing Values（原始间距数据库）\n\n### 1.4.1 页面级间距（Observed）\n\n| 位置 | 值 | 来源 |\n|---|---|---|\n| 内容容器宽 | `min(1180px, 100% - 40px)` | .section |\n| 工作流/页脚内容宽 | `max(20px, 50% - 590px)`（= 1180px 居中） | .workflow/footer |\n| Section 上下留白 | `120px`（≤800px 时 `84px`） | .section |\n| Hero 顶部留白 | `210px`（≤800px `180px`） | .hero |\n| Hero 底部 | `44px` | .hero |\n| Header 高度 | `68px`（≤800px `60px`） | .site-header |\n| Header 水平内边距 | `clamp(20px, 4vw, 72px)` | .site-header |\n| Final CTA 上下 | `120px` | .final-cta |\n| Footer 高 | `min-height 220px`，`padding 54px` | footer |\n\n### 1.4.2 组件级间距（Observed，全部出现值）\n\n| 值 | 用途 | 频率 |\n|---|---|---|\n| `2px` | brand-mark 间距 / language 菜单项内 gap | 2 |\n| `3px` | stats 列内 gap | 1 |\n| `4px` | – | 0（未出现） |\n| `5px` | 语言菜单 padding / ratio-grid gap | 2 |\n| `6px` | duration-grid gap | 1 |\n| `7px` | eyebrow gap / upload preview gap / prompt gap | 4 |\n| `8px` | prompt-actions gap / 生成按钮 gap / header-cta gap | 3 |\n| `9px` | brand 内 gap / model li gap / media label | 3 |\n| `10px` | prompt-actions gap / dialog-actions gap / result-visual gap / 步骤相关 | 4 |\n| `11px` | 格式面板控件 padding-x | 1 |\n| `12px` | feature-grid gap / resolution padding-x | 2 |\n| `13px` | model li gap / faq p 行高相关 | 2 |\n| `14px` | prompt-shell padding / format-panel padding / header-cta padding | 3 |\n| `16px` | textarea 顶部 padding / generate-button padding-x / 移动端 hero padding | 3 |\n| `18px` | hero h1 上距 / showreel meta 顶部 | 2 |\n| `20px` | model h3 上距 / 页脚链接 / 卡片内列表 padding-top | 3 |\n| `22px` | workflow article padding / feature-body padding / faq summary padding-y | 3 |\n| `24px` | dialog-icon 下距 | 1 |\n| `28px` | prompt-shell 上距 / hero-stats 上距 / model-card 左右 | 3 |\n| `30px` | 弹窗 padding / 步骤编号下距 / dialog 按钮 padding | 3 |\n| `32px` | Final CTA 标题下距 | 1 |\n| `34px` | model-copy-card padding / stats padding-x | 2 |\n| `54px` | footer padding / split-heading 下距(margin) | 2 |\n| `80px` | split-heading gap | 1 |\n\n### 1.4.3 间距频率判定\n\n| 值 | 次数 | 判定 |\n|---|---|---|\n| 7/8/9/10/12/14/16/22/28/30 | ≥3 | Common（8pt 系为主，混入 10/30 等半阶值） |\n| 2/3/5/6/11/13/18/20/24/32/34/54 | 1–2 | Occasional |\n| 4 | 0 | 未使用 |\n\n> **原始观察**：站点间距以 **8 的倍数为主轴（8/16/24/32/40/48/64）**，同时混入非 8pt 值（6/10/14/18/22/30/34/54），判定为「8pt 主导 + 自定义微调」混合系统（Inferred）。\n\n## 1.5 Raw Geometry / Radius / Border / Shadow（原始几何数据库）\n\n### 1.5.1 Radius 原始值（Observed）\n\n| 值 | 用途 | 频率 |\n|---|---|---|\n| `0`（直角） | 所有按钮 / 卡片 / 输入框 / 弹窗 / 面板 | 全站默认 |\n| `14px` | 生成结果图 / 登录 iframe 容器 | 2 |\n| `50%` | 播放按钮 / 弹窗关闭钮 / 场景核心 | 3 |\n| `999px` | 装饰光环（ambient ring） | 1 |\n| `46% 46% 42% 42%` | 面部场景椭圆 | 1 |\n\n> **关键发现（Observed）**：该站点几乎全面采用**直角（radius=0）**设计——按钮、卡片、输入框、下拉、弹窗全部直角；仅媒体缩略图 14px 圆角与圆形装饰/操作钮例外。\n\n### 1.5.2 Border 原始值（Observed）\n\n| 属性 | 值 |\n|---|---|\n| 宽度 | 全部 `1px` |\n| 默认色 | `var(--line)` = `rgba(255,255,255,0.10)` |\n| 标题/浮层 | `rgba(255,255,255,0.12–0.18)` |\n| 强调态 | `rgba(105,251,167,0.35–0.65)` |\n| Focus ring | `outline: 2px solid var(--accent)` + `outline-offset: 2–3px` |\n| 分隔线 | 1px 顶部/底部（workflow、faq、footer、prompt-actions） |\n\n### 1.5.3 Shadow / Elevation 原始值（Observed）\n\n| 层级 | 值 | 载体 |\n|---|---|---|\n| e0 | 无阴影，1px 描边 | 页面所有静态卡片 |\n| e1 | `0 18px 50px rgba(0,0,0,.58)` | 语言菜单 |\n| e2 | `0 24px 70px rgba(0,0,0,.65)` | 格式面板 |\n| e3 | `0 28px 80px rgba(0,0,0,.45)` | prompt-shell（生成面板） |\n| e4 | `0 24px 90px rgba(0,0,0,.70)` | 弹窗 |\n| glow | `0 0 80px rgba(105,251,167,.28)` | 装饰场景核心 |\n| text | `0 2px 26px rgba(0,0,0,.60)` | Hero H1 文字阴影 |\n\n### 1.5.4 控件尺寸原始值（Observed）\n\n| 控件 | 高度 | 宽度 |\n|---|---|---|\n| 语言触发器 | 36px | 190px（≥800px） |\n| 格式触发器 | min-height 38px | auto（hug） |\n| 分辨率选项 | 40px | 填充 |\n| 弹窗按钮 | min-height 42px | hug，padding 0 15px |\n| 弹窗图标 | 44px | 44px |\n| 格式选项 | min-height 46px | 网格单元格 |\n| 语言菜单项 | min-height 46px | 230px 菜单 |\n| 上传预览图 | 34×34px | – |\n| 生成按钮 | auto（padding 11px 16px ≈ 38px） | hug |\n| Header CTA | auto（padding 9px 14px ≈ 34px） | hug |\n| 播放按钮 | 66px（showreel 82px） | 66/82px |\n\n## 1.6 Raw Motion Values（原始动效数据库）\n\n| 属性 | 值 | 用途 |\n|---|---|---|\n| 默认时长 | `150ms`（--default-transition-duration） | 全站过渡 |\n| 默认缓动 | `cubic-bezier(.4, 0, .2, 1)`（ease-out 系） | 全站过渡 |\n| 按钮 hover | `opacity:.9` + `translateY(-1px)`，150ms | 生成按钮 |\n| FAQ 展开 | 图标 `rotate(180deg)`，150ms | details 折叠 |\n| 弹窗 | fade（opacity）+ `scale(.98)`，150ms | backdrop + popup |\n| 环境光点 | `drift` 5s ease-in-out infinite alternate（位移 -60px,80px + opacity .4） | hero 装饰 |\n| 音频波形 | `pulse` 2s ease-in-out infinite alternate（opacity .5） | 场景装饰 |\n| 滚动 | smooth（`scroll-behavior:smooth`） | 锚点导航 |\n| 减弱动效 | `prefers-reduced-motion: reduce` 全量降至 0.01ms | 可访问性 |\n\n## 1.7 Design Language DNA（设计语言定性）\n\n> 以下判断均有视觉证据（Observed）。\n\n| 维度 | 判定 | 证据 |\n|---|---|---|\n| Professional / Casual | **Professional（产品驱动）** | 生成面板为主要交互；营销文案技术化（\"Text, image, video and audio references\"） |\n| Rational / Emotional | **Rational + 轻微 Tech-Emotional** | 参数化标注（2K/4-15s/Stereo）；但 hero 使用爬行动物眼部特写视频 + 绿色光晕营造\"生物科技\"氛围 |\n| Premium / Accessible | **Premium（深色暗调）** | 近黑背景 + 高对比绿强调；大面积负空间 |\n| Product-led / Brand-led | **Product-led** | 首屏即产品生成器，品牌叙事后置 |\n| Dense / Spacious | **Spacious** | section 间距 120px；标题字号 66-76px |\n| Serious / Playful | **Serious + 科技未来感** | 无插画/拟人化；装饰为抽象网格、光环、波形 |\n| Technical / Human | **Technical** | Geist Mono 标注遍布（编号、规格、角标） |\n| Quiet / Expressive | **Quiet-Expressive** | 大面积黑底安静；绿色强调点 + 装饰光效表达品牌 |\n\n```\nDesign Language =\nDeep-Tech Mono-Labeled（等宽标注语言）\n+ Neon-Accent on Void（黑底单强调色）\n+ Cinematic Media（影视级视频样片）\n+ Generative Product Core（生成器即主界面）\n```\n\n**Evidence:** PAGE-001（SCR-001 首屏生成面板 + 视频背景；SCR-004 工作流 Mono 编号；SCR-009 FAQ 直角列表）\n\n**Confidence:** High（单页采样，标注为 Potential Product-specific Exception 边界内）\n\n---\n\n# 阶段 2 — 组件与 Token 聚类\n\n## 2.1 Component Inventory（组件清单 + ID 系统）\n\n| ID | 名称 | 分类 | 子类 | 频率 | 页覆盖率 | 置信度 |\n|---|---|---|---|---|---|---|\n| NAV-001 | Site Header | Navigation | Header/Sticky | 1（全页固定） | 100% | High |\n| NAV-002 | Language Selector | Navigation | Dropdown | 1 | 100% | High |\n| NAV-003 | Header CTA（PixPix/PixTV/登录） | Action | Button-Ghost | 3 | 100% | High |\n| HERO-001 | Hero Section | Content | Hero | 1 | 100% | High |\n| INPUT-001 | Prompt Textarea | Input | Textarea | 1 | 100% | High |\n| INPUT-002 | Upload Reference | Input | File+List | 1 | 100% | High |\n| INPUT-003 | Format Picker | Input | Dropdown-Panel | 1 | 100% | High |\n| BTN-001 | Generate Button | Action | Button-Primary | 1 | 100% | High |\n| STAT-001 | Hero Stats（2K/4-15s/Stereo） | Data Display | Statistics | 1 | 100% | High |\n| CARD-001 | Model Copy Card（浮层卡） | Data Display | Card | 1 | 100% | High |\n| CARD-002 | Workflow Card | Data Display | Card | 3 | 100% | High |\n| CARD-003 | Feature Card | Data Display | Card | 4 | 100% | High |\n| MEDIA-001 | Media Scene（视频容器） | Media | Video/Image Stage | 7 | 100% | High |\n| VIS-001 | Visual Scene（装饰场景） | Content | Illustration-Decorative | 5 | 100% | High |\n| CTA-001 | Final CTA | Content | Call-to-Action | 1 | 100% | High |\n| FAQ-001 | FAQ Accordion | Content | Accordion | 4 items | 100% | High |\n| FOOTER-001 | Footer | Navigation | Footer | 1 | 100% | High |\n| DIALOG-001 | Login Dialog | Feedback | Modal | 1 | 触发时 | High |\n| ALERT-001 | Form Error | Feedback | Inline Error | 1 | 触发时 | High |\n| MENU-001 | Format Panel（浮层面板） | Input | Popover | 1 | 100% | High |\n| MENU-002 | Language Menu | Navigation | Popover | 1 | 100% | High |\n\n> **Observed Count**：HTML 源码实测 13 个 `<button>`、6 个 `<details>/<summary>`、17 个 `<svg>`、7 个 `<section>`、1 个 `<form>`、1 个 `<textarea>`。\n\n## 2.2 组件解剖（Component Anatomy）\n\n### BTN-001 Generate Button\n```\nGenerate Button\n└─ Container (inline-flex, gap 8px)\n   ├─ Leading Slot\n   │  └─ Spinner (SVG, 仅 loading 时)\n   ├─ Content\n   │  └─ Label (12px, w760, #041109)\n   └─ Trailing Slot\n      └─ (无)\n```\n| Node | Type | Required | Repeatable | 宽/高 | 对齐 |\n|---|---|---|---|---|---|\n| Container | Flex | ✓ | – | Hug | center |\n| Spinner | Icon | ✗ | – | – | leading |\n| Label | Text | ✓ | – | Hug | center |\n\n### INPUT-001 Prompt Textarea\n```\nPrompt Shell\n├─ Topline（9px Mono：合规提示 / 状态）\n├─ Textarea（84px 高，resize:none）\n└─ Actions\n   ├─ Upload 组（上传按钮 + 预览列表）\n   ├─ Ratio Pill（比例文字，≤520px 隐藏）\n   └─ Format Picker + Generate Button\n```\n| Node | Type | Required | Repeatable |\n|---|---|---|---|\n| Shell | Container | ✓ | – |\n| Topline | Text | ✓ | – |\n| Textarea | Text | ✓ | – |\n| Actions | Container | ✓ | – |\n| Upload | Composite | ✓ | – |\n| Preview | Composite | ✗ | 最多 3 |\n\n### CARD-002 Workflow Card\n```\nWorkflow Card\n├─ Step-Num（10px Mono 编号 \"01\"）\n├─ Media Scene / Visual Scene（220px 高）\n└─ Body\n   ├─ H3（18px）\n   └─ P（12px, muted, lh 1.7）\n```\n\n### FAQ-001 Accordion\n```\nFAQ Item\n├─ Summary（14px，justify-between）\n│  ├─ Question\n│  └─ Chevron SVG（open 时 rotate 180deg）\n└─ Panel P（13px, muted, max-width 670px）\n```\n\n### DIALOG-001 Login Dialog\n```\nDialog\n├─ Backdrop（#000000c7, fixed inset 0）\n└─ Popup（460px, padding 30px, border accent 45%）\n   ├─ Icon（44px 绿块）\n   ├─ H2（24px）\n   ├─ P（13px #98a39d）\n   ├─ Fields（邮箱/密码 + Cloudflare）\n   └─ Actions\n      ├─ Secondary（描边）\n      └─ Primary（accent 底）\n```\n\n## 2.3 Token Candidate 聚类（Token Candidates）\n\n> 规则：Raw → Cluster → Recommended，附频率、聚类理由、置信度。\n\n### 2.3.1 颜色 Token 聚类\n\n| Cluster | Raw Values | Recommended | 理由 | Confidence |\n|---|---|---|---|---|\n| color/bg/base | `#050706` | **#050706** | 全站唯一背景 | High |\n| color/bg/surface | `#0b0f0d` `#090d0b` `#0b0d0c` | **#0b0f0d** | 主卡片表面，偏差<1% | High |\n| color/bg/surface-2 | `#101612` `#0e1410` | **#101612** | 控件表面 | High |\n| color/bg/selected | `#121c16` `#18221c`(hover) | **#121c16** | 选中/悬停背景 | Medium |\n| color/text/primary | `#f3f8f5` | **#f3f8f5** | 主文字 | High |\n| color/text/secondary | `#8d9891` `#8f9993` `#98a39d` `#a1aaa5` | **#8d9891** | 次级文字统一 | Medium |\n| color/text/tertiary | `#68716c` `#69736d` `#737d77` `#77827b` `#59615d` | **#69736d** | 辅助/占位/页脚 | Medium |\n| color/text/inverse | `#041109` | **#041109** | accent 底上的文字 | High |\n| color/text/error | `#ff9c90` | **#ff9c90** | 错误提示 | High |\n| color/border/default | `#ffffff1a` | **#ffffff1a** | 全局描边 | High |\n| color/border/strong | `#ffffff21`–`#ffffff2e` | **#ffffff29** | 浮层/强调边框 | Medium |\n| color/border/accent | `#69fba7` 33–65% | **#69fba766** | hover/选中描边 | High |\n| color/accent | `#69fba7` | **#69fba7** | 单一品牌强调色 | High |\n| color/accent/deep | `#1ecb6b` | **#1ecb6b** | 深强调（未启用） | Medium |\n| color/overlay | `#000000c7` | **#000000c7** | 弹窗遮罩 | High |\n\n### 2.3.2 字号 Token 聚类\n\n| Cluster | Raw Values | Recommended | Confidence |\n|---|---|---|---|\n| text/display | `clamp(40-42px,6vw,72-76px)` | **Display = clamp(40px, 6vw, 72px)**（统一大标题） | High |\n| text/h2 | `clamp(36px,5vw,66px)` | **H2 = clamp(36px, 5vw, 66px)** | High |\n| text/h3 | `28px`（卡片） / `24px`（弹窗） | **H3 = 24px**（弹窗） / **CardTitle = 19px** | Medium |\n| text/title | `19px` `18px` | **CardTitle = 19px** | Medium |\n| text/body | `13px` `14px` | **Body = 14px** / **BodySmall = 13px** | Medium |\n| text/caption | `12px` | **Caption = 12px** | High |\n| text/label-mono | `10px` `11px` | **Label = 10px Mono** | High |\n| text/meta | `8px` `9px` | **Meta = 8px Mono**（角标）/ **Note = 9px Mono** | Medium |\n\n### 2.3.3 间距 Token 聚类\n\n| Cluster | Raw Values | Recommended | Confidence |\n|---|---|---|---|\n| space/2 | `2` `3` | 2px | Medium |\n| space/1 | `5` `6` `7` | 6px | Medium |\n| space/2 | `8` `9` `10` | 8px | High |\n| space/3 | `11` `12` `13` `14` | 12px | Medium |\n| space/4 | `16` `18` `20` | 16px | High |\n| space/5 | `22` `24` `28` `30` | 24px | Medium |\n| space/6 | `32` `34` | 32px | Medium |\n| space/8 | `54` `80` | 48px / 80px(section-gap 专用) | Medium |\n\n> 治理建议：**主基准 4/8pt 体系**（2/4/6/8/12/16/24/32/48/64），原站的 10/14/18/22/30/34/54 视为非标值，收敛到 8pt 系（见阶段 3 债务表）。\n\n### 2.3.4 圆角 Token 聚类\n\n| Cluster | Raw Values | Recommended | Confidence |\n|---|---|---|---|\n| radius/none | `0` | **0px**（按钮/卡片/输入/面板） | High |\n| radius/media | `14px` | **14px**（媒体容器） | Medium |\n| radius/circle | `50%` / `999px` | **50%**（播放/关闭钮、装饰） | High |\n\n### 2.3.5 阴影 Token 聚类\n\n| Cluster | Recommended | 对应原始值 |\n|---|---|---|\n| elevation/overlay | `0 24px 90px rgba(0,0,0,.70)` | dialog |\n| elevation/panel | `0 24px 70px rgba(0,0,0,.65)` | format panel |\n| elevation/menu | `0 18px 50px rgba(0,0,0,.58)` | language menu |\n| elevation/shell | `0 28px 80px rgba(0,0,0,.45)` | prompt shell |\n| glow/accent | `0 0 80px rgba(105,251,167,.28)` | 装饰核心 |\n\n## 2.4 Variant / Size / State / Property（变体、尺寸、状态、属性）\n\n### 2.4.1 按钮体系（Observed）\n\n| 维度 | 值 |\n|---|---|\n| Variant | **Primary**（accent 底 #69fba7、深色字 #041109）、**Ghost/Outline**（透明底 + 1px 白描边）、**Text-link**（导航/上传，无框）、**Danger**：未出现 |\n| Size | 仅一种尺寸（≈38px 高，padding 11px 16px）；无 S/M/L 体系 |\n| State | Default / Hover（opacity .9 + 上移 1px）/ Focused（2px accent outline +3px offset）/ Disabled（opacity .78 + cursor wait）/ Loading（spinner 替换内容） |\n| Property | LeadingIcon（生成按钮 loading spinner）；TrailingIcon（header CTA 箭头）；FullWidth（弹窗按钮 ≤520px 时 100%） |\n\n### 2.4.2 输入体系（Observed）\n\n| 维度 | 值 |\n|---|---|\n| Variant | Textarea（prompt）、File Upload（参考图）、Dropdown（格式）、Select（语言） |\n| Size | textarea 84px 高；upload 按钮 ~30px；format trigger 38px；language trigger 36px |\n| State | Default / Hover（文字变白）/ Focused（2px accent outline）/ Disabled（upload 0/3 满时 #5c6560）/ Error（form-error #ff9c90）/ Selected（accent 色 + 深底） |\n\n### 2.4.3 卡片体系（Observed）\n\n| 维度 | 值 |\n|---|---|\n| Variant | Model 浮层卡（blur 8px 背景）、Workflow 卡（3 列网格单元）、Feature 卡（2×2 网格单元） |\n| 结构差异 | Model 卡：绝对定位浮层；Workflow/Feature：静态网格卡 |\n\n## 2.5 状态矩阵（State Matrix）\n\n| 组件 | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n| Generate Button | accent 底 | opacity .9, -1px | Not Observed | 2px outline | – | opacity .78 | spinner | – |\n| Upload Button | 灰字 | 白字 | Not Observed | 2px outline | – | #5c6560 | – | – |\n| Format Option | 深底白边 | 白字+accent 边 | Not Observed | 2px outline | accent 字+深绿底 | – | – | – |\n| Language Trigger | 深底 | accent 边 | Not Observed | 2px outline | accent 字 | – | – | – |\n| FAQ Summary | 白字 | Not Observed | Not Observed | Not Observed | open: 图标 180° | – | – | – |\n| Dialog Buttons | 描边/accent | Not Observed | Not Observed | 2px outline | – | – | – | – |\n| Nav Link | 灰绿 | 白字 | Not Observed | Not Observed | 无高亮（单页） | – | – | – |\n| Textarea | 透明底 | Not Observed | Not Observed | 无 outline（内联） | – | – | – | 错误下方提示 |\n\n> 大量 Pressed/部分 Hover 状态未在 CSS 中定义（Not Observed），治理时需补齐（见阶段 3）。\n\n## 2.6 状态转换（State Transition，Observed via CSS）\n\n```\nGenerate Button\nDefault → (Pointer Enter) Hover(opacity .9, translateY -1px)\n       → (Pointer Down) Pressed(未定义, Not Observed)\n       → (Focus via keyboard) Focused(outline 2px accent, offset 3px)\n       → (Disabled) opacity .78, cursor wait\n\nFAQ Item\nClosed → (Click summary) Open(chevron rotate 180deg, panel 展开)\n\nDialog\nClosed → (Open) fade in 150ms + scale(.98)→1\n      → (Close) fade out 150ms\n```\n\n## 2.7 依赖图（Dependency Graph）\n\n```\nHero Prompt Shell\n├─ Textarea (INPUT-001)\n├─ Upload (INPUT-002) → Preview Item\n├─ Format Picker (INPUT-003) → Format Panel (MENU-001)\n├─ Generate Button (BTN-001) → Spinner\n└─ Stats (STAT-001)\n\nModel Stage\n├─ Media Scene (MEDIA-001)\n├─ Visual Scene (VIS-001) → Scene Core / Ring / Noise\n└─ Model Copy Card (CARD-001)\n\nCapabilities\n└─ Feature Card (CARD-003) → Media Scene\n\nDialog (DIALOG-001)\n├─ Backdrop → Overlay\n├─ Icon → Surface\n└─ Actions → Button Primary/Secondary\n\nHeader (NAV-001)\n├─ Brand Mark（3 竖条 SVG 装饰）\n├─ Nav Links\n├─ Header CTA (NAV-003)\n└─ Language Selector (NAV-002) → Menu (MENU-002)\n```\n\n## 2.8 布局约束（Layout Constraints，核心组件）\n\n| 组件 | 宽度 | 高度 | 弹性 | 对齐/分布 |\n|---|---|---|---|---|\n| Header | Fill (100%) | Fixed 68px | 固定 | grid 1fr auto 1fr |\n| Prompt Shell | Fixed `min(700px, 100vw-32px)` | Hug | 固定宽 | 居中 |\n| Generate Button | Hug | Hug | 不可缩放 | inline-flex center |\n| Format Panel | Fixed 510px（≤520px 全宽贴底） | Hug, max scroll | 固定宽 | absolute right |\n| Model Copy Card | Fixed 330px（≤800px 全宽 330px 高） | Fixed 浮层 | – | absolute left 28px |\n| Workflow Grid | Fill | – | 3 列 → 1 列 | 1fr ×3 |\n| Feature Grid | Fill | – | 2 列 → 1 列 | 1fr ×2 |\n| FAQ List | Fixed `min(800px,100%)` | Hug | 居中 | 单列 |\n| Dialog | Fixed `min(460px,100vw-32px)` | Hug | – | 居中 fixed |\n| Footer | Fill | Min 220px | 1fr auto → 1 列 | 两端分布 |\n\n## 2.9 内容约束（Content Constraints）\n\n| 元素 | 约束（Observed） |\n|---|---|\n| Prompt | 单条自然语言句；示例含主体+动作+镜头+氛围；textarea 84px 可多行 |\n| 参考图 | 最多 3 张（JPG/PNG/WEBP），可单独移除；预览 34×34px 缩略 + 文件名截断（max-width 180px ellipsis） |\n| 标题 | `text-wrap: balance`，单行多行均可；Hero 最大 ~76px |\n| 规格标注 | \"2K\" / \"4–15s\" / \"Stereo\" 固定格式，9-10px Mono |\n| FAQ 答案 | max-width 670px，13px，lh 1.75 |\n| 合规提示 | 固定文案「禁止生成或者上传色情内容，一旦发现立即封号并记录所有信息」置顶于生成面板 |\n| 数字/规格 | 统一 2K、4–15s、0/3 张、99.2% 等硬编码标注（Mono 字体） |\n\n## 2.10 图标系统（Icon System）\n\n| 属性 | 值（Observed） |\n|---|---|\n| 类型 | Stroke SVG 内联（17 个 svg） |\n| 尺寸 | 弹窗图标 44×44（容器）、播放 66/82、关闭 34；常规图标 ~12-16px |\n| 色彩 | 继承 currentColor；默认灰绿 #717b75，强调处 accent |\n| 用途分类 | 导航（chevron）、操作（箭头→、关闭×、上传）、装饰（品牌 mark 3 竖条、场景波形） |\n| 特征 | 无独立图标库声明；全部手写内联 SVG |\n\n## 2.11 图像与媒体语言（Image/Media Language）\n\n| 属性 | 值（Observed） |\n|---|---|\n| Hero 背景 | 爬行动物眼部特写视频，`object-fit:cover`，opacity .84，叠 72px 网格 + 底部渐变遮罩 |\n| 样片 | 官方 2K 视频，媒体容器 `min-height 270px`（feature 300px），底部渐变遮罩（64% 处起） |\n| 装饰场景 | CSS 纯绘（radial-gradient 球体 + 网格透视 + SVG 噪点 + 光环），无位图 |\n| 角标 | 8px Mono 白 72%，两端分布（如 \"OFFICIAL H3 OUTPUT / 2K\"） |\n| 遮罩 | 媒体底部 `linear-gradient(transparent 64%, rgba(0,0,0,.34))` |\n| Image Language | **影视级深色视频美学 + 低饱和生物微距 + 绿光点缀 + 等宽标注** |\n\n## 2.12 本地化（Localization，Observed）\n\n| 项 | 值 |\n|---|---|\n| 语言 | 语言菜单含 11 种：English、Deutsch、Español、Français、Português、日本語、한국어、Bahasa Indonesia、Bahasa Melayu、简体中文（当前选中）、繁體中文 |\n| 当前语言 | 简体中文（页面中文文案实测） |\n| RTL | 无 RTL 样式声明（Observed） |\n| 文本长度 | FAQ summary 等长文案无长度防护；英文切换时 Header CTA 等按钮宽度为 hug，存在溢出风险（Inferred） |\n| Localization Risk | **Medium**：hug 宽度按钮 + 无 wrap 规则，长语言（德文）可能撑破 Header grid 1fr auto 1fr |\n";
+window.DSA_NEIGH={"prev":{"id":"X-034","title":"LibTV Design System"},"next":{"id":"X-036","title":"Seedance AI"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

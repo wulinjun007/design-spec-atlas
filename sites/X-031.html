@@ -1,0 +1,1685 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upscayl Website · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Upscayl Website</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#64748b"></span><span style="flex:16.666666666666668;background:#0f172a"></span><span style="flex:16.666666666666668;background:#1e293b"></span><span style="flex:16.666666666666668;background:#334155"></span><span style="flex:16.666666666666668;background:#475569"></span><span style="flex:16.666666666666668;background:#94a3b8"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#64748b;color:#fff">Up</span>
+      <div class="dhead-t">
+        <h1>Upscayl Website</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>33.1k 字</b></span>
+        </div>
+        <p class="dhead-sum">本文件严格区分：…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://upscayl.org/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>Upscayl-design-system.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#64748b" title="点击复制 #64748b"><span style="background:#64748b"></span><i>#64748b</i></button><button class="swatch" data-hex="#0f172a" title="点击复制 #0f172a"><span style="background:#0f172a"></span><i>#0f172a</i></button><button class="swatch" data-hex="#1e293b" title="点击复制 #1e293b"><span style="background:#1e293b"></span><i>#1e293b</i></button><button class="swatch" data-hex="#334155" title="点击复制 #334155"><span style="background:#334155"></span><i>#334155</i></button><button class="swatch" data-hex="#475569" title="点击复制 #475569"><span style="background:#475569"></span><i>#475569</i></button><button class="swatch" data-hex="#94a3b8" title="点击复制 #94a3b8"><span style="background:#94a3b8"></span><i>#94a3b8</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#cbd5e1" title="点击复制 #cbd5e1"><span style="background:#cbd5e1;border:1px solid rgba(0,0,0,.08)"></span><i>#cbd5e1</i></button><button class="swatch sw-sm" data-hex="#e2e8f0" title="点击复制 #e2e8f0"><span style="background:#e2e8f0;border:1px solid rgba(0,0,0,.08)"></span><i>#e2e8f0</i></button><button class="swatch sw-sm" data-hex="#f1f5f9" title="点击复制 #f1f5f9"><span style="background:#f1f5f9;border:1px solid rgba(0,0,0,.08)"></span><i>#f1f5f9</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#f8fafc" title="点击复制 #f8fafc"><span style="background:#f8fafc;border:1px solid rgba(0,0,0,.08)"></span><i>#f8fafc</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#cbd5e1"></i>#cbd5e1</b></span><span class="kv">文字 <b><i class="cdot" style="background:#000000"></i>#000000</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">48px</span><span class="typechip" style="font-size:26px">60px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Poppins</span></div></div>
+    
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:128px"></b><i>80px</i></span><span class="spacechip"><b style="width:153.60000000000002px"></b><i>96px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">动效 <b>500ms / 300ms / 600ms / 900ms / 1200ms / 200ms</b></span><span class="kv">组件条目 <b>≈69</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#upscayl-website-design-system-reverse-engineering" class="lv1">Upscayl Website Design System Reverse Engineering</a><a href="#0-证据规则" class="lv2">0. 证据规则</a><a href="#阶段-1-采样-raw-data" class="lv1">阶段 1 — 采样 + Raw Data</a><a href="#1-page-inventory" class="lv2">1. Page Inventory</a><a href="#2-design-language-dna" class="lv2">2. Design Language DNA</a><a href="#3-visual-signature" class="lv2">3. Visual Signature</a><a href="#4-background-extraction" class="lv2">4. Background Extraction</a><a href="#5-typography-raw-database" class="lv2">5. Typography Raw Database</a><a href="#6-spacing-raw-database" class="lv2">6. Spacing Raw Database</a><a href="#7-radius-border-elevation-raw-database" class="lv2">7. Radius / Border / Elevation Raw Database</a><a href="#8-grid-layout-raw-data" class="lv2">8. Grid &amp; Layout Raw Data</a><a href="#9-media-image-language" class="lv2">9. Media / Image Language</a><a href="#10-icon-system" class="lv2">10. Icon System</a><a href="#11-component-inventory" class="lv1">11. Component Inventory</a><a href="#navigation" class="lv2">Navigation</a><a href="#action" class="lv2">Action</a><a href="#input" class="lv2">Input</a><a href="#data-display" class="lv2">Data Display</a><a href="#feedback-overlay" class="lv2">Feedback / Overlay</a><a href="#content" class="lv2">Content</a><a href="#12-core-component-production-cards" class="lv1">12. Core Component Production Cards</a><a href="#12-1-nav-001-global-header" class="lv2">12.1 NAV-001 — Global Header</a><a href="#12-2-btn-001-pill-cta-badge" class="lv2">12.2 BTN-001 — Pill CTA / Badge</a><a href="#12-3-input-001-pill-input" class="lv2">12.3 INPUT-001 — Pill Input</a><a href="#12-4-card-001-download-platform-card" class="lv2">12.4 CARD-001 — Download Platform Card</a><a href="#12-5-media-001-before-after-compare-slider" class="lv2">12.5 MEDIA-001 — Before / After Compare Slider</a><a href="#12-6-modal-001-overlay" class="lv2">12.6 MODAL-001 — Overlay</a><a href="#12-7-list-001-icon-feature-list-item" class="lv2">12.7 LIST-001 — Icon Feature List Item</a><a href="#13-interaction-language" class="lv1">13. Interaction Language</a><a href="#14-motion-raw-data" class="lv1">14. Motion Raw Data</a><a href="#hero-entrance" class="lv2">Hero entrance</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 — 组件与 Token 聚类</a><a href="#15-raw-cluster-token" class="lv2">15. Raw → Cluster → Token</a><a href="#16-token-candidate-table" class="lv2">16. Token Candidate Table</a><a href="#17-component-similarity-clustering" class="lv2">17. Component Similarity Clustering</a><a href="#阶段-3-governance-design-system" class="lv1">阶段 3 — Governance + Design System</a><a href="#18-governance-rules" class="lv2">18. Governance Rules</a><a href="#19-design-debt" class="lv2">19. Design Debt</a><a href="#20-governed-color-system" class="lv2">20. Governed Color System</a><a href="#21-governed-typography-system" class="lv2">21. Governed Typography System</a><a href="#22-governed-spacing-system" class="lv2">22. Governed Spacing System</a><a href="#23-responsive-system" class="lv2">23. Responsive System</a><a href="#24-design-principles" class="lv2">24. Design Principles</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 — Figma / Code / Playground</a><a href="#25-figma-variables" class="lv2">25. Figma Variables</a><a href="#26-figma-component-schema" class="lv2">26. Figma Component Schema</a><a href="#27-figma-auto-layout" class="lv2">27. Figma Auto Layout</a><a href="#28-naming-convention" class="lv2">28. Naming Convention</a><a href="#29-code-mapping" class="lv2">29. Code Mapping</a><a href="#30-tailwind-mapping" class="lv2">30. Tailwind Mapping</a><a href="#31-component-playground" class="lv2">31. Component Playground</a><a href="#32-stress-test" class="lv2">32. Stress Test</a><a href="#33-accessibility-qa" class="lv2">33. Accessibility QA</a><a href="#34-content-design" class="lv2">34. Content Design</a><a href="#35-pattern-library" class="lv2">35. Pattern Library</a><a href="#36-page-templates" class="lv2">36. Page Templates</a><a href="#37-design-dna-10-条" class="lv1">37. Design DNA — 10 条</a><a href="#38-reconstruction-sheet" class="lv1">38. Reconstruction Sheet</a><a href="#39-未确认项-下一轮浏览器实测清单" class="lv1">39. 未确认项 / 下一轮浏览器实测清单</a><a href="#40-evidence-index" class="lv1">40. Evidence Index</a><a href="#current-live-public-pages" class="lv2">Current live public pages</a><a href="#official-public-website-source" class="lv2">Official public website source</a><a href="#41-结论" class="lv1">41. 结论</a></nav></aside>
+    <article class="mdoc"><h1 id="upscayl-website-design-system-reverse-engineering">Upscayl Website Design System Reverse Engineering</h1>
+<blockquote><p>Target: <a href="https://upscayl.org/" target="_blank" rel="noopener">https://upscayl.org/</a>   Sample date: 2026-10-02   Output mode: ChatGPT 对话模式   Purpose: 网站复刻 / 新页面扩展 / Figma 建库 / Design System 治理 / 前端开发   Method: 阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」</p></blockquote>
+<hr>
+<h2 id="0-证据规则">0. 证据规则</h2>
+<p>本文件严格区分：</p>
+<ul><li><strong>Observed</strong>：从当前 Upscayl 公开网页内容或官方公开网站源码直接观察到。</li><li><strong>Inferred</strong>：由重复模式、Tailwind 默认配置或多个组件共同规律推导。</li><li><strong>Recommended</strong>：为复用、治理、Figma / Code 统一而提出的建议。</li><li><strong>Unknown</strong>：公开证据不足，不能确认。</li><li><strong>Potential Version Drift</strong>：当前线上内容与公开网站仓库存在版本差异，不能把仓库参数直接当成当前线上全部页面的精确值。</li></ul>
+<p>置信度：</p>
+<ul><li><code class="ic">Confidence: High</code></li><li><code class="ic">Confidence: Medium</code></li><li><code class="ic">Confidence: Low</code></li></ul>
+<blockquote><p>注意：当前官网已经出现公开仓库中未覆盖的新版首页内容，例如 “Upscayl your pixels, enhance your life.”、新版能力卡、用户评价区、2026 Footer 等。因此本文将“线上结构事实”和“源码参数事实”分开记录。</p></blockquote>
+<hr>
+<h1 id="阶段-1-采样-raw-data">阶段 1 — 采样 + Raw Data</h1>
+<h2 id="1-page-inventory">1. Page Inventory</h2>
+<div class="twrap"><table><thead><tr><th>Page ID</th><th>页面</th><th>URL / Route</th><th>类型</th><th>采样内容</th><th>证据状态</th></tr></thead><tbody><tr><td>PAGE-001</td><td>Home</td><td><code class="ic">/</code></td><td>Landing</td><td>Hero、对比滑杆、品牌说明、能力区、Desktop、评价、Footer</td><td>Observed</td></tr><tr><td>PAGE-002</td><td>Download</td><td><code class="ic">/download</code></td><td>Product / Download</td><td>OS 下载、Desktop 卖点、Feature、FAQ</td><td>Observed</td></tr><tr><td>PAGE-003</td><td>Cloud</td><td><code class="ic">/cloud</code></td><td>Product</td><td>Cloud Hero、AI 生成/编辑、能力区</td><td>Observed</td></tr><tr><td>PAGE-004</td><td>Pricing</td><td><code class="ic">/pricing</code></td><td>Pricing</td><td>Trial、Pro、Business、Custom、Credits、FAQ</td><td>Observed</td></tr><tr><td>PAGE-005</td><td>Login</td><td><code class="ic">/login</code></td><td>Auth</td><td>Google 登录、邮箱密码、忘记密码、注册、条款</td><td>Observed</td></tr><tr><td>PAGE-006</td><td>Account</td><td><code class="ic">/account</code></td><td>Auth Gate</td><td>未登录时复用 Login</td><td>Observed</td></tr><tr><td>PAGE-007</td><td>Dashboard</td><td><code class="ic">/dashboard</code></td><td>Auth Gate</td><td>未登录时复用 Login</td><td>Observed</td></tr><tr><td>PAGE-008</td><td>Privacy</td><td><code class="ic">/privacy</code></td><td>Legal</td><td>长文本隐私说明</td><td>Observed</td></tr><tr><td>PAGE-009</td><td>Terms</td><td><code class="ic">/terms</code></td><td>Legal</td><td>长文本服务条款</td><td>Observed</td></tr></tbody></table></div>
+<h3 id="样本优先级">样本优先级</h3>
+<ol><li>PAGE-001 Home — 设计语言最完整。</li><li>PAGE-002 Download — 组件密集，能确认 Card / Modal / Download Pattern。</li><li>PAGE-005 Login — 输入与认证流程。</li><li>PAGE-004 Pricing — 商业化 Card / Segmented Control / Pricing Pattern。</li><li>PAGE-003 Cloud — 产品营销页模板。</li><li>PAGE-008 / 009 — 长文本内容模板。</li></ol>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="2-design-language-dna">2. Design Language DNA</h2>
+<h3 id="2-1-品牌人格">2.1 品牌人格</h3>
+<pre class="code"><code>Technical
++
+Accessible
++
+Open-source friendly
++
+Playful copywriting
++
+Dark / atmospheric
++
+Product-led</code></pre>
+<h3 id="evidence">Evidence</h3>
+<ul><li>Hero 使用 “From Science Fiction to Reality” 与 “Supercharging your images with AI”。</li><li>当前首页大量使用口语化和带幽默感的文案，如 “Heaven help you”“We’ve got you covered”“Psst... Give it a try”。</li><li>产品核心能力通过“前后对比滑杆”直接演示，而不是只用品牌故事。</li><li>GitHub / Open Source 在导航和内容中被高频强调。</li><li>公开源码以深色 Slate 表面、低饱和文字、细描边和模糊背景为主要视觉语言。</li></ul>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="3-visual-signature">3. Visual Signature</h2>
+<p>如果移除 Logo，仍可以通过以下特征辨认出 Upscayl：</p>
+<ol><li>深蓝黑 / Slate 背景。</li><li>大字号低字重标题，关键词提高字重和亮度。</li><li>大量 <code class="ic">slate-300/400/500</code> 的灰蓝文字层级。</li><li>胶囊按钮 / Badge + 1px Ring。</li><li>大面积毛玻璃 / backdrop blur。</li><li>Before / After 中心拖动滑杆。</li><li>圆角 12–24px 的媒体和卡片。</li><li>Phosphor / Iconify 风格的轻量图标。</li><li>500ms 的慢速、柔和 Hover / Fade。</li><li>技术产品 + 开源文化 + 轻松口语文案。</li></ol>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="4-background-extraction">4. Background Extraction</h2>
+<h3 id="4-1-主背景">4.1 主背景</h3>
+<div class="twrap"><table><thead><tr><th>参数</th><th>原始证据</th><th>分类</th><th>置信度</th></tr></thead><tbody><tr><td>Page Base</td><td><code class="ic">bg-slate-900</code></td><td>Observed</td><td>High</td></tr><tr><td>Hero Background Asset</td><td><code class="ic">/background_gradient.png</code></td><td>Observed</td><td>High</td></tr><tr><td>Hero Decoration</td><td>Ring image / circular arc</td><td>Observed</td><td>High</td></tr><tr><td>Modal Overlay</td><td><code class="ic">bg-black/50</code></td><td>Observed</td><td>High</td></tr><tr><td>Modal Blur</td><td><code class="ic">backdrop-blur-xl</code></td><td>Observed</td><td>High</td></tr><tr><td>Header Blur</td><td><code class="ic">backdrop-blur-3xl</code></td><td>Observed</td><td>High</td></tr><tr><td>Footer Surface</td><td><code class="ic">bg-slate-800</code></td><td>Observed</td><td>High</td></tr></tbody></table></div>
+<h3 id="4-2-tailwind-默认色值映射">4.2 Tailwind 默认色值映射</h3>
+<p>官方源码使用 Tailwind 3.3.3 且未覆盖默认 Slate palette，因此可按 Tailwind 3 默认值映射：</p>
+<div class="twrap"><table><thead><tr><th>Token Candidate</th><th>Tailwind</th><th style="text-align:right">HEX</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">color.bg.page</code></td><td>slate-900</td><td style="text-align:right"><code class="ic">#0F172A</code></td><td>页面主背景</td></tr><tr><td><code class="ic">color.surface.1</code></td><td>slate-800</td><td style="text-align:right"><code class="ic">#1E293B</code></td><td>Card / Footer / Badge</td></tr><tr><td><code class="ic">color.surface.2</code></td><td>slate-700</td><td style="text-align:right"><code class="ic">#334155</code></td><td>Input / Hover surface</td></tr><tr><td><code class="ic">color.surface.3</code></td><td>slate-600</td><td style="text-align:right"><code class="ic">#475569</code></td><td>Focused input / notice</td></tr><tr><td><code class="ic">color.border.default</code></td><td>slate-500</td><td style="text-align:right"><code class="ic">#64748B</code></td><td>Ring / outline</td></tr><tr><td><code class="ic">color.text.muted</code></td><td>slate-500</td><td style="text-align:right"><code class="ic">#64748B</code></td><td>Label / eyebrow</td></tr><tr><td><code class="ic">color.text.secondary</code></td><td>slate-400</td><td style="text-align:right"><code class="ic">#94A3B8</code></td><td>Body / subheading</td></tr><tr><td><code class="ic">color.text.default</code></td><td>slate-300</td><td style="text-align:right"><code class="ic">#CBD5E1</code></td><td>Main body</td></tr><tr><td><code class="ic">color.text.strong</code></td><td>slate-200</td><td style="text-align:right"><code class="ic">#E2E8F0</code></td><td>Heading</td></tr><tr><td><code class="ic">color.text.high</code></td><td>slate-100</td><td style="text-align:right"><code class="ic">#F1F5F9</code></td><td>Strong emphasis</td></tr><tr><td><code class="ic">color.action.success</code></td><td>green-600</td><td style="text-align:right"><code class="ic">#16A34A</code></td><td>Waitlist CTA</td></tr><tr><td><code class="ic">color.action.success-hover</code></td><td>green-500</td><td style="text-align:right"><code class="ic">#22C55E</code></td><td>CTA hover</td></tr><tr><td><code class="ic">color.action.success-text</code></td><td>green-200</td><td style="text-align:right"><code class="ic">#BBF7D0</code></td><td>CTA text</td></tr><tr><td><code class="ic">color.overlay</code></td><td>black/50</td><td style="text-align:right"><code class="ic">rgba(0,0,0,.5)</code></td><td>Modal overlay</td></tr><tr><td><code class="ic">color.glass</code></td><td>white/50</td><td style="text-align:right"><code class="ic">rgba(255,255,255,.5)</code></td><td>Compare handle / line</td></tr></tbody></table></div>
+<p><strong>Evidence type:</strong> Inferred from observed Tailwind classes + official package version.   <strong>Confidence: High</strong></p>
+<hr>
+<h2 id="5-typography-raw-database">5. Typography Raw Database</h2>
+<h3 id="5-1-font">5.1 Font</h3>
+<pre class="code"><code>Font Family: Poppins
+Fallback: sans-serif
+Loaded weights: 200 / 300 / 400 / 500 / 600 / 700</code></pre>
+<p><strong>Observed — Confidence: High</strong></p>
+<h3 id="5-2-observed-type-sizes">5.2 Observed Type Sizes</h3>
+<div class="twrap"><table><thead><tr><th>Raw Class</th><th style="text-align:right">px</th><th>常见语义</th></tr></thead><tbody><tr><td><code class="ic">text-xs</code></td><td style="text-align:right">12</td><td>Badge / eyebrow / compact CTA</td></tr><tr><td><code class="ic">text-sm</code></td><td style="text-align:right">14</td><td>Navigation / supporting copy</td></tr><tr><td><code class="ic">text-base</code></td><td style="text-align:right">16</td><td>Input / standard text</td></tr><tr><td><code class="ic">text-lg</code></td><td style="text-align:right">18</td><td>Meta / modal title</td></tr><tr><td><code class="ic">text-xl</code></td><td style="text-align:right">20</td><td>Hero subtitle / body large</td></tr><tr><td><code class="ic">text-2xl</code></td><td style="text-align:right">24</td><td>Hero subtitle at <code class="ic">sm</code></td></tr><tr><td><code class="ic">text-3xl</code></td><td style="text-align:right">30</td><td>Section title</td></tr><tr><td><code class="ic">text-4xl</code></td><td style="text-align:right">36</td><td>Download / Desktop section title</td></tr><tr><td><code class="ic">text-5xl</code></td><td style="text-align:right">48</td><td>Hero title mobile / section title desktop</td></tr><tr><td><code class="ic">text-6xl</code></td><td style="text-align:right">60</td><td>Hero title desktop</td></tr></tbody></table></div>
+<h3 id="5-3-observed-weight">5.3 Observed Weight</h3>
+<div class="twrap"><table><thead><tr><th>Raw Class</th><th style="text-align:right">Weight</th></tr></thead><tbody><tr><td><code class="ic">font-extralight</code></td><td style="text-align:right">200</td></tr><tr><td><code class="ic">font-light</code></td><td style="text-align:right">300</td></tr><tr><td>normal</td><td style="text-align:right">400</td></tr><tr><td><code class="ic">font-medium</code></td><td style="text-align:right">500</td></tr><tr><td><code class="ic">font-semibold</code></td><td style="text-align:right">600</td></tr><tr><td><code class="ic">font-bold</code></td><td style="text-align:right">700</td></tr></tbody></table></div>
+<h3 id="5-4-hero-typography-pattern">5.4 Hero Typography Pattern</h3>
+<pre class="code"><code>Base phrase:
+48px / 200 / slate-400
+
+Desktop:
+60px / 200 / slate-400
+
+Emphasis:
+500 / slate-200</code></pre>
+<p>这是一条非常重要的 Upscayl 品牌文字规则：</p>
+<blockquote><p>不通过极端字号差异制造关键词，而是通过 <strong>同一行中的字重 + 明度变化</strong> 强化 “Science Fiction / Reality” 等关键词。</p></blockquote>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="6-spacing-raw-database">6. Spacing Raw Database</h2>
+<p>公开源码大量使用 Tailwind 4px 基础间距体系。</p>
+<div class="twrap"><table><thead><tr><th>Class</th><th style="text-align:right">px</th></tr></thead><tbody><tr><td><code class="ic">1</code></td><td style="text-align:right">4</td></tr><tr><td><code class="ic">2</code></td><td style="text-align:right">8</td></tr><tr><td><code class="ic">3</code></td><td style="text-align:right">12</td></tr><tr><td><code class="ic">4</code></td><td style="text-align:right">16</td></tr><tr><td><code class="ic">5</code></td><td style="text-align:right">20</td></tr><tr><td><code class="ic">6</code></td><td style="text-align:right">24</td></tr><tr><td><code class="ic">8</code></td><td style="text-align:right">32</td></tr><tr><td><code class="ic">10</code></td><td style="text-align:right">40</td></tr><tr><td><code class="ic">16</code></td><td style="text-align:right">64</td></tr><tr><td><code class="ic">20</code></td><td style="text-align:right">80</td></tr><tr><td><code class="ic">24</code></td><td style="text-align:right">96</td></tr><tr><td><code class="ic">28</code></td><td style="text-align:right">112</td></tr><tr><td><code class="ic">32</code></td><td style="text-align:right">128</td></tr><tr><td><code class="ic">36</code></td><td style="text-align:right">144</td></tr><tr><td><code class="ic">40</code></td><td style="text-align:right">160</td></tr></tbody></table></div>
+<h3 id="observed-examples">Observed examples</h3>
+<ul><li>Hero stack gap: <code class="ic">gap-4</code> = 16px</li><li>Header desktop nav: <code class="ic">gap-10</code> = 40px</li><li>Icon + text list: <code class="ic">gap-5</code> = 20px</li><li>Cloud section: <code class="ic">gap-10</code> = 40px</li><li>Download grid: <code class="ic">gap-5</code> = 20px</li><li>Section large separation: <code class="ic">gap-20</code> / <code class="ic">mt-20</code> = 80px</li><li>Desktop section top offset: <code class="ic">mt-40</code> = 160px</li><li>Mobile horizontal padding: 16px</li><li>Desktop horizontal section padding: 96px</li><li>Header desktop horizontal padding: 80px</li></ul>
+<p><strong>Observed — Confidence: High</strong></p>
+<hr>
+<h2 id="7-radius-border-elevation-raw-database">7. Radius / Border / Elevation Raw Database</h2>
+<h3 id="radius">Radius</h3>
+<div class="twrap"><table><thead><tr><th>Class</th><th style="text-align:right">px</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">rounded-lg</code></td><td style="text-align:right">8</td><td>Icon container / link item</td></tr><tr><td><code class="ic">rounded-xl</code></td><td style="text-align:right">12</td><td>Images / modal panel</td></tr><tr><td><code class="ic">rounded-2xl</code></td><td style="text-align:right">16</td><td>Download card / compare container</td></tr><tr><td><code class="ic">rounded-3xl</code></td><td style="text-align:right">24</td><td>Large cloud surface</td></tr><tr><td><code class="ic">rounded-full</code></td><td style="text-align:right">9999</td><td>Badge / Input / CTA / round handle</td></tr></tbody></table></div>
+<h3 id="border">Border</h3>
+<p>主要不是传统 <code class="ic">border</code>，而是 Tailwind <code class="ic">ring</code>：</p>
+<pre class="code"><code>ring-1 ring-slate-500
+hover:ring-2</code></pre>
+<p>因此视觉上更接近：</p>
+<pre class="code"><code>1px cool-gray outline
++
+low contrast surface</code></pre>
+<p>而不是明显的实线边框。</p>
+<h3 id="elevation">Elevation</h3>
+<p>公开源码中没有形成强 Shadow scale。</p>
+<p>主要通过：</p>
+<pre class="code"><code>Background level
++
+Ring
++
+Backdrop Blur
++
+Opacity</code></pre>
+<p>建立层级。</p>
+<p><strong>Inferred — Confidence: High</strong></p>
+<hr>
+<h2 id="8-grid-layout-raw-data">8. Grid &amp; Layout Raw Data</h2>
+<h3 id="8-1-tailwind-breakpoints">8.1 Tailwind Breakpoints</h3>
+<p>由于官方 <code class="ic">tailwind.config.js</code> 没有覆盖 <code class="ic">screens</code>：</p>
+<div class="twrap"><table><thead><tr><th>Breakpoint</th><th style="text-align:right">px</th></tr></thead><tbody><tr><td>sm</td><td style="text-align:right">640</td></tr><tr><td>md</td><td style="text-align:right">768</td></tr><tr><td>lg</td><td style="text-align:right">1024</td></tr><tr><td>xl</td><td style="text-align:right">1280</td></tr><tr><td>2xl</td><td style="text-align:right">1536</td></tr></tbody></table></div>
+<p><strong>Inferred from Tailwind default — Confidence: High</strong></p>
+<h3 id="8-2-页面骨架">8.2 页面骨架</h3>
+<pre class="code"><code>App
+├─ Fixed Header
+├─ Main
+│  ├─ Hero
+│  ├─ Product / Feature sections
+│  ├─ Download / Pricing / Cloud patterns
+│  └─ CTA
+└─ Footer</code></pre>
+<h3 id="8-3-hero">8.3 Hero</h3>
+<pre class="code"><code>min-height: 100vh
+width: 100%
+overflow: hidden
+content:
+  flex-column
+  center
+  gap: 16px
+  padding-x: 16px
+  padding-top: 128px mobile
+  padding-top: 112px md+</code></pre>
+<h3 id="8-4-desktop-feature">8.4 Desktop Feature</h3>
+<pre class="code"><code>mobile:
+  flex-column-reverse
+desktop lg+:
+  flex-row
+
+section padding:
+  16px mobile
+  96px md+</code></pre>
+<h3 id="8-5-download-platform-grid">8.5 Download Platform Grid</h3>
+<pre class="code"><code>mobile:
+  1 column
+
+md:
+  2 columns
+
+lg:
+  3 columns
+
+xl:
+  4 columns</code></pre>
+<p><strong>Observed — Confidence: High</strong></p>
+<hr>
+<h2 id="9-media-image-language">9. Media / Image Language</h2>
+<h3 id="observed">Observed</h3>
+<ul><li>Before / After image is Hero 核心功能演示。</li><li>Product Screenshot 作为 Desktop section 的高权重视觉资产。</li><li>当前线上首页进一步增加插画、Feature images、用户头像。</li><li>图片主要置于深色背景中。</li><li>核心媒体容器采用 12–16px 圆角。</li></ul>
+<h3 id="compare-image">Compare Image</h3>
+<pre class="code"><code>Container:
+max-height: 384px
+max-width: 672px
+radius: 16px
+
+Image:
+radius: 12px
+object-fit: cover
+object-position: left</code></pre>
+<h3 id="compare-handle">Compare Handle</h3>
+<pre class="code"><code>Round handle:
+background: white / 50%
+padding: 12px
+backdrop-blur: xl
+icon: 24px
+
+Divider:
+width: 4px
+background: white / 50%
+backdrop-blur: xl</code></pre>
+<p><strong>Observed — Confidence: High</strong></p>
+<hr>
+<h2 id="10-icon-system">10. Icon System</h2>
+<h3 id="observed-2">Observed</h3>
+<ul><li>Icon framework: <code class="ic">@iconify/svelte</code></li><li>公开组件使用 <code class="ic">ph:*</code>，即 Phosphor 风格图标。</li><li>Header icon: 20px</li><li>Feature list icon: 20px default</li><li>Compare drag icon: 24px</li><li>Download OS icon: <code class="ic">5rem</code> = 80px</li></ul>
+<h3 id="icon-container">Icon container</h3>
+<pre class="code"><code>Feature Icon Container
+radius: 8px
+background: slate-800
+padding: 8px
+ring: 1px slate-500</code></pre>
+<h3 id="governance">Governance</h3>
+<p>推荐建立尺寸：</p>
+<pre class="code"><code>icon/16
+icon/20
+icon/24
+icon/32
+icon/80-special</code></pre>
+<p>其中 <code class="ic">80</code> 仅保留为 OS / platform hero glyph。</p>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h1 id="11-component-inventory">11. Component Inventory</h1>
+<h2 id="navigation">Navigation</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Source</th><th>Status</th></tr></thead><tbody><tr><td>NAV-001</td><td>Fixed Header</td><td>official source</td><td>Observed</td></tr><tr><td>NAV-002</td><td>Desktop Nav Link</td><td>official source</td><td>Observed</td></tr><tr><td>NAV-003</td><td>Download CTA</td><td>official source</td><td>Observed</td></tr><tr><td>NAV-004</td><td>Footer Link Group</td><td>official source/live</td><td>Observed</td></tr></tbody></table></div>
+<h2 id="action">Action</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Source</th></tr></thead><tbody><tr><td>BTN-001</td><td>Pill CTA</td><td>Header / Hero</td></tr><tr><td>BTN-002</td><td>Success CTA</td><td>Waitlist</td></tr><tr><td>BTN-003</td><td>Platform Card Button</td><td>Download</td></tr><tr><td>BTN-004</td><td>Text / Link Action</td><td>Download modal</td></tr></tbody></table></div>
+<h2 id="input">Input</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th><th>Source</th></tr></thead><tbody><tr><td>INPUT-001</td><td>Pill Input</td><td>official source</td></tr><tr><td>INPUT-002</td><td>Email Input</td><td>live Login</td></tr><tr><td>INPUT-003</td><td>Password Input</td><td>live Login</td></tr><tr><td>INPUT-004</td><td>Credit selector</td><td>live Pricing</td></tr></tbody></table></div>
+<h2 id="data-display">Data Display</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th></tr></thead><tbody><tr><td>CARD-001</td><td>Download Platform Card</td></tr><tr><td>CARD-002</td><td>Feature Card</td></tr><tr><td>CARD-003</td><td>Pricing Card</td></tr><tr><td>CARD-004</td><td>Testimonial Card / item</td></tr><tr><td>LIST-001</td><td>Icon Feature List</td></tr><tr><td>MEDIA-001</td><td>Before / After Compare</td></tr></tbody></table></div>
+<h2 id="feedback-overlay">Feedback / Overlay</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th></tr></thead><tbody><tr><td>MODAL-001</td><td>Download Modal Overlay</td></tr><tr><td>MODAL-002</td><td>Download Modal Panel</td></tr><tr><td>STATE-001</td><td>Loading state (“Loading...”)</td></tr><tr><td>STATE-002</td><td>Auth gate</td></tr><tr><td>FAQ-001</td><td>FAQ Accordion / disclosure</td></tr></tbody></table></div>
+<h2 id="content">Content</h2>
+<div class="twrap"><table><thead><tr><th>ID</th><th>Component</th></tr></thead><tbody><tr><td>HERO-001</td><td>Home Hero</td></tr><tr><td>HERO-002</td><td>Cloud Hero</td></tr><tr><td>SECTION-001</td><td>Product Feature Section</td></tr><tr><td>SECTION-002</td><td>Desktop Feature Section</td></tr><tr><td>PRICING-001</td><td>Pricing Plan Group</td></tr><tr><td>FOOTER-001</td><td>Global Footer</td></tr></tbody></table></div>
+<hr>
+<h1 id="12-core-component-production-cards">12. Core Component Production Cards</h1>
+<h2 id="12-1-nav-001-global-header">12.1 NAV-001 — Global Header</h2>
+<p><strong>Usage:</strong> 全站主导航。</p>
+<h3 id="anatomy">Anatomy</h3>
+<pre class="code"><code>Header
+├─ Brand
+│  ├─ Logo
+│  └─ Name
+├─ Primary Navigation
+│  └─ Nav Item × N
+└─ Action
+   └─ Download CTA</code></pre>
+<h3 id="observed-3">Observed</h3>
+<pre class="code"><code>position: fixed
+top: 0
+z-index: 50
+width: 100%
+display: flex
+align-items: center
+justify-content: space-between
+
+padding:
+mobile: 16px 8px
+md+: 16px 80px
+
+background:
+transparent / backdrop blur
+
+blur:
+backdrop-blur-3xl</code></pre>
+<h3 id="responsive">Responsive</h3>
+<pre class="code"><code>Primary nav:
+hidden &lt; 768px
+flex &gt;= 768px
+
+Download CTA:
+always visible</code></pre>
+<h3 id="state">State</h3>
+<pre class="code"><code>Default
+Hover</code></pre>
+<p>Focus / Pressed 未从公开源码明确记录。</p>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="12-2-btn-001-pill-cta-badge">12.2 BTN-001 — Pill CTA / Badge</h2>
+<h3 id="observed-pattern">Observed pattern</h3>
+<pre class="code"><code>display: flex
+align-items: center
+justify-content: center
+gap: 8px
+
+padding:
+x 12px
+y 4–8px
+
+radius:
+full
+
+surface:
+slate-800
+
+outline:
+1px slate-500
+
+text:
+12–16px
+slate-300
+
+hover:
+surface → slate-700
+or slate-700 / 70%
+
+transition:
+500ms</code></pre>
+<h3 id="variants">Variants</h3>
+<p>Recommended:</p>
+<pre class="code"><code>Variant:
+- Neutral
+- Primary
+- Success
+
+Size:
+- S
+- M
+
+Icon:
+- None
+- Leading
+- Trailing</code></pre>
+<hr>
+<h2 id="12-3-input-001-pill-input">12.3 INPUT-001 — Pill Input</h2>
+<h3 id="observed-4">Observed</h3>
+<pre class="code"><code>radius: full
+background: slate-700
+padding-x: 16px
+padding-y: 8px
+text-align: center
+font-size: 16px
+font-weight: 300
+text: slate-200
+ring: 1px slate-500
+transition: 500ms</code></pre>
+<h3 id="states">States</h3>
+<div class="twrap"><table><thead><tr><th>State</th><th>Rule</th></tr></thead><tbody><tr><td>Default</td><td>bg slate-700, ring 1</td></tr><tr><td>Hover</td><td>ring 2</td></tr><tr><td>Focus</td><td>bg slate-600, outline none</td></tr><tr><td>Disabled</td><td>Not Observed</td></tr><tr><td>Error</td><td>Not Observed</td></tr><tr><td>Success</td><td>Not Observed</td></tr></tbody></table></div>
+<blockquote><p>Accessibility risk: <code class="ic">focus:outline-none</code> 如果没有额外 focus ring，会降低键盘可见焦点。</p></blockquote>
+<p><strong>Governance Action:</strong> Normalize focus-visible state.</p>
+<hr>
+<h2 id="12-4-card-001-download-platform-card">12.4 CARD-001 — Download Platform Card</h2>
+<h3 id="observed-5">Observed</h3>
+<pre class="code"><code>mobile:
+224 × 224px
+
+md+:
+256 × 256px
+
+layout:
+flex column
+center
+gap: 20px
+
+radius:
+16px
+
+background:
+slate-800
+
+ring:
+1px slate-500
+
+transition:
+500ms
+
+hover:
+scale: 1.10
+background: slate-700
+
+platform icon:
+80px</code></pre>
+<h3 id="content-2">Content</h3>
+<pre class="code"><code>Icon
+Title: 20px / 500
+Meta: 14px / slate-400</code></pre>
+<h3 id="risk">Risk</h3>
+<p><code class="ic">scale(1.10)</code> 对紧密网格可能产生视觉碰撞。</p>
+<p><strong>Recommended:</strong> 保留品牌动效，但在小屏或 <code class="ic">prefers-reduced-motion</code> 下关闭 scale。</p>
+<hr>
+<h2 id="12-5-media-001-before-after-compare-slider">12.5 MEDIA-001 — Before / After Compare Slider</h2>
+<h3 id="anatomy-2">Anatomy</h3>
+<pre class="code"><code>Compare
+├─ Before Image
+├─ After Image
+├─ Invisible Range Input
+├─ Divider
+└─ Drag Handle</code></pre>
+<h3 id="behavior">Behavior</h3>
+<pre class="code"><code>range:
+min 1
+max 99
+default 50
+
+CSS variable:
+--position
+
+Before width:
+var(--position)
+
+Divider left:
+var(--position)
+
+Handle left:
+var(--position)</code></pre>
+<h3 id="interaction-principle">Interaction Principle</h3>
+<p>用户拖动一个透明 Range Input，而视觉 handle 与 divider 跟随 CSS Variable 更新。</p>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="12-6-modal-001-overlay">12.6 MODAL-001 — Overlay</h2>
+<pre class="code"><code>position: fixed
+top: 0
+z-index: 40
+width: 100vw
+height: 100vh
+
+layout:
+flex
+center / center
+
+background:
+rgba(0,0,0,.5)
+
+blur:
+backdrop-blur-xl
+
+transition:
+Svelte fade in / out
+
+dismiss:
+click overlay</code></pre>
+<h3 id="panel">Panel</h3>
+<pre class="code"><code>width: 91.6667%
+sm max-width: 512px
+padding: 16px
+gap: 20px
+radius: 12px
+background: slate-800</code></pre>
+<hr>
+<h2 id="12-7-list-001-icon-feature-list-item">12.7 LIST-001 — Icon Feature List Item</h2>
+<pre class="code"><code>layout:
+row
+align center
+gap 20px
+
+text:
+font-weight 300
+color slate-100
+
+icon container:
+radius 8px
+bg slate-800
+p 8px
+ring 1px slate-500
+
+icon:
+20px</code></pre>
+<hr>
+<h1 id="13-interaction-language">13. Interaction Language</h1>
+<pre class="code"><code>Low-complexity motion
++
+Longer 500ms UI transitions
++
+Color / Ring feedback
++
+Occasional Scale feedback
++
+Backdrop Blur
++
+Direct manipulation for image compare</code></pre>
+<h3 id="interaction-evidence">Interaction evidence</h3>
+<div class="twrap"><table><thead><tr><th>Interaction</th><th>Observed rule</th></tr></thead><tbody><tr><td>Link hover</td><td>text bright/dim shift, 500ms</td></tr><tr><td>Pill hover</td><td>surface slate-800 → slate-700</td></tr><tr><td>Download Card hover</td><td>surface change + scale 110%</td></tr><tr><td>Input hover</td><td>ring 1 → ring 2</td></tr><tr><td>Input focus</td><td>background slate-700 → slate-600</td></tr><tr><td>Modal</td><td>fade in/out</td></tr><tr><td>Anchor navigation</td><td>smooth scroll; target offset 100px</td></tr><tr><td>Compare</td><td>drag / range input</td></tr><tr><td>Marquee</td><td>20s linear infinite</td></tr></tbody></table></div>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h1 id="14-motion-raw-data">14. Motion Raw Data</h1>
+<h2 id="hero-entrance">Hero entrance</h2>
+<div class="twrap"><table><thead><tr><th>Element</th><th style="text-align:right">Duration</th><th style="text-align:right">Delay</th></tr></thead><tbody><tr><td>Cloud badge</td><td style="text-align:right">500ms</td><td style="text-align:right">0</td></tr><tr><td>Hero H1</td><td style="text-align:right">500ms</td><td style="text-align:right">300ms</td></tr><tr><td>Hero subtitle</td><td style="text-align:right">500ms</td><td style="text-align:right">600ms</td></tr><tr><td>Compare</td><td style="text-align:right">500ms</td><td style="text-align:right">900ms</td></tr><tr><td>“As seen on”</td><td style="text-align:right">500ms</td><td style="text-align:right">1200ms</td></tr></tbody></table></div>
+<p>形成一个非常明确的：</p>
+<pre class="code"><code>300ms stagger
++
+500ms fade</code></pre>
+<h3 id="marquee">Marquee</h3>
+<pre class="code"><code>duration: 20s
+easing: linear
+loop: infinite
+translation: 0% → -50%</code></pre>
+<h3 id="recommended-motion-tokens">Recommended motion tokens</h3>
+<pre class="code"><code>motion.fast   = 200ms
+motion.normal = 500ms
+motion.slow   = 800ms
+motion.stagger = 300ms
+motion.marquee = 20000ms</code></pre>
+<p>其中 <code class="ic">200ms</code> / <code class="ic">800ms</code> 是治理建议，不是当前原始值。</p>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 — 组件与 Token 聚类</h1>
+<h2 id="15-raw-cluster-token">15. Raw → Cluster → Token</h2>
+<h3 id="15-1-surface-cluster">15.1 Surface Cluster</h3>
+<pre class="code"><code>Observed:
+slate-900
+slate-800
+slate-700
+slate-600
+
+Cluster:
+Dark Surface Ladder
+
+Recommended:
+bg/page
+surface/default
+surface/interactive
+surface/interactive-active</code></pre>
+<h3 id="15-2-text-cluster">15.2 Text Cluster</h3>
+<pre class="code"><code>Observed:
+slate-500
+slate-400
+slate-300
+slate-200
+slate-100
+
+Cluster:
+5-level cool gray text hierarchy</code></pre>
+<h3 id="15-3-radius-cluster">15.3 Radius Cluster</h3>
+<pre class="code"><code>Observed:
+8 / 12 / 16 / 24 / full
+
+Cluster:
+sm / md / lg / xl / full</code></pre>
+<h3 id="15-4-spacing-cluster">15.4 Spacing Cluster</h3>
+<p>Observed values高度贴合 Tailwind 4px 系统。</p>
+<p>推荐：</p>
+<pre class="code"><code>space/100 = 4
+space/200 = 8
+space/300 = 12
+space/400 = 16
+space/500 = 20
+space/600 = 24
+space/800 = 32
+space/1000 = 40
+space/1600 = 64
+space/2000 = 80
+space/2400 = 96
+space/3200 = 128
+space/4000 = 160</code></pre>
+<hr>
+<h2 id="16-token-candidate-table">16. Token Candidate Table</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw Values</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">color/bg/page</code></td><td>slate-900</td><td>#0F172A</td><td>High</td></tr><tr><td><code class="ic">color/surface/default</code></td><td>slate-800</td><td>#1E293B</td><td>High</td></tr><tr><td><code class="ic">color/surface/interactive</code></td><td>slate-700</td><td>#334155</td><td>High</td></tr><tr><td><code class="ic">color/surface/active</code></td><td>slate-600</td><td>#475569</td><td>High</td></tr><tr><td><code class="ic">color/text/high</code></td><td>slate-100</td><td>#F1F5F9</td><td>High</td></tr><tr><td><code class="ic">color/text/strong</code></td><td>slate-200</td><td>#E2E8F0</td><td>High</td></tr><tr><td><code class="ic">color/text/default</code></td><td>slate-300</td><td>#CBD5E1</td><td>High</td></tr><tr><td><code class="ic">color/text/secondary</code></td><td>slate-400</td><td>#94A3B8</td><td>High</td></tr><tr><td><code class="ic">color/text/muted</code></td><td>slate-500</td><td>#64748B</td><td>High</td></tr><tr><td><code class="ic">color/border/default</code></td><td>slate-500</td><td>#64748B</td><td>High</td></tr><tr><td><code class="ic">radius/sm</code></td><td>8</td><td>8px</td><td>High</td></tr><tr><td><code class="ic">radius/md</code></td><td>12</td><td>12px</td><td>High</td></tr><tr><td><code class="ic">radius/lg</code></td><td>16</td><td>16px</td><td>High</td></tr><tr><td><code class="ic">radius/xl</code></td><td>24</td><td>24px</td><td>High</td></tr><tr><td><code class="ic">radius/full</code></td><td>full</td><td>9999px</td><td>High</td></tr><tr><td><code class="ic">motion/normal</code></td><td>duration-500</td><td>500ms</td><td>High</td></tr><tr><td><code class="ic">motion/stagger</code></td><td>delays +300</td><td>300ms</td><td>High</td></tr><tr><td><code class="ic">motion/marquee</code></td><td>20s</td><td>20s</td><td>High</td></tr></tbody></table></div>
+<hr>
+<h2 id="17-component-similarity-clustering">17. Component Similarity Clustering</h2>
+<h3 id="cluster-a-pill-family">Cluster A — Pill family</h3>
+<pre class="code"><code>Cloud announcement
+Download CTA
+Input
+Waitlist CTA</code></pre>
+<p>Shared:</p>
+<ul><li>full radius</li><li>horizontal padding</li><li>low contrast outline</li><li>dark surface</li><li>500ms transition</li></ul>
+<p>Governance:</p>
+<pre class="code"><code>PillBase
+├─ Action Pill
+├─ Status / Badge Pill
+└─ Input Pill</code></pre>
+<p>Input 不应和 Button 做同一个 Figma component set，但可以共享：</p>
+<pre class="code"><code>radius/full
+ring/default
+surface/interactive
+motion/normal</code></pre>
+<hr>
+<h3 id="cluster-b-dark-surface-card">Cluster B — Dark Surface Card</h3>
+<pre class="code"><code>Download Card
+Modal Panel
+Icon container
+Feature blocks
+Footer</code></pre>
+<p>共享语言：</p>
+<pre class="code"><code>slate-800 surface
+slate-500 ring / divider
+slate-100~400 text
+8~24px radius</code></pre>
+<p>治理后不要强行统一为一个 Card component，而是共享 Surface Tokens。</p>
+<hr>
+<h3 id="cluster-c-section-header">Cluster C — Section Header</h3>
+<pre class="code"><code>Eyebrow
+Section Title
+Description</code></pre>
+<p>推荐抽象为：</p>
+<pre class="code"><code>SectionHeading
+Properties:
+- Eyebrow
+- Title
+- Description
+- Align
+- Width</code></pre>
+<hr>
+<h1 id="阶段-3-governance-design-system">阶段 3 — Governance + Design System</h1>
+<h2 id="18-governance-rules">18. Governance Rules</h2>
+<div class="twrap"><table><thead><tr><th>对象</th><th>Action</th><th>原因</th></tr></thead><tbody><tr><td>Pill CTA / Badge</td><td>Normalize</td><td>相同 Surface / Radius / Ring / Motion</td></tr><tr><td>Input</td><td>Keep</td><td>交互语义不同</td></tr><tr><td>Download Card</td><td>Keep</td><td>平台下载是明确业务组件</td></tr><tr><td>Feature Icon Item</td><td>Keep + Compose</td><td>可作为 Feature List 原子</td></tr><tr><td>Modal</td><td>Normalize</td><td>Overlay / Panel 应分层</td></tr><tr><td>Hero title</td><td>Keep as pattern</td><td>品牌性强，不应降为普通 H1</td></tr><tr><td>Slate palette</td><td>Tokenize</td><td>全站基础视觉语言</td></tr><tr><td>500ms transition</td><td>Tokenize</td><td>高重复</td></tr><tr><td><code class="ic">scale-110</code> hover</td><td>Investigate</td><td>动效偏大，需可访问性治理</td></tr><tr><td>focus outline removal</td><td>Replace</td><td>建立 focus-visible ring</td></tr><tr><td>Current live-only components</td><td>Investigate</td><td>需要浏览器 computed style 再入正式组件库</td></tr></tbody></table></div>
+<hr>
+<h2 id="19-design-debt">19. Design Debt</h2>
+<h3 id="debt-001-focus-state">DEBT-001 — Focus state</h3>
+<p>源码 Input：</p>
+<pre class="code"><code>focus:outline-none</code></pre>
+<p>但未观察到替代焦点环。</p>
+<p><strong>Severity:</strong> High   <strong>Action:</strong> Replace</p>
+<p>Recommended:</p>
+<pre class="code"><code>:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}</code></pre>
+<hr>
+<h3 id="debt-002-motion-accessibility">DEBT-002 — Motion accessibility</h3>
+<p>Marquee 为无限动画，Download Card hover 有 1.10 scale。</p>
+<p><strong>Severity:</strong> Medium   <strong>Action:</strong> Normalize</p>
+<pre class="code"><code>@media (prefers-reduced-motion: reduce) {
+  .marquee { animation: none; }
+  .interactive-card { transform: none !important; }
+}</code></pre>
+<hr>
+<h3 id="debt-003-current-site-source-repo-version-drift">DEBT-003 — Current site / source repo version drift</h3>
+<p>线上 2026 首页包含公开源码中没有的新版 section。</p>
+<p><strong>Severity:</strong> Medium   <strong>Action:</strong> Investigate</p>
+<p>不能把旧源码组件覆盖到所有当前页面。</p>
+<hr>
+<h3 id="debt-004-shadow-scale-不完整">DEBT-004 — Shadow scale 不完整</h3>
+<p>层级主要依赖 Surface + Ring + Blur，而不是 Shadow。</p>
+<p><strong>Severity:</strong> Low</p>
+<p>这更像设计语言选择，不一定是债务。</p>
+<hr>
+<h2 id="20-governed-color-system">20. Governed Color System</h2>
+<h3 id="primitive">Primitive</h3>
+<pre class="code"><code>slate/50   #F8FAFC
+slate/100  #F1F5F9
+slate/200  #E2E8F0
+slate/300  #CBD5E1
+slate/400  #94A3B8
+slate/500  #64748B
+slate/600  #475569
+slate/700  #334155
+slate/800  #1E293B
+slate/900  #0F172A
+
+green/200  #BBF7D0
+green/500  #22C55E
+green/600  #16A34A</code></pre>
+<h3 id="semantic">Semantic</h3>
+<pre class="code"><code>color/bg/page
+color/bg/overlay
+
+color/surface/default
+color/surface/interactive
+color/surface/interactive-hover
+color/surface/interactive-focus
+
+color/text/high
+color/text/strong
+color/text/default
+color/text/secondary
+color/text/muted
+
+color/border/default
+
+color/action/success
+color/action/success-hover
+color/action/success-text</code></pre>
+<hr>
+<h2 id="21-governed-typography-system">21. Governed Typography System</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th>Usage</th></tr></thead><tbody><tr><td><code class="ic">type/display/lg</code></td><td style="text-align:right">60</td><td style="text-align:right">200</td><td>Hero desktop</td></tr><tr><td><code class="ic">type/display/md</code></td><td style="text-align:right">48</td><td style="text-align:right">200</td><td>Hero mobile / major title</td></tr><tr><td><code class="ic">type/h1</code></td><td style="text-align:right">36</td><td style="text-align:right">600</td><td>Product section title</td></tr><tr><td><code class="ic">type/h2</code></td><td style="text-align:right">30</td><td style="text-align:right">600</td><td>Section</td></tr><tr><td><code class="ic">type/h3</code></td><td style="text-align:right">24</td><td style="text-align:right">500</td><td>Modal / sub-section</td></tr><tr><td><code class="ic">type/body/lg</code></td><td style="text-align:right">20</td><td style="text-align:right">300</td><td>Lead</td></tr><tr><td><code class="ic">type/body/md</code></td><td style="text-align:right">16</td><td style="text-align:right">400</td><td>Standard</td></tr><tr><td><code class="ic">type/body/sm</code></td><td style="text-align:right">14</td><td style="text-align:right">400</td><td>Supporting</td></tr><tr><td><code class="ic">type/label</code></td><td style="text-align:right">12</td><td style="text-align:right">700</td><td>Eyebrow</td></tr><tr><td><code class="ic">type/nav</code></td><td style="text-align:right">14</td><td style="text-align:right">400</td><td>Desktop nav</td></tr></tbody></table></div>
+<h3 id="brand-emphasis-pattern">Brand emphasis pattern</h3>
+<pre class="code"><code>Display Base:
+weight 200
+color text.secondary
+
+Display Emphasis:
+weight 500
+color text.strong</code></pre>
+<hr>
+<h2 id="22-governed-spacing-system">22. Governed Spacing System</h2>
+<p>推荐直接继承 4pt scale。</p>
+<pre class="code"><code>space/1  = 4
+space/2  = 8
+space/3  = 12
+space/4  = 16
+space/5  = 20
+space/6  = 24
+space/8  = 32
+space/10 = 40
+space/16 = 64
+space/20 = 80
+space/24 = 96
+space/28 = 112
+space/32 = 128
+space/36 = 144
+space/40 = 160</code></pre>
+<h3 id="semantic-spacing">Semantic spacing</h3>
+<pre class="code"><code>layout/page-mobile-x = 16
+layout/header-mobile-x = 8
+layout/header-desktop-x = 80
+layout/section-desktop-x = 96
+layout/section-gap = 80
+layout/hero-top-mobile = 128
+layout/hero-top-desktop = 112</code></pre>
+<hr>
+<h2 id="23-responsive-system">23. Responsive System</h2>
+<h3 id="640">&lt;640</h3>
+<ul><li>Hero H1 48px。</li><li>Hero subtitle 20px。</li><li>单列内容。</li><li>下载平台卡 224px。</li><li>Header 主导航隐藏。</li><li>页面横向 padding 16px。</li></ul>
+<h3 id="640-2">&gt;=640</h3>
+<ul><li>Hero subtitle 24px。</li><li>Modal max-width 开始限制。</li><li>Section title 可升到 48px。</li></ul>
+<h3 id="768">&gt;=768</h3>
+<ul><li>Header 主导航显示。</li><li>Header horizontal padding 80px。</li><li>Hero top padding 112px。</li><li>Download 卡 256px。</li><li>Download grid 2 列。</li><li>Section horizontal padding 96px。</li></ul>
+<h3 id="1024">&gt;=1024</h3>
+<ul><li>Desktop section 由 column-reverse → row。</li><li>Download grid 3 列。</li></ul>
+<h3 id="1280">&gt;=1280</h3>
+<ul><li>Download grid 4 列。</li></ul>
+<p><strong>Confidence: High</strong></p>
+<hr>
+<h2 id="24-design-principles">24. Design Principles</h2>
+<h3 id="01-dark-surface-ladder-instead-of-heavy-shadow">01 — Dark surface ladder instead of heavy shadow</h3>
+<p>通过 Slate 900 → 800 → 700 与 1px ring 建层级。</p>
+<h3 id="02-display-typography-uses-weight-contrast">02 — Display typography uses weight contrast</h3>
+<p>同一 Hero 行通过 <code class="ic">200 → 500</code> 与 <code class="ic">slate-400 → slate-200</code> 强化关键词。</p>
+<h3 id="03-product-proof-appears-early">03 — Product proof appears early</h3>
+<p>Before / After 直接放在 Hero，功能证据优先于长篇叙事。</p>
+<h3 id="04-pills-signal-primary-interactive-micro-components">04 — Pills signal primary interactive micro-components</h3>
+<p>Badge、CTA、Input 高频使用 full radius。</p>
+<h3 id="05-motion-is-soft-and-relatively-slow">05 — Motion is soft and relatively slow</h3>
+<p>大部分交互 500ms，Hero 300ms stagger。</p>
+<h3 id="06-open-source-identity-is-part-of-navigation">06 — Open-source identity is part of navigation</h3>
+<p>GitHub 不是 Footer 才出现，而是主导航级内容。</p>
+<h3 id="07-large-section-whitespace">07 — Large section whitespace</h3>
+<p>80–160px 的大间隔用于分隔主要营销段落。</p>
+<h3 id="08-media-gets-rounded-dark-framing">08 — Media gets rounded dark framing</h3>
+<p>核心演示图使用 12–16px 圆角。</p>
+<h3 id="09-copy-can-be-technical-and-playful-simultaneously">09 — Copy can be technical and playful simultaneously</h3>
+<p>保持 AI / hardware / model 等技术词，同时允许幽默表达。</p>
+<h3 id="10-mobile-removes-secondary-navigation-before-shrinking-ever">10 — Mobile removes secondary navigation before shrinking everything</h3>
+<p>主导航先隐藏，核心 Download action 保留。</p>
+<hr>
+<h1 id="阶段-4-figma-code-playground">阶段 4 — Figma / Code / Playground</h1>
+<h2 id="25-figma-variables">25. Figma Variables</h2>
+<h3 id="color-variables">Color Variables</h3>
+<pre class="code"><code>Color / BG / Page
+Color / BG / Overlay
+
+Color / Surface / Default
+Color / Surface / Interactive
+Color / Surface / Hover
+Color / Surface / Focus
+
+Color / Text / High
+Color / Text / Strong
+Color / Text / Default
+Color / Text / Secondary
+Color / Text / Muted
+
+Color / Border / Default
+
+Color / Action / Success
+Color / Action / Success Hover
+Color / Action / Success Text</code></pre>
+<h3 id="number-variables">Number Variables</h3>
+<pre class="code"><code>Space / 4
+Space / 8
+Space / 12
+Space / 16
+Space / 20
+Space / 24
+Space / 32
+Space / 40
+Space / 64
+Space / 80
+Space / 96
+Space / 112
+Space / 128
+Space / 144
+Space / 160
+
+Radius / 8
+Radius / 12
+Radius / 16
+Radius / 24
+Radius / Full
+
+Motion / 500
+Motion / Stagger / 300</code></pre>
+<hr>
+<h2 id="26-figma-component-schema">26. Figma Component Schema</h2>
+<h3 id="button-pill">Button / Pill</h3>
+<pre class="code"><code>Component Set:
+Button / Pill
+
+Properties:
+Variant:
+- Neutral
+- Success
+
+Size:
+- S
+- M
+
+State:
+- Default
+- Hover
+- Focus
+- Disabled
+
+Leading Icon:
+Boolean
+
+Trailing Icon:
+Boolean
+
+Label:
+Text</code></pre>
+<h3 id="download-platform-card">Download / Platform Card</h3>
+<pre class="code"><code>Component:
+Card / Platform Download
+
+Properties:
+Platform:
+- Linux
+- macOS
+- Windows
+- Cloud
+
+State:
+- Default
+- Hover
+
+Size:
+- Mobile 224
+- Desktop 256
+
+Icon:
+Instance Swap
+
+Title:
+Text
+
+Description:
+Text</code></pre>
+<h3 id="input-pill">Input / Pill</h3>
+<pre class="code"><code>Component:
+Input / Pill
+
+Properties:
+State:
+- Default
+- Hover
+- Focus
+- Error
+- Disabled
+
+Type:
+- Text
+- Email
+- Password
+
+Placeholder:
+Text</code></pre>
+<h3 id="modal">Modal</h3>
+<pre class="code"><code>Modal
+├─ Overlay
+└─ Panel
+   ├─ Header
+   ├─ Body
+   └─ Actions</code></pre>
+<p>推荐 Overlay 与 Panel 分开做组件。</p>
+<hr>
+<h2 id="27-figma-auto-layout">27. Figma Auto Layout</h2>
+<h3 id="pill-button">Pill Button</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Hug
+Height: Hug
+Padding X: 12
+Padding Y: 8
+Gap: 8
+Alignment: Center
+Radius: Full</code></pre>
+<h3 id="icon-feature-item">Icon Feature Item</h3>
+<pre class="code"><code>Direction: Horizontal
+Width: Hug / Fill
+Height: Hug
+Gap: 20
+Alignment: Center
+
+Icon Container:
+40 × 40 approximate
+Padding: 8
+Radius: 8</code></pre>
+<h3 id="download-card">Download Card</h3>
+<pre class="code"><code>Direction: Vertical
+Width: Fixed 224 / 256
+Height: Fixed 224 / 256
+Gap: 20
+Alignment: Center
+Distribution: Center
+Padding: Recommended 24
+Radius: 16</code></pre>
+<blockquote><p>Padding 24 是治理建议；源码通过 flex center 控制，没有显式统一 card padding。</p></blockquote>
+<hr>
+<h2 id="28-naming-convention">28. Naming Convention</h2>
+<h3 id="components">Components</h3>
+<pre class="code"><code>Navigation / Header / Default
+Navigation / Header / Download Action
+
+Button / Pill / Neutral
+Button / Pill / Success
+
+Input / Pill / Default
+
+Card / Download / Platform
+List / Feature / Icon Item
+
+Media / Compare / Before After
+
+Overlay / Modal / Backdrop
+Modal / Download / Panel
+
+Content / Section Heading
+Content / Hero / Home
+Footer / Global</code></pre>
+<h3 id="tokens">Tokens</h3>
+<pre class="code"><code>color/bg/page
+color/surface/default
+color/surface/interactive
+color/text/default
+color/text/secondary
+color/border/default
+
+space/400
+space/800
+radius/md
+motion/normal</code></pre>
+<hr>
+<h2 id="29-code-mapping">29. Code Mapping</h2>
+<h3 id="css-variables">CSS Variables</h3>
+<pre class="code"><code>:root {
+  --color-bg-page: #0f172a;
+
+  --color-surface-default: #1e293b;
+  --color-surface-interactive: #334155;
+  --color-surface-focus: #475569;
+
+  --color-text-high: #f1f5f9;
+  --color-text-strong: #e2e8f0;
+  --color-text-default: #cbd5e1;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+
+  --color-border-default: #64748b;
+
+  --color-success: #16a34a;
+  --color-success-hover: #22c55e;
+  --color-success-text: #bbf7d0;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --motion-normal: 500ms;
+  --motion-stagger: 300ms;
+}</code></pre>
+<hr>
+<h2 id="30-tailwind-mapping">30. Tailwind Mapping</h2>
+<p>Upscayl 本身就是 Tailwind 体系，因此推荐保留原有语义并增加设计 Token alias：</p>
+<pre class="code"><code>// tailwind.config.js — Recommended
+theme: {
+  extend: {
+    colors: {
+      page: '#0f172a',
+      surface: {
+        DEFAULT: '#1e293b',
+        interactive: '#334155',
+        focus: '#475569'
+      }
+    },
+    borderRadius: {
+      'ds-sm': '8px',
+      'ds-md': '12px',
+      'ds-lg': '16px',
+      'ds-xl': '24px'
+    },
+    transitionDuration: {
+      'ds': '500ms'
+    }
+  }
+}</code></pre>
+<p>不要替换原 Tailwind spacing scale，因为现有设计已经与 4pt 体系高度一致。</p>
+<hr>
+<h2 id="31-component-playground">31. Component Playground</h2>
+<p>建议 Playground 至少包含：</p>
+<pre class="code"><code>Theme:
+- Dark
+
+Viewport:
+- 375
+- 640
+- 768
+- 1024
+- 1280
+- 1440
+
+Component:
+- Header
+- Pill CTA
+- Input
+- Download Card
+- Feature Item
+- Compare Slider
+- Modal
+
+State:
+- Default
+- Hover
+- Focus
+- Disabled
+- Loading
+
+Content:
+- Short
+- Normal
+- Long
+- Very Long
+
+Language:
+- English
+- 中文
+- German
+- Thai
+- Arabic</code></pre>
+<hr>
+<h2 id="32-stress-test">32. Stress Test</h2>
+<h3 id="pill-cta">Pill CTA</h3>
+<ul><li>1 word</li><li>3 words</li><li>20+ characters</li><li>leading icon</li><li>trailing icon</li><li>two icons</li><li>mobile 320px viewport</li><li>German long phrase</li><li>RTL</li></ul>
+<h3 id="download-card-2">Download Card</h3>
+<ul><li>platform title 1 line</li><li>title 2 lines</li><li>description 2 lines</li><li>no icon</li><li>large icon</li><li>reduced motion</li></ul>
+<h3 id="modal-2">Modal</h3>
+<ul><li>2 links</li><li>8 links</li><li>20 links</li><li>320px width</li><li>667px height</li><li>keyboard focus loop</li><li>ESC close</li><li>click overlay close</li></ul>
+<h3 id="hero">Hero</h3>
+<ul><li>320 / 375 / 768 / 1440</li><li>title single-line / wrap</li><li>before-after image narrow</li><li>reduced motion</li><li>marquee disabled</li></ul>
+<hr>
+<h2 id="33-accessibility-qa">33. Accessibility QA</h2>
+<div class="twrap"><table><thead><tr><th>项目</th><th>状态</th><th>Action</th></tr></thead><tbody><tr><td>Dark theme contrast</td><td>Mostly good</td><td>实测 WCAG</td></tr><tr><td>Keyboard focus</td><td>Risk</td><td>建立 focus-visible</td></tr><tr><td>Range slider semantics</td><td>Risk</td><td>加 label / aria-valuetext</td></tr><tr><td>Modal focus trap</td><td>Unknown</td><td>实测</td></tr><tr><td>Modal ESC close</td><td>Unknown</td><td>增加</td></tr><tr><td>Reduced motion</td><td>Missing in observed code</td><td>增加</td></tr><tr><td>Touch target</td><td>Mostly adequate</td><td>Header small links需实测</td></tr><tr><td>Alt text</td><td>部分图片为空</td><td>治理</td></tr><tr><td>Auth form labels</td><td>线上可见结构需浏览器检查</td><td>实测</td></tr></tbody></table></div>
+<hr>
+<h2 id="34-content-design">34. Content Design</h2>
+<h3 id="tone">Tone</h3>
+<pre class="code"><code>Direct
++
+Friendly
++
+Technical
++
+Playful</code></pre>
+<h3 id="copy-pattern">Copy pattern</h3>
+<p>推荐保持：</p>
+<ol><li>标题短。</li><li>技术能力用易理解词解释。</li><li>允许适量幽默。</li><li>CTA 更偏动作：<code class="ic">Get Started</code> / <code class="ic">Download</code> / <code class="ic">Learn more</code>。</li><li>不在主卖点堆砌复杂 AI 术语。</li><li>“Open Source / Local Processing / Cross Platform” 等价值点应高频可见。</li></ol>
+<hr>
+<h2 id="35-pattern-library">35. Pattern Library</h2>
+<h3 id="home-hero-pattern">Home Hero Pattern</h3>
+<pre class="code"><code>Header
++
+Announcement
++
+Display Headline
++
+Subheadline
++
+Primary CTA
++
+Before / After Demo
++
+Social Proof</code></pre>
+<h3 id="product-feature-pattern">Product Feature Pattern</h3>
+<pre class="code"><code>Eyebrow
++
+Section Title
++
+Description
++
+Icon Feature List
++
+Product Media</code></pre>
+<h3 id="download-pattern">Download Pattern</h3>
+<pre class="code"><code>Title + Version
++
+Platform Card Grid
++
+Platform Modal
++
+Download Link List
++
+FAQ</code></pre>
+<h3 id="pricing-pattern">Pricing Pattern</h3>
+<pre class="code"><code>Pricing Intro
++
+Purchase Mode Toggle
++
+Credit Selector
++
+Billing Toggle
++
+Plan Cards
++
+Footnotes
++
+FAQ</code></pre>
+<h3 id="auth-pattern">Auth Pattern</h3>
+<pre class="code"><code>Title
++
+Provider Sign-in
++
+Divider
++
+Email
++
+Password
++
+Forgot
++
+Primary Sign-in
++
+Sign-up
++
+Legal
++
+Testimonial</code></pre>
+<hr>
+<h2 id="36-page-templates">36. Page Templates</h2>
+<h3 id="landing">Landing</h3>
+<pre class="code"><code>Fixed Header
+Hero
+Social Proof
+Problem
+Solution
+Audience
+Feature Grid
+Desktop Product
+Testimonials
+CTA
+Footer</code></pre>
+<h3 id="product">Product</h3>
+<pre class="code"><code>Header
+Product Hero
+Feature Sections
+Capability Grid
+CTA
+FAQ
+Footer</code></pre>
+<h3 id="pricing">Pricing</h3>
+<pre class="code"><code>Header
+Pricing Header
+Controls
+Plan Grid
+Footnote
+FAQ
+Footer</code></pre>
+<h3 id="auth">Auth</h3>
+<pre class="code"><code>Brand / Header
+Centered Auth Panel
+Provider Login
+Credentials
+Legal
+Testimonial / Social Proof</code></pre>
+<hr>
+<h1 id="37-design-dna-10-条">37. Design DNA — 10 条</h1>
+<ol><li><strong>Color</strong> — 深蓝黑 Slate 900 为主底，Slate 800/700 逐级构建表面。</li><li><strong>Typography</strong> — Poppins；Hero 用极轻字重，关键词提高到 Medium 并提亮。</li><li><strong>Spacing</strong> — 4pt 系统；主要区块 80–160px 大间距。</li><li><strong>Radius</strong> — 8 / 12 / 16 / 24 / Full 五级即可覆盖主要组件。</li><li><strong>Layout</strong> — Mobile-first；768px 后恢复完整主导航与更大页面 padding。</li><li><strong>Component</strong> — Pill、Ring、Dark Surface 是三类最稳定的跨组件视觉 DNA。</li><li><strong>Interaction</strong> — 500ms 柔和过渡，颜色/描边优先，Scale 作为少量强调。</li><li><strong>Motion</strong> — Hero 500ms fade + 300ms stagger；Marquee 20s linear。</li><li><strong>Content</strong> — 技术信息必须易懂，允许带幽默感，不使用严肃企业腔。</li><li><strong>Brand</strong> — 产品演示与开源身份要放在高视觉优先级区域，而非隐藏到 Footer。</li></ol>
+<hr>
+<h1 id="38-reconstruction-sheet">38. Reconstruction Sheet</h1>
+<div class="twrap"><table><thead><tr><th>Category</th><th>Parameter</th></tr></thead><tbody><tr><td>Canvas</td><td>Fluid</td></tr><tr><td>Page BG</td><td><code class="ic">#0F172A</code></td></tr><tr><td>Surface 1</td><td><code class="ic">#1E293B</code></td></tr><tr><td>Surface 2</td><td><code class="ic">#334155</code></td></tr><tr><td>Surface 3</td><td><code class="ic">#475569</code></td></tr><tr><td>Text High</td><td><code class="ic">#F1F5F9</code></td></tr><tr><td>Text Strong</td><td><code class="ic">#E2E8F0</code></td></tr><tr><td>Text Default</td><td><code class="ic">#CBD5E1</code></td></tr><tr><td>Text Secondary</td><td><code class="ic">#94A3B8</code></td></tr><tr><td>Text Muted</td><td><code class="ic">#64748B</code></td></tr><tr><td>Border</td><td><code class="ic">#64748B</code>, 1px ring</td></tr><tr><td>Font</td><td>Poppins</td></tr><tr><td>Font Weights</td><td>200 / 300 / 400 / 500 / 600 / 700</td></tr><tr><td>Hero</td><td>48px mobile / 60px desktop</td></tr><tr><td>Body Lead</td><td>20–24px</td></tr><tr><td>Body</td><td>16px</td></tr><tr><td>Caption</td><td>12–14px</td></tr><tr><td>Spacing</td><td>4px base</td></tr><tr><td>Radius</td><td>8 / 12 / 16 / 24 / full</td></tr><tr><td>Breakpoints</td><td>640 / 768 / 1024 / 1280 / 1536</td></tr><tr><td>Header</td><td>fixed, blur 3xl</td></tr><tr><td>Header X</td><td>8px mobile / 80px desktop</td></tr><tr><td>Section X</td><td>16px mobile / 96px desktop</td></tr><tr><td>Section Gap</td><td>80px common</td></tr><tr><td>Hero Top</td><td>128px mobile / 112px md+</td></tr><tr><td>Platform Card</td><td>224² mobile / 256² md+</td></tr><tr><td>Compare Max</td><td>672 × 384px</td></tr><tr><td>Compare Line</td><td>4px</td></tr><tr><td>Modal Overlay</td><td>black 50% + blur-xl</td></tr><tr><td>Modal Panel</td><td>91.67% / max 512px / radius 12 / p16</td></tr><tr><td>Transition</td><td>500ms</td></tr><tr><td>Hero Stagger</td><td>300ms</td></tr><tr><td>Marquee</td><td>20s linear infinite</td></tr><tr><td>Icon default</td><td>20px</td></tr><tr><td>Compare icon</td><td>24px</td></tr><tr><td>Platform icon</td><td>80px</td></tr></tbody></table></div>
+<hr>
+<h1 id="39-未确认项-下一轮浏览器实测清单">39. 未确认项 / 下一轮浏览器实测清单</h1>
+<p>以下内容不能仅靠公开文本与当前公开源码准确确认：</p>
+<ol><li>2026 新版首页新增 Feature 卡的精确 CSS。</li><li>2026 Pricing 卡的完整颜色、边框、圆角与状态值。</li><li>2026 Login 页输入框、Google Button 的 computed style。</li><li>当前线上 Header 是否仍完全复用公开仓库参数。</li><li>当前线上所有字体是否仍为 Poppins。</li><li>当前线上实际最大内容宽度。</li><li>hover / pressed / focus 在所有新版组件上的 computed style。</li><li>Mobile 375 / 390 / 430 下全部折行规则。</li><li>Pricing / Login / Cloud 的所有 Loading / Error / Disabled 状态。</li><li>RTL / Arabic 实际支持度。</li><li>当前 Hero 背景图片本身的精确渐变构成。</li><li>当前动态资源的 easing 曲线。</li></ol>
+<p>这些必须通过真实浏览器 DOM / computed style / screenshot diff 继续补充，不能脑补。</p>
+<hr>
+<h1 id="40-evidence-index">40. Evidence Index</h1>
+<h2 id="current-live-public-pages">Current live public pages</h2>
+<ul><li><a href="https://upscayl.org/" target="_blank" rel="noopener">https://upscayl.org/</a></li><li><a href="https://upscayl.org/download" target="_blank" rel="noopener">https://upscayl.org/download</a></li><li><a href="https://upscayl.org/cloud" target="_blank" rel="noopener">https://upscayl.org/cloud</a></li><li><a href="https://upscayl.org/pricing" target="_blank" rel="noopener">https://upscayl.org/pricing</a></li><li><a href="https://upscayl.org/login" target="_blank" rel="noopener">https://upscayl.org/login</a></li><li><a href="https://upscayl.org/account" target="_blank" rel="noopener">https://upscayl.org/account</a></li><li><a href="https://upscayl.org/dashboard" target="_blank" rel="noopener">https://upscayl.org/dashboard</a></li><li><a href="https://upscayl.org/privacy" target="_blank" rel="noopener">https://upscayl.org/privacy</a></li><li><a href="https://upscayl.org/terms" target="_blank" rel="noopener">https://upscayl.org/terms</a></li></ul>
+<h2 id="official-public-website-source">Official public website source</h2>
+<ul><li><a href="https://github.com/upscayl/upscayl.github.io" target="_blank" rel="noopener">https://github.com/upscayl/upscayl.github.io</a></li><li><code class="ic">src/routes/+page.svelte</code></li><li><code class="ic">src/routes/+layout.svelte</code></li><li><code class="ic">src/routes/styles.css</code></li><li><code class="ic">src/lib/components/Header.svelte</code></li><li><code class="ic">src/lib/components/HeroSection.svelte</code></li><li><code class="ic">src/lib/components/UpscaylCloudSection.svelte</code></li><li><code class="ic">src/lib/components/DesktopFeatures.svelte</code></li><li><code class="ic">src/lib/components/DownloadSection.svelte</code></li><li><code class="ic">src/lib/components/ui/Input.svelte</code></li><li><code class="ic">src/lib/components/ui/Modal.svelte</code></li><li><code class="ic">src/lib/components/ui/IconList.svelte</code></li><li><code class="ic">tailwind.config.js</code></li><li><code class="ic">package.json</code></li></ul>
+<hr>
+<h1 id="41-结论">41. 结论</h1>
+<p>Upscayl 的可复用设计系统不是“深色 + 科技感”这么简单，而是一组可执行的规则：</p>
+<pre class="code"><code>Slate dark surface ladder
++
+Poppins low-weight display typography
++
+4pt spacing
++
+1px cool-gray ring
++
+8/12/16/24/full radius
++
+Pill interaction language
++
+500ms soft transitions
++
+300ms hero stagger
++
+Product-first visual proof
++
+Open-source / playful content voice</code></pre>
+<p>用于后续新页面时，优先保持 <strong>色阶、文字层级、Pill/Ring、间距、响应式与动效节奏</strong>，再扩展业务组件。</p>
+<p>对于当前官网 2026 新增区块，必须先补浏览器实测再升级为 <code class="ic">Observed / High Confidence</code>，否则只能保留为 <code class="ic">Potential Version Drift</code>。</p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-030.html">‹ Updream</a>
+    <a class="pn-a pn-r" href="sites/X-032.html">doushi.ai 网站设计系统逆向提取 V1.0 ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-031","title":"Upscayl Website","palette":["#64748b","#0f172a","#1e293b","#334155","#475569","#94a3b8"],"fonts":["Inter","Poppins"],"radii":[],"spaces":["4px","16px","40px","20px","80px","96px"],"dark":false,"canvas":"#cbd5e1","ink":"#000000"};
+window.DSA_MD="# Upscayl Website Design System Reverse Engineering\n\n> Target: https://upscayl.org/  \n> Sample date: 2026-10-02  \n> Output mode: ChatGPT 对话模式  \n> Purpose: 网站复刻 / 新页面扩展 / Figma 建库 / Design System 治理 / 前端开发  \n> Method: 阶段 1「采样 + Raw Data」→ 阶段 2「组件与 Token 聚类」→ 阶段 3「治理 + Design System」→ 阶段 4「Figma / Code / Playground」\n\n---\n\n## 0. 证据规则\n\n本文件严格区分：\n\n- **Observed**：从当前 Upscayl 公开网页内容或官方公开网站源码直接观察到。\n- **Inferred**：由重复模式、Tailwind 默认配置或多个组件共同规律推导。\n- **Recommended**：为复用、治理、Figma / Code 统一而提出的建议。\n- **Unknown**：公开证据不足，不能确认。\n- **Potential Version Drift**：当前线上内容与公开网站仓库存在版本差异，不能把仓库参数直接当成当前线上全部页面的精确值。\n\n置信度：\n\n- `Confidence: High`\n- `Confidence: Medium`\n- `Confidence: Low`\n\n> 注意：当前官网已经出现公开仓库中未覆盖的新版首页内容，例如 “Upscayl your pixels, enhance your life.”、新版能力卡、用户评价区、2026 Footer 等。因此本文将“线上结构事实”和“源码参数事实”分开记录。\n\n---\n\n# 阶段 1 — 采样 + Raw Data\n\n## 1. Page Inventory\n\n| Page ID | 页面 | URL / Route | 类型 | 采样内容 | 证据状态 |\n|---|---|---|---|---|---|\n| PAGE-001 | Home | `/` | Landing | Hero、对比滑杆、品牌说明、能力区、Desktop、评价、Footer | Observed |\n| PAGE-002 | Download | `/download` | Product / Download | OS 下载、Desktop 卖点、Feature、FAQ | Observed |\n| PAGE-003 | Cloud | `/cloud` | Product | Cloud Hero、AI 生成/编辑、能力区 | Observed |\n| PAGE-004 | Pricing | `/pricing` | Pricing | Trial、Pro、Business、Custom、Credits、FAQ | Observed |\n| PAGE-005 | Login | `/login` | Auth | Google 登录、邮箱密码、忘记密码、注册、条款 | Observed |\n| PAGE-006 | Account | `/account` | Auth Gate | 未登录时复用 Login | Observed |\n| PAGE-007 | Dashboard | `/dashboard` | Auth Gate | 未登录时复用 Login | Observed |\n| PAGE-008 | Privacy | `/privacy` | Legal | 长文本隐私说明 | Observed |\n| PAGE-009 | Terms | `/terms` | Legal | 长文本服务条款 | Observed |\n\n### 样本优先级\n\n1. PAGE-001 Home — 设计语言最完整。\n2. PAGE-002 Download — 组件密集，能确认 Card / Modal / Download Pattern。\n3. PAGE-005 Login — 输入与认证流程。\n4. PAGE-004 Pricing — 商业化 Card / Segmented Control / Pricing Pattern。\n5. PAGE-003 Cloud — 产品营销页模板。\n6. PAGE-008 / 009 — 长文本内容模板。\n\n**Confidence: High**\n\n---\n\n## 2. Design Language DNA\n\n### 2.1 品牌人格\n\n```text\nTechnical\n+\nAccessible\n+\nOpen-source friendly\n+\nPlayful copywriting\n+\nDark / atmospheric\n+\nProduct-led\n```\n\n### Evidence\n\n- Hero 使用 “From Science Fiction to Reality” 与 “Supercharging your images with AI”。\n- 当前首页大量使用口语化和带幽默感的文案，如 “Heaven help you”“We’ve got you covered”“Psst... Give it a try”。\n- 产品核心能力通过“前后对比滑杆”直接演示，而不是只用品牌故事。\n- GitHub / Open Source 在导航和内容中被高频强调。\n- 公开源码以深色 Slate 表面、低饱和文字、细描边和模糊背景为主要视觉语言。\n\n**Confidence: High**\n\n---\n\n## 3. Visual Signature\n\n如果移除 Logo，仍可以通过以下特征辨认出 Upscayl：\n\n1. 深蓝黑 / Slate 背景。\n2. 大字号低字重标题，关键词提高字重和亮度。\n3. 大量 `slate-300/400/500` 的灰蓝文字层级。\n4. 胶囊按钮 / Badge + 1px Ring。\n5. 大面积毛玻璃 / backdrop blur。\n6. Before / After 中心拖动滑杆。\n7. 圆角 12–24px 的媒体和卡片。\n8. Phosphor / Iconify 风格的轻量图标。\n9. 500ms 的慢速、柔和 Hover / Fade。\n10. 技术产品 + 开源文化 + 轻松口语文案。\n\n**Confidence: High**\n\n---\n\n## 4. Background Extraction\n\n### 4.1 主背景\n\n| 参数 | 原始证据 | 分类 | 置信度 |\n|---|---|---|---|\n| Page Base | `bg-slate-900` | Observed | High |\n| Hero Background Asset | `/background_gradient.png` | Observed | High |\n| Hero Decoration | Ring image / circular arc | Observed | High |\n| Modal Overlay | `bg-black/50` | Observed | High |\n| Modal Blur | `backdrop-blur-xl` | Observed | High |\n| Header Blur | `backdrop-blur-3xl` | Observed | High |\n| Footer Surface | `bg-slate-800` | Observed | High |\n\n### 4.2 Tailwind 默认色值映射\n\n官方源码使用 Tailwind 3.3.3 且未覆盖默认 Slate palette，因此可按 Tailwind 3 默认值映射：\n\n| Token Candidate | Tailwind | HEX | 用途 |\n|---|---|---:|---|\n| `color.bg.page` | slate-900 | `#0F172A` | 页面主背景 |\n| `color.surface.1` | slate-800 | `#1E293B` | Card / Footer / Badge |\n| `color.surface.2` | slate-700 | `#334155` | Input / Hover surface |\n| `color.surface.3` | slate-600 | `#475569` | Focused input / notice |\n| `color.border.default` | slate-500 | `#64748B` | Ring / outline |\n| `color.text.muted` | slate-500 | `#64748B` | Label / eyebrow |\n| `color.text.secondary` | slate-400 | `#94A3B8` | Body / subheading |\n| `color.text.default` | slate-300 | `#CBD5E1` | Main body |\n| `color.text.strong` | slate-200 | `#E2E8F0` | Heading |\n| `color.text.high` | slate-100 | `#F1F5F9` | Strong emphasis |\n| `color.action.success` | green-600 | `#16A34A` | Waitlist CTA |\n| `color.action.success-hover` | green-500 | `#22C55E` | CTA hover |\n| `color.action.success-text` | green-200 | `#BBF7D0` | CTA text |\n| `color.overlay` | black/50 | `rgba(0,0,0,.5)` | Modal overlay |\n| `color.glass` | white/50 | `rgba(255,255,255,.5)` | Compare handle / line |\n\n**Evidence type:** Inferred from observed Tailwind classes + official package version.  \n**Confidence: High**\n\n---\n\n## 5. Typography Raw Database\n\n### 5.1 Font\n\n```text\nFont Family: Poppins\nFallback: sans-serif\nLoaded weights: 200 / 300 / 400 / 500 / 600 / 700\n```\n\n**Observed — Confidence: High**\n\n### 5.2 Observed Type Sizes\n\n| Raw Class | px | 常见语义 |\n|---|---:|---|\n| `text-xs` | 12 | Badge / eyebrow / compact CTA |\n| `text-sm` | 14 | Navigation / supporting copy |\n| `text-base` | 16 | Input / standard text |\n| `text-lg` | 18 | Meta / modal title |\n| `text-xl` | 20 | Hero subtitle / body large |\n| `text-2xl` | 24 | Hero subtitle at `sm` |\n| `text-3xl` | 30 | Section title |\n| `text-4xl` | 36 | Download / Desktop section title |\n| `text-5xl` | 48 | Hero title mobile / section title desktop |\n| `text-6xl` | 60 | Hero title desktop |\n\n### 5.3 Observed Weight\n\n| Raw Class | Weight |\n|---|---:|\n| `font-extralight` | 200 |\n| `font-light` | 300 |\n| normal | 400 |\n| `font-medium` | 500 |\n| `font-semibold` | 600 |\n| `font-bold` | 700 |\n\n### 5.4 Hero Typography Pattern\n\n```text\nBase phrase:\n48px / 200 / slate-400\n\nDesktop:\n60px / 200 / slate-400\n\nEmphasis:\n500 / slate-200\n```\n\n这是一条非常重要的 Upscayl 品牌文字规则：\n\n> 不通过极端字号差异制造关键词，而是通过 **同一行中的字重 + 明度变化** 强化 “Science Fiction / Reality” 等关键词。\n\n**Confidence: High**\n\n---\n\n## 6. Spacing Raw Database\n\n公开源码大量使用 Tailwind 4px 基础间距体系。\n\n| Class | px |\n|---|---:|\n| `1` | 4 |\n| `2` | 8 |\n| `3` | 12 |\n| `4` | 16 |\n| `5` | 20 |\n| `6` | 24 |\n| `8` | 32 |\n| `10` | 40 |\n| `16` | 64 |\n| `20` | 80 |\n| `24` | 96 |\n| `28` | 112 |\n| `32` | 128 |\n| `36` | 144 |\n| `40` | 160 |\n\n### Observed examples\n\n- Hero stack gap: `gap-4` = 16px\n- Header desktop nav: `gap-10` = 40px\n- Icon + text list: `gap-5` = 20px\n- Cloud section: `gap-10` = 40px\n- Download grid: `gap-5` = 20px\n- Section large separation: `gap-20` / `mt-20` = 80px\n- Desktop section top offset: `mt-40` = 160px\n- Mobile horizontal padding: 16px\n- Desktop horizontal section padding: 96px\n- Header desktop horizontal padding: 80px\n\n**Observed — Confidence: High**\n\n---\n\n## 7. Radius / Border / Elevation Raw Database\n\n### Radius\n\n| Class | px | 用途 |\n|---|---:|---|\n| `rounded-lg` | 8 | Icon container / link item |\n| `rounded-xl` | 12 | Images / modal panel |\n| `rounded-2xl` | 16 | Download card / compare container |\n| `rounded-3xl` | 24 | Large cloud surface |\n| `rounded-full` | 9999 | Badge / Input / CTA / round handle |\n\n### Border\n\n主要不是传统 `border`，而是 Tailwind `ring`：\n\n```text\nring-1 ring-slate-500\nhover:ring-2\n```\n\n因此视觉上更接近：\n\n```text\n1px cool-gray outline\n+\nlow contrast surface\n```\n\n而不是明显的实线边框。\n\n### Elevation\n\n公开源码中没有形成强 Shadow scale。\n\n主要通过：\n\n```text\nBackground level\n+\nRing\n+\nBackdrop Blur\n+\nOpacity\n```\n\n建立层级。\n\n**Inferred — Confidence: High**\n\n---\n\n## 8. Grid & Layout Raw Data\n\n### 8.1 Tailwind Breakpoints\n\n由于官方 `tailwind.config.js` 没有覆盖 `screens`：\n\n| Breakpoint | px |\n|---|---:|\n| sm | 640 |\n| md | 768 |\n| lg | 1024 |\n| xl | 1280 |\n| 2xl | 1536 |\n\n**Inferred from Tailwind default — Confidence: High**\n\n### 8.2 页面骨架\n\n```text\nApp\n├─ Fixed Header\n├─ Main\n│  ├─ Hero\n│  ├─ Product / Feature sections\n│  ├─ Download / Pricing / Cloud patterns\n│  └─ CTA\n└─ Footer\n```\n\n### 8.3 Hero\n\n```text\nmin-height: 100vh\nwidth: 100%\noverflow: hidden\ncontent:\n  flex-column\n  center\n  gap: 16px\n  padding-x: 16px\n  padding-top: 128px mobile\n  padding-top: 112px md+\n```\n\n### 8.4 Desktop Feature\n\n```text\nmobile:\n  flex-column-reverse\ndesktop lg+:\n  flex-row\n\nsection padding:\n  16px mobile\n  96px md+\n```\n\n### 8.5 Download Platform Grid\n\n```text\nmobile:\n  1 column\n\nmd:\n  2 columns\n\nlg:\n  3 columns\n\nxl:\n  4 columns\n```\n\n**Observed — Confidence: High**\n\n---\n\n## 9. Media / Image Language\n\n### Observed\n\n- Before / After image is Hero 核心功能演示。\n- Product Screenshot 作为 Desktop section 的高权重视觉资产。\n- 当前线上首页进一步增加插画、Feature images、用户头像。\n- 图片主要置于深色背景中。\n- 核心媒体容器采用 12–16px 圆角。\n\n### Compare Image\n\n```text\nContainer:\nmax-height: 384px\nmax-width: 672px\nradius: 16px\n\nImage:\nradius: 12px\nobject-fit: cover\nobject-position: left\n```\n\n### Compare Handle\n\n```text\nRound handle:\nbackground: white / 50%\npadding: 12px\nbackdrop-blur: xl\nicon: 24px\n\nDivider:\nwidth: 4px\nbackground: white / 50%\nbackdrop-blur: xl\n```\n\n**Observed — Confidence: High**\n\n---\n\n## 10. Icon System\n\n### Observed\n\n- Icon framework: `@iconify/svelte`\n- 公开组件使用 `ph:*`，即 Phosphor 风格图标。\n- Header icon: 20px\n- Feature list icon: 20px default\n- Compare drag icon: 24px\n- Download OS icon: `5rem` = 80px\n\n### Icon container\n\n```text\nFeature Icon Container\nradius: 8px\nbackground: slate-800\npadding: 8px\nring: 1px slate-500\n```\n\n### Governance\n\n推荐建立尺寸：\n\n```text\nicon/16\nicon/20\nicon/24\nicon/32\nicon/80-special\n```\n\n其中 `80` 仅保留为 OS / platform hero glyph。\n\n**Confidence: High**\n\n---\n\n# 11. Component Inventory\n\n## Navigation\n\n| ID | Component | Source | Status |\n|---|---|---|---|\n| NAV-001 | Fixed Header | official source | Observed |\n| NAV-002 | Desktop Nav Link | official source | Observed |\n| NAV-003 | Download CTA | official source | Observed |\n| NAV-004 | Footer Link Group | official source/live | Observed |\n\n## Action\n\n| ID | Component | Source |\n|---|---|---|\n| BTN-001 | Pill CTA | Header / Hero |\n| BTN-002 | Success CTA | Waitlist |\n| BTN-003 | Platform Card Button | Download |\n| BTN-004 | Text / Link Action | Download modal |\n\n## Input\n\n| ID | Component | Source |\n|---|---|---|\n| INPUT-001 | Pill Input | official source |\n| INPUT-002 | Email Input | live Login |\n| INPUT-003 | Password Input | live Login |\n| INPUT-004 | Credit selector | live Pricing |\n\n## Data Display\n\n| ID | Component |\n|---|---|\n| CARD-001 | Download Platform Card |\n| CARD-002 | Feature Card |\n| CARD-003 | Pricing Card |\n| CARD-004 | Testimonial Card / item |\n| LIST-001 | Icon Feature List |\n| MEDIA-001 | Before / After Compare |\n\n## Feedback / Overlay\n\n| ID | Component |\n|---|---|\n| MODAL-001 | Download Modal Overlay |\n| MODAL-002 | Download Modal Panel |\n| STATE-001 | Loading state (“Loading...”) |\n| STATE-002 | Auth gate |\n| FAQ-001 | FAQ Accordion / disclosure |\n\n## Content\n\n| ID | Component |\n|---|---|\n| HERO-001 | Home Hero |\n| HERO-002 | Cloud Hero |\n| SECTION-001 | Product Feature Section |\n| SECTION-002 | Desktop Feature Section |\n| PRICING-001 | Pricing Plan Group |\n| FOOTER-001 | Global Footer |\n\n---\n\n# 12. Core Component Production Cards\n\n## 12.1 NAV-001 — Global Header\n\n**Usage:** 全站主导航。\n\n### Anatomy\n\n```text\nHeader\n├─ Brand\n│  ├─ Logo\n│  └─ Name\n├─ Primary Navigation\n│  └─ Nav Item × N\n└─ Action\n   └─ Download CTA\n```\n\n### Observed\n\n```text\nposition: fixed\ntop: 0\nz-index: 50\nwidth: 100%\ndisplay: flex\nalign-items: center\njustify-content: space-between\n\npadding:\nmobile: 16px 8px\nmd+: 16px 80px\n\nbackground:\ntransparent / backdrop blur\n\nblur:\nbackdrop-blur-3xl\n```\n\n### Responsive\n\n```text\nPrimary nav:\nhidden < 768px\nflex >= 768px\n\nDownload CTA:\nalways visible\n```\n\n### State\n\n```text\nDefault\nHover\n```\n\nFocus / Pressed 未从公开源码明确记录。\n\n**Confidence: High**\n\n---\n\n## 12.2 BTN-001 — Pill CTA / Badge\n\n### Observed pattern\n\n```text\ndisplay: flex\nalign-items: center\njustify-content: center\ngap: 8px\n\npadding:\nx 12px\ny 4–8px\n\nradius:\nfull\n\nsurface:\nslate-800\n\noutline:\n1px slate-500\n\ntext:\n12–16px\nslate-300\n\nhover:\nsurface → slate-700\nor slate-700 / 70%\n\ntransition:\n500ms\n```\n\n### Variants\n\nRecommended:\n\n```text\nVariant:\n- Neutral\n- Primary\n- Success\n\nSize:\n- S\n- M\n\nIcon:\n- None\n- Leading\n- Trailing\n```\n\n---\n\n## 12.3 INPUT-001 — Pill Input\n\n### Observed\n\n```text\nradius: full\nbackground: slate-700\npadding-x: 16px\npadding-y: 8px\ntext-align: center\nfont-size: 16px\nfont-weight: 300\ntext: slate-200\nring: 1px slate-500\ntransition: 500ms\n```\n\n### States\n\n| State | Rule |\n|---|---|\n| Default | bg slate-700, ring 1 |\n| Hover | ring 2 |\n| Focus | bg slate-600, outline none |\n| Disabled | Not Observed |\n| Error | Not Observed |\n| Success | Not Observed |\n\n> Accessibility risk: `focus:outline-none` 如果没有额外 focus ring，会降低键盘可见焦点。\n\n**Governance Action:** Normalize focus-visible state.\n\n---\n\n## 12.4 CARD-001 — Download Platform Card\n\n### Observed\n\n```text\nmobile:\n224 × 224px\n\nmd+:\n256 × 256px\n\nlayout:\nflex column\ncenter\ngap: 20px\n\nradius:\n16px\n\nbackground:\nslate-800\n\nring:\n1px slate-500\n\ntransition:\n500ms\n\nhover:\nscale: 1.10\nbackground: slate-700\n\nplatform icon:\n80px\n```\n\n### Content\n\n```text\nIcon\nTitle: 20px / 500\nMeta: 14px / slate-400\n```\n\n### Risk\n\n`scale(1.10)` 对紧密网格可能产生视觉碰撞。\n\n**Recommended:** 保留品牌动效，但在小屏或 `prefers-reduced-motion` 下关闭 scale。\n\n---\n\n## 12.5 MEDIA-001 — Before / After Compare Slider\n\n### Anatomy\n\n```text\nCompare\n├─ Before Image\n├─ After Image\n├─ Invisible Range Input\n├─ Divider\n└─ Drag Handle\n```\n\n### Behavior\n\n```text\nrange:\nmin 1\nmax 99\ndefault 50\n\nCSS variable:\n--position\n\nBefore width:\nvar(--position)\n\nDivider left:\nvar(--position)\n\nHandle left:\nvar(--position)\n```\n\n### Interaction Principle\n\n用户拖动一个透明 Range Input，而视觉 handle 与 divider 跟随 CSS Variable 更新。\n\n**Confidence: High**\n\n---\n\n## 12.6 MODAL-001 — Overlay\n\n```text\nposition: fixed\ntop: 0\nz-index: 40\nwidth: 100vw\nheight: 100vh\n\nlayout:\nflex\ncenter / center\n\nbackground:\nrgba(0,0,0,.5)\n\nblur:\nbackdrop-blur-xl\n\ntransition:\nSvelte fade in / out\n\ndismiss:\nclick overlay\n```\n\n### Panel\n\n```text\nwidth: 91.6667%\nsm max-width: 512px\npadding: 16px\ngap: 20px\nradius: 12px\nbackground: slate-800\n```\n\n---\n\n## 12.7 LIST-001 — Icon Feature List Item\n\n```text\nlayout:\nrow\nalign center\ngap 20px\n\ntext:\nfont-weight 300\ncolor slate-100\n\nicon container:\nradius 8px\nbg slate-800\np 8px\nring 1px slate-500\n\nicon:\n20px\n```\n\n---\n\n# 13. Interaction Language\n\n```text\nLow-complexity motion\n+\nLonger 500ms UI transitions\n+\nColor / Ring feedback\n+\nOccasional Scale feedback\n+\nBackdrop Blur\n+\nDirect manipulation for image compare\n```\n\n### Interaction evidence\n\n| Interaction | Observed rule |\n|---|---|\n| Link hover | text bright/dim shift, 500ms |\n| Pill hover | surface slate-800 → slate-700 |\n| Download Card hover | surface change + scale 110% |\n| Input hover | ring 1 → ring 2 |\n| Input focus | background slate-700 → slate-600 |\n| Modal | fade in/out |\n| Anchor navigation | smooth scroll; target offset 100px |\n| Compare | drag / range input |\n| Marquee | 20s linear infinite |\n\n**Confidence: High**\n\n---\n\n# 14. Motion Raw Data\n\n## Hero entrance\n\n| Element | Duration | Delay |\n|---|---:|---:|\n| Cloud badge | 500ms | 0 |\n| Hero H1 | 500ms | 300ms |\n| Hero subtitle | 500ms | 600ms |\n| Compare | 500ms | 900ms |\n| “As seen on” | 500ms | 1200ms |\n\n形成一个非常明确的：\n\n```text\n300ms stagger\n+\n500ms fade\n```\n\n### Marquee\n\n```text\nduration: 20s\neasing: linear\nloop: infinite\ntranslation: 0% → -50%\n```\n\n### Recommended motion tokens\n\n```text\nmotion.fast   = 200ms\nmotion.normal = 500ms\nmotion.slow   = 800ms\nmotion.stagger = 300ms\nmotion.marquee = 20000ms\n```\n\n其中 `200ms` / `800ms` 是治理建议，不是当前原始值。\n\n---\n\n# 阶段 2 — 组件与 Token 聚类\n\n## 15. Raw → Cluster → Token\n\n### 15.1 Surface Cluster\n\n```text\nObserved:\nslate-900\nslate-800\nslate-700\nslate-600\n\nCluster:\nDark Surface Ladder\n\nRecommended:\nbg/page\nsurface/default\nsurface/interactive\nsurface/interactive-active\n```\n\n### 15.2 Text Cluster\n\n```text\nObserved:\nslate-500\nslate-400\nslate-300\nslate-200\nslate-100\n\nCluster:\n5-level cool gray text hierarchy\n```\n\n### 15.3 Radius Cluster\n\n```text\nObserved:\n8 / 12 / 16 / 24 / full\n\nCluster:\nsm / md / lg / xl / full\n```\n\n### 15.4 Spacing Cluster\n\nObserved values高度贴合 Tailwind 4px 系统。\n\n推荐：\n\n```text\nspace/100 = 4\nspace/200 = 8\nspace/300 = 12\nspace/400 = 16\nspace/500 = 20\nspace/600 = 24\nspace/800 = 32\nspace/1000 = 40\nspace/1600 = 64\nspace/2000 = 80\nspace/2400 = 96\nspace/3200 = 128\nspace/4000 = 160\n```\n\n---\n\n## 16. Token Candidate Table\n\n| Token | Raw Values | Recommended | Confidence |\n|---|---|---|---|\n| `color/bg/page` | slate-900 | #0F172A | High |\n| `color/surface/default` | slate-800 | #1E293B | High |\n| `color/surface/interactive` | slate-700 | #334155 | High |\n| `color/surface/active` | slate-600 | #475569 | High |\n| `color/text/high` | slate-100 | #F1F5F9 | High |\n| `color/text/strong` | slate-200 | #E2E8F0 | High |\n| `color/text/default` | slate-300 | #CBD5E1 | High |\n| `color/text/secondary` | slate-400 | #94A3B8 | High |\n| `color/text/muted` | slate-500 | #64748B | High |\n| `color/border/default` | slate-500 | #64748B | High |\n| `radius/sm` | 8 | 8px | High |\n| `radius/md` | 12 | 12px | High |\n| `radius/lg` | 16 | 16px | High |\n| `radius/xl` | 24 | 24px | High |\n| `radius/full` | full | 9999px | High |\n| `motion/normal` | duration-500 | 500ms | High |\n| `motion/stagger` | delays +300 | 300ms | High |\n| `motion/marquee` | 20s | 20s | High |\n\n---\n\n## 17. Component Similarity Clustering\n\n### Cluster A — Pill family\n\n```text\nCloud announcement\nDownload CTA\nInput\nWaitlist CTA\n```\n\nShared:\n\n- full radius\n- horizontal padding\n- low contrast outline\n- dark surface\n- 500ms transition\n\nGovernance:\n\n```text\nPillBase\n├─ Action Pill\n├─ Status / Badge Pill\n└─ Input Pill\n```\n\nInput 不应和 Button 做同一个 Figma component set，但可以共享：\n\n```text\nradius/full\nring/default\nsurface/interactive\nmotion/normal\n```\n\n---\n\n### Cluster B — Dark Surface Card\n\n```text\nDownload Card\nModal Panel\nIcon container\nFeature blocks\nFooter\n```\n\n共享语言：\n\n```text\nslate-800 surface\nslate-500 ring / divider\nslate-100~400 text\n8~24px radius\n```\n\n治理后不要强行统一为一个 Card component，而是共享 Surface Tokens。\n\n---\n\n### Cluster C — Section Header\n\n```text\nEyebrow\nSection Title\nDescription\n```\n\n推荐抽象为：\n\n```text\nSectionHeading\nProperties:\n- Eyebrow\n- Title\n- Description\n- Align\n- Width\n```\n\n---\n\n# 阶段 3 — Governance + Design System\n\n## 18. Governance Rules\n\n| 对象 | Action | 原因 |\n|---|---|---|\n| Pill CTA / Badge | Normalize | 相同 Surface / Radius / Ring / Motion |\n| Input | Keep | 交互语义不同 |\n| Download Card | Keep | 平台下载是明确业务组件 |\n| Feature Icon Item | Keep + Compose | 可作为 Feature List 原子 |\n| Modal | Normalize | Overlay / Panel 应分层 |\n| Hero title | Keep as pattern | 品牌性强，不应降为普通 H1 |\n| Slate palette | Tokenize | 全站基础视觉语言 |\n| 500ms transition | Tokenize | 高重复 |\n| `scale-110` hover | Investigate | 动效偏大，需可访问性治理 |\n| focus outline removal | Replace | 建立 focus-visible ring |\n| Current live-only components | Investigate | 需要浏览器 computed style 再入正式组件库 |\n\n---\n\n## 19. Design Debt\n\n### DEBT-001 — Focus state\n\n源码 Input：\n\n```text\nfocus:outline-none\n```\n\n但未观察到替代焦点环。\n\n**Severity:** High  \n**Action:** Replace\n\nRecommended:\n\n```css\n:focus-visible {\n  outline: 2px solid var(--color-focus);\n  outline-offset: 2px;\n}\n```\n\n---\n\n### DEBT-002 — Motion accessibility\n\nMarquee 为无限动画，Download Card hover 有 1.10 scale。\n\n**Severity:** Medium  \n**Action:** Normalize\n\n```css\n@media (prefers-reduced-motion: reduce) {\n  .marquee { animation: none; }\n  .interactive-card { transform: none !important; }\n}\n```\n\n---\n\n### DEBT-003 — Current site / source repo version drift\n\n线上 2026 首页包含公开源码中没有的新版 section。\n\n**Severity:** Medium  \n**Action:** Investigate\n\n不能把旧源码组件覆盖到所有当前页面。\n\n---\n\n### DEBT-004 — Shadow scale 不完整\n\n层级主要依赖 Surface + Ring + Blur，而不是 Shadow。\n\n**Severity:** Low\n\n这更像设计语言选择，不一定是债务。\n\n---\n\n## 20. Governed Color System\n\n### Primitive\n\n```text\nslate/50   #F8FAFC\nslate/100  #F1F5F9\nslate/200  #E2E8F0\nslate/300  #CBD5E1\nslate/400  #94A3B8\nslate/500  #64748B\nslate/600  #475569\nslate/700  #334155\nslate/800  #1E293B\nslate/900  #0F172A\n\ngreen/200  #BBF7D0\ngreen/500  #22C55E\ngreen/600  #16A34A\n```\n\n### Semantic\n\n```text\ncolor/bg/page\ncolor/bg/overlay\n\ncolor/surface/default\ncolor/surface/interactive\ncolor/surface/interactive-hover\ncolor/surface/interactive-focus\n\ncolor/text/high\ncolor/text/strong\ncolor/text/default\ncolor/text/secondary\ncolor/text/muted\n\ncolor/border/default\n\ncolor/action/success\ncolor/action/success-hover\ncolor/action/success-text\n```\n\n---\n\n## 21. Governed Typography System\n\n| Token | Size | Weight | Usage |\n|---|---:|---:|---|\n| `type/display/lg` | 60 | 200 | Hero desktop |\n| `type/display/md` | 48 | 200 | Hero mobile / major title |\n| `type/h1` | 36 | 600 | Product section title |\n| `type/h2` | 30 | 600 | Section |\n| `type/h3` | 24 | 500 | Modal / sub-section |\n| `type/body/lg` | 20 | 300 | Lead |\n| `type/body/md` | 16 | 400 | Standard |\n| `type/body/sm` | 14 | 400 | Supporting |\n| `type/label` | 12 | 700 | Eyebrow |\n| `type/nav` | 14 | 400 | Desktop nav |\n\n### Brand emphasis pattern\n\n```text\nDisplay Base:\nweight 200\ncolor text.secondary\n\nDisplay Emphasis:\nweight 500\ncolor text.strong\n```\n\n---\n\n## 22. Governed Spacing System\n\n推荐直接继承 4pt scale。\n\n```text\nspace/1  = 4\nspace/2  = 8\nspace/3  = 12\nspace/4  = 16\nspace/5  = 20\nspace/6  = 24\nspace/8  = 32\nspace/10 = 40\nspace/16 = 64\nspace/20 = 80\nspace/24 = 96\nspace/28 = 112\nspace/32 = 128\nspace/36 = 144\nspace/40 = 160\n```\n\n### Semantic spacing\n\n```text\nlayout/page-mobile-x = 16\nlayout/header-mobile-x = 8\nlayout/header-desktop-x = 80\nlayout/section-desktop-x = 96\nlayout/section-gap = 80\nlayout/hero-top-mobile = 128\nlayout/hero-top-desktop = 112\n```\n\n---\n\n## 23. Responsive System\n\n### <640\n\n- Hero H1 48px。\n- Hero subtitle 20px。\n- 单列内容。\n- 下载平台卡 224px。\n- Header 主导航隐藏。\n- 页面横向 padding 16px。\n\n### >=640\n\n- Hero subtitle 24px。\n- Modal max-width 开始限制。\n- Section title 可升到 48px。\n\n### >=768\n\n- Header 主导航显示。\n- Header horizontal padding 80px。\n- Hero top padding 112px。\n- Download 卡 256px。\n- Download grid 2 列。\n- Section horizontal padding 96px。\n\n### >=1024\n\n- Desktop section 由 column-reverse → row。\n- Download grid 3 列。\n\n### >=1280\n\n- Download grid 4 列。\n\n**Confidence: High**\n\n---\n\n## 24. Design Principles\n\n### 01 — Dark surface ladder instead of heavy shadow\n通过 Slate 900 → 800 → 700 与 1px ring 建层级。\n\n### 02 — Display typography uses weight contrast\n同一 Hero 行通过 `200 → 500` 与 `slate-400 → slate-200` 强化关键词。\n\n### 03 — Product proof appears early\nBefore / After 直接放在 Hero，功能证据优先于长篇叙事。\n\n### 04 — Pills signal primary interactive micro-components\nBadge、CTA、Input 高频使用 full radius。\n\n### 05 — Motion is soft and relatively slow\n大部分交互 500ms，Hero 300ms stagger。\n\n### 06 — Open-source identity is part of navigation\nGitHub 不是 Footer 才出现，而是主导航级内容。\n\n### 07 — Large section whitespace\n80–160px 的大间隔用于分隔主要营销段落。\n\n### 08 — Media gets rounded dark framing\n核心演示图使用 12–16px 圆角。\n\n### 09 — Copy can be technical and playful simultaneously\n保持 AI / hardware / model 等技术词，同时允许幽默表达。\n\n### 10 — Mobile removes secondary navigation before shrinking everything\n主导航先隐藏，核心 Download action 保留。\n\n---\n\n# 阶段 4 — Figma / Code / Playground\n\n## 25. Figma Variables\n\n### Color Variables\n\n```text\nColor / BG / Page\nColor / BG / Overlay\n\nColor / Surface / Default\nColor / Surface / Interactive\nColor / Surface / Hover\nColor / Surface / Focus\n\nColor / Text / High\nColor / Text / Strong\nColor / Text / Default\nColor / Text / Secondary\nColor / Text / Muted\n\nColor / Border / Default\n\nColor / Action / Success\nColor / Action / Success Hover\nColor / Action / Success Text\n```\n\n### Number Variables\n\n```text\nSpace / 4\nSpace / 8\nSpace / 12\nSpace / 16\nSpace / 20\nSpace / 24\nSpace / 32\nSpace / 40\nSpace / 64\nSpace / 80\nSpace / 96\nSpace / 112\nSpace / 128\nSpace / 144\nSpace / 160\n\nRadius / 8\nRadius / 12\nRadius / 16\nRadius / 24\nRadius / Full\n\nMotion / 500\nMotion / Stagger / 300\n```\n\n---\n\n## 26. Figma Component Schema\n\n### Button / Pill\n\n```text\nComponent Set:\nButton / Pill\n\nProperties:\nVariant:\n- Neutral\n- Success\n\nSize:\n- S\n- M\n\nState:\n- Default\n- Hover\n- Focus\n- Disabled\n\nLeading Icon:\nBoolean\n\nTrailing Icon:\nBoolean\n\nLabel:\nText\n```\n\n### Download / Platform Card\n\n```text\nComponent:\nCard / Platform Download\n\nProperties:\nPlatform:\n- Linux\n- macOS\n- Windows\n- Cloud\n\nState:\n- Default\n- Hover\n\nSize:\n- Mobile 224\n- Desktop 256\n\nIcon:\nInstance Swap\n\nTitle:\nText\n\nDescription:\nText\n```\n\n### Input / Pill\n\n```text\nComponent:\nInput / Pill\n\nProperties:\nState:\n- Default\n- Hover\n- Focus\n- Error\n- Disabled\n\nType:\n- Text\n- Email\n- Password\n\nPlaceholder:\nText\n```\n\n### Modal\n\n```text\nModal\n├─ Overlay\n└─ Panel\n   ├─ Header\n   ├─ Body\n   └─ Actions\n```\n\n推荐 Overlay 与 Panel 分开做组件。\n\n---\n\n## 27. Figma Auto Layout\n\n### Pill Button\n\n```text\nDirection: Horizontal\nWidth: Hug\nHeight: Hug\nPadding X: 12\nPadding Y: 8\nGap: 8\nAlignment: Center\nRadius: Full\n```\n\n### Icon Feature Item\n\n```text\nDirection: Horizontal\nWidth: Hug / Fill\nHeight: Hug\nGap: 20\nAlignment: Center\n\nIcon Container:\n40 × 40 approximate\nPadding: 8\nRadius: 8\n```\n\n### Download Card\n\n```text\nDirection: Vertical\nWidth: Fixed 224 / 256\nHeight: Fixed 224 / 256\nGap: 20\nAlignment: Center\nDistribution: Center\nPadding: Recommended 24\nRadius: 16\n```\n\n> Padding 24 是治理建议；源码通过 flex center 控制，没有显式统一 card padding。\n\n---\n\n## 28. Naming Convention\n\n### Components\n\n```text\nNavigation / Header / Default\nNavigation / Header / Download Action\n\nButton / Pill / Neutral\nButton / Pill / Success\n\nInput / Pill / Default\n\nCard / Download / Platform\nList / Feature / Icon Item\n\nMedia / Compare / Before After\n\nOverlay / Modal / Backdrop\nModal / Download / Panel\n\nContent / Section Heading\nContent / Hero / Home\nFooter / Global\n```\n\n### Tokens\n\n```text\ncolor/bg/page\ncolor/surface/default\ncolor/surface/interactive\ncolor/text/default\ncolor/text/secondary\ncolor/border/default\n\nspace/400\nspace/800\nradius/md\nmotion/normal\n```\n\n---\n\n## 29. Code Mapping\n\n### CSS Variables\n\n```css\n:root {\n  --color-bg-page: #0f172a;\n\n  --color-surface-default: #1e293b;\n  --color-surface-interactive: #334155;\n  --color-surface-focus: #475569;\n\n  --color-text-high: #f1f5f9;\n  --color-text-strong: #e2e8f0;\n  --color-text-default: #cbd5e1;\n  --color-text-secondary: #94a3b8;\n  --color-text-muted: #64748b;\n\n  --color-border-default: #64748b;\n\n  --color-success: #16a34a;\n  --color-success-hover: #22c55e;\n  --color-success-text: #bbf7d0;\n\n  --radius-sm: 8px;\n  --radius-md: 12px;\n  --radius-lg: 16px;\n  --radius-xl: 24px;\n  --radius-full: 9999px;\n\n  --space-1: 4px;\n  --space-2: 8px;\n  --space-3: 12px;\n  --space-4: 16px;\n  --space-5: 20px;\n  --space-6: 24px;\n  --space-8: 32px;\n  --space-10: 40px;\n  --space-16: 64px;\n  --space-20: 80px;\n  --space-24: 96px;\n\n  --motion-normal: 500ms;\n  --motion-stagger: 300ms;\n}\n```\n\n---\n\n## 30. Tailwind Mapping\n\nUpscayl 本身就是 Tailwind 体系，因此推荐保留原有语义并增加设计 Token alias：\n\n```js\n// tailwind.config.js — Recommended\ntheme: {\n  extend: {\n    colors: {\n      page: '#0f172a',\n      surface: {\n        DEFAULT: '#1e293b',\n        interactive: '#334155',\n        focus: '#475569'\n      }\n    },\n    borderRadius: {\n      'ds-sm': '8px',\n      'ds-md': '12px',\n      'ds-lg': '16px',\n      'ds-xl': '24px'\n    },\n    transitionDuration: {\n      'ds': '500ms'\n    }\n  }\n}\n```\n\n不要替换原 Tailwind spacing scale，因为现有设计已经与 4pt 体系高度一致。\n\n---\n\n## 31. Component Playground\n\n建议 Playground 至少包含：\n\n```text\nTheme:\n- Dark\n\nViewport:\n- 375\n- 640\n- 768\n- 1024\n- 1280\n- 1440\n\nComponent:\n- Header\n- Pill CTA\n- Input\n- Download Card\n- Feature Item\n- Compare Slider\n- Modal\n\nState:\n- Default\n- Hover\n- Focus\n- Disabled\n- Loading\n\nContent:\n- Short\n- Normal\n- Long\n- Very Long\n\nLanguage:\n- English\n- 中文\n- German\n- Thai\n- Arabic\n```\n\n---\n\n## 32. Stress Test\n\n### Pill CTA\n\n- 1 word\n- 3 words\n- 20+ characters\n- leading icon\n- trailing icon\n- two icons\n- mobile 320px viewport\n- German long phrase\n- RTL\n\n### Download Card\n\n- platform title 1 line\n- title 2 lines\n- description 2 lines\n- no icon\n- large icon\n- reduced motion\n\n### Modal\n\n- 2 links\n- 8 links\n- 20 links\n- 320px width\n- 667px height\n- keyboard focus loop\n- ESC close\n- click overlay close\n\n### Hero\n\n- 320 / 375 / 768 / 1440\n- title single-line / wrap\n- before-after image narrow\n- reduced motion\n- marquee disabled\n\n---\n\n## 33. Accessibility QA\n\n| 项目 | 状态 | Action |\n|---|---|---|\n| Dark theme contrast | Mostly good | 实测 WCAG |\n| Keyboard focus | Risk | 建立 focus-visible |\n| Range slider semantics | Risk | 加 label / aria-valuetext |\n| Modal focus trap | Unknown | 实测 |\n| Modal ESC close | Unknown | 增加 |\n| Reduced motion | Missing in observed code | 增加 |\n| Touch target | Mostly adequate | Header small links需实测 |\n| Alt text | 部分图片为空 | 治理 |\n| Auth form labels | 线上可见结构需浏览器检查 | 实测 |\n\n---\n\n## 34. Content Design\n\n### Tone\n\n```text\nDirect\n+\nFriendly\n+\nTechnical\n+\nPlayful\n```\n\n### Copy pattern\n\n推荐保持：\n\n1. 标题短。\n2. 技术能力用易理解词解释。\n3. 允许适量幽默。\n4. CTA 更偏动作：`Get Started` / `Download` / `Learn more`。\n5. 不在主卖点堆砌复杂 AI 术语。\n6. “Open Source / Local Processing / Cross Platform” 等价值点应高频可见。\n\n---\n\n## 35. Pattern Library\n\n### Home Hero Pattern\n\n```text\nHeader\n+\nAnnouncement\n+\nDisplay Headline\n+\nSubheadline\n+\nPrimary CTA\n+\nBefore / After Demo\n+\nSocial Proof\n```\n\n### Product Feature Pattern\n\n```text\nEyebrow\n+\nSection Title\n+\nDescription\n+\nIcon Feature List\n+\nProduct Media\n```\n\n### Download Pattern\n\n```text\nTitle + Version\n+\nPlatform Card Grid\n+\nPlatform Modal\n+\nDownload Link List\n+\nFAQ\n```\n\n### Pricing Pattern\n\n```text\nPricing Intro\n+\nPurchase Mode Toggle\n+\nCredit Selector\n+\nBilling Toggle\n+\nPlan Cards\n+\nFootnotes\n+\nFAQ\n```\n\n### Auth Pattern\n\n```text\nTitle\n+\nProvider Sign-in\n+\nDivider\n+\nEmail\n+\nPassword\n+\nForgot\n+\nPrimary Sign-in\n+\nSign-up\n+\nLegal\n+\nTestimonial\n```\n\n---\n\n## 36. Page Templates\n\n### Landing\n\n```text\nFixed Header\nHero\nSocial Proof\nProblem\nSolution\nAudience\nFeature Grid\nDesktop Product\nTestimonials\nCTA\nFooter\n```\n\n### Product\n\n```text\nHeader\nProduct Hero\nFeature Sections\nCapability Grid\nCTA\nFAQ\nFooter\n```\n\n### Pricing\n\n```text\nHeader\nPricing Header\nControls\nPlan Grid\nFootnote\nFAQ\nFooter\n```\n\n### Auth\n\n```text\nBrand / Header\nCentered Auth Panel\nProvider Login\nCredentials\nLegal\nTestimonial / Social Proof\n```\n\n---\n\n# 37. Design DNA — 10 条\n\n1. **Color** — 深蓝黑 Slate 900 为主底，Slate 800/700 逐级构建表面。\n2. **Typography** — Poppins；Hero 用极轻字重，关键词提高到 Medium 并提亮。\n3. **Spacing** — 4pt 系统；主要区块 80–160px 大间距。\n4. **Radius** — 8 / 12 / 16 / 24 / Full 五级即可覆盖主要组件。\n5. **Layout** — Mobile-first；768px 后恢复完整主导航与更大页面 padding。\n6. **Component** — Pill、Ring、Dark Surface 是三类最稳定的跨组件视觉 DNA。\n7. **Interaction** — 500ms 柔和过渡，颜色/描边优先，Scale 作为少量强调。\n8. **Motion** — Hero 500ms fade + 300ms stagger；Marquee 20s linear。\n9. **Content** — 技术信息必须易懂，允许带幽默感，不使用严肃企业腔。\n10. **Brand** — 产品演示与开源身份要放在高视觉优先级区域，而非隐藏到 Footer。\n\n---\n\n# 38. Reconstruction Sheet\n\n| Category | Parameter |\n|---|---|\n| Canvas | Fluid |\n| Page BG | `#0F172A` |\n| Surface 1 | `#1E293B` |\n| Surface 2 | `#334155` |\n| Surface 3 | `#475569` |\n| Text High | `#F1F5F9` |\n| Text Strong | `#E2E8F0` |\n| Text Default | `#CBD5E1` |\n| Text Secondary | `#94A3B8` |\n| Text Muted | `#64748B` |\n| Border | `#64748B`, 1px ring |\n| Font | Poppins |\n| Font Weights | 200 / 300 / 400 / 500 / 600 / 700 |\n| Hero | 48px mobile / 60px desktop |\n| Body Lead | 20–24px |\n| Body | 16px |\n| Caption | 12–14px |\n| Spacing | 4px base |\n| Radius | 8 / 12 / 16 / 24 / full |\n| Breakpoints | 640 / 768 / 1024 / 1280 / 1536 |\n| Header | fixed, blur 3xl |\n| Header X | 8px mobile / 80px desktop |\n| Section X | 16px mobile / 96px desktop |\n| Section Gap | 80px common |\n| Hero Top | 128px mobile / 112px md+ |\n| Platform Card | 224² mobile / 256² md+ |\n| Compare Max | 672 × 384px |\n| Compare Line | 4px |\n| Modal Overlay | black 50% + blur-xl |\n| Modal Panel | 91.67% / max 512px / radius 12 / p16 |\n| Transition | 500ms |\n| Hero Stagger | 300ms |\n| Marquee | 20s linear infinite |\n| Icon default | 20px |\n| Compare icon | 24px |\n| Platform icon | 80px |\n\n---\n\n# 39. 未确认项 / 下一轮浏览器实测清单\n\n以下内容不能仅靠公开文本与当前公开源码准确确认：\n\n1. 2026 新版首页新增 Feature 卡的精确 CSS。\n2. 2026 Pricing 卡的完整颜色、边框、圆角与状态值。\n3. 2026 Login 页输入框、Google Button 的 computed style。\n4. 当前线上 Header 是否仍完全复用公开仓库参数。\n5. 当前线上所有字体是否仍为 Poppins。\n6. 当前线上实际最大内容宽度。\n7. hover / pressed / focus 在所有新版组件上的 computed style。\n8. Mobile 375 / 390 / 430 下全部折行规则。\n9. Pricing / Login / Cloud 的所有 Loading / Error / Disabled 状态。\n10. RTL / Arabic 实际支持度。\n11. 当前 Hero 背景图片本身的精确渐变构成。\n12. 当前动态资源的 easing 曲线。\n\n这些必须通过真实浏览器 DOM / computed style / screenshot diff 继续补充，不能脑补。\n\n---\n\n# 40. Evidence Index\n\n## Current live public pages\n\n- https://upscayl.org/\n- https://upscayl.org/download\n- https://upscayl.org/cloud\n- https://upscayl.org/pricing\n- https://upscayl.org/login\n- https://upscayl.org/account\n- https://upscayl.org/dashboard\n- https://upscayl.org/privacy\n- https://upscayl.org/terms\n\n## Official public website source\n\n- https://github.com/upscayl/upscayl.github.io\n- `src/routes/+page.svelte`\n- `src/routes/+layout.svelte`\n- `src/routes/styles.css`\n- `src/lib/components/Header.svelte`\n- `src/lib/components/HeroSection.svelte`\n- `src/lib/components/UpscaylCloudSection.svelte`\n- `src/lib/components/DesktopFeatures.svelte`\n- `src/lib/components/DownloadSection.svelte`\n- `src/lib/components/ui/Input.svelte`\n- `src/lib/components/ui/Modal.svelte`\n- `src/lib/components/ui/IconList.svelte`\n- `tailwind.config.js`\n- `package.json`\n\n---\n\n# 41. 结论\n\nUpscayl 的可复用设计系统不是“深色 + 科技感”这么简单，而是一组可执行的规则：\n\n```text\nSlate dark surface ladder\n+\nPoppins low-weight display typography\n+\n4pt spacing\n+\n1px cool-gray ring\n+\n8/12/16/24/full radius\n+\nPill interaction language\n+\n500ms soft transitions\n+\n300ms hero stagger\n+\nProduct-first visual proof\n+\nOpen-source / playful content voice\n```\n\n用于后续新页面时，优先保持 **色阶、文字层级、Pill/Ring、间距、响应式与动效节奏**，再扩展业务组件。\n\n对于当前官网 2026 新增区块，必须先补浏览器实测再升级为 `Observed / High Confidence`，否则只能保留为 `Potential Version Drift`。\n";
+window.DSA_NEIGH={"prev":{"id":"X-030","title":"Updream"},"next":{"id":"X-032","title":"doushi.ai 网站设计系统逆向提取 V1.0"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

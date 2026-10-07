@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolt Design System · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Bolt Design System</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#091734"></span><span style="flex:16.666666666666668;background:#081c45"></span><span style="flex:16.666666666666668;background:#001f5f"></span><span style="flex:16.666666666666668;background:#3e67bb"></span><span style="flex:16.666666666666668;background:#abc2f2"></span><span style="flex:16.666666666666668;background:#d7e2f2"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#091734;color:#fff">Bo</span>
+      <div class="dhead-t">
+        <h1>Bolt Design System</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-css">CSS级</span>
+          <span class="score">★ 74.2</span>
+          <span class="org">Pega</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>12.8k 字</b></span>
+        </div>
+        <p class="dhead-sum">--bolt-spacing-x-xsmall…</p>
+        <div class="topics"><span class="chip chip-t">Bolt Design System<i>74.2</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://boltdesignsystem.com" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-207-Bolt Design System-design-system.md</code> · 总目录编号 GL-207</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#091734" title="点击复制 #091734"><span style="background:#091734"></span><i>#091734</i></button><button class="swatch" data-hex="#081c45" title="点击复制 #081c45"><span style="background:#081c45"></span><i>#081c45</i></button><button class="swatch" data-hex="#001f5f" title="点击复制 #001f5f"><span style="background:#001f5f"></span><i>#001f5f</i></button><button class="swatch" data-hex="#3e67bb" title="点击复制 #3e67bb"><span style="background:#3e67bb"></span><i>#3e67bb</i></button><button class="swatch" data-hex="#abc2f2" title="点击复制 #abc2f2"><span style="background:#abc2f2"></span><i>#abc2f2</i></button><button class="swatch" data-hex="#d7e2f2" title="点击复制 #d7e2f2"><span style="background:#d7e2f2"></span><i>#d7e2f2</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#8d8f9a" title="点击复制 #8d8f9a"><span style="background:#8d8f9a;border:1px solid rgba(0,0,0,.08)"></span><i>#8d8f9a</i></button><button class="swatch sw-sm" data-hex="#2e2e33" title="点击复制 #2e2e33"><span style="background:#2e2e33;border:1px solid rgba(0,0,0,.08)"></span><i>#2e2e33</i></button><button class="swatch sw-sm" data-hex="#5c5d66" title="点击复制 #5c5d66"><span style="background:#5c5d66;border:1px solid rgba(0,0,0,.08)"></span><i>#5c5d66</i></button><button class="swatch sw-sm" data-hex="#8d8e99" title="点击复制 #8d8e99"><span style="background:#8d8e99;border:1px solid rgba(0,0,0,.08)"></span><i>#8d8e99</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#eb3987"></i>#eb3987</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:13px">13px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:22px">22px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:21px">21px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Open Sans</span><span class="chip">Georgia</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:5px"></b><i>5px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:16px"></b><i>10px</i></span><span class="spacechip"><b style="width:17.6px"></b><i>11px</i></span><span class="spacechip"><b style="width:30.400000000000002px"></b><i>19px</i></span></div></div>
+    
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-207-bolt-design-system-设计规范提取-css-级受限报告" class="lv1">GL-207 Bolt Design System · 设计规范提取（CSS 级受限报告）</a><a href="#阶段-1-css-实证-raw-data" class="lv1">阶段 1 · CSS 实证 Raw Data</a><a href="#01-站方-design-tokens-root-变量实证-共-169-个-下列为-top-60" class="lv2">01 站方 Design Tokens（:root 变量实证，共 169 个，下列为 Top 60）</a><a href="#02-色彩频次-top-20" class="lv2">02 色彩频次（Top 20）</a><a href="#03-字体" class="lv2">03 字体</a><a href="#04-字号频次" class="lv2">04 字号频次</a><a href="#05-字重-行高" class="lv2">05 字重 / 行高</a><a href="#06-圆角频次" class="lv2">06 圆角频次</a><a href="#07-间距频次-padding-margin-gap-首值" class="lv2">07 间距频次（padding/margin/gap 首值）</a><a href="#08-阴影-边框" class="lv2">08 阴影 / 边框</a><a href="#09-断点与媒体查询-top-10" class="lv2">09 断点与媒体查询（Top 10）</a><a href="#10-动效时长" class="lv2">10 动效时长</a><a href="#10b-背景效果证据-bg-protocol-css-级" class="lv2">10b 背景效果证据（BG Protocol · CSS 级）</a><a href="#阶段-2-token-candidates-仅-css-可证部分" class="lv1">阶段 2 · Token Candidates（仅 CSS 可证部分）</a><a href="#11-色彩聚类-容差-10" class="lv2">11 色彩聚类（容差 10）</a><a href="#12-圆角聚类" class="lv2">12 圆角聚类</a><a href="#13-component-inventory" class="lv2">13 Component Inventory</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#14-governance-漂移证据" class="lv2">14 Governance（漂移证据）</a><a href="#15-design-principles-仅-css-可证" class="lv2">15 Design Principles（仅 CSS 可证）</a><a href="#16-design-dna-受限版" class="lv2">16 Design DNA（受限版）</a><a href="#阶段-4-figma-code-受限" class="lv1">阶段 4 · Figma / Code（受限）</a><a href="#17-figma-variables-可建部分" class="lv2">17 Figma Variables（可建部分）</a><a href="#18-code-mapping-root-变量整表可复制" class="lv2">18 Code Mapping（:root 变量整表可复制）</a><a href="#19-qa-复刻可行性" class="lv2">19 QA / 复刻可行性</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-207-bolt-design-system-设计规范提取-css-级受限报告">GL-207 Bolt Design System · 设计规范提取（CSS 级受限报告）</h1>
+<blockquote><p>目标：<code class="ic">https://boltdesignsystem.com/</code> · Pega · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 74.2 ⚠️ <strong>采样等级：CSS 静态抓取（无渲染）</strong>——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 <strong>Unknown</strong>，按 V2.0 §3 纪律不作推断。 采样：2026-10-02 · HTTP 200 · CSS 754KB（4 个文件 + 0 个内联块）· :root 变量 169 个</p></blockquote>
+<h1 id="阶段-1-css-实证-raw-data">阶段 1 · CSS 实证 Raw Data</h1>
+<h2 id="01-站方-design-tokens-root-变量实证-共-169-个-下列为-top-60">01 站方 Design Tokens（:root 变量实证，共 169 个，下列为 Top 60）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th></tr></thead><tbody><tr><td><code class="ic">--c-bolt-background-gradient-angle</code></td><td><code class="ic">-35deg</code></td></tr><tr><td><code class="ic">--c-bolt-dialog-section-padding-block</code></td><td><code class="ic">var(--bolt-spacing-y-medium)</code></td></tr><tr><td><code class="ic">--bolt-page-header-height</code></td><td><code class="ic">calc(44px + 3px * 2)</code></td></tr><tr><td><code class="ic">--c-bolt-page-header-desktop-site-nav-link-spacing-x</code></td><td>`var(</td></tr></tbody></table></div>
+<p>    --bolt-spacing-x-xsmall   )<code class="ic"> | | </code>--c-bolt-page-header-desktop-spacing-y<code class="ic"> | </code>1.1rem<code class="ic"> | | </code>--c-bolt-page-header-desktop-padding-top<code class="ic"> | </code>calc(var(--c-bolt-page-header-desktop-spacing-y) + 2.5rem)<code class="ic"> | | </code>--c-bolt-page-header-desktop-padding-bottom<code class="ic"> | </code>var(     --c-bolt-page-header-desktop-spacing-y   )<code class="ic"> | | </code>--bds-form-border-color-primary-rgb<code class="ic"> | </code>62,103,187<code class="ic"> | | </code>--bds-form-border-color-secondary<code class="ic"> | </code>var(--bolt-color-gray)<code class="ic"> | | </code>--bds-form-border-color-shadow-light<code class="ic"> | </code>rgba(var(--bds-form-border-color-primary-rgb),0.3)<code class="ic"> | | </code>--bds-form-border-color-shadow-dark<code class="ic"> | </code>rgba(var(--bds-form-border-color-primary-rgb),1)<code class="ic"> | | </code>--bds-form-border-color-hover<code class="ic"> | </code>var(--bolt-color-navy-light)<code class="ic"> | | </code>--bds-form-border-shadow<code class="ic"> | </code>0 0 0 0.11rem #fff,0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),0 0 0 0.3rem var(--bds-form-border-color-shado<code class="ic"> | | </code>--bds-form-border-shadow-inset<code class="ic"> | </code>inset 0 0 0 0.11rem #fff,inset 0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),inset 0 0 0 0.3rem var(--bds-form-<code class="ic"> | | </code>--bolt-form-color-invalid<code class="ic"> | </code>var(--bolt-color-error)<code class="ic"> | | </code>--c-bolt-text-font-family<code class="ic"> | </code>var(--bolt-type-font-family-body)<code class="ic"> | | </code>--bolt-animation-duration<code class="ic"> | </code>200ms<code class="ic"> | | </code>--bolt-animation-delay<code class="ic"> | </code>0ms<code class="ic"> | | </code>--bolt-color-indigo-xdark<code class="ic"> | </code>#091734<code class="ic"> | | </code>--bolt-color-indigo-dark<code class="ic"> | </code>#081c45<code class="ic"> | | </code>--bolt-color-indigo<code class="ic"> | </code>#001f5f<code class="ic"> | | </code>--bolt-color-indigo-light<code class="ic"> | </code>#3e67bb<code class="ic"> | | </code>--bolt-color-indigo-xlight<code class="ic"> | </code>#abc2f2<code class="ic"> | | </code>--bolt-color-navy-xdark<code class="ic"> | </code>#091734<code class="ic"> | | </code>--bolt-color-navy-dark<code class="ic"> | </code>#081c45<code class="ic"> | | </code>--bolt-color-navy<code class="ic"> | </code>#001f5f<code class="ic"> | | </code>--bolt-color-navy-light<code class="ic"> | </code>#3e67bb<code class="ic"> | | </code>--bolt-color-navy-xlight<code class="ic"> | </code>#d7e2f2<code class="ic"> | | </code>--bolt-color-teal-xdark<code class="ic"> | </code>#005154<code class="ic"> | | </code>--bolt-color-teal-dark<code class="ic"> | </code>#0a6266<code class="ic"> | | </code>--bolt-color-teal<code class="ic"> | </code>#10a5ac<code class="ic"> | | </code>--bolt-color-teal-light<code class="ic"> | </code>#86cac6<code class="ic"> | | </code>--bolt-color-teal-xlight<code class="ic"> | </code>#b7e4e6<code class="ic"> | | </code>--bolt-color-orange-dark<code class="ic"> | </code>#b63800<code class="ic"> | | </code>--bolt-color-orange<code class="ic"> | </code>#f76923<code class="ic"> | | </code>--bolt-color-orange-light<code class="ic"> | </code>#ff931e<code class="ic"> | | </code>--bolt-color-yellow-dark<code class="ic"> | </code>#e7a832<code class="ic"> | | </code>--bolt-color-yellow<code class="ic"> | </code>#ffc836<code class="ic"> | | </code>--bolt-color-yellow-light<code class="ic"> | </code>#ffdf8e<code class="ic"> | | </code>--bolt-color-wine<code class="ic"> | </code>#661d34<code class="ic"> | | </code>--bolt-color-pink<code class="ic"> | </code>#eb3987<code class="ic"> | | </code>--bolt-color-berry<code class="ic"> | </code>#ac1361<code class="ic"> | | </code>--bolt-color-violet<code class="ic"> | </code>#5f67b9<code class="ic"> | | </code>--bolt-color-sapphire<code class="ic"> | </code>#344a9b<code class="ic"> | | </code>--bolt-color-bright-purple<code class="ic"> | </code>#828cff<code class="ic"> | | </code>--bolt-color-GenAI<code class="ic"> | </code>#681fc3<code class="ic"> | | </code>--bolt-color-gray-xdark<code class="ic"> | </code>#2e2e33<code class="ic"> | | </code>--bolt-color-gray-dark<code class="ic"> | </code>#5c5d66<code class="ic"> | | </code>--bolt-color-gray<code class="ic"> | </code>#8d8e99<code class="ic"> | | </code>--bolt-color-gray-light<code class="ic"> | </code>#e0e2eb<code class="ic"> | | </code>--bolt-color-gray-xlight<code class="ic"> | </code>#f6f6f9<code class="ic"> | | </code>--bolt-color-black<code class="ic"> | </code>#151619<code class="ic"> | | </code>--bolt-color-white<code class="ic"> | </code>#fff<code class="ic"> | | </code>--bolt-color-info-dark<code class="ic"> | </code>#004880<code class="ic"> | | </code>--bolt-color-info<code class="ic"> | </code>#0076d1<code class="ic"> | | </code>--bolt-color-info-light<code class="ic"> | </code>#d6edff<code class="ic"> | | </code>--bolt-color-success-dark<code class="ic"> | </code>#256940<code class="ic"> | | </code>--bolt-color-success<code class="ic"> | </code>#357e38<code class="ic"> | | </code>--bolt-color-success-light<code class="ic"> | </code>#dbf0dc<code class="ic"> | | </code>--bolt-color-success-bright<code class="ic"> | </code>#6dd400` |</p>
+<h2 id="02-色彩频次-top-20">02 色彩频次（Top 20）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">次数</th><th>明暗属性</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td style="text-align:right">37</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">DDDDDD</code></td><td style="text-align:right">15</td><td>中性·高饱和</td></tr><tr><td><code class="ic">222222</code></td><td style="text-align:right">14</td><td>深底·高饱和</td></tr><tr><td><code class="ic">000000</code></td><td style="text-align:right">14</td><td>深底</td></tr><tr><td><code class="ic">F0F0F0</code></td><td style="text-align:right">9</td><td>深底·高饱和</td></tr><tr><td><code class="ic">CCCCCC</code></td><td style="text-align:right">9</td><td>中性·高饱和</td></tr><tr><td><code class="ic">EEEEEE</code></td><td style="text-align:right">7</td><td>中性·高饱和</td></tr><tr><td><code class="ic">080808</code></td><td style="text-align:right">6</td><td>深底·高饱和</td></tr><tr><td><code class="ic">4D4C4C</code></td><td style="text-align:right">6</td><td>中性·高饱和</td></tr><tr><td><code class="ic">999999</code></td><td style="text-align:right">5</td><td>中性·高饱和</td></tr><tr><td><code class="ic">3E67BB</code></td><td style="text-align:right">5</td><td>中性·高饱和</td></tr><tr><td><code class="ic">FAFAFA</code></td><td style="text-align:right">5</td><td>中性·高饱和</td></tr><tr><td><code class="ic">464646</code></td><td style="text-align:right">4</td><td>深底·高饱和</td></tr><tr><td><code class="ic">F9E7D3</code></td><td style="text-align:right">4</td><td>深底·高饱和</td></tr><tr><td><code class="ic">3C3D3D</code></td><td style="text-align:right">4</td><td>中性·高饱和</td></tr><tr><td><code class="ic">091734</code></td><td style="text-align:right">4</td><td>深底·高饱和</td></tr><tr><td><code class="ic">081C45</code></td><td style="text-align:right">4</td><td>中性·高饱和</td></tr><tr><td><code class="ic">001F5F</code></td><td style="text-align:right">4</td><td>中性·高饱和</td></tr><tr><td><code class="ic">EAF0F6</code></td><td style="text-align:right">4</td><td>深底·高饱和</td></tr><tr><td><code class="ic">303233</code></td><td style="text-align:right">3</td><td>深底·高饱和</td></tr></tbody></table></div>
+<h2 id="03-字体">03 字体</h2>
+<ul><li>字族：Open Sans×13 · Lora×8 · Chakra Petch×8 · CustomFont×6 · Georgia×3 · inherit×3 · CustomFontChakraPetch×2 · monospace×2</li><li>@font-face：CustomFont | w:300 · CustomFont | w:400 · CustomFont | w:700 · CustomFontChakraPetch | w:400 · Open Sans | w:300 · Open Sans | w:400 · Open Sans | w:600 · Open Sans | w:700</li><li>var() 字族引用：var(--bolt-type-font-family-body) · var(--bolt-type-font-family-headline) · var(--bolt-type-font-family-code) · var(--e-bolt-type-font-family) · var(--bolt-type-font-family-lora) · var(--bolt-type-font-family-chakrapetch)</li></ul>
+<h2 id="04-字号频次">04 字号频次</h2>
+<p>14px×13 · 16px×13 · 13px×6 · 24px×2 · 28px×2 · 22px×2 · 12px×1 · 21px×1 · 19px×1</p>
+<h2 id="05-字重-行高">05 字重 / 行高</h2>
+<ul><li>字重：300×5 · 400×13 · 500×2 · 600×8 · 700×8 · 800×2 · bold×5 · normal×8</li><li>行高：0×5 · 1×15 · 1.65×3 · 1.15×2 · 1.5×2 · 40px×1 · 1.45×1 · 1.7×1 · 1.3×1</li></ul>
+<h2 id="06-圆角频次">06 圆角频次</h2>
+<p>0×25 · 3px×58 · 100em×17 · 6px×10 · 50%×8 · 2em×6 · 0.75em×5 · 100%×4 · 2px 0×3 · 2px 2px×3 · 0!important×2 · 0 0×2 · 2px×1 · 1em×1</p>
+<h2 id="07-间距频次-padding-margin-gap-首值">07 间距频次（padding/margin/gap 首值）</h2>
+<ul><li>padding：24px×4 · 8px×4 · 2px×3 · 6px×3 · 1px×2 · 10px×2 · 11px×2 · 19px×2 · 16px×2 · 3px×2 · 14px×2 · 4px×1</li><li>margin：-1px×20 · 16px×6 · 8px×1 · 25px×1 · 32px×1</li><li>gap：1px×1 · 6px×1 · 8px×1</li></ul>
+<h2 id="08-阴影-边框">08 阴影 / 边框</h2>
+<ul><li>边框：1px solid×44 · 2px solid×5 · 3px solid×2 · 1px dotted×2 · 4px solid×1</li><li>阴影 Top3：<code class="ic">0 1px 4px 1px rgba(6,10,36,.1),0 5px 10px 0 rgba(6,10,36,.08)</code>×10 · <code class="ic">0 1px 2px 1px rgba(6,10,36,.08)</code>×8 · <code class="ic">inset 0 0 0 1px var(--m-bolt-link)</code>×5</li></ul>
+<h2 id="09-断点与媒体查询-top-10">09 断点与媒体查询（Top 10）</h2>
+<p><code class="ic">(min-width:50em)</code>×208</p>
+<ul><li><code class="ic">(min-width:37.5em)</code>×199</li><li><code class="ic">(min-width:25em)</code>×181</li><li><code class="ic">(min-width:20em)</code>×164</li><li><code class="ic">(min-width:100em)</code>×151</li><li><code class="ic">(min-width:120em)</code>×151</li><li><code class="ic">(min-width:62.5em)</code>×143</li><li><code class="ic">(min-width:75em)</code>×123</li><li><code class="ic">(min-width:87.5em)</code>×120</li><li><code class="ic">(max-width:49.999em)</code>×21</li></ul>
+<h2 id="10-动效时长">10 动效时长</h2>
+<p>3s×40 · 1s×35 · 5s×7 · 2s×7 · 25s×2 · 05s×1 · 0s×1 · 35s×1</p>
+<h2 id="10b-背景效果证据-bg-protocol-css-级">10b 背景效果证据（BG Protocol · CSS 级）</h2>
+<p><strong>背景载体分类计数</strong>（声明次数）：linear×22 · radial×1</p>
+<ul><li>渐变原始值 Top 8：</li></ul>
+<pre class="code"><code>/* ×2 */ background-image: linear-gradient(hsla(235,6%,58%,.1),hsla(235,6%,58%,.2));
+/* ×1 */ background-image: linear-gradient(var(--c-bolt-background-gradient-angle),hsla(0,0%,51%,.5),var(--m-bolt-bg) 50%);
+/* ×1 */ background-image: linear-gradient(to right,var(--bolt-color-black) 0,var(--bolt-color-black) 35%,transparent 35%,transparent 65%,var(--bolt-color-black) 65%,var(--bolt-color-black) 100%);
+/* ×1 */ background-image: linear-gradient(hsla(0,0%,100%,.05),hsla(0,0%,100%,.05));
+/* ×1 */ background-image: var( --custom-highlight-background,linear-gradient(90deg,var(--base-color) 0,var(--highlight-color) 50%,var(--base-color) 100%) );
+/* ×1 */ background-image: linear-gradient(hsla(235,6%,58%,.1) 0,hsla(235,6%,58%,.1) 2.5rem,var(--m-bolt-bg) 2.5rem,var(--m-bolt-bg) 100%);
+/* ×1 */ background-image: linear-gradient(transparent 0,transparent calc(100% - 3px),var(--m-bolt-link) calc(100% - 3px),var(--m-bolt-link) 100%);
+/* ×1 */ background-image: linear-gradient(150deg,hsla(0,0%,100%,0) 80%,hsla(0,0%,100%,.35) 125%),linear-gradient(300deg,hsla(0,0%,100%,0) 80%,hsla(0,0%,100%,.35) 135%);</code></pre>
+<ul><li>backdrop-filter：blur(16px) saturate(125%)×2 · blur(.1em)×1 · blur(.5rem)×1</li><li>@keyframes（触及背景/变换/滤镜）：button-loading-spinner(transform) · a-bolt-zoom-in-out(transform) · a-bolt-copy-to-clipboard-spin(transform) · react-loading-skeleton(transform) · a-bolt-dialog-fade-in(opacity) · a-bolt-dialog-fade-out(opacity) · a-bolt-dialog-inner-fade-in-simple(opacity) · a-bolt-dialog-pivot-in(opacity) · a-bolt-dialog-inner-fade-in(transform+opacity+filter) · a-bolt-navbar-item-bg-hover(transform) · a-bolt-share-copy-animation-spin(transform) · a-bolt-tabs-bg-hover(transform) 等 40 个</li><li>⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 <strong>Unknown</strong>（需渲染采样，见 Playbook）。</li></ul>
+<h1 id="阶段-2-token-candidates-仅-css-可证部分">阶段 2 · Token Candidates（仅 CSS 可证部分）</h1>
+<h2 id="11-色彩聚类-容差-10">11 色彩聚类（容差 10）</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>聚合原始值</th><th style="text-align:right">总次数</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td>FFFFFF / FFDF8E</td><td style="text-align:right">39</td></tr><tr><td><code class="ic">DDDDDD</code></td><td>DDDDDD / 1E1E1E</td><td style="text-align:right">17</td></tr><tr><td><code class="ic">222222</code></td><td>222222</td><td style="text-align:right">14</td></tr><tr><td><code class="ic">000000</code></td><td>000000 / 708090</td><td style="text-align:right">17</td></tr><tr><td><code class="ic">F0F0F0</code></td><td>F0F0F0 / 212121 / 005154</td><td style="text-align:right">13</td></tr><tr><td><code class="ic">CCCCCC</code></td><td>CCCCCC / 4D4C4C / 3C3D3D / BCBCBC / FCFCFC</td><td style="text-align:right">23</td></tr><tr><td><code class="ic">EEEEEE</code></td><td>EEEEEE / BEBEBE</td><td style="text-align:right">9</td></tr><tr><td><code class="ic">080808</code></td><td>080808 / 979797 / E7A832</td><td style="text-align:right">10</td></tr><tr><td><code class="ic">999999</code></td><td>999999 / F8F8F8</td><td style="text-align:right">7</td></tr><tr><td><code class="ic">3E67BB</code></td><td>3E67BB</td><td style="text-align:right">5</td></tr><tr><td><code class="ic">FAFAFA</code></td><td>FAFAFA</td><td style="text-align:right">5</td></tr><tr><td><code class="ic">464646</code></td><td>464646</td><td style="text-align:right">4</td></tr></tbody></table></div>
+<h2 id="12-圆角聚类">12 圆角聚类</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>原始值</th><th style="text-align:right">次数</th></tr></thead><tbody><tr><td>2px</td><td>0/0!important/0 0/0 2px/0.75em/1em/1px/2em/2px 0/2px 2px/2px/2em!important/3px/3px!important/4px/5px/6px</td><td style="text-align:right">122</td></tr><tr><td>16px</td><td>16px</td><td style="text-align:right">1</td></tr><tr><td>20px</td><td>20rem</td><td style="text-align:right">1</td></tr><tr><td>50px</td><td>50%/50% !important</td><td style="text-align:right">9</td></tr><tr><td>100px</td><td>100em/100%/100em!important</td><td style="text-align:right">22</td></tr></tbody></table></div>
+<h2 id="13-component-inventory">13 Component Inventory</h2>
+<p><strong>Unknown</strong> —— CSS 级采样无法判定组件形态。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="14-governance-漂移证据">14 Governance（漂移证据）</h2>
+<ul><li>色彩近邻档并存 8 组（如 FFFFFF/FFDF8E）→ Normalize 到单一 Token + alpha</li><li>圆角近邻值并存 → 归一到半径档位</li><li>站方 :root 变量体系已建立（169 个），复刻应直接采用其变量名</li><li>检出主题块（popover/tooltip）→ 存在多主题机制</li></ul>
+<h2 id="15-design-principles-仅-css-可证">15 Design Principles（仅 CSS 可证）</h2>
+<ol><li>Token 工程化：:root 变量 169 个，语义层完整。Confidence: High</li><li>多主题一等公民：CSS 内建主题块切换。Confidence: High</li><li>响应式成体系：20 类视口条件查询。Confidence: High</li></ol>
+<h2 id="16-design-dna-受限版">16 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color 主底 FFFFFF（浅底·高饱和，频次 39）
+02 Type 主字族 Open Sans
+03 Scale 主字号 14px（其余 8 档）
+04 Radius 主档 2px
+05 Theme popover/tooltip 多主题
+06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）</code></pre>
+<h1 id="阶段-4-figma-code-受限">阶段 4 · Figma / Code（受限）</h1>
+<h2 id="17-figma-variables-可建部分">17 Figma Variables（可建部分）</h2>
+<pre class="code"><code>Collection: GL-207/css-evidence
+  color/ffffff=FFFFFF
+  color/dddddd=DDDDDD
+  color/222222=222222
+  color/000000=000000
+  color/f0f0f0=F0F0F0
+  color/cccccc=CCCCCC
+  color/eeeeee=EEEEEE
+  color/080808=080808
+  radius/1=2px
+  radius/2=100px
+  radius/3=50px
+  radius/4=16px
+  radius/5=20px
+  font=Open Sans, Lora, Chakra Petch</code></pre>
+<h2 id="18-code-mapping-root-变量整表可复制">18 Code Mapping（:root 变量整表可复制）</h2>
+<pre class="code"><code>:root{
+  --c-bolt-background-gradient-angle: -35deg;
+  --c-bolt-dialog-section-padding-block: var(--bolt-spacing-y-medium);
+  --bolt-page-header-height: calc(44px + 3px * 2);
+  --c-bolt-page-header-desktop-site-nav-link-spacing-x: var(
+    --bolt-spacing-x-xsmall
+  );
+  --c-bolt-page-header-desktop-spacing-y: 1.1rem;
+  --c-bolt-page-header-desktop-padding-top: calc(var(--c-bolt-page-header-desktop-spacing-y) + 2.5rem);
+  --c-bolt-page-header-desktop-padding-bottom: var(
+    --c-bolt-page-header-desktop-spacing-y
+  );
+  --bds-form-border-color-primary-rgb: 62,103,187;
+  --bds-form-border-color-secondary: var(--bolt-color-gray);
+  --bds-form-border-color-shadow-light: rgba(var(--bds-form-border-color-primary-rgb),0.3);
+  --bds-form-border-color-shadow-dark: rgba(var(--bds-form-border-color-primary-rgb),1);
+  --bds-form-border-color-hover: var(--bolt-color-navy-light);
+  --bds-form-border-shadow: 0 0 0 0.11rem #fff,0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),0 0 0 0.3rem var(--bds-form-border-color-shado;
+  --bds-form-border-shadow-inset: inset 0 0 0 0.11rem #fff,inset 0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),inset 0 0 0 0.3rem var(--bds-form-;
+  --bolt-form-color-invalid: var(--bolt-color-error);
+  --c-bolt-text-font-family: var(--bolt-type-font-family-body);
+  --bolt-animation-duration: 200ms;
+  --bolt-animation-delay: 0ms;
+  --bolt-color-indigo-xdark: #091734;
+  --bolt-color-indigo-dark: #081c45;
+  --bolt-color-indigo: #001f5f;
+  --bolt-color-indigo-light: #3e67bb;
+  --bolt-color-indigo-xlight: #abc2f2;
+  --bolt-color-navy-xdark: #091734;
+  --bolt-color-navy-dark: #081c45;
+  --bolt-color-navy: #001f5f;
+  --bolt-color-navy-light: #3e67bb;
+  --bolt-color-navy-xlight: #d7e2f2;
+  --bolt-color-teal-xdark: #005154;
+  --bolt-color-teal-dark: #0a6266;
+  --bolt-color-teal: #10a5ac;
+  --bolt-color-teal-light: #86cac6;
+  --bolt-color-teal-xlight: #b7e4e6;
+  --bolt-color-orange-dark: #b63800;
+  --bolt-color-orange: #f76923;
+  --bolt-color-orange-light: #ff931e;
+  --bolt-color-yellow-dark: #e7a832;
+  --bolt-color-yellow: #ffc836;
+  --bolt-color-yellow-light: #ffdf8e;
+  --bolt-color-wine: #661d34;
+  --bolt-color-pink: #eb3987;
+  --bolt-color-berry: #ac1361;
+  --bolt-color-violet: #5f67b9;
+  --bolt-color-sapphire: #344a9b;
+  --bolt-color-bright-purple: #828cff;
+  --bolt-color-GenAI: #681fc3;
+  --bolt-color-gray-xdark: #2e2e33;
+  --bolt-color-gray-dark: #5c5d66;
+  --bolt-color-gray: #8d8e99;
+  --bolt-color-gray-light: #e0e2eb;
+  --bolt-color-gray-xlight: #f6f6f9;
+  --bolt-color-black: #151619;
+  --bolt-color-white: #fff;
+  --bolt-color-info-dark: #004880;
+  --bolt-color-info: #0076d1;
+  --bolt-color-info-light: #d6edff;
+  --bolt-color-success-dark: #256940;
+  --bolt-color-success: #357e38;
+  --bolt-color-success-light: #dbf0dc;
+  --bolt-color-success-bright: #6dd400;
+}</code></pre>
+<h2 id="19-qa-复刻可行性">19 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（CSS 实证）</td><td>✅ 可用</td></tr><tr><td>组件/状态/交互层</td><td>❌ Unknown（需渲染采样）</td></tr><tr><td>升级路径</td><td>按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-207 → 按模板补写</td></tr></tbody></table></div>
+<hr>
+<p><em>证据档案：<code class="ic">~/.zcode/workspace/default/dsx400/raw-b/GL-207.json</code> · 采样时间 2026-10-02T11:54 · 目录专题：Bolt Design System</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-206.html">‹ Studio</a>
+    <a class="pn-a pn-r" href="sites/GL-208.html">Pega Cosmos ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-207","title":"Bolt Design System","palette":["#091734","#081c45","#001f5f","#3e67bb","#abc2f2","#d7e2f2"],"fonts":["Open Sans","Georgia"],"radii":["2px","3px","6px","16px","4px","5px","20px"],"spaces":["8px","6px","16px","24px","2px","10px","11px","19px","3px","14px"],"dark":false,"canvas":"#ffffff","ink":"#eb3987"};
+window.DSA_MD="# GL-207 Bolt Design System · 设计规范提取（CSS 级受限报告）\n\n> 目标：`https://boltdesignsystem.com/` · Pega · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 74.2\n> ⚠️ **采样等级：CSS 静态抓取（无渲染）**——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 **Unknown**，按 V2.0 §3 纪律不作推断。\n> 采样：2026-10-02 · HTTP 200 · CSS 754KB（4 个文件 + 0 个内联块）· :root 变量 169 个\n\n# 阶段 1 · CSS 实证 Raw Data\n\n## 01 站方 Design Tokens（:root 变量实证，共 169 个，下列为 Top 60）\n\n| 变量 | 值 |\n|---|---|\n| `--c-bolt-background-gradient-angle` | `-35deg` |\n| `--c-bolt-dialog-section-padding-block` | `var(--bolt-spacing-y-medium)` |\n| `--bolt-page-header-height` | `calc(44px + 3px * 2)` |\n| `--c-bolt-page-header-desktop-site-nav-link-spacing-x` | `var(\n    --bolt-spacing-x-xsmall\n  )` |\n| `--c-bolt-page-header-desktop-spacing-y` | `1.1rem` |\n| `--c-bolt-page-header-desktop-padding-top` | `calc(var(--c-bolt-page-header-desktop-spacing-y) + 2.5rem)` |\n| `--c-bolt-page-header-desktop-padding-bottom` | `var(\n    --c-bolt-page-header-desktop-spacing-y\n  )` |\n| `--bds-form-border-color-primary-rgb` | `62,103,187` |\n| `--bds-form-border-color-secondary` | `var(--bolt-color-gray)` |\n| `--bds-form-border-color-shadow-light` | `rgba(var(--bds-form-border-color-primary-rgb),0.3)` |\n| `--bds-form-border-color-shadow-dark` | `rgba(var(--bds-form-border-color-primary-rgb),1)` |\n| `--bds-form-border-color-hover` | `var(--bolt-color-navy-light)` |\n| `--bds-form-border-shadow` | `0 0 0 0.11rem #fff,0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),0 0 0 0.3rem var(--bds-form-border-color-shado` |\n| `--bds-form-border-shadow-inset` | `inset 0 0 0 0.11rem #fff,inset 0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),inset 0 0 0 0.3rem var(--bds-form-` |\n| `--bolt-form-color-invalid` | `var(--bolt-color-error)` |\n| `--c-bolt-text-font-family` | `var(--bolt-type-font-family-body)` |\n| `--bolt-animation-duration` | `200ms` |\n| `--bolt-animation-delay` | `0ms` |\n| `--bolt-color-indigo-xdark` | `#091734` |\n| `--bolt-color-indigo-dark` | `#081c45` |\n| `--bolt-color-indigo` | `#001f5f` |\n| `--bolt-color-indigo-light` | `#3e67bb` |\n| `--bolt-color-indigo-xlight` | `#abc2f2` |\n| `--bolt-color-navy-xdark` | `#091734` |\n| `--bolt-color-navy-dark` | `#081c45` |\n| `--bolt-color-navy` | `#001f5f` |\n| `--bolt-color-navy-light` | `#3e67bb` |\n| `--bolt-color-navy-xlight` | `#d7e2f2` |\n| `--bolt-color-teal-xdark` | `#005154` |\n| `--bolt-color-teal-dark` | `#0a6266` |\n| `--bolt-color-teal` | `#10a5ac` |\n| `--bolt-color-teal-light` | `#86cac6` |\n| `--bolt-color-teal-xlight` | `#b7e4e6` |\n| `--bolt-color-orange-dark` | `#b63800` |\n| `--bolt-color-orange` | `#f76923` |\n| `--bolt-color-orange-light` | `#ff931e` |\n| `--bolt-color-yellow-dark` | `#e7a832` |\n| `--bolt-color-yellow` | `#ffc836` |\n| `--bolt-color-yellow-light` | `#ffdf8e` |\n| `--bolt-color-wine` | `#661d34` |\n| `--bolt-color-pink` | `#eb3987` |\n| `--bolt-color-berry` | `#ac1361` |\n| `--bolt-color-violet` | `#5f67b9` |\n| `--bolt-color-sapphire` | `#344a9b` |\n| `--bolt-color-bright-purple` | `#828cff` |\n| `--bolt-color-GenAI` | `#681fc3` |\n| `--bolt-color-gray-xdark` | `#2e2e33` |\n| `--bolt-color-gray-dark` | `#5c5d66` |\n| `--bolt-color-gray` | `#8d8e99` |\n| `--bolt-color-gray-light` | `#e0e2eb` |\n| `--bolt-color-gray-xlight` | `#f6f6f9` |\n| `--bolt-color-black` | `#151619` |\n| `--bolt-color-white` | `#fff` |\n| `--bolt-color-info-dark` | `#004880` |\n| `--bolt-color-info` | `#0076d1` |\n| `--bolt-color-info-light` | `#d6edff` |\n| `--bolt-color-success-dark` | `#256940` |\n| `--bolt-color-success` | `#357e38` |\n| `--bolt-color-success-light` | `#dbf0dc` |\n| `--bolt-color-success-bright` | `#6dd400` |\n\n## 02 色彩频次（Top 20）\n\n| HEX | 次数 | 明暗属性 |\n|---|---:|---|\n| `FFFFFF` | 37 | 浅底·高饱和 |\n| `DDDDDD` | 15 | 中性·高饱和 |\n| `222222` | 14 | 深底·高饱和 |\n| `000000` | 14 | 深底 |\n| `F0F0F0` | 9 | 深底·高饱和 |\n| `CCCCCC` | 9 | 中性·高饱和 |\n| `EEEEEE` | 7 | 中性·高饱和 |\n| `080808` | 6 | 深底·高饱和 |\n| `4D4C4C` | 6 | 中性·高饱和 |\n| `999999` | 5 | 中性·高饱和 |\n| `3E67BB` | 5 | 中性·高饱和 |\n| `FAFAFA` | 5 | 中性·高饱和 |\n| `464646` | 4 | 深底·高饱和 |\n| `F9E7D3` | 4 | 深底·高饱和 |\n| `3C3D3D` | 4 | 中性·高饱和 |\n| `091734` | 4 | 深底·高饱和 |\n| `081C45` | 4 | 中性·高饱和 |\n| `001F5F` | 4 | 中性·高饱和 |\n| `EAF0F6` | 4 | 深底·高饱和 |\n| `303233` | 3 | 深底·高饱和 |\n\n## 03 字体\n\n- 字族：Open Sans×13 · Lora×8 · Chakra Petch×8 · CustomFont×6 · Georgia×3 · inherit×3 · CustomFontChakraPetch×2 · monospace×2\n- @font-face：CustomFont | w:300 · CustomFont | w:400 · CustomFont | w:700 · CustomFontChakraPetch | w:400 · Open Sans | w:300 · Open Sans | w:400 · Open Sans | w:600 · Open Sans | w:700\n- var() 字族引用：var(--bolt-type-font-family-body) · var(--bolt-type-font-family-headline) · var(--bolt-type-font-family-code) · var(--e-bolt-type-font-family) · var(--bolt-type-font-family-lora) · var(--bolt-type-font-family-chakrapetch)\n\n## 04 字号频次\n\n14px×13 · 16px×13 · 13px×6 · 24px×2 · 28px×2 · 22px×2 · 12px×1 · 21px×1 · 19px×1\n\n## 05 字重 / 行高\n\n- 字重：300×5 · 400×13 · 500×2 · 600×8 · 700×8 · 800×2 · bold×5 · normal×8\n- 行高：0×5 · 1×15 · 1.65×3 · 1.15×2 · 1.5×2 · 40px×1 · 1.45×1 · 1.7×1 · 1.3×1\n\n## 06 圆角频次\n\n0×25 · 3px×58 · 100em×17 · 6px×10 · 50%×8 · 2em×6 · 0.75em×5 · 100%×4 · 2px 0×3 · 2px 2px×3 · 0!important×2 · 0 0×2 · 2px×1 · 1em×1\n\n## 07 间距频次（padding/margin/gap 首值）\n\n- padding：24px×4 · 8px×4 · 2px×3 · 6px×3 · 1px×2 · 10px×2 · 11px×2 · 19px×2 · 16px×2 · 3px×2 · 14px×2 · 4px×1\n- margin：-1px×20 · 16px×6 · 8px×1 · 25px×1 · 32px×1\n- gap：1px×1 · 6px×1 · 8px×1\n\n## 08 阴影 / 边框\n\n- 边框：1px solid×44 · 2px solid×5 · 3px solid×2 · 1px dotted×2 · 4px solid×1\n- 阴影 Top3：`0 1px 4px 1px rgba(6,10,36,.1),0 5px 10px 0 rgba(6,10,36,.08)`×10 · `0 1px 2px 1px rgba(6,10,36,.08)`×8 · `inset 0 0 0 1px var(--m-bolt-link)`×5\n\n## 09 断点与媒体查询（Top 10）\n\n`(min-width:50em)`×208\n- `(min-width:37.5em)`×199\n- `(min-width:25em)`×181\n- `(min-width:20em)`×164\n- `(min-width:100em)`×151\n- `(min-width:120em)`×151\n- `(min-width:62.5em)`×143\n- `(min-width:75em)`×123\n- `(min-width:87.5em)`×120\n- `(max-width:49.999em)`×21\n\n## 10 动效时长\n\n3s×40 · 1s×35 · 5s×7 · 2s×7 · 25s×2 · 05s×1 · 0s×1 · 35s×1\n\n## 10b 背景效果证据（BG Protocol · CSS 级）\n\n**背景载体分类计数**（声明次数）：linear×22 · radial×1\n- 渐变原始值 Top 8：\n\n```css\n/* ×2 */ background-image: linear-gradient(hsla(235,6%,58%,.1),hsla(235,6%,58%,.2));\n/* ×1 */ background-image: linear-gradient(var(--c-bolt-background-gradient-angle),hsla(0,0%,51%,.5),var(--m-bolt-bg) 50%);\n/* ×1 */ background-image: linear-gradient(to right,var(--bolt-color-black) 0,var(--bolt-color-black) 35%,transparent 35%,transparent 65%,var(--bolt-color-black) 65%,var(--bolt-color-black) 100%);\n/* ×1 */ background-image: linear-gradient(hsla(0,0%,100%,.05),hsla(0,0%,100%,.05));\n/* ×1 */ background-image: var( --custom-highlight-background,linear-gradient(90deg,var(--base-color) 0,var(--highlight-color) 50%,var(--base-color) 100%) );\n/* ×1 */ background-image: linear-gradient(hsla(235,6%,58%,.1) 0,hsla(235,6%,58%,.1) 2.5rem,var(--m-bolt-bg) 2.5rem,var(--m-bolt-bg) 100%);\n/* ×1 */ background-image: linear-gradient(transparent 0,transparent calc(100% - 3px),var(--m-bolt-link) calc(100% - 3px),var(--m-bolt-link) 100%);\n/* ×1 */ background-image: linear-gradient(150deg,hsla(0,0%,100%,0) 80%,hsla(0,0%,100%,.35) 125%),linear-gradient(300deg,hsla(0,0%,100%,0) 80%,hsla(0,0%,100%,.35) 135%);\n```\n- backdrop-filter：blur(16px) saturate(125%)×2 · blur(.1em)×1 · blur(.5rem)×1\n- @keyframes（触及背景/变换/滤镜）：button-loading-spinner(transform) · a-bolt-zoom-in-out(transform) · a-bolt-copy-to-clipboard-spin(transform) · react-loading-skeleton(transform) · a-bolt-dialog-fade-in(opacity) · a-bolt-dialog-fade-out(opacity) · a-bolt-dialog-inner-fade-in-simple(opacity) · a-bolt-dialog-pivot-in(opacity) · a-bolt-dialog-inner-fade-in(transform+opacity+filter) · a-bolt-navbar-item-bg-hover(transform) · a-bolt-share-copy-animation-spin(transform) · a-bolt-tabs-bg-hover(transform) 等 40 个\n- ⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 **Unknown**（需渲染采样，见 Playbook）。\n\n# 阶段 2 · Token Candidates（仅 CSS 可证部分）\n\n## 11 色彩聚类（容差 10）\n\n| Recommended | 聚合原始值 | 总次数 |\n|---|---|---:|\n| `FFFFFF` | FFFFFF / FFDF8E | 39 |\n| `DDDDDD` | DDDDDD / 1E1E1E | 17 |\n| `222222` | 222222 | 14 |\n| `000000` | 000000 / 708090 | 17 |\n| `F0F0F0` | F0F0F0 / 212121 / 005154 | 13 |\n| `CCCCCC` | CCCCCC / 4D4C4C / 3C3D3D / BCBCBC / FCFCFC | 23 |\n| `EEEEEE` | EEEEEE / BEBEBE | 9 |\n| `080808` | 080808 / 979797 / E7A832 | 10 |\n| `999999` | 999999 / F8F8F8 | 7 |\n| `3E67BB` | 3E67BB | 5 |\n| `FAFAFA` | FAFAFA | 5 |\n| `464646` | 464646 | 4 |\n\n## 12 圆角聚类\n\n| Recommended | 原始值 | 次数 |\n|---|---|---:|\n| 2px | 0/0!important/0 0/0 2px/0.75em/1em/1px/2em/2px 0/2px 2px/2px/2em!important/3px/3px!important/4px/5px/6px | 122 |\n| 16px | 16px | 1 |\n| 20px | 20rem | 1 |\n| 50px | 50%/50% !important | 9 |\n| 100px | 100em/100%/100em!important | 22 |\n\n## 13 Component Inventory\n\n**Unknown** —— CSS 级采样无法判定组件形态。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 14 Governance（漂移证据）\n\n- 色彩近邻档并存 8 组（如 FFFFFF/FFDF8E）→ Normalize 到单一 Token + alpha\n- 圆角近邻值并存 → 归一到半径档位\n- 站方 :root 变量体系已建立（169 个），复刻应直接采用其变量名\n- 检出主题块（popover/tooltip）→ 存在多主题机制\n\n## 15 Design Principles（仅 CSS 可证）\n\n1. Token 工程化：:root 变量 169 个，语义层完整。Confidence: High\n2. 多主题一等公民：CSS 内建主题块切换。Confidence: High\n3. 响应式成体系：20 类视口条件查询。Confidence: High\n\n## 16 Design DNA（受限版）\n\n```\n01 Color 主底 FFFFFF（浅底·高饱和，频次 39）\n02 Type 主字族 Open Sans\n03 Scale 主字号 14px（其余 8 档）\n04 Radius 主档 2px\n05 Theme popover/tooltip 多主题\n06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）\n```\n\n# 阶段 4 · Figma / Code（受限）\n\n## 17 Figma Variables（可建部分）\n\n```\nCollection: GL-207/css-evidence\n  color/ffffff=FFFFFF\n  color/dddddd=DDDDDD\n  color/222222=222222\n  color/000000=000000\n  color/f0f0f0=F0F0F0\n  color/cccccc=CCCCCC\n  color/eeeeee=EEEEEE\n  color/080808=080808\n  radius/1=2px\n  radius/2=100px\n  radius/3=50px\n  radius/4=16px\n  radius/5=20px\n  font=Open Sans, Lora, Chakra Petch\n```\n\n## 18 Code Mapping（:root 变量整表可复制）\n\n```css\n:root{\n  --c-bolt-background-gradient-angle: -35deg;\n  --c-bolt-dialog-section-padding-block: var(--bolt-spacing-y-medium);\n  --bolt-page-header-height: calc(44px + 3px * 2);\n  --c-bolt-page-header-desktop-site-nav-link-spacing-x: var(\n    --bolt-spacing-x-xsmall\n  );\n  --c-bolt-page-header-desktop-spacing-y: 1.1rem;\n  --c-bolt-page-header-desktop-padding-top: calc(var(--c-bolt-page-header-desktop-spacing-y) + 2.5rem);\n  --c-bolt-page-header-desktop-padding-bottom: var(\n    --c-bolt-page-header-desktop-spacing-y\n  );\n  --bds-form-border-color-primary-rgb: 62,103,187;\n  --bds-form-border-color-secondary: var(--bolt-color-gray);\n  --bds-form-border-color-shadow-light: rgba(var(--bds-form-border-color-primary-rgb),0.3);\n  --bds-form-border-color-shadow-dark: rgba(var(--bds-form-border-color-primary-rgb),1);\n  --bds-form-border-color-hover: var(--bolt-color-navy-light);\n  --bds-form-border-shadow: 0 0 0 0.11rem #fff,0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),0 0 0 0.3rem var(--bds-form-border-color-shado;\n  --bds-form-border-shadow-inset: inset 0 0 0 0.11rem #fff,inset 0 0 0 0.18rem var(--bds-form-border-color-shadow-dark),inset 0 0 0 0.3rem var(--bds-form-;\n  --bolt-form-color-invalid: var(--bolt-color-error);\n  --c-bolt-text-font-family: var(--bolt-type-font-family-body);\n  --bolt-animation-duration: 200ms;\n  --bolt-animation-delay: 0ms;\n  --bolt-color-indigo-xdark: #091734;\n  --bolt-color-indigo-dark: #081c45;\n  --bolt-color-indigo: #001f5f;\n  --bolt-color-indigo-light: #3e67bb;\n  --bolt-color-indigo-xlight: #abc2f2;\n  --bolt-color-navy-xdark: #091734;\n  --bolt-color-navy-dark: #081c45;\n  --bolt-color-navy: #001f5f;\n  --bolt-color-navy-light: #3e67bb;\n  --bolt-color-navy-xlight: #d7e2f2;\n  --bolt-color-teal-xdark: #005154;\n  --bolt-color-teal-dark: #0a6266;\n  --bolt-color-teal: #10a5ac;\n  --bolt-color-teal-light: #86cac6;\n  --bolt-color-teal-xlight: #b7e4e6;\n  --bolt-color-orange-dark: #b63800;\n  --bolt-color-orange: #f76923;\n  --bolt-color-orange-light: #ff931e;\n  --bolt-color-yellow-dark: #e7a832;\n  --bolt-color-yellow: #ffc836;\n  --bolt-color-yellow-light: #ffdf8e;\n  --bolt-color-wine: #661d34;\n  --bolt-color-pink: #eb3987;\n  --bolt-color-berry: #ac1361;\n  --bolt-color-violet: #5f67b9;\n  --bolt-color-sapphire: #344a9b;\n  --bolt-color-bright-purple: #828cff;\n  --bolt-color-GenAI: #681fc3;\n  --bolt-color-gray-xdark: #2e2e33;\n  --bolt-color-gray-dark: #5c5d66;\n  --bolt-color-gray: #8d8e99;\n  --bolt-color-gray-light: #e0e2eb;\n  --bolt-color-gray-xlight: #f6f6f9;\n  --bolt-color-black: #151619;\n  --bolt-color-white: #fff;\n  --bolt-color-info-dark: #004880;\n  --bolt-color-info: #0076d1;\n  --bolt-color-info-light: #d6edff;\n  --bolt-color-success-dark: #256940;\n  --bolt-color-success: #357e38;\n  --bolt-color-success-light: #dbf0dc;\n  --bolt-color-success-bright: #6dd400;\n}\n```\n\n## 19 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（CSS 实证） | ✅ 可用 |\n| 组件/状态/交互层 | ❌ Unknown（需渲染采样） |\n| 升级路径 | 按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-207 → 按模板补写 |\n\n---\n*证据档案：`~/.zcode/workspace/default/dsx400/raw-b/GL-207.json` · 采样时间 2026-10-02T11:54 · 目录专题：Bolt Design System*";
+window.DSA_NEIGH={"prev":{"id":"GL-206","title":"Studio"},"next":{"id":"GL-208","title":"Pega Cosmos"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

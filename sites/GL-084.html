@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Altinn Design System · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Altinn Design System</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:50;background:#022f51"></span><span style="flex:50;background:#1eaef7"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#022f51;color:#fff">Al</span>
+      <div class="dhead-t">
+        <h1>Altinn Design System</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 81.8</span>
+          <span class="org">Altinn</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>13.6k 字</b></span>
+        </div>
+        <p class="dhead-sum">DOM 元素统计：共 241 个元素 · img×8 · form×1 · svg 元素 0（图形全部走 SVG 文件/背景图）。…</p>
+        <div class="topics"><span class="chip chip-t">Altinn Design System<i>81.8</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://docs.altinn.studio" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-084-Altinn·Altinn Design Syste-design-system.md</code> · 总目录编号 GL-084</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#022f51" title="点击复制 #022f51"><span style="background:#022f51"></span><i>#022f51</i></button><button class="swatch" data-hex="#1eaef7" title="点击复制 #1eaef7"><span style="background:#1eaef7"></span><i>#1eaef7</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#eeeeee" title="点击复制 #eeeeee"><span style="background:#eeeeee;border:1px solid rgba(0,0,0,.08)"></span><i>#eeeeee</i></button><button class="swatch sw-sm" data-hex="#393939" title="点击复制 #393939"><span style="background:#393939;border:1px solid rgba(0,0,0,.08)"></span><i>#393939</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#000000"></i>#000000</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:26px">30px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:26px">28px</span><span class="typechip" style="font-size:26px">43px</span><span class="typechip" style="font-size:26px">39px</span><span class="typechip" style="font-size:16px">16px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">DIN</span><span class="chip">Segoe UI</span><span class="chip">Inter</span><span class="chip">Roboto</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:11.200000000000001px"></b><i>7px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:57.6px"></b><i>36px</i></span><span class="spacechip"><b style="width:9.600000000000001px"></b><i>6px</i></span><span class="spacechip"><b style="width:8px"></b><i>5px</i></span><span class="spacechip"><b style="width:4.800000000000001px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px / 500px / 320px</b></span><span class="kv">组件条目 <b>≈52</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-084-altinn-altinn-design-system-设计系统逆向提取" class="lv1">GL-084 Altinn·Altinn Design System · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-15-20-值-次数-share" class="lv2">01 Raw Color（Top 15-20，值+次数+Share%）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录" class="lv2">05 站方 Token（:root 变量摘录）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system" class="lv2">07 Color System</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema" class="lv2">17 Component Schema</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-084-altinn-altinn-design-system-设计系统逆向提取">GL-084 Altinn·Altinn Design System · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://docs.altinn.studio · Altinn · 全球 · 学习分值 81.8 采样：无头渲染（desktop 1440 + mobile 390）· 截图 4 张（hero 全页 ×2 视口）· 证据档案 dsx400工作区/sites/GL-084/raw/ 体系识别：<strong>Hugo 文档站 + Bootstrap 4 栅格 + Altinn 自研品牌层（DIN 字体 / #022f51 海军蓝）</strong>。证据：断点 576/768/992/1200px 精确命中 Bootstrap 4 栅格（n=610 条 @media）；<code class="ic">--pagefind-ui-*</code> 变量组表明搜索用 Pagefind；DIN-reg/DIN-medium/DIN-bold 为 Altinn 官方品牌字体族。Confidence: Medium-High（栅格证据强，组件层为自研）。</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://docs.altinn.studio/nb/" target="_blank" rel="noopener">https://docs.altinn.studio/nb/</a></td><td>200</td><td>挪威语文档首页</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://docs.altinn.studio/nb/" target="_blank" rel="noopener">https://docs.altinn.studio/nb/</a></td><td>200</td><td>同 URL，响应式折叠</td></tr></tbody></table></div>
+<p>DOM 元素统计：共 241 个元素 · img×8 · form×1 · svg 元素 0（图形全部走 SVG 文件/背景图）。</p>
+<h2 id="01-raw-color-top-15-20-值-次数-share">01 Raw Color（Top 15-20，值+次数+Share%）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#000000</td><td>1</td><td>199</td><td>77.1</td><td>ink/dark-surface（含透明叠加以 hero 深底为主）</td><td>21/1</td></tr><tr><td>#ffffff</td><td>1</td><td>57</td><td>22.1</td><td>surface-light / 反白文字</td><td>1/21</td></tr><tr><td>#022f51</td><td>1</td><td>2</td><td>0.8</td><td>品牌 navy（2px solid 边框取样）</td><td>13.74/1.53</td></tr></tbody></table></div>
+<p>补充色（来自 gradient / cssVars，非聚类主表）：<code class="ic">rgb(30,174,247)</code> 点线装饰青（下划线渐变×24）；<code class="ic">#393939</code> pagefind primary/text；<code class="ic">#eeeeee</code> pagefind border/tag。 注：仅 3 个聚类，首页色彩高度两极（黑/白），品牌色 #022f51 集中在 hero 底色与边框。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<p>Families: <code class="ic">DIN-reg</code>×232 · <code class="ic">DIN-medium</code>×12 · <code class="ic">DIN-bold</code>×10 · <code class="ic">sans-serif</code>×2 · <code class="ic">AltinnNo</code>×2 Weights: 400×256 · 500×2（整体极轻，几乎全 400）</p>
+<div class="twrap"><table><thead><tr><th>Size</th><th>Count</th><th>Grade</th></tr></thead><tbody><tr><td>16px</td><td>216</td><td>Common</td></tr><tr><td>36px</td><td>13</td><td>Occasional</td></tr><tr><td>30px / 24px / 14px / 20px / 18px</td><td>9/6/4/3/3</td><td>Rare</td></tr><tr><td>28px / 10px</td><td>2/2</td><td>Rare</td></tr></tbody></table></div>
+<p>LineHeights: 24px×216 · 43px×11 · 39px×11 · 36px×6 · 21px×4 · 30px×3 · 27px×3 · 12px×2 · 0px×2 实例引用（typo scale samples，来自 headings 表）：</p>
+<ul><li>h1 &quot;Din guide til en ny generasjon Altinn&quot; → 36px / w500 / lh 43px / #ffffff（反白）</li><li>h2 &quot;Lage apper&quot; → 20px / w400 / lh 30px / #000000</li><li>h2 &quot;Vi bygger Altinn sammen&quot; → 28px / w400 / lh 39px / #000000</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>169</td></tr><tr><td>7px 6px 5px 0px</td><td>24</td></tr><tr><td>0px 12px</td><td>23</td></tr><tr><td>0px 0px 2px</td><td>16</td></tr><tr><td>24px 12px</td><td>6</td></tr><tr><td>0px 0px 3px</td><td>3</td></tr><tr><td>5px 24px 7px</td><td>2</td></tr><tr><td>36px</td><td>2</td></tr><tr><td>其余 12 项（6px 8px 10px / 33px / 60px / 179px / 195px / 24px 0 0 等）</td><td>各 1-2</td></tr></tbody></table></div>
+<p>Padding clusters(±2px): 0px(n=44) · 7px(n=31) · 24px(n=8) · 36px(n=2) · 33px(n=1) · 60px(n=1) · 179px(n=1) · 195px(n=1) Gap clusters(±2px): 无观测（未检出成体系 gap 值）</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>252</td></tr><tr><td>50%</td><td>6</td></tr></tbody></table></div>
+<p>Radius clusters(±3px): 50px(n=6)（即 50% 圆——三列圆形图标底 + 头像类元素） Borders: 0px none #ffffff×9 · 0px none #000000×6 · <strong>2px solid #022f51</strong>×2 · <strong>3px solid #ffffff</strong>×1（mobile &quot;meny&quot; 汉堡按钮描边，见截图） Shadows: 无（0 条阴影记录，全站无投影语言）</p>
+<h2 id="05-站方-token-root-变量摘录">05 站方 Token（:root 变量摘录）</h2>
+<p>总变量数 11，全部属于 <code class="ic">pagefind-ui</code> 搜索组件组；<strong>无全局 :root 设计 Token</strong>（Observed）。</p>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value</th></tr></thead><tbody><tr><td>--pagefind-ui-scale</td><td>.8</td></tr><tr><td>--pagefind-ui-primary</td><td>#393939</td></tr><tr><td>--pagefind-ui-text</td><td>#393939</td></tr><tr><td>--pagefind-ui-background</td><td>#ffffff</td></tr><tr><td>--pagefind-ui-border</td><td>#eeeeee</td></tr><tr><td>--pagefind-ui-tag</td><td>#eeeeee</td></tr><tr><td>--pagefind-ui-border-width</td><td>2px</td></tr><tr><td>--pagefind-ui-border-radius</td><td>8px</td></tr><tr><td>--pagefind-ui-image-border-radius</td><td>8px</td></tr><tr><td>--pagefind-ui-image-box-ratio</td><td>3 / 2</td></tr><tr><td>--pagefind-ui-font</td><td>system, -apple-system, &quot;BlinkMacSystemFont&quot;, &quot;San Francisco&quot;, &quot;Roboto&quot;, &quot;Segoe UI&quot;, …（系统栈）</td></tr></tbody></table></div>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-brand-navy / accent-cyan</td><td>#022f51 / rgb(30,174,247)</td><td>#022F51 品牌主色 · #1EAEF7 点线装饰</td><td>High</td></tr><tr><td>color-ink / surface</td><td>#000000 / #ffffff</td><td>黑白基底</td><td>High</td></tr><tr><td>color-search-gray</td><td>#393939 / #eeeeee</td><td>text-muted + border（pagefind）</td><td>Medium</td></tr><tr><td>radius-none / circle</td><td>0 / 50%</td><td>按钮/区块直角；图标圆底</td><td>High</td></tr><tr><td>space-unit</td><td>0/7/24/36px 聚类</td><td>保留 7/24/36 三档 + 12px 水平内距</td><td>Medium</td></tr><tr><td>font-brand</td><td>DIN-reg/medium/bold</td><td>DIN 家族三字重</td><td>High</td></tr><tr><td>size-body</td><td>16px / lh24</td><td>16/24</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system">07 Color System</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>Token</th><th>值</th><th>来源</th></tr></thead><tbody><tr><td>Primitive</td><td>navy-900</td><td>#022f51</td><td>Observed（border/hero）</td></tr><tr><td>Primitive</td><td>cyan-400</td><td>#1EAEF7</td><td>Observed（gradient）</td></tr><tr><td>Primitive</td><td>gray-800</td><td>#393939</td><td>Observed（pagefind）</td></tr><tr><td>Primitive</td><td>gray-200</td><td>#EEEEEE</td><td>Observed（pagefind）</td></tr><tr><td>Primitive</td><td>black / white</td><td>#000000 / #FFFFFF</td><td>Observed</td></tr><tr><td>Semantic</td><td>bg-hero</td><td>#022f51</td><td>Observed（截图 hero 深底）</td></tr><tr><td>Semantic</td><td>bg-page</td><td>#FFFFFF</td><td>Observed</td></tr><tr><td>Semantic</td><td>text-on-dark / text-on-light</td><td>#FFFFFF / #000000</td><td>Observed（headings 表颜色列）</td></tr><tr><td>Semantic</td><td>border-accent</td><td>2px solid #022f51</td><td>Observed</td></tr><tr><td>Semantic</td><td>action-link</td><td>#000000 文字 + #1EAEF7 点线底边</td><td>Inferred（gradient×24 + 截图链接列表）</td></tr><tr><td>Semantic</td><td>success/warning/error</td><td>Unknown（首页未采样到）</td><td>—</td></tr><tr><td>Component</td><td>search-ui</td><td>primary/text #393939, border #EEEEEE 2px, radius 8px</td><td>Observed</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Token</th><th>Size</th><th>Weight</th><th>LH</th><th>用途（证据）</th></tr></thead><tbody><tr><td>Display/H1</td><td>h1</td><td>36px</td><td>500</td><td>43px</td><td>hero 主标题（反白，DIN-medium）</td></tr><tr><td>H2-large</td><td>h2</td><td>28px</td><td>400</td><td>39px</td><td>&quot;Vi bygger Altinn sammen&quot;</td></tr><tr><td>H2</td><td>h2</td><td>20px</td><td>400</td><td>30px</td><td>三列卡标题（Lage apper / Altinn 3 API / Teknologi）</td></tr><tr><td>Body</td><td>body</td><td>16px</td><td>400</td><td>24px</td><td>正文主体（n=216，绝对主导）</td></tr><tr><td>Body-sm</td><td>—</td><td>14px</td><td>400</td><td>21px</td><td>次要说明（Rare）</td></tr><tr><td>Caption</td><td>—</td><td>10px</td><td>400</td><td>12px</td><td>极小标签（Rare）</td></tr><tr><td>字族</td><td>DIN-reg / DIN-medium / DIN-bold</td><td>—</td><td>—</td><td>—</td><td>品牌标识字体；搜索组件退化为系统栈</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>判断：<strong>非严格 4/8pt 体系</strong>——0 / 7 / 12 / 24 / 36px 聚类为主，7px 与 3px 系微调值大量出现（链接行 <code class="ic">0 0 2px</code>、<code class="ic">7px 6px 5px 0</code>），属&quot;紧凑手工微调 + Bootstrap 常规档&quot;混合。Confidence: Medium。</p>
+<div class="twrap"><table><thead><tr><th>档位</th><th>值</th><th>证据</th></tr></thead><tbody><tr><td>space-0</td><td>0px</td><td>n=44 cluster</td></tr><tr><td>space-xs</td><td>7px</td><td>n=31 cluster（nav/链接行微调）</td></tr><tr><td>space-sm</td><td>12px</td><td><code class="ic">0px 12px</code>×23（水平内距）</td></tr><tr><td>space-md</td><td>24px</td><td>n=8 + <code class="ic">24px 12px</code>×6</td></tr><tr><td>space-lg</td><td>36px</td><td>n=2</td></tr><tr><td>space-xl / hero</td><td>60px；179/195px</td><td>各 1（hero 上下大留白）</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed 数量/形态</th><th>证据</th></tr></thead><tbody><tr><td>顶部导航</td><td>深蓝底白字：Logo + produkt▾/api/community 文字导航 + 搜索/语言图标</td><td>desktop 截图</td></tr><tr><td>移动导航</td><td>&quot;meny&quot; 汉堡按钮：透明底 + 3px 白描边 + 直角</td><td>mobile 截图 + Borders</td></tr><tr><td>Hero 区</td><td>深蓝大块 + jumbotron.svg 线稿插画底边 + 反白 h1/副文</td><td>desktop 截图 + Gradients</td></tr><tr><td>三列 Feature 卡</td><td>居中 h2(20px) + 描述 + 圆形 navy 图标底(50%) + 链接列表</td><td>desktop 截图</td></tr><tr><td>链接列表</td><td>黑字 16px + 青色点状下划线（#1EAEF7 dotted 渐变）</td><td>gradient×24 + 截图</td></tr><tr><td>搜索框</td><td>Pagefind UI：radius 8px、border 2px #EEEEEE</td><td>cssVars</td></tr><tr><td>按钮</td><td>4 实例全透明底直角文字按钮（Søk/Community/Vis·skjul meny），h 36/40/52/59</td><td>Buttons 表</td></tr><tr><td>表格/表单输入/标签/Toast</td><td>Not Observed（inputs=[]，form 仅 1 个搜索）</td><td>analysis.json</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>元素</th><th>hover 前</th><th>hover 后</th><th>变化</th></tr></thead><tbody><tr><td>探针目标（hero 内元素）</td><td>bg rgba(0,0,0,0) / color #FFF / shadow none / transform none</td><td>同左</td><td><strong>changed=false，无可观测 hover 效果</strong></td></tr></tbody></table></div>
+<p>其余状态（active/focus/disabled）: Not Observed。链接点线下划线的 hover 表现未探针到，Unknown。</p>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：#022f51 品牌色纪律极强（全站仅此一个品牌色相）；DIN 三字族命名清晰；直角 + 50% 圆两档 radius 边界干净。Confidence: High。</li><li><strong>Merge</strong>：<code class="ic">#000000</code>(77%) 与 <code class="ic">#022f51</code> 在&quot;深色底&quot;角色上并存——聚类把 hero 深蓝底计入黑，建议分开归档 dark-surface 语义。Confidence: Medium。</li><li><strong>Normalize</strong>：padding 7/6/5/3px 微调长尾（43 条）归一 4pt；pagefind 8px radius 与全站 0 radius 并存属第三方漂移，需显式覆写。Confidence: High。</li><li><strong>直接值 vs var</strong>：全站仅 11 个 pagefind 变量，其余均直接值——以 06 节建立 var 层。Confidence: High。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>无全局设计 Token（仅搜索组件自带 vars）</td><td>cssVars total=11 全部 pagefind</td><td>High</td><td>建立 :root 语义层</td></tr><tr><td>Radius 双轨：站点 0px vs Pagefind 8px</td><td>Radius 表 0×252 vs --pagefind-ui-border-radius 8px</td><td>Medium</td><td>搜索组件覆写</td></tr><tr><td>间距微调长尾（5/6/7/3px 混用）</td><td>Padding raw 表</td><td>Medium</td><td>归一 4pt</td></tr><tr><td>hover 探针零变化</td><td>hover.changed=false</td><td>Low</td><td>补采链接/按钮 hover</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>政务权威感优先</strong>：深海军蓝 hero + 反白 DIN 标题（Evidence: desktop 截图 + headings h1 #ffffff；Confidence: High）。</li><li><strong>平面零投影</strong>：全站 0 阴影记录、0px 边框为主，层次靠色块与留白（Evidence: Shadows 空、Borders 表；Confidence: High）。</li><li><strong>直角骨架 + 圆形图标点缀</strong>：252 个 0 radius vs 6 个 50% 圆，几何对比即品牌（Evidence: Radius 表；Confidence: High）。</li><li><strong>点线青色作为唯一动态色</strong>：#1EAEF7 点线只用于链接/装饰，不参与大面积（Evidence: gradient×24 + 截图；Confidence: High）。</li><li><strong>单一正文档位</strong>：16/24 承载 90% 文本，极简字阶（Evidence: Size 表 216/259；Confidence: High）。</li><li><strong>插画化品牌叙事</strong>：jumbotron.svg 线稿统一 hero 底部（Evidence: gradient url ×2 + 截图；Confidence: High）。</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:      黑白两极 + 品牌海军蓝 #022f51 + 点缀青 #1EAEF7；无渐变面、无投影
+Typography: DIN 家族（reg/medium/bold）；16/24 正文统治，36/43 反白 Display；字重≤500
+Spacing:    0/7/12/24/36px 手工微调档 + hero 大留白 179-195px；非严格 4pt
+Radius:     全直角 0 为默认；50% 圆仅用于图标底；搜索组件例外 8px
+Layout:     Bootstrap 4 栅格（576/768/992/1200 断点）；三等分居中 Feature 列；1440 下通栏 hero
+Component:  透明直角文字按钮；点线链接列表；圆形图标卡；Pagefind 搜索
+Interaction: hover 观测为零变化——静态优先，链接靠点线暗示可点
+Motion:     Not Observed（无 transition/animation 采样证据）
+Content:    挪威语；短句引导 + 名词式栏目（Lage apper / API / Teknologi）
+Brand:      Altinn 方形 O 标 + DIN + 海军蓝 = 挪威公共数字基建的官方文档形象</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<p>Collection <code class="ic">Altinn/Core</code>（建议）：</p>
+<ul><li>颜色：brand/navy #022F51 · accent/cyan #1EAEF7 · ink #000000 · surface #FFFFFF · search/fg #393939 · search/border #EEEEEE</li><li>数字：space/0=0 · space/xs=7 · space/sm=12 · space/md=24 · space/lg=36 · space/hero=195 · radius/none=0 · radius/circle=50% · radius/search=8 · border/w-accent=2 · border/w-mobile=3</li><li>字符串：font/family=&quot;DIN&quot;（fallback 系统栈）；mode: Light 单模式</li></ul>
+<h2 id="17-component-schema">17 Component Schema</h2>
+<p><strong>Button（文字按钮）</strong> Component Set：</p>
+<ul><li>Properties: <code class="ic">size</code> = sm(36h)/md(40h)/lg(52-59h)；<code class="ic">on</code> = dark/light；<code class="ic">label</code> 文本</li><li>Variants/States: Default（透明底 + 白或黑字）→ Hover/Focus/Disabled: Not Observed，建模为同 Default + 建议补 4% 叠白 <strong>LinkList Item</strong>：text 16/24 black + bottom dotted cyan 2px（用 strokeDash 2/2 复现 gradient 50% 点线）；State: hover = Unknown</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --altinn-navy:#022f51; --altinn-cyan:#1eaef7;
+  --altinn-ink:#000; --altinn-surface:#fff;
+  --altinn-space-xs:7px; --altinn-space-sm:12px; --altinn-space-md:24px; --altinn-space-lg:36px;
+  --altinn-radius:0; --altinn-radius-circle:50%;
+  --altinn-font:&quot;DIN-reg&quot;,&quot;DIN&quot;,system,-apple-system,&quot;Segoe UI&quot;,sans-serif;
+}
+/* Tailwind 要点：fontFamily.brand:['DIN-reg','DIN','system-ui'];
+   borderRadius:{none:'0',circle:'50%'}; 颜色扩展 navy/cyan；
+   链接点线复用: background-image:linear-gradient(to right,#1eaef7 50%,transparent 0%); background-size:8px 2px; */</code></pre>
+<p>栅格直接沿用 Bootstrap 4（container/row/col-*, 576/768/992/1200）。</p>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值（全部 Observed）</th></tr></thead><tbody><tr><td>Canvas / MaxWidth</td><td>断点栅格 1200/1600 档；hero 通栏 100%</td></tr><tr><td>栅格</td><td>Bootstrap 4：12 列 / 576-768-992-1200-1600 断点</td></tr><tr><td>色彩</td><td>hero 底 #022F51 · 页面 #FFF · 文字 #000/#FFF · 链接点线 #1EAEF7 · 搜索 #393939/#EEEEEE</td></tr><tr><td>字体</td><td>DIN-reg 400 / DIN-medium 500 / DIN-bold；标题 36/28/20px，正文 16px，辅助 14/10px</td></tr><tr><td>行高</td><td>43(36 号) / 39(28 号) / 30(20 号) / 24(16 号) / 21(14 号)</td></tr><tr><td>间距</td><td>0/7/12/24/36px；hero 内距 179-195px；链接行下距 2-3px</td></tr><tr><td>圆角/阴影</td><td>0；图标圆 50%；搜索 8px；无阴影</td></tr><tr><td>按钮</td><td>透明底直角；h 36/40/52/59；字 16px/400（大按钮 24-36px）；内距 5-7px 24px</td></tr><tr><td>Input</td><td>搜索：8px 圆角、2px #EEEEEE 边、#393939 文字（pagefind）</td></tr><tr><td>导航</td><td>深蓝条：logo + 文字项 16px 白 + 图标；mobile：3px 白描边 meny 按钮</td></tr><tr><td>动效/链接</td><td>无动效（不添加）；16px 黑字 + 2px 点状 #1EAEF7 底线，行距 2px</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：可 100% 复刻首页观感（色/字/距全有 Observed 值）；缺 success/warning/error 与 focus 态。</li><li>组件层：导航/hero/feature 卡/链接列表/搜索可建模；按钮 hover、表单输入、表格需补采（/nb/app/ 内页与 pagefind 弹层）。</li><li>断点：Bootstrap 4 证据充分；1600/1920 超宽档（26 条 @media）需大屏验证。</li><li>风险：DIN 为商用字体，需授权或以系统栈替代（pagefind 已示范 fallback）；截图仅首页，内页（代码块/表格/TOC）形态 Unknown，是复刻主要盲区。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/GL-084/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/GL-084-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底（页面）</td><td>body 纯白 <code class="ic">rgb(255,255,255)</code>；html 透明</td><td><code class="ic">initial.body.backgroundColor</code></td></tr><tr><td>图片底（hero 色块+插画）</td><td><code class="ic">div.jumbotron.jumbotron-fluid</code>，rect 1440×500 @y-44；底色 <code class="ic">rgb(2, 47, 81)</code>（#022F51 深海军蓝）；<code class="ic">background-image: url(&quot;https://docs.altinn.studio/images/jumbotron.svg&quot;)</code>（1440×451 城市插画线稿，含 <code class="ic">mix-blend-mode:overlay</code> 白色填充组）；size <code class="ic">100%</code> / position <code class="ic">50% 100%</code> / no-repeat</td><td><code class="ic">initial.layers[0]</code></td></tr><tr><td>线性渐变</td><td>不存在</td><td><code class="ic">initial.*.backgroundImage</code> 均无 gradient</td></tr><tr><td>径向/锥形渐变、网格线、点阵、光晕、噪点</td><td>不存在</td><td><code class="ic">initial.layers/pseudo</code> 为空除 jumbotron 外</td></tr><tr><td>玻璃拟态 backdrop-filter</td><td>不存在</td><td>全部图层 <code class="ic">backdropFilter: &quot;&quot;</code></td></tr><tr><td>视频底 / Canvas 动画</td><td>不存在</td><td><code class="ic">initial.videos: []</code>、<code class="ic">initial.canvases: []</code></td></tr><tr><td>滚动视差 / 鼠标跟随 / 悬停浮起</td><td>不存在（hero 无动画无 transform）</td><td><code class="ic">reactivity.*</code> 均 []/false；<code class="ic">keyframes: []</code></td></tr><tr><td>固定底 attachment:fixed</td><td>不存在</td><td>jumbotron <code class="ic">backgroundAttachment: &quot;scroll&quot;</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>Inferred：jumbotron.svg 内部插画使用 <code class="ic">mix-blend-mode:overlay</code> 的白色 path 组（下载 SVG 原文可见），叠加出浅蓝色调；这是图片内部结构，非页面 CSS 混合。</li><li>Unknown：移动端下 jumbotron 插画是否裁切/缩放（bg.json 仅 1440×900 视口采样；mobile hero 截图显示插画仍贴底，具体 media query 断点未采样）。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>从底到顶：① body 纯白（<code class="ic">rgb(255,255,255)</code>）→ ② <code class="ic">div.jumbotron.jumbotron-fluid</code>（文档流内色块，深蓝 #022F51，SVG 插画贴底铺满宽度）→ ③ 内容层（标题/副标题/三列卡片，正常文档流）。背景效果只有 jumbotron 一层；无鼠标/插件/浮层背景。</p>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（<code class="ic">mouseLayers: []</code>，<code class="ic">mouseSpringback: &quot;returned&quot;</code> 无跟随对象）。</li><li>滚动响应：无（<code class="ic">scrollLayers: []</code>，<code class="ic">canvasScrollChanged: false</code>）。</li><li>Canvas 动态绘制：无（<code class="ic">canvases: []</code>，无 pixelHash）。</li><li>结论：完全静态背景，无任何触发型/跟随型动效。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>bg.json 仅桌面 1440 采样；mobile hero 截图显示深蓝块变矮、插画仍 100% 宽贴底。</li><li>demo 已实现：≤768px 时 <code class="ic">--hero-height</code> 500px→320px，插画保持 <code class="ic">background-size:100%</code> 贴底居中。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">rgb(255, 255, 255)</code></td><td>页面底色</td></tr><tr><td><code class="ic">--hero-bg</code></td><td><code class="ic">rgb(2, 47, 81)</code></td><td>jumbotron 深蓝底（#022F51）</td></tr><tr><td><code class="ic">--hero-height</code></td><td><code class="ic">500px</code>（≤768px 320px）</td><td>hero 块高度（实测 rect.h=500）</td></tr><tr><td><code class="ic">--hero-image-size</code></td><td><code class="ic">100%</code></td><td>插画宽度（实测 backgroundSize）</td></tr><tr><td><code class="ic">--hero-image-pos</code></td><td><code class="ic">50% 100%</code></td><td>插画贴底居中锚点（实测）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——demo 深蓝 #022F51 hero + 贴底城市插画与原站 hero 一致，插画内容（手机/铅笔/飞鸟/插头/建筑剪影）逐元素吻合；移动 390×844 demo 截图——hero 压缩至 320px、插画贴底，布局正常。</li><li>未验证：原 SVG 在其他 DPR 下的清晰度；超宽屏（1600/1920）下 size:100% 的拉伸表现。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/GL-084-demo-*.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-083.html">‹ Auro</a>
+    <a class="pn-a pn-r" href="sites/GL-085.html">Bloom ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-084","title":"Altinn Design System","palette":["#022f51","#1eaef7"],"fonts":["DIN","Segoe UI","Inter","Roboto"],"radii":["3px","2px"],"spaces":["7px","24px","12px","2px","36px","6px","5px","3px","60px","8px"],"dark":false,"canvas":"#ffffff","ink":"#000000"};
+window.DSA_MD="# GL-084 Altinn·Altinn Design System · 设计系统逆向提取\n\n> 目标：https://docs.altinn.studio · Altinn · 全球 · 学习分值 81.8\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 4 张（hero 全页 ×2 视口）· 证据档案 dsx400工作区/sites/GL-084/raw/\n> 体系识别：**Hugo 文档站 + Bootstrap 4 栅格 + Altinn 自研品牌层（DIN 字体 / #022f51 海军蓝）**。证据：断点 576/768/992/1200px 精确命中 Bootstrap 4 栅格（n=610 条 @media）；`--pagefind-ui-*` 变量组表明搜索用 Pagefind；DIN-reg/DIN-medium/DIN-bold 为 Altinn 官方品牌字体族。Confidence: Medium-High（栅格证据强，组件层为自研）。\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://docs.altinn.studio/nb/ | 200 | 挪威语文档首页 |\n| primary | mobile 390 | https://docs.altinn.studio/nb/ | 200 | 同 URL，响应式折叠 |\n\nDOM 元素统计：共 241 个元素 · img×8 · form×1 · svg 元素 0（图形全部走 SVG 文件/背景图）。\n\n## 01 Raw Color（Top 15-20，值+次数+Share%）\n\n| HEX | Alpha | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|---|\n| #000000 | 1 | 199 | 77.1 | ink/dark-surface（含透明叠加以 hero 深底为主） | 21/1 |\n| #ffffff | 1 | 57 | 22.1 | surface-light / 反白文字 | 1/21 |\n| #022f51 | 1 | 2 | 0.8 | 品牌 navy（2px solid 边框取样） | 13.74/1.53 |\n\n补充色（来自 gradient / cssVars，非聚类主表）：`rgb(30,174,247)` 点线装饰青（下划线渐变×24）；`#393939` pagefind primary/text；`#eeeeee` pagefind border/tag。\n注：仅 3 个聚类，首页色彩高度两极（黑/白），品牌色 #022f51 集中在 hero 底色与边框。\n\n## 02 Raw Typography\n\nFamilies: `DIN-reg`×232 · `DIN-medium`×12 · `DIN-bold`×10 · `sans-serif`×2 · `AltinnNo`×2\nWeights: 400×256 · 500×2（整体极轻，几乎全 400）\n\n| Size | Count | Grade |\n|---|---|---|\n| 16px | 216 | Common |\n| 36px | 13 | Occasional |\n| 30px / 24px / 14px / 20px / 18px | 9/6/4/3/3 | Rare |\n| 28px / 10px | 2/2 | Rare |\n\nLineHeights: 24px×216 · 43px×11 · 39px×11 · 36px×6 · 21px×4 · 30px×3 · 27px×3 · 12px×2 · 0px×2\n实例引用（typo scale samples，来自 headings 表）：\n- h1 \"Din guide til en ny generasjon Altinn\" → 36px / w500 / lh 43px / #ffffff（反白）\n- h2 \"Lage apper\" → 20px / w400 / lh 30px / #000000\n- h2 \"Vi bygger Altinn sammen\" → 28px / w400 / lh 39px / #000000\n\n## 03 Raw Spacing\n\n| Padding raw | Count |\n|---|---|\n| 0 | 169 |\n| 7px 6px 5px 0px | 24 |\n| 0px 12px | 23 |\n| 0px 0px 2px | 16 |\n| 24px 12px | 6 |\n| 0px 0px 3px | 3 |\n| 5px 24px 7px | 2 |\n| 36px | 2 |\n| 其余 12 项（6px 8px 10px / 33px / 60px / 179px / 195px / 24px 0 0 等） | 各 1-2 |\n\nPadding clusters(±2px): 0px(n=44) · 7px(n=31) · 24px(n=8) · 36px(n=2) · 33px(n=1) · 60px(n=1) · 179px(n=1) · 195px(n=1)\nGap clusters(±2px): 无观测（未检出成体系 gap 值）\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count |\n|---|---|\n| 0 | 252 |\n| 50% | 6 |\n\nRadius clusters(±3px): 50px(n=6)（即 50% 圆——三列圆形图标底 + 头像类元素）\nBorders: 0px none #ffffff×9 · 0px none #000000×6 · **2px solid #022f51**×2 · **3px solid #ffffff**×1（mobile \"meny\" 汉堡按钮描边，见截图）\nShadows: 无（0 条阴影记录，全站无投影语言）\n\n## 05 站方 Token（:root 变量摘录）\n\n总变量数 11，全部属于 `pagefind-ui` 搜索组件组；**无全局 :root 设计 Token**（Observed）。\n\n| Variable | Value |\n|---|---|\n| --pagefind-ui-scale | .8 |\n| --pagefind-ui-primary | #393939 |\n| --pagefind-ui-text | #393939 |\n| --pagefind-ui-background | #ffffff |\n| --pagefind-ui-border | #eeeeee |\n| --pagefind-ui-tag | #eeeeee |\n| --pagefind-ui-border-width | 2px |\n| --pagefind-ui-border-radius | 8px |\n| --pagefind-ui-image-border-radius | 8px |\n| --pagefind-ui-image-box-ratio | 3 / 2 |\n| --pagefind-ui-font | system, -apple-system, \"BlinkMacSystemFont\", \"San Francisco\", \"Roboto\", \"Segoe UI\", …（系统栈） |\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-brand-navy / accent-cyan | #022f51 / rgb(30,174,247) | #022F51 品牌主色 · #1EAEF7 点线装饰 | High |\n| color-ink / surface | #000000 / #ffffff | 黑白基底 | High |\n| color-search-gray | #393939 / #eeeeee | text-muted + border（pagefind） | Medium |\n| radius-none / circle | 0 / 50% | 按钮/区块直角；图标圆底 | High |\n| space-unit | 0/7/24/36px 聚类 | 保留 7/24/36 三档 + 12px 水平内距 | Medium |\n| font-brand | DIN-reg/medium/bold | DIN 家族三字重 | High |\n| size-body | 16px / lh24 | 16/24 | High |\n\n## 07 Color System\n\n| 层 | Token | 值 | 来源 |\n|---|---|---|---|\n| Primitive | navy-900 | #022f51 | Observed（border/hero） |\n| Primitive | cyan-400 | #1EAEF7 | Observed（gradient） |\n| Primitive | gray-800 | #393939 | Observed（pagefind） |\n| Primitive | gray-200 | #EEEEEE | Observed（pagefind） |\n| Primitive | black / white | #000000 / #FFFFFF | Observed |\n| Semantic | bg-hero | #022f51 | Observed（截图 hero 深底） |\n| Semantic | bg-page | #FFFFFF | Observed |\n| Semantic | text-on-dark / text-on-light | #FFFFFF / #000000 | Observed（headings 表颜色列） |\n| Semantic | border-accent | 2px solid #022f51 | Observed |\n| Semantic | action-link | #000000 文字 + #1EAEF7 点线底边 | Inferred（gradient×24 + 截图链接列表） |\n| Semantic | success/warning/error | Unknown（首页未采样到） | — |\n| Component | search-ui | primary/text #393939, border #EEEEEE 2px, radius 8px | Observed |\n\n## 08 Typography Scale\n\n| 档位 | Token | Size | Weight | LH | 用途（证据） |\n|---|---|---|---|---|---|\n| Display/H1 | h1 | 36px | 500 | 43px | hero 主标题（反白，DIN-medium） |\n| H2-large | h2 | 28px | 400 | 39px | \"Vi bygger Altinn sammen\" |\n| H2 | h2 | 20px | 400 | 30px | 三列卡标题（Lage apper / Altinn 3 API / Teknologi） |\n| Body | body | 16px | 400 | 24px | 正文主体（n=216，绝对主导） |\n| Body-sm | — | 14px | 400 | 21px | 次要说明（Rare） |\n| Caption | — | 10px | 400 | 12px | 极小标签（Rare） |\n| 字族 | DIN-reg / DIN-medium / DIN-bold | — | — | — | 品牌标识字体；搜索组件退化为系统栈 |\n\n## 09 Spacing System\n\n判断：**非严格 4/8pt 体系**——0 / 7 / 12 / 24 / 36px 聚类为主，7px 与 3px 系微调值大量出现（链接行 `0 0 2px`、`7px 6px 5px 0`），属\"紧凑手工微调 + Bootstrap 常规档\"混合。Confidence: Medium。\n\n| 档位 | 值 | 证据 |\n|---|---|---|\n| space-0 | 0px | n=44 cluster |\n| space-xs | 7px | n=31 cluster（nav/链接行微调） |\n| space-sm | 12px | `0px 12px`×23（水平内距） |\n| space-md | 24px | n=8 + `24px 12px`×6 |\n| space-lg | 36px | n=2 |\n| space-xl / hero | 60px；179/195px | 各 1（hero 上下大留白） |## 10 Component Inventory\n\n| 组件 | Observed 数量/形态 | 证据 |\n|---|---|---|\n| 顶部导航 | 深蓝底白字：Logo + produkt▾/api/community 文字导航 + 搜索/语言图标 | desktop 截图 |\n| 移动导航 | \"meny\" 汉堡按钮：透明底 + 3px 白描边 + 直角 | mobile 截图 + Borders |\n| Hero 区 | 深蓝大块 + jumbotron.svg 线稿插画底边 + 反白 h1/副文 | desktop 截图 + Gradients |\n| 三列 Feature 卡 | 居中 h2(20px) + 描述 + 圆形 navy 图标底(50%) + 链接列表 | desktop 截图 |\n| 链接列表 | 黑字 16px + 青色点状下划线（#1EAEF7 dotted 渐变） | gradient×24 + 截图 |\n| 搜索框 | Pagefind UI：radius 8px、border 2px #EEEEEE | cssVars |\n| 按钮 | 4 实例全透明底直角文字按钮（Søk/Community/Vis·skjul meny），h 36/40/52/59 | Buttons 表 |\n| 表格/表单输入/标签/Toast | Not Observed（inputs=[]，form 仅 1 个搜索） | analysis.json |\n\n## 11 状态矩阵\n\n| 元素 | hover 前 | hover 后 | 变化 |\n|---|---|---|---|\n| 探针目标（hero 内元素） | bg rgba(0,0,0,0) / color #FFF / shadow none / transform none | 同左 | **changed=false，无可观测 hover 效果** |\n\n其余状态（active/focus/disabled）: Not Observed。链接点线下划线的 hover 表现未探针到，Unknown。\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：#022f51 品牌色纪律极强（全站仅此一个品牌色相）；DIN 三字族命名清晰；直角 + 50% 圆两档 radius 边界干净。Confidence: High。\n- **Merge**：`#000000`(77%) 与 `#022f51` 在\"深色底\"角色上并存——聚类把 hero 深蓝底计入黑，建议分开归档 dark-surface 语义。Confidence: Medium。\n- **Normalize**：padding 7/6/5/3px 微调长尾（43 条）归一 4pt；pagefind 8px radius 与全站 0 radius 并存属第三方漂移，需显式覆写。Confidence: High。\n- **直接值 vs var**：全站仅 11 个 pagefind 变量，其余均直接值——以 06 节建立 var 层。Confidence: High。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 无全局设计 Token（仅搜索组件自带 vars） | cssVars total=11 全部 pagefind | High | 建立 :root 语义层 |\n| Radius 双轨：站点 0px vs Pagefind 8px | Radius 表 0×252 vs --pagefind-ui-border-radius 8px | Medium | 搜索组件覆写 |\n| 间距微调长尾（5/6/7/3px 混用） | Padding raw 表 | Medium | 归一 4pt |\n| hover 探针零变化 | hover.changed=false | Low | 补采链接/按钮 hover |\n\n## 14 Design Principles\n\n1. **政务权威感优先**：深海军蓝 hero + 反白 DIN 标题（Evidence: desktop 截图 + headings h1 #ffffff；Confidence: High）。\n2. **平面零投影**：全站 0 阴影记录、0px 边框为主，层次靠色块与留白（Evidence: Shadows 空、Borders 表；Confidence: High）。\n3. **直角骨架 + 圆形图标点缀**：252 个 0 radius vs 6 个 50% 圆，几何对比即品牌（Evidence: Radius 表；Confidence: High）。\n4. **点线青色作为唯一动态色**：#1EAEF7 点线只用于链接/装饰，不参与大面积（Evidence: gradient×24 + 截图；Confidence: High）。\n5. **单一正文档位**：16/24 承载 90% 文本，极简字阶（Evidence: Size 表 216/259；Confidence: High）。\n6. **插画化品牌叙事**：jumbotron.svg 线稿统一 hero 底部（Evidence: gradient url ×2 + 截图；Confidence: High）。\n\n## 15 Design DNA\n\n```\nColor:      黑白两极 + 品牌海军蓝 #022f51 + 点缀青 #1EAEF7；无渐变面、无投影\nTypography: DIN 家族（reg/medium/bold）；16/24 正文统治，36/43 反白 Display；字重≤500\nSpacing:    0/7/12/24/36px 手工微调档 + hero 大留白 179-195px；非严格 4pt\nRadius:     全直角 0 为默认；50% 圆仅用于图标底；搜索组件例外 8px\nLayout:     Bootstrap 4 栅格（576/768/992/1200 断点）；三等分居中 Feature 列；1440 下通栏 hero\nComponent:  透明直角文字按钮；点线链接列表；圆形图标卡；Pagefind 搜索\nInteraction: hover 观测为零变化——静态优先，链接靠点线暗示可点\nMotion:     Not Observed（无 transition/animation 采样证据）\nContent:    挪威语；短句引导 + 名词式栏目（Lage apper / API / Teknologi）\nBrand:      Altinn 方形 O 标 + DIN + 海军蓝 = 挪威公共数字基建的官方文档形象\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\nCollection `Altinn/Core`（建议）：\n- 颜色：brand/navy #022F51 · accent/cyan #1EAEF7 · ink #000000 · surface #FFFFFF · search/fg #393939 · search/border #EEEEEE\n- 数字：space/0=0 · space/xs=7 · space/sm=12 · space/md=24 · space/lg=36 · space/hero=195 · radius/none=0 · radius/circle=50% · radius/search=8 · border/w-accent=2 · border/w-mobile=3\n- 字符串：font/family=\"DIN\"（fallback 系统栈）；mode: Light 单模式\n\n## 17 Component Schema\n\n**Button（文字按钮）** Component Set：\n- Properties: `size` = sm(36h)/md(40h)/lg(52-59h)；`on` = dark/light；`label` 文本\n- Variants/States: Default（透明底 + 白或黑字）→ Hover/Focus/Disabled: Not Observed，建模为同 Default + 建议补 4% 叠白\n**LinkList Item**：text 16/24 black + bottom dotted cyan 2px（用 strokeDash 2/2 复现 gradient 50% 点线）；State: hover = Unknown\n\n## 18 Code Mapping\n\n```css\n:root{\n  --altinn-navy:#022f51; --altinn-cyan:#1eaef7;\n  --altinn-ink:#000; --altinn-surface:#fff;\n  --altinn-space-xs:7px; --altinn-space-sm:12px; --altinn-space-md:24px; --altinn-space-lg:36px;\n  --altinn-radius:0; --altinn-radius-circle:50%;\n  --altinn-font:\"DIN-reg\",\"DIN\",system,-apple-system,\"Segoe UI\",sans-serif;\n}\n/* Tailwind 要点：fontFamily.brand:['DIN-reg','DIN','system-ui'];\n   borderRadius:{none:'0',circle:'50%'}; 颜色扩展 navy/cyan；\n   链接点线复用: background-image:linear-gradient(to right,#1eaef7 50%,transparent 0%); background-size:8px 2px; */\n```\n栅格直接沿用 Bootstrap 4（container/row/col-*, 576/768/992/1200）。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值（全部 Observed） |\n|---|---|\n| Canvas / MaxWidth | 断点栅格 1200/1600 档；hero 通栏 100% |\n| 栅格 | Bootstrap 4：12 列 / 576-768-992-1200-1600 断点 |\n| 色彩 | hero 底 #022F51 · 页面 #FFF · 文字 #000/#FFF · 链接点线 #1EAEF7 · 搜索 #393939/#EEEEEE |\n| 字体 | DIN-reg 400 / DIN-medium 500 / DIN-bold；标题 36/28/20px，正文 16px，辅助 14/10px |\n| 行高 | 43(36 号) / 39(28 号) / 30(20 号) / 24(16 号) / 21(14 号) |\n| 间距 | 0/7/12/24/36px；hero 内距 179-195px；链接行下距 2-3px |\n| 圆角/阴影 | 0；图标圆 50%；搜索 8px；无阴影 |\n| 按钮 | 透明底直角；h 36/40/52/59；字 16px/400（大按钮 24-36px）；内距 5-7px 24px |\n| Input | 搜索：8px 圆角、2px #EEEEEE 边、#393939 文字（pagefind） |\n| 导航 | 深蓝条：logo + 文字项 16px 白 + 图标；mobile：3px 白描边 meny 按钮 |\n| 动效/链接 | 无动效（不添加）；16px 黑字 + 2px 点状 #1EAEF7 底线，行距 2px |\n\n## 20 QA / 复刻可行性\n\n- Token 层：可 100% 复刻首页观感（色/字/距全有 Observed 值）；缺 success/warning/error 与 focus 态。\n- 组件层：导航/hero/feature 卡/链接列表/搜索可建模；按钮 hover、表单输入、表格需补采（/nb/app/ 内页与 pagefind 弹层）。\n- 断点：Bootstrap 4 证据充分；1600/1920 超宽档（26 条 @media）需大屏验证。\n- 风险：DIN 为商用字体，需授权或以系统栈替代（pagefind 已示范 fallback）；截图仅首页，内页（代码块/表格/TOC）形态 Unknown，是复刻主要盲区。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/GL-084/raw/bg.json` · 演示代码：`背景代码/GL-084-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n|---|---|---|\n| 纯色底（页面） | body 纯白 `rgb(255,255,255)`；html 透明 | `initial.body.backgroundColor` |\n| 图片底（hero 色块+插画） | `div.jumbotron.jumbotron-fluid`，rect 1440×500 @y-44；底色 `rgb(2, 47, 81)`（#022F51 深海军蓝）；`background-image: url(\"https://docs.altinn.studio/images/jumbotron.svg\")`（1440×451 城市插画线稿，含 `mix-blend-mode:overlay` 白色填充组）；size `100%` / position `50% 100%` / no-repeat | `initial.layers[0]` |\n| 线性渐变 | 不存在 | `initial.*.backgroundImage` 均无 gradient |\n| 径向/锥形渐变、网格线、点阵、光晕、噪点 | 不存在 | `initial.layers/pseudo` 为空除 jumbotron 外 |\n| 玻璃拟态 backdrop-filter | 不存在 | 全部图层 `backdropFilter: \"\"` |\n| 视频底 / Canvas 动画 | 不存在 | `initial.videos: []`、`initial.canvases: []` |\n| 滚动视差 / 鼠标跟随 / 悬停浮起 | 不存在（hero 无动画无 transform） | `reactivity.*` 均 []/false；`keyframes: []` |\n| 固定底 attachment:fixed | 不存在 | jumbotron `backgroundAttachment: \"scroll\"` |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n- Inferred：jumbotron.svg 内部插画使用 `mix-blend-mode:overlay` 的白色 path 组（下载 SVG 原文可见），叠加出浅蓝色调；这是图片内部结构，非页面 CSS 混合。\n- Unknown：移动端下 jumbotron 插画是否裁切/缩放（bg.json 仅 1440×900 视口采样；mobile hero 截图显示插画仍贴底，具体 media query 断点未采样）。\n\n## 5.3 图层结构\n从底到顶：① body 纯白（`rgb(255,255,255)`）→ ② `div.jumbotron.jumbotron-fluid`（文档流内色块，深蓝 #022F51，SVG 插画贴底铺满宽度）→ ③ 内容层（标题/副标题/三列卡片，正常文档流）。背景效果只有 jumbotron 一层；无鼠标/插件/浮层背景。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无（`mouseLayers: []`，`mouseSpringback: \"returned\"` 无跟随对象）。\n- 滚动响应：无（`scrollLayers: []`，`canvasScrollChanged: false`）。\n- Canvas 动态绘制：无（`canvases: []`，无 pixelHash）。\n- 结论：完全静态背景，无任何触发型/跟随型动效。\n\n## 5.5 响应式行为\n- bg.json 仅桌面 1440 采样；mobile hero 截图显示深蓝块变矮、插画仍 100% 宽贴底。\n- demo 已实现：≤768px 时 `--hero-height` 500px→320px，插画保持 `background-size:100%` 贴底居中。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n|---|---|---|\n| `--bg-base` | `rgb(255, 255, 255)` | 页面底色 |\n| `--hero-bg` | `rgb(2, 47, 81)` | jumbotron 深蓝底（#022F51） |\n| `--hero-height` | `500px`（≤768px 320px） | hero 块高度（实测 rect.h=500） |\n| `--hero-image-size` | `100%` | 插画宽度（实测 backgroundSize） |\n| `--hero-image-pos` | `50% 100%` | 插画贴底居中锚点（实测） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照——demo 深蓝 #022F51 hero + 贴底城市插画与原站 hero 一致，插画内容（手机/铅笔/飞鸟/插头/建筑剪影）逐元素吻合；移动 390×844 demo 截图——hero 压缩至 320px、插画贴底，布局正常。\n- 未验证：原 SVG 在其他 DPR 下的清晰度；超宽屏（1600/1920）下 size:100% 的拉伸表现。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/GL-084-demo-*.png`\n";
+window.DSA_NEIGH={"prev":{"id":"GL-083","title":"Auro"},"next":{"id":"GL-085","title":"Bloom"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

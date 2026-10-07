@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>偷师 · AI 提示词反推工具 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>偷师 · AI 提示词反推工具</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:20;background:#645afe"></span><span style="flex:20;background:#7c3bed"></span><span style="flex:20;background:#635bff"></span><span style="flex:20;background:#7c3aed"></span><span style="flex:20;background:#7971ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#645afe;color:#fff">偷师</span>
+      <div class="dhead-t">
+        <h1>偷师 · AI 提示词反推工具</h1>
+        <div class="dhead-sub">
+          <span class="badge b-x">补充</span> <span class="badge b-deep">完整</span>
+          
+          
+          
+          <span class="kv">正文 <b>42.9k 字</b></span>
+        </div>
+        <p class="dhead-sum">每条规范标记置信度：Confidence: High / Medium / Low。…</p>
+        
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://prompts.pixpix.com/ts/?ref=www.faxianai.com`" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>偷师-toushi-pixpix-ts-设计系统逆向提取.md</code> · 补充提取</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#645afe" title="点击复制 #645afe"><span style="background:#645afe"></span><i>#645afe</i></button><button class="swatch" data-hex="#7c3bed" title="点击复制 #7c3bed"><span style="background:#7c3bed"></span><i>#7c3bed</i></button><button class="swatch" data-hex="#635bff" title="点击复制 #635bff"><span style="background:#635bff"></span><i>#635bff</i></button><button class="swatch" data-hex="#7c3aed" title="点击复制 #7c3aed"><span style="background:#7c3aed"></span><i>#7c3aed</i></button><button class="swatch" data-hex="#7971ff" title="点击复制 #7971ff"><span style="background:#7971ff"></span><i>#7971ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#f5f5f5" title="点击复制 #f5f5f5"><span style="background:#f5f5f5;border:1px solid rgba(0,0,0,.08)"></span><i>#f5f5f5</i></button><button class="swatch sw-sm" data-hex="#e5e5e5" title="点击复制 #e5e5e5"><span style="background:#e5e5e5;border:1px solid rgba(0,0,0,.08)"></span><i>#e5e5e5</i></button><button class="swatch sw-sm" data-hex="#a3a3a3" title="点击复制 #a3a3a3"><span style="background:#a3a3a3;border:1px solid rgba(0,0,0,.08)"></span><i>#a3a3a3</i></button><button class="swatch sw-sm" data-hex="#ecfffd" title="点击复制 #ecfffd"><span style="background:#ecfffd;border:1px solid rgba(0,0,0,.08)"></span><i>#ecfffd</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#171717"></i>#171717</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:26px">32px</span><span class="typechip" style="font-size:26px">28px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span><span class="chip">Noto Sans</span><span class="chip">Arial</span><span class="chip">PingFang</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:22px"></b><i>22px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:14px"></b><i>14px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>32px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>390px / 1200px / 1199px / 1023px / 767px / 480px</b></span><span class="kv">动效 <b>680ms / 760ms / 240ms</b></span><span class="kv">组件条目 <b>≈116</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#偷师-ai-提示词反推工具-网站设计系统逆向提取报告" class="lv1">偷师 · AI 提示词反推工具 — 网站设计系统逆向提取报告</a><a href="#0-项目信息" class="lv2">0. 项目信息</a><a href="#阶段-1-采样-raw-data" class="lv1">阶段 1 — 采样 + Raw Data</a><a href="#part-00-页面采样-page-sampling" class="lv2">Part 00 — 页面采样 Page Sampling</a><a href="#part-01-design-language-dna" class="lv2">Part 01 — Design Language DNA</a><a href="#part-02-visual-language-与-visual-signature" class="lv2">Part 02 — Visual Language 与 Visual Signature</a><a href="#part-02a-背景提取专项-background-extraction" class="lv2">Part 02A — 背景提取专项 Background Extraction</a><a href="#part-03-raw-style-database-原始值数据库-只记录不治理" class="lv2">Part 03 — Raw Style Database（原始值数据库，只记录不治理）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 — 组件与 Token 聚类</a><a href="#part-04-frequency-analysis-频次分析" class="lv2">Part 04 — Frequency Analysis（频次分析）</a><a href="#part-05-token-candidate-clustering-token-候选聚类" class="lv2">Part 05 — Token Candidate Clustering（Token 候选聚类）</a><a href="#part-06-color-system-三层-token-架构" class="lv2">Part 06 — Color System（三层 Token 架构）</a><a href="#part-07-typography-system" class="lv2">Part 07 — Typography System</a><a href="#part-08-spacing-system" class="lv2">Part 08 — Spacing System</a><a href="#part-09-radius-border-elevation" class="lv2">Part 09 — Radius / Border / Elevation</a><a href="#part-10-grid-layout-system" class="lv2">Part 10 — Grid &amp; Layout System</a><a href="#part-11-responsive-system" class="lv2">Part 11 — Responsive System</a><a href="#part-12-icon-system" class="lv2">Part 12 — Icon System</a><a href="#part-13-image-illustration-media" class="lv2">Part 13 — Image / Illustration / Media</a><a href="#part-14-component-inventory-组件清单" class="lv2">Part 14 — Component Inventory（组件清单）</a><a href="#阶段-3-治理-design-system" class="lv1">阶段 3 — 治理 + Design System</a><a href="#part-18-variant-size-state-property" class="lv2">Part 18 — Variant / Size / State / Property</a><a href="#part-19-state-matrix" class="lv2">Part 19 — State Matrix</a><a href="#part-20-state-transition" class="lv2">Part 20 — State Transition</a><a href="#part-21-layout-constraint-核心组件" class="lv2">Part 21 — Layout Constraint（核心组件）</a><a href="#part-22-content-constraint" class="lv2">Part 22 — Content Constraint</a><a href="#part-23-localization" class="lv2">Part 23 — Localization</a><a href="#part-24-component-frequency-coverage" class="lv2">Part 24 — Component Frequency &amp; Coverage</a><a href="#part-25-dependency-graph" class="lv2">Part 25 — Dependency Graph</a><a href="#part-26-parent-child-composition" class="lv2">Part 26 — Parent / Child / Composition</a><a href="#part-27-28-governance-rules-merge-rules" class="lv2">Part 27/28 — Governance Rules &amp; Merge Rules</a><a href="#part-29-design-system-debt" class="lv2">Part 29 — Design System Debt</a><a href="#part-30-interaction-language" class="lv2">Part 30 — Interaction Language</a><a href="#part-31-motion-system" class="lv2">Part 31 — Motion System</a><a href="#part-32-information-hierarchy" class="lv2">Part 32 — Information Hierarchy</a><a href="#part-33-content-design" class="lv2">Part 33 — Content Design</a><a href="#part-34-pattern-library" class="lv2">Part 34 — Pattern Library</a><a href="#part-35-page-template" class="lv2">Part 35 — Page Template</a><a href="#part-36-design-principles-从真实页面反推" class="lv2">Part 36 — Design Principles（从真实页面反推）</a><a href="#part-37-design-system-architecture-治理后目标架构" class="lv2">Part 37 — Design System Architecture（治理后目标架构）</a></nav></aside>
+    <article class="mdoc"><h1 id="偷师-ai-提示词反推工具-网站设计系统逆向提取报告">偷师 · AI 提示词反推工具 — 网站设计系统逆向提取报告</h1>
+<blockquote><p>依据《网站设计系统逆向提取总控指令 V2.0》执行 · 四阶段交付（采样 → 聚类 → 治理 → Figma/Code/Playground）</p>
+<p>目标网站：<code class="ic">https://prompts.pixpix.com/ts/?ref=www.faxianai.com</code> 采样日期：2026-10-02 · 采样设备：Desktop (1280×960) / Mobile (390×844, headless Chrome) 证据来源：页面 DOM + <code class="ic">styles.css</code>(21,061 B) + <code class="ic">main.js</code>(1,535 B) + SVG 图标资源 + 桌面/移动实拍截图 说明：全站为<strong>单页营销落地页</strong>（无框架、纯静态 HTML+CSS+JS），以下所有结论基于该页面与资源文件。</p></blockquote>
+<hr>
+<h2 id="0-项目信息">0. 项目信息</h2>
+<div class="twrap"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>网站名称</td><td>偷师（Toushi）· AI 提示词反推工具（PixPix 旗下）</td></tr><tr><td>网站 URL</td><td><a href="https://prompts.pixpix.com/ts/?ref=www.faxianai.com" target="_blank" rel="noopener">https://prompts.pixpix.com/ts/?ref=www.faxianai.com</a></td></tr><tr><td>页面标题</td><td>AI提示词反推工具 - 偷师 ｜图片转提示词浏览器插件下载</td></tr><tr><td>研究范围</td><td>全页（单页落地页，含全部 10 个区块）</td></tr><tr><td>页面语言</td><td><code class="ic">lang=&quot;zh-CN&quot;</code>（Observed）</td></tr><tr><td>技术栈</td><td>静态 HTML + 单 CSS + 单 JS；无框架、无构建工具、无外部字体/CDN</td></tr><tr><td>主要目标</td><td>设计系统提取 / 网站复刻 / Figma 建库 / 前端开发</td></tr></tbody></table></div>
+<h3 id="证据分类法-贯穿全文">证据分类法（贯穿全文）</h3>
+<div class="twrap"><table><thead><tr><th>标记</th><th>含义</th><th>本文来源</th></tr></thead><tbody><tr><td>Observed</td><td>页面/DOM/CSS 中直接读到</td><td>CSS 变量与声明、HTML 属性、截图</td></tr><tr><td>Inferred</td><td>由多处重复规律推导</td><td>数值聚类、间距节奏推断</td></tr><tr><td>Recommended</td><td>治理后建议采用的规范</td><td>本文 Part 05 起</td></tr><tr><td>Unknown</td><td>证据不足</td><td>明确标注，不补造数值</td></tr></tbody></table></div>
+<p>每条规范标记置信度：<code class="ic">Confidence: High / Medium / Low</code>。</p>
+<hr>
+<h1 id="阶段-1-采样-raw-data">阶段 1 — 采样 + Raw Data</h1>
+<h2 id="part-00-页面采样-page-sampling">Part 00 — 页面采样 Page Sampling</h2>
+<h3 id="page-清单">PAGE 清单</h3>
+<div class="twrap"><table><thead><tr><th>Field</th><th>PAGE-001</th><th>PAGE-002</th></tr></thead><tbody><tr><td>Page Name</td><td>偷师落地页（Desktop 全页）</td><td>偷师落地页（Mobile 视口）</td></tr><tr><td>URL</td><td><a href="https://prompts.pixpix.com/ts/?ref=www.faxianai.com" target="_blank" rel="noopener">https://prompts.pixpix.com/ts/?ref=www.faxianai.com</a></td><td>同左</td></tr><tr><td>Route</td><td><code class="ic">/ts/</code></td><td><code class="ic">/ts/</code></td></tr><tr><td>Page Type</td><td>营销落地页 Landing（单页长滚动）</td><td>同左（无移动适配）</td></tr><tr><td>Product Area</td><td>浏览器插件下载/转化</td><td>同左</td></tr><tr><td>Device</td><td>Desktop Chrome (GUI)</td><td>Mobile Chrome headless</td></tr><tr><td>Viewport</td><td>1280×960</td><td>390×844</td></tr><tr><td>Theme</td><td>Light（唯一主题）</td><td>Light</td></tr><tr><td>Screenshot ID</td><td>SC-01 ~ SC-11（滚动分段截图）</td><td>SC-M-01</td></tr><tr><td>Sample Date</td><td>2026-10-02</td><td>2026-10-02</td></tr><tr><td>Notes</td><td>10 个区块全部取证</td><td>证实无响应式断点，内容溢出被裁切</td></tr></tbody></table></div>
+<h3 id="页面区块清单-自上而下-observed">页面区块清单（自上而下，Observed）</h3>
+<div class="twrap"><table><thead><tr><th>#</th><th>区块</th><th>class</th><th>组件密度</th></tr></thead><tbody><tr><td>1</td><td>Sticky Header</td><td><code class="ic">.site-header</code></td><td>品牌 + 导航(3) + 按钮×2</td></tr><tr><td>2</td><td>Hero</td><td><code class="ic">.hero</code></td><td>眉标 + H1 + 副文案 + CTA×3 + 拼贴图×4 + 玻璃标签×3 + 提示词气泡×4</td></tr><tr><td>3</td><td>名字由来（拆解演示）</td><td><code class="ic">.section-muted</code> <code class="ic">.intro-panel</code></td><td>拆解卡 + 分析标签×4 + 提示词气泡</td></tr><tr><td>4</td><td>能力（3 卡片）</td><td><code class="ic">.feature-stack</code></td><td>标题区 + 卡片×3 + 插画</td></tr><tr><td>5</td><td>侧边栏历史资产</td><td><code class="ic">.feature-panel.intro-panel</code></td><td>眉标 + 标题 + 正文 + 插画</td></tr><tr><td>6</td><td>两种安装方式</td><td><code class="ic">.install-section</code></td><td>卡片×2 + 手动安装卡 + 步骤卡(4)</td></tr><tr><td>7</td><td>创作场景</td><td><code class="ic">.scenarios-section</code></td><td>场景卡×4（图+标题+描述）</td></tr><tr><td>8</td><td>常见问题 FAQ</td><td><code class="ic">.faq-section</code></td><td>FAQ 卡×4</td></tr><tr><td>9</td><td>CTA</td><td><code class="ic">.cta-wrap</code> <code class="ic">.cta-card</code></td><td>渐变卡 + 按钮×2</td></tr><tr><td>10</td><td>Footer</td><td><code class="ic">.site-footer</code></td><td>版权 + 导航×4</td></tr></tbody></table></div>
+<h3 id="页面骨架-observed">页面骨架（Observed）</h3>
+<pre class="code"><code>header.site-header (sticky, 68px)
+  ├ brand (logo 48px + &quot;偷师&quot;)
+  ├ nav.nav-links → #features #install #faq
+  └ header-actions → btn-dark.btn-sm ×1 + btn-gradient.btn-sm ×1
+main
+  ├ section.hero (722px, hero-gradient) → hero-grid
+  ├ section.section.section-muted → intro-panel (teardown)
+  ├ section.section → feature-stack (3 cards)
+  ├ section.section.section-muted → feature-panel (mint)
+  ├ section.section.install-section → install-card×2 + manual-card + steps-card
+  ├ section.section.scenarios-section → 4× scenario-card
+  ├ section.section.faq-section → 4× faq-card
+  └ section.section.section-muted.cta-wrap → cta-card
+footer.site-footer (80px)</code></pre>
+<hr>
+<h2 id="part-01-design-language-dna">Part 01 — Design Language DNA</h2>
+<div class="twrap"><table><thead><tr><th>维度</th><th>结论</th><th>视觉证据</th></tr></thead><tbody><tr><td>Professional / Casual</td><td><strong>Casual-tools（轻松工具感）</strong></td><td>大量 3D 潮玩插画、贴纸风视觉示例；hero 用拼贴而非企业摄影</td></tr><tr><td>Rational / Emotional</td><td><strong>Emotional-led（情感先导）</strong></td><td>文案用&quot;偷师学艺&quot;&quot;看到好图，一键拆出提示词&quot;口语化表达；插图带笑脸、纸飞机、泡泡</td></tr><tr><td>Premium / Accessible</td><td><strong>Accessible（平易近人）</strong></td><td>大字号（68px H1）、高对比正文、圆角胶囊形组件；无奢华纹理</td></tr><tr><td>Product-led / Brand-led</td><td><strong>Product-led（产品演示驱动）</strong></td><td>页面核心是产品截图/反推演示/安装路径，非品牌叙事</td></tr><tr><td>Dense / Spacious</td><td><strong>Spacious（疏朗）</strong></td><td>Section 上下留白 80px，卡片内 padding 32px</td></tr><tr><td>Serious / Playful</td><td><strong>Playful（俏皮）</strong></td><td>毛玻璃标签、漂浮动画、扫描光效、Y2K 潮流示例图</td></tr><tr><td>Technical / Human</td><td><strong>Human（人情味）</strong></td><td>&quot;✦&quot;符号、口语化问题、FAQ 用第一人称答疑</td></tr><tr><td>Quiet / Expressive</td><td><strong>Expressive（表现力强）</strong></td><td>品牌紫罗兰渐变贯穿，hero 渐变为薄荷→奶油色</td></tr></tbody></table></div>
+<pre class="code"><code>Design Language =
+  产品演示驱动的轻松工具感（Product-led Casual Tooling）
++ 俏皮但有秩序（Playful but Structured：渐变/胶囊/毛玻璃高度统一）
++ 大字号高对比的可读性优先（Accessibility-first Typography）</code></pre>
+<p>Evidence: PAGE-001（hero、teardown、scenario 区块） Confidence: High（全页 10 个区块一致）</p>
+<hr>
+<h2 id="part-02-visual-language-与-visual-signature">Part 02 — Visual Language 与 Visual Signature</h2>
+<h3 id="visual-signature-去掉-logo-仍可辨认的特征">Visual Signature（去掉 Logo 仍可辨认的特征）</h3>
+<ol><li><strong>品牌紫罗兰渐变</strong> <code class="ic">linear-gradient(90deg, #645afe 0%, #7c3bed 100%)</code>：仅用于 CTA 卡、渐变按钮、hero 标题渐变文字、dot 图标，从不做整页铺底；</li><li><strong>薄荷→奶油 Hero 渐变</strong> <code class="ic">linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)</code>：识别度极高；</li><li><strong>毛玻璃玻璃标签</strong>（<code class="ic">backdrop-filter: blur(18px) saturate(150%)</code> + 白色半透明多层渐变 + 内描边），带漂浮动画；</li><li><strong>全胶囊圆角体系</strong>：按钮/标签/步骤圆点全部 <code class="ic">border-radius: 9999px</code>；</li><li><strong>大标题阶梯</strong>：68px H1 → 60px H2 → 24px 卡片标题；</li><li><strong>无边框卡片靠大模糊投影</strong> <code class="ic">0 24px 20px rgba(0,0,0,.1)</code> 悬浮于浅灰容器之上。</li></ol>
+<h3 id="视觉语言分项">视觉语言分项</h3>
+<div class="twrap"><table><thead><tr><th>分项</th><th>观察结论（Observed）</th></tr></thead><tbody><tr><td>色彩</td><td>近黑白中性色 + 紫罗兰品牌渐变 + 薄荷/奶油 hero 渐变；无彩色辅助色</td></tr><tr><td>Typography</td><td>中文 Noto Sans SC 系；英文装饰用 BBH Bartle 压缩大写（气泡标题）</td></tr><tr><td>图形</td><td>3D 潮流渲染示例图为主（AI 生成风格），无矢量插画体系</td></tr><tr><td>Icon</td><td>自绘线性 SVG（20/40/64 viewBox），单色跟随上下文</td></tr><tr><td>Photography</td><td>无真实摄影，全部为 AI 生成示例图</td></tr><tr><td>Gradient</td><td>2 个主渐变（品牌/hero）+ 玻璃片内部高光渐变</td></tr><tr><td>Border</td><td>1px <code class="ic">#e5e5e5</code> 分隔线；玻璃组件用白色半透明描边</td></tr><tr><td>Shadow</td><td>大模糊低透明度投影；玻璃组件叠加内阴影高光</td></tr><tr><td>Radius</td><td>胶囊(9999px) + 24px 卡 + 60px 面板</td></tr><tr><td>Surface</td><td>白 <code class="ic">#fff</code> / 浅灰 <code class="ic">#fafafa</code> / 更浅灰 <code class="ic">#f5f5f5</code></td></tr><tr><td>Blur</td><td>头部 25px、玻璃标签 18px、气泡 22px</td></tr><tr><td>Texture</td><td>无纹理；玻璃高光靠径向/线性渐变模拟</td></tr><tr><td>Motion</td><td>漂浮(5.6~6.2s)、扫描(1.35s)、滚动显现(680ms)；尊重 reduced-motion</td></tr></tbody></table></div>
+<p>Evidence: PAGE-001 全页 Confidence: High</p>
+<hr>
+<h2 id="part-02a-背景提取专项-background-extraction">Part 02A — 背景提取专项 Background Extraction</h2>
+<p>目标区域：Hero 背景 + 玻璃组件背景（全站最主要的背景效果）。</p>
+<h3 id="1-背景结构拆解">1. 背景结构拆解</h3>
+<div class="twrap"><table><thead><tr><th>层级</th><th>元素</th><th>职责</th></tr></thead><tbody><tr><td>L0</td><td><code class="ic">body</code> 白底 <code class="ic">#ffffff</code></td><td>全站基底</td></tr><tr><td>L1</td><td><code class="ic">.hero</code> <code class="ic">--hero-gradient</code></td><td>首屏品牌氛围层（薄荷→奶油）</td></tr><tr><td>L2</td><td><code class="ic">.hero-mosaic</code> 4 张 tile 拼贴</td><td>内容/示例层（绝对定位，非背景）</td></tr><tr><td>L3</td><td><code class="ic">.glass-tag</code> ×3 / <code class="ic">.hero-prompt-bubble</code> ×4</td><td>悬浮信息层（毛玻璃，随内容浮动）</td></tr><tr><td>L4</td><td><code class="ic">.site-header</code> 半透明毛玻璃</td><td>固定导航层</td></tr></tbody></table></div>
+<p>背景随交互变化：玻璃标签与气泡有 <code class="ic">heroTagFloat</code>（漂浮）与 <code class="ic">heroPromptCycle</code>（16s 轮播气泡显隐）动画；两者均为 <code class="ic">pointer-events: none</code>（气泡）或仅装饰。</p>
+<h3 id="2-实测参数表-已测量-observed-来源-styles-css-声明值">2. 实测参数表（已测量 / Observed，来源：styles.css 声明值）</h3>
+<div class="twrap"><table><thead><tr><th>参数 / 规则</th><th>原始值</th><th>来源/测量方式</th><th>视口/状态</th><th>证据分类</th><th>置信度</th><th>复用建议</th></tr></thead><tbody><tr><td>Hero 渐变</td><td><code class="ic">linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)</code></td><td>CSS <code class="ic">.hero</code></td><td>全宽</td><td>已测量</td><td>High</td><td><code class="ic">--hero-gradient</code></td></tr><tr><td>品牌渐变</td><td><code class="ic">linear-gradient(90deg, #645afe 0%, #7c3bed 100%)</code></td><td>CSS <code class="ic">:root</code></td><td>全局</td><td>已测量</td><td>High</td><td><code class="ic">--brand-gradient</code></td></tr><tr><td>玻璃标签底色</td><td><code class="ic">linear-gradient(135deg, rgba(255,255,255,.54) 0%, rgba(255,255,255,.3) 46%, rgba(255,255,255,.46) 100%), rgba(255,255,255,.48)</code></td><td>CSS <code class="ic">.glass-tag</code></td><td>任意</td><td>已测量</td><td>High</td><td>多层白渐变叠加半透明白</td></tr><tr><td>玻璃标签模糊</td><td><code class="ic">blur(18px) saturate(150%) contrast(104%)</code></td><td>CSS <code class="ic">.glass-tag</code></td><td>任意</td><td>已测量</td><td>High</td><td>建议统一 <code class="ic">--glass-blur: 18px</code></td></tr><tr><td>玻璃标签描边</td><td><code class="ic">1px solid rgba(255,255,255,.34)</code></td><td>CSS <code class="ic">.glass-tag</code></td><td>任意</td><td>已测量</td><td>High</td><td><code class="ic">--glass-border</code></td></tr><tr><td>玻璃标签内高光</td><td><code class="ic">inset 0 1px 0 rgba(255,255,255,.52)</code> + <code class="ic">inset 0 -8px 18px rgba(0,0,0,.07)</code> + <code class="ic">--shadow-tag</code></td><td>CSS</td><td>任意</td><td>已测量</td><td>Medium</td><td>内上高光+内下暗部+外投影</td></tr><tr><td>玻璃标签高光光斑</td><td><code class="ic">::before</code> 径向渐变 <code class="ic">circle at 18% 22%</code> + 线性 110° 白渐变，opacity .7</td><td>CSS</td><td>任意</td><td>已测量</td><td>Medium</td><td>左上角光斑</td></tr><tr><td>玻璃标签右下辉光</td><td><code class="ic">::after</code> 70×44 径向白渐变 <code class="ic">blur(6px)</code></td><td>CSS</td><td>任意</td><td>已测量</td><td>Low</td><td>装饰性</td></tr><tr><td>气泡底色</td><td><code class="ic">linear-gradient(135deg, rgba(255,255,255,.72), rgba(255,255,255,.5) 42%, rgba(255,255,255,.62)), rgba(255,255,255,.68)</code></td><td>CSS <code class="ic">.hero-prompt-bubble</code></td><td>任意</td><td>已测量</td><td>High</td><td>比标签更实的白色</td></tr><tr><td>气泡模糊</td><td><code class="ic">blur(22px) saturate(150%) contrast(104%)</code></td><td>CSS</td><td>任意</td><td>已测量</td><td>High</td><td>气泡比标签更糊</td></tr><tr><td>气泡投影</td><td><code class="ic">inset 0 1px 0 rgba(255,255,255,.58), inset 0 -16px 30px rgba(0,0,0,.08), 0 18px 38px rgba(0,0,0,.14)</code></td><td>CSS</td><td>任意</td><td>已测量</td><td>Medium</td><td>内外双层</td></tr><tr><td>深色气泡（teardown）</td><td>底色 <code class="ic">rgba(0,0,0,.1)</code> 系 + <code class="ic">blur(22px) saturate(145%) contrast(106%)</code>，白字</td><td>CSS <code class="ic">.prompt-bubble</code></td><td>任意</td><td>已测量</td><td>High</td><td>深色玻璃变体</td></tr><tr><td>头部毛玻璃</td><td><code class="ic">background: rgba(255,255,255,.86)</code> + <code class="ic">backdrop-filter: blur(25px)</code></td><td>CSS <code class="ic">.site-header</code></td><td>任意</td><td>已测量</td><td>High</td><td><code class="ic">--header-blur: 25px</code></td></tr><tr><td>标签漂浮动画</td><td><code class="ic">heroTagFloat 5.6s/5.9s/6.2s ease-in-out infinite</code>，位移 <code class="ic">translateY(-10px)</code></td><td>CSS</td><td>桌面</td><td>已测量</td><td>High</td><td>三标签错相</td></tr><tr><td>气泡轮播</td><td><code class="ic">heroPromptCycle 16s</code>，4 气泡 delay 0/4/8/12s；淡入 12%~23%</td><td>CSS</td><td>桌面</td><td>已测量</td><td>High</td><td>16s 周期</td></tr><tr><td>无障碍降级</td><td><code class="ic">prefers-reduced-motion: reduce</code> → 全部动画关闭，气泡常显</td><td>CSS</td><td>全局</td><td>已测量</td><td>High</td><td>必须保留</td></tr></tbody></table></div>
+<h3 id="3-可复用最小实现-recommended-非原站现状">3. 可复用最小实现（Recommended，非原站现状）</h3>
+<pre class="code"><code>:root {
+  --hero-gradient: linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%);
+  --glass-bg: linear-gradient(135deg, rgba(255,255,255,.54) 0%, rgba(255,255,255,.3) 46%, rgba(255,255,255,.46) 100%), rgba(255,255,255,.48);
+  --glass-border: 1px solid rgba(255,255,255,.34);
+  --glass-blur: blur(18px) saturate(150%) contrast(104%);
+  --glass-inner-hi: inset 0 1px 0 rgba(255,255,255,.52);
+  --glass-float: 0 14px 36px rgba(0,0,0,.1);
+}
+.glass {
+  position: relative;
+  isolation: isolate;
+  border: var(--glass-border);
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-inner-hi), inset 0 -8px 18px rgba(0,0,0,.07), var(--glass-float);
+}
+/* 装饰层不进入键盘焦点/读屏：父级 aria-hidden=&quot;true&quot; 或标签 pointer-events:none */</code></pre>
+<p>React 接入建议：<code class="ic">&lt;GlassTag icon={&lt;Dot/&gt;} float={{duration:'5.6s', delay:'0s'}}&gt;中英双语&lt;/GlassTag&gt;</code>，浮层组件 <code class="ic">pointer-events: none</code>，动态效果包在 <code class="ic">useReducedMotion()</code> 守卫内。</p>
+<h3 id="4-已验证-未验证">4. 已验证 / 未验证</h3>
+<ul><li>已验证：渐变方向与色值（CSS 实测）；毛玻璃参数（CSS 实测）；标签/气泡动画（桌面截图可见漂浮与气泡）；reduced-motion 降级（CSS 声明）。</li><li>未验证：Safari 下 <code class="ic">backdrop-filter</code> 表现（依赖 <code class="ic">-webkit-</code> 前缀已提供）；低端设备上 22px blur 的性能。</li></ul>
+<hr>
+<h2 id="part-03-raw-style-database-原始值数据库-只记录不治理">Part 03 — Raw Style Database（原始值数据库，只记录不治理）</h2>
+<blockquote><p>以下全部为 Observed（styles.css 直接读取），禁止在本阶段合并相近数值。治理见阶段 2。</p></blockquote>
+<h3 id="03-1-color-hex-rgba-gradient">03.1 Color（HEX / RGBA / Gradient）</h3>
+<div class="twrap"><table><thead><tr><th>Value</th><th style="text-align:right">Count</th><th>Source</th><th>Category</th></tr></thead><tbody><tr><td><code class="ic">#ffffff</code></td><td style="text-align:right">3</td><td><code class="ic">:root --surface-background</code>、卡片底色、白字</td><td>表面/文字</td></tr><tr><td><code class="ic">#fafafa</code></td><td style="text-align:right">4</td><td><code class="ic">--surface-container</code>、btn-dark 文字色、CTA 文字</td><td>表面/文字</td></tr><tr><td><code class="ic">#f5f5f5</code></td><td style="text-align:right">4</td><td><code class="ic">--surface-accent</code>、<code class="ic">--brand-secondary</code>、<code class="ic">--border-muted</code>、CTA 副文字</td><td>表面/描边/文字</td></tr><tr><td><code class="ic">#0a0a0a</code></td><td style="text-align:right">1</td><td><code class="ic">--text-foreground</code></td><td>文字</td></tr><tr><td><code class="ic">#404040</code></td><td style="text-align:right">1</td><td><code class="ic">--text-alt</code></td><td>文字次要</td></tr><tr><td><code class="ic">#333333</code></td><td style="text-align:right">1</td><td><code class="ic">.nav-links a</code></td><td>文字（游离值）</td></tr><tr><td><code class="ic">#171717</code></td><td style="text-align:right">1</td><td><code class="ic">--brand-primary</code>（按钮/图标盒底色）</td><td>品牌实色</td></tr><tr><td><code class="ic">#e5e5e5</code></td><td style="text-align:right">1</td><td><code class="ic">--border-default</code></td><td>描边</td></tr><tr><td><code class="ic">#a3a3a3</code></td><td style="text-align:right">2</td><td><code class="ic">.eyebrow</code> 边框、<code class="ic">.steps-card span</code> 边框</td><td>描边（游离值）</td></tr><tr><td><code class="ic">#645afe</code></td><td style="text-align:right">1</td><td><code class="ic">--brand-gradient</code> 起点</td><td>品牌色</td></tr><tr><td><code class="ic">#7c3bed</code></td><td style="text-align:right">1</td><td><code class="ic">--brand-gradient</code> 终点</td><td>品牌色</td></tr><tr><td><code class="ic">#ecfffd</code></td><td style="text-align:right">1</td><td><code class="ic">--hero-gradient</code> 起点</td><td>背景</td></tr><tr><td><code class="ic">#fff4eb</code></td><td style="text-align:right">1</td><td><code class="ic">--hero-gradient</code> 终点</td><td>背景</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>RGBA</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">rgba(255,255,255,0)</code></td><td style="text-align:right">10</td><td>渐变透明端点</td></tr><tr><td><code class="ic">rgba(0,0,0,.1)</code></td><td style="text-align:right">4</td><td>阴影、按钮投影</td></tr><tr><td><code class="ic">rgba(255,255,255,.34)</code></td><td style="text-align:right">3</td><td>玻璃描边</td></tr><tr><td><code class="ic">rgba(255,255,255,.46)</code></td><td style="text-align:right">3</td><td>玻璃高光渐变</td></tr><tr><td><code class="ic">rgba(255,255,255,.72)</code></td><td style="text-align:right">3</td><td>气泡高光</td></tr><tr><td><code class="ic">rgba(255,255,255,.86)</code></td><td style="text-align:right">1</td><td>头部底色</td></tr><tr><td><code class="ic">rgba(100,90,254,.2)</code></td><td style="text-align:right">1</td><td>CTA 彩色投影</td></tr><tr><td><code class="ic">rgba(100,90,254,.14)</code></td><td style="text-align:right">1</td><td>扫描水洗</td></tr><tr><td><code class="ic">rgba(121,113,255,.18)</code></td><td style="text-align:right">1</td><td>扫描光束</td></tr><tr><td><code class="ic">rgba(0,0,0,.07/.08/.14/.18/.22/.26/.28/.36)</code></td><td style="text-align:right">各1</td><td>内阴影/文字阴影</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Gradient</th><th>定义</th></tr></thead><tbody><tr><td><code class="ic">--brand-gradient</code></td><td><code class="ic">linear-gradient(90deg, #645afe 0%, #7c3bed 100%)</code></td></tr><tr><td><code class="ic">--hero-gradient</code></td><td><code class="ic">linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)</code></td></tr><tr><td>dot.svg（漂移）</td><td><code class="ic">#635BFF → #7C3AED</code>（与 CSS 品牌渐变端点不完全一致，见 Design Debt）</td></tr></tbody></table></div>
+<h3 id="03-2-typography-原始">03.2 Typography（原始）</h3>
+<div class="twrap"><table><thead><tr><th>Font-Size</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td>68px</td><td style="text-align:right">1</td><td>hero H1</td></tr><tr><td>60px</td><td style="text-align:right">2</td><td>Section H2、CTA H2</td></tr><tr><td>24px</td><td style="text-align:right">9</td><td>品牌名、卡片 H3、步骤 H3/数字、hero 副文案、copy-block P、section-heading P</td></tr><tr><td>20px</td><td style="text-align:right">2</td><td>btn-lg 文字、FAQ 回答</td></tr><tr><td>18px</td><td style="text-align:right">7</td><td>眉标、玻璃标签、卡片 P、manual-title P、steps P</td></tr><tr><td>16px</td><td style="text-align:right">3</td><td>导航、btn-sm、拆解标签</td></tr><tr><td>14px</td><td style="text-align:right">4</td><td>manual-list、footer、hero 气泡正文</td></tr><tr><td>12px</td><td style="text-align:right">1</td><td>teardown 深色气泡正文</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Line-Height</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td>90px</td><td style="text-align:right">1</td><td>H1</td></tr><tr><td>72px</td><td style="text-align:right">2</td><td>H2</td></tr><tr><td>32px</td><td style="text-align:right">9</td><td>24px 文字伴生</td></tr><tr><td>28px</td><td style="text-align:right">7</td><td>18px/20px 文字伴生</td></tr><tr><td>24px</td><td style="text-align:right">3</td><td>16px 文字伴生</td></tr><tr><td>22px</td><td style="text-align:right">2</td><td>气泡装饰标题</td></tr><tr><td>20px</td><td style="text-align:right">3</td><td>14px 文字伴生</td></tr><tr><td>16px</td><td style="text-align:right">1</td><td>12px 气泡正文</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Font-Weight</th><th style="text-align:right">Count</th></tr></thead><tbody><tr><td>500</td><td style="text-align:right">11</td></tr><tr><td>400</td><td style="text-align:right">4</td></tr><tr><td>600</td><td style="text-align:right">2</td></tr><tr><td>700</td><td style="text-align:right">1</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Font-Family</th><th>定义</th></tr></thead><tbody><tr><td><code class="ic">--font-sans</code></td><td><code class="ic">&quot;Noto Sans SC&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif</code></td></tr><tr><td>气泡装饰标题</td><td><code class="ic">&quot;BBH Bartle&quot;, &quot;Arial Black&quot;, &quot;Helvetica Neue Condensed Black&quot;, Impact, sans-serif</code>（uppercase, <code class="ic">letter-spacing:1.4px</code>, <code class="ic">scaleX(1.18~1.28)</code>）</td></tr></tbody></table></div>
+<h3 id="03-3-space-padding-margin-gap-原始">03.3 Space（Padding / Margin / Gap 原始）</h3>
+<div class="twrap"><table><thead><tr><th>Padding</th><th style="text-align:right">Count</th><th>位置</th></tr></thead><tbody><tr><td>32px</td><td style="text-align:right">6</td><td>卡片内边距（card/install/manual/steps/faq/scenario）</td></tr><tr><td>40px</td><td style="text-align:right">2</td><td>intro-panel / cta-card</td></tr><tr><td><code class="ic">80px 0</code></td><td style="text-align:right">2</td><td>section 上下</td></tr><tr><td><code class="ic">8px 20px 8px 12px</code></td><td style="text-align:right">1</td><td>玻璃标签</td></tr><tr><td><code class="ic">10px 16px</code></td><td style="text-align:right">1</td><td>眉标</td></tr><tr><td><code class="ic">12px 16px</code></td><td style="text-align:right">2</td><td>导航项 / manual-list 行</td></tr><tr><td><code class="ic">12px 20px</code></td><td style="text-align:right">1</td><td>hero 气泡</td></tr><tr><td><code class="ic">16px 32px 16px 24px</code></td><td style="text-align:right">1</td><td>teardown 深色气泡</td></tr><tr><td><code class="ic">0 20px</code> / <code class="ic">0 24px</code></td><td style="text-align:right">各1</td><td>btn-sm / btn-lg 水平内边距</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Margin</th><th style="text-align:right">Count</th></tr></thead><tbody><tr><td>32px</td><td style="text-align:right">7</td></tr><tr><td>16px</td><td style="text-align:right">4</td></tr><tr><td>8px</td><td style="text-align:right">2</td></tr><tr><td>4px / 12px / 0 auto / auto</td><td style="text-align:right">各1</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Gap</th><th style="text-align:right">Count</th></tr></thead><tbody><tr><td>16px</td><td style="text-align:right">4</td></tr><tr><td>8px</td><td style="text-align:right">4</td></tr><tr><td>12px</td><td style="text-align:right">3</td></tr><tr><td>24px</td><td style="text-align:right">2</td></tr><tr><td>40px</td><td style="text-align:right">2</td></tr><tr><td>32px / 48px</td><td style="text-align:right">各1</td></tr></tbody></table></div>
+<h3 id="03-4-geometry-width-height-radius-原始">03.4 Geometry（Width / Height / Radius 原始）</h3>
+<div class="twrap"><table><thead><tr><th>Width</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td><code class="ic">var(--container)</code>=1200px</td><td style="text-align:right">1</td><td>页面内容容器</td></tr><tr><td>100%</td><td style="text-align:right">4</td><td>卡片网格</td></tr><tr><td>560px</td><td style="text-align:right">2</td><td>hero-copy / hero-actions</td></tr><tr><td>640px</td><td style="text-align:right">1</td><td>hero-mosaic</td></tr><tr><td>312px</td><td style="text-align:right">4</td><td>拼贴 tile</td></tr><tr><td>384px</td><td style="text-align:right">3</td><td>cards-3 列宽</td></tr><tr><td>588px</td><td style="text-align:right">2</td><td>cards-2 / faq 列宽</td></tr><tr><td>282px</td><td style="text-align:right">4</td><td>scenario 列宽</td></tr><tr><td>562px</td><td style="text-align:right">2</td><td>manual-list 列宽</td></tr><tr><td>448px</td><td style="text-align:right">3</td><td>teardown / mint 图</td></tr><tr><td>632px</td><td style="text-align:right">1</td><td>copy-block</td></tr><tr><td>860px</td><td style="text-align:right">1</td><td>section-heading</td></tr><tr><td>1120px</td><td style="text-align:right">1</td><td>CTA P</td></tr><tr><td>308/416px</td><td style="text-align:right">各1</td><td>气泡宽</td></tr><tr><td>218px</td><td style="text-align:right">1</td><td>scenario 图</td></tr><tr><td>64/48/40/32/20/14px</td><td style="text-align:right">各1~4</td><td>icon-box/logo/按钮图标/步骤圆点/标签图标</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Height</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td>32px</td><td style="text-align:right">11</td><td>小元素（footer 链接、manual 数字、图标）</td></tr><tr><td>68px</td><td style="text-align:right">2</td><td>header</td></tr><tr><td>48px</td><td style="text-align:right">5</td><td>品牌/导航/btn-sm 高</td></tr><tr><td>64px</td><td style="text-align:right">3</td><td>btn-lg / icon-box / store-icon</td></tr><tr><td>80px</td><td style="text-align:right">3</td><td>footer</td></tr><tr><td>722px</td><td style="text-align:right">2</td><td>hero / hero-grid</td></tr><tr><td>562px</td><td style="text-align:right">1</td><td>hero-mosaic</td></tr><tr><td>520px</td><td style="text-align:right">3</td><td>teardown/mint 图</td></tr><tr><td>600px</td><td style="text-align:right">1</td><td>intro-panel</td></tr><tr><td>276px</td><td style="text-align:right">1</td><td>cards-3 卡</td></tr><tr><td>328px</td><td style="text-align:right">1</td><td>install-card</td></tr><tr><td>272px / 256px</td><td style="text-align:right">各1</td><td>manual / steps 卡</td></tr><tr><td>402px</td><td style="text-align:right">1</td><td>scenario 卡</td></tr><tr><td>168px</td><td style="text-align:right">1</td><td>faq 卡</td></tr><tr><td>392px(min)</td><td style="text-align:right">1</td><td>cta-card</td></tr><tr><td>56px</td><td style="text-align:right">2</td><td>manual-list 行 / 步骤圆点</td></tr><tr><td>44px / 40px(min)</td><td style="text-align:right">各1</td><td>玻璃标签 / 拆解标签</td></tr><tr><td>160px / 122px</td><td style="text-align:right">各1</td><td>气泡</td></tr><tr><td>14~394px</td><td style="text-align:right">多</td><td>tile 及内部元素</td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Radius</th><th style="text-align:right">Count</th><th>用途</th></tr></thead><tbody><tr><td>9999px</td><td style="text-align:right">5</td><td>按钮/导航/玻璃标签/步骤圆点/徽标</td></tr><tr><td>999px</td><td style="text-align:right">3</td><td>玻璃辉光装饰</td></tr><tr><td>24px</td><td style="text-align:right">5</td><td>卡片/插画/手动/步骤/faq 卡</td></tr><tr><td>60px</td><td style="text-align:right">2</td><td>feature-panel / cta-card</td></tr><tr><td>22px</td><td style="text-align:right">2</td><td>气泡（<code class="ic">22px 22px 120px 60px</code> 深色气泡为异形）</td></tr><tr><td>20px</td><td style="text-align:right">1</td><td>teardown-card</td></tr><tr><td>16px</td><td style="text-align:right">2</td><td>store-icon / scenario 图</td></tr><tr><td>14px</td><td style="text-align:right">1</td><td>品牌 logo</td></tr><tr><td>12px</td><td style="text-align:right">1</td><td>icon-box</td></tr><tr><td>8px</td><td style="text-align:right">2</td><td>manual-list 行 / footer 链接</td></tr><tr><td><code class="ic">22px 22px 120px 60px</code></td><td style="text-align:right">1</td><td>深色气泡（One-off）</td></tr></tbody></table></div>
+<h3 id="03-5-effects-shadow-blur">03.5 Effects（Shadow / Blur）</h3>
+<div class="twrap"><table><thead><tr><th>Shadow</th><th>定义</th></tr></thead><tbody><tr><td><code class="ic">--shadow-card</code></td><td><code class="ic">0 24px 20px rgba(0,0,0,.1)</code></td></tr><tr><td><code class="ic">--shadow-tag</code></td><td><code class="ic">0 14px 36px rgba(0,0,0,.1)</code></td></tr><tr><td>按钮</td><td><code class="ic">0 1px 1px rgba(0,0,0,.1)</code></td></tr><tr><td>CTA 卡</td><td><code class="ic">0 24px 20px rgba(100,90,254,.2)</code></td></tr><tr><td>玻璃标签</td><td>inset 高光/暗部 + <code class="ic">--shadow-tag</code></td></tr><tr><td>浅气泡</td><td>inset 高光/暗部 + <code class="ic">0 18px 38px rgba(0,0,0,.14)</code></td></tr><tr><td>深气泡</td><td>多层 inset（含 <code class="ic">inset 28px 0 46px rgba(255,255,255,.08)</code>）+ <code class="ic">0 18px 38px rgba(0,0,0,.22)</code></td></tr></tbody></table></div>
+<div class="twrap"><table><thead><tr><th>Blur</th><th>位置</th></tr></thead><tbody><tr><td>25px</td><td>头部 <code class="ic">backdrop-filter</code></td></tr><tr><td>22px</td><td>气泡 <code class="ic">backdrop-filter</code></td></tr><tr><td>18px</td><td>玻璃标签 <code class="ic">backdrop-filter</code></td></tr><tr><td>8px / 6px</td><td>气泡/标签辉光 <code class="ic">filter</code></td></tr></tbody></table></div>
+<h3 id="03-6-layout-grid-container">03.6 Layout（Grid / Container）</h3>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>内容容器</td><td>1200px 居中（<code class="ic">width: var(--container); margin: 0 auto</code>）</td></tr><tr><td>栅格</td><td><strong>无列栅格系统</strong>；用固定列宽的 CSS Grid（<code class="ic">repeat(3,384px)</code>、<code class="ic">repeat(2,588px)</code>、<code class="ic">repeat(2,562px)</code>、<code class="ic">repeat(4,282px)</code>）与 Flexbox</td></tr><tr><td>卡片间距 gap</td><td>24px（cards/faq）、12px（manual-list）</td></tr><tr><td>Header</td><td>68px sticky，内部 flex 两端对齐</td></tr><tr><td>Footer</td><td>80px，flex 两端对齐</td></tr><tr><td>断点</td><td><strong>无</strong>（仅 <code class="ic">prefers-reduced-motion</code>）</td></tr></tbody></table></div>
+<h3 id="03-7-motion-原始">03.7 Motion（原始）</h3>
+<div class="twrap"><table><thead><tr><th>动画</th><th>时长/曲线</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">heroTagFloat</code></td><td>5.6s / 5.9s / 6.2s <code class="ic">ease-in-out infinite</code></td><td>玻璃标签 <code class="ic">translateY(-10px)</code> 漂浮</td></tr><tr><td><code class="ic">heroPromptCycle</code></td><td>16s <code class="ic">ease-in-out infinite</code>（4 气泡 delay 0/4/8/12s）</td><td>气泡淡入淡出轮播</td></tr><tr><td><code class="ic">teardownScanBeam</code></td><td>1.35s <code class="ic">ease-out</code></td><td>扫描光束 <code class="ic">skewX(-12deg)</code> 横穿</td></tr><tr><td><code class="ic">teardownScanWash</code></td><td>1.35s</td><td>扫描水洗渐变</td></tr><tr><td><code class="ic">teardownTagReveal</code></td><td>0.52s <code class="ic">cubic-bezier(.2,.8,.2,1)</code>（delay 1.35~2.46s）</td><td>拆解标签依次浮现</td></tr><tr><td><code class="ic">teardownPromptReveal</code></td><td>0.72s（delay 3.08s）</td><td>深色气泡浮现</td></tr><tr><td><code class="ic">[data-reveal]</code></td><td>680ms <code class="ic">cubic-bezier(.2,.8,.2,1)</code></td><td>滚动显现（up 24px / left,right 28px / scale .98）</td></tr><tr><td>scenario 图</td><td>760ms</td><td>显现后图片 <code class="ic">scale(.985→1)</code></td></tr><tr><td>页面滚动</td><td><code class="ic">scroll-behavior: smooth</code></td><td>锚点平滑滚动</td></tr></tbody></table></div>
+<p>Evidence: styles.css 全文（Observed，脚本统计） Confidence: High</p>
+<hr>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 — 组件与 Token 聚类</h1>
+<h2 id="part-04-frequency-analysis-频次分析">Part 04 — Frequency Analysis（频次分析）</h2>
+<p>基于 Part 03 原始计数归类（Observed → Inferred 判定）：</p>
+<div class="twrap"><table><thead><tr><th>判定</th><th>数值/组件</th><th>依据</th></tr></thead><tbody><tr><td><strong>Common（高频基线）</strong></td><td>字号 24/18px；行高 32/28px；字重 500；圆角 24px 与 9999px；间距 32/16/8px；高 48/64px；宽 312/448/588px</td><td>Count 最高且跨组件复用</td></tr><tr><td><strong>Occasional</strong></td><td>字号 16/20px；圆角 16/60px；gap 12/40px；投影 card/tag</td><td>中等频次</td></tr><tr><td><strong>Rare</strong></td><td>字号 14/12/68/60px；圆角 8/12/14/20/22px；宽 282/562/632/860/1120px</td><td>低频专项</td></tr><tr><td><strong>Outlier（异常值）</strong></td><td><code class="ic">#333333</code>（导航）、<code class="ic">#a3a3a3</code>（描边）、气泡异形圆角 <code class="ic">22px 22px 120px 60px</code>、<code class="ic">scaleX(1.18/1.28)</code> 装饰字、<code class="ic">--reveal-delay</code> 1.72~2.46s</td><td>游离于 token 体系之外</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-05-token-candidate-clustering-token-候选聚类">Part 05 — Token Candidate Clustering（Token 候选聚类）</h2>
+<blockquote><p>每个 Token 记录：Raw Values → Frequency → Cluster Reason → Recommended Value → Confidence。</p></blockquote>
+<h3 id="color-tokens">Color Tokens</h3>
+<div class="twrap"><table><thead><tr><th>Token 候选</th><th>Raw Values</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td><code class="ic">color.neutral.0</code></td><td>#ffffff ×3</td><td>主表面</td><td><code class="ic">#ffffff</code></td><td>High</td></tr><tr><td><code class="ic">color.neutral.50</code></td><td>#fafafa ×4</td><td>次表面/反色文字</td><td><code class="ic">#fafafa</code></td><td>High</td></tr><tr><td><code class="ic">color.neutral.100</code></td><td>#f5f5f5 ×4</td><td>强调表面/弱描边</td><td><code class="ic">#f5f5f5</code></td><td>High</td></tr><tr><td><code class="ic">color.neutral.900</code></td><td>#0a0a0a ×1</td><td>主文字</td><td><code class="ic">#0a0a0a</code></td><td>High</td></tr><tr><td><code class="ic">color.neutral.600</code></td><td>#404040 ×1</td><td>次文字</td><td><code class="ic">#404040</code></td><td>High</td></tr><tr><td><code class="ic">color.neutral.800</code></td><td>#333333 ×1</td><td>与 404040 语义重叠</td><td>合并入 <code class="ic">neutral.600</code></td><td>Medium</td></tr><tr><td><code class="ic">color.brand.ink</code></td><td>#171717 ×1</td><td>品牌实色（按钮/图标盒）</td><td><code class="ic">#171717</code></td><td>High</td></tr><tr><td><code class="ic">color.brand.start</code></td><td>#645afe ×1</td><td>品牌渐变起点</td><td><code class="ic">#645afe</code></td><td>High</td></tr><tr><td><code class="ic">color.brand.end</code></td><td>#7c3bed ×1</td><td>品牌渐变终点</td><td><code class="ic">#7c3bed</code></td><td>High</td></tr><tr><td><code class="ic">color.brand.start.alt</code></td><td>#635BFF（dot.svg）</td><td>与 #645afe 漂移</td><td>归一为 <code class="ic">#645afe</code></td><td>Medium</td></tr><tr><td><code class="ic">color.brand.end.alt</code></td><td>#7C3AED（dot.svg）</td><td>与 #7c3bed 漂移</td><td>归一为 <code class="ic">#7c3bed</code></td><td>Medium</td></tr><tr><td><code class="ic">color.border.default</code></td><td>#e5e5e5 ×1</td><td>分隔线</td><td><code class="ic">#e5e5e5</code></td><td>High</td></tr><tr><td><code class="ic">color.border.weak</code></td><td>#f5f5f5 ×1</td><td>FAQ 卡描边</td><td><code class="ic">#f5f5f5</code></td><td>High</td></tr><tr><td><code class="ic">color.border.strong</code></td><td>#a3a3a3 ×2</td><td>眉标/步骤圆点描边</td><td><code class="ic">#a3a3a3</code></td><td>High</td></tr><tr><td><code class="ic">color.gradient.brand</code></td><td>90deg #645afe→#7c3bed</td><td>唯一品牌渐变</td><td>保留</td><td>High</td></tr><tr><td><code class="ic">color.gradient.hero</code></td><td>90deg #ecfffd→#fff4eb</td><td>唯一 hero 渐变</td><td>保留</td><td>High</td></tr></tbody></table></div>
+<h3 id="typography-tokens-聚类-6-个-24px-用途-7-个-18px-用途为主干">Typography Tokens（聚类：6 个 24px 用途、7 个 18px 用途为主干）</h3>
+<div class="twrap"><table><thead><tr><th>层级候选</th><th>Raw</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>display-1</td><td>68/90/700</td><td>唯一 H1</td><td>68/90/700</td><td>High</td></tr><tr><td>display-2</td><td>60/72/600 ×2</td><td>Section/CTA H2</td><td>60/72/600</td><td>High</td></tr><tr><td>title-lg</td><td>24/32/500 ×9</td><td>卡片/步骤标题+品牌</td><td>24/32/500</td><td>High</td></tr><tr><td>body-lg</td><td>24/32/400</td><td>hero 副文案/区块引言</td><td>24/32/400</td><td>High</td></tr><tr><td>body</td><td>18/28/400（+7 处）</td><td>卡片正文</td><td>18/28/400</td><td>High</td></tr><tr><td>label-lg</td><td>20/28/500 ×2</td><td>大按钮文字</td><td>20/28/500</td><td>High</td></tr><tr><td>label</td><td>16/24/500 ×3</td><td>导航/小按钮/标签</td><td>16/24/500</td><td>High</td></tr><tr><td>body-sm</td><td>14/20/400 ×4</td><td>列表/页脚/气泡正文</td><td>14/20/400</td><td>High</td></tr><tr><td>caption</td><td>12/16/400 ×1</td><td>深色气泡正文</td><td>12/16/400</td><td>High</td></tr><tr><td>display-accent</td><td>18/22/400 uppercase ls 1.4px</td><td>气泡装饰标题</td><td>18/22/400</td><td>High</td></tr></tbody></table></div>
+<h3 id="spacing-tokens-原始-4-8-12-16-20-24-32-40-48-80-4pt-体系">Spacing Tokens（原始 4/8/12/16/20/24/32/40/48/80 → 4pt 体系）</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>space-1</td><td>4px</td><td>最小间距</td><td>4px</td><td>High</td></tr><tr><td>space-2</td><td>8px ×4 gap / 图标-文字</td><td>8px</td><td>8px</td><td>High</td></tr><tr><td>space-3</td><td>12px ×3 gap / header-actions</td><td>12px</td><td>12px</td><td>High</td></tr><tr><td>space-4</td><td>16px ×4 gap / 卡片标题距</td><td>16px</td><td>16px</td><td>High</td></tr><tr><td>space-5</td><td>20px（按钮水平 20/24 聚类）</td><td>20px</td><td>20px</td><td>Medium</td></tr><tr><td>space-6</td><td>24px ×2 gap / 卡片网格距</td><td>24px</td><td>24px</td><td>High</td></tr><tr><td>space-8</td><td>32px ×7 margin / 卡片内边距</td><td>32px</td><td>32px</td><td>High</td></tr><tr><td>space-10</td><td>40px ×2 gap / 面板内边距</td><td>40px</td><td>40px</td><td>High</td></tr><tr><td>space-12</td><td>48px（hero-grid gap）</td><td>48px</td><td>48px</td><td>High</td></tr><tr><td>space-section</td><td>80px 上下</td><td>Section 留白</td><td>80px</td><td>High</td></tr></tbody></table></div>
+<h3 id="radius-tokens">Radius Tokens</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>radius-xs</td><td>8px ×2</td><td>manual-list/footer 链接</td><td>8px</td><td>High</td></tr><tr><td>radius-sm</td><td>12/14/16px</td><td>icon-box/logo/图</td><td>16px</td><td>Medium（12/14 为 Outlier）</td></tr><tr><td>radius-md</td><td>20/22/24px</td><td>卡/气泡</td><td>24px</td><td>High</td></tr><tr><td>radius-xl</td><td>60px ×2</td><td>面板/CTA</td><td>60px</td><td>High</td></tr><tr><td>radius-full</td><td>9999px ×5</td><td>胶囊</td><td>9999px</td><td>High</td></tr><tr><td>radius-odd</td><td><code class="ic">22px 22px 120px 60px</code></td><td>深色气泡独有</td><td>保留为产品特例</td><td>High</td></tr></tbody></table></div>
+<h3 id="elevation-tokens">Elevation Tokens</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>elevation-card</td><td><code class="ic">0 24px 20px rgba(0,0,0,.1)</code></td><td>卡片/面板</td><td>保留</td><td>High</td></tr><tr><td>elevation-float</td><td><code class="ic">0 14px 36px rgba(0,0,0,.1)</code></td><td>玻璃标签</td><td>保留</td><td>High</td></tr><tr><td>elevation-cta</td><td><code class="ic">0 24px 20px rgba(100,90,254,.2)</code></td><td>CTA 卡品牌色投影</td><td>保留</td><td>High</td></tr><tr><td>elevation-btn</td><td><code class="ic">0 1px 1px rgba(0,0,0,.1)</code></td><td>按钮</td><td>保留</td><td>High</td></tr></tbody></table></div>
+<h3 id="motion-tokens">Motion Tokens</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw</th><th>聚类理由</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>motion-fast</td><td>0.52s</td><td>标签浮现</td><td>0.52s</td><td>High</td></tr><tr><td>motion-normal</td><td>680ms</td><td>滚动显现</td><td>680ms</td><td>High</td></tr><tr><td>motion-slow</td><td>0.72s / 1.35s</td><td>气泡浮现/扫描</td><td>1.35s</td><td>High</td></tr><tr><td>motion-loop</td><td>5.6~6.2s / 16s</td><td>漂浮/轮播</td><td>5.6s / 16s</td><td>High</td></tr><tr><td>easing-standard</td><td><code class="ic">cubic-bezier(.2,.8,.2,1)</code></td><td>全部显现动画</td><td>保留</td><td>High</td></tr><tr><td>easing-loop</td><td><code class="ic">ease-in-out</code></td><td>循环动画</td><td>保留</td><td>High</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-06-color-system-三层-token-架构">Part 06 — Color System（三层 Token 架构）</h2>
+<h3 id="primitive-已治理-recommended">Primitive（已治理，Recommended）</h3>
+<pre class="code"><code>neutral-0    #ffffff
+neutral-50   #fafafa
+neutral-100  #f5f5f5
+neutral-600  #404040   （吸收 #333333）
+neutral-900  #0a0a0a
+brand-ink    #171717
+brand-500    #645afe
+brand-600    #7c3bed
+brand-grad   linear-gradient(90deg,#645afe,#7c3bed)
+hero-grad    linear-gradient(90deg,#ecfffd,#fff4eb)
+border-300   #e5e5e5
+border-200   #f5f5f5
+border-500   #a3a3a3</code></pre>
+<h3 id="semantic-recommended">Semantic（Recommended）</h3>
+<pre class="code"><code>color.bg.page          → neutral-0
+color.bg.section-alt   → neutral-50
+color.bg.accent        → neutral-100
+color.surface.default  → neutral-0
+color.surface.elevated → neutral-0 + elevation-card
+color.text.primary     → neutral-900
+color.text.secondary   → neutral-600
+color.text.inverse     → neutral-50   (深底白字)
+color.text.on-grad     → neutral-50   (渐变按钮文字)
+color.border.default   → border-300
+color.border.muted     → border-200
+color.border.strong    → border-500
+color.action.primary   → brand-ink
+color.action.accent    → brand-grad
+color.action.ghost     → neutral-100
+color.overlay.glass    → rgba(255,255,255,.48) 系
+color.brand.ink        → brand-ink
+color.focus            → brand-500 (建议，见 QA)</code></pre>
+<h3 id="component-token-示例-recommended">Component Token（示例，Recommended）</h3>
+<pre class="code"><code>button.primary.bg    → brand-ink
+button.primary.text  → neutral-50
+button.accent.bg     → brand-grad
+button.accent.text   → neutral-50
+button.ghost.bg      → neutral-100
+button.ghost.text    → neutral-900
+card.bg              → neutral-0
+card.shadow          → elevation-card
+header.bg            → rgba(255,255,255,.86)
+glass.border         → rgba(255,255,255,.34)
+glass.blur           → blur(18px) saturate(150%) contrast(104%)</code></pre>
+<p>Note: 站内无 success/warning/error/info 语义色（Observed）——单页落地页无表单反馈场景；新页面如引入请新建，勿挪用品牌紫。</p>
+<hr>
+<h2 id="part-07-typography-system">Part 07 — Typography System</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Font</th><th>Size</th><th>Weight</th><th>Line-Height</th><th>Letter-Spacing</th><th>Usage</th></tr></thead><tbody><tr><td>display-1</td><td>Noto Sans SC 系</td><td>68px</td><td>700</td><td>90px</td><td>0</td><td>Hero H1</td></tr><tr><td>display-2</td><td>同上</td><td>60px</td><td>600</td><td>72px</td><td>0</td><td>Section/CTA H2</td></tr><tr><td>title-lg</td><td>同上</td><td>24px</td><td>500</td><td>32px</td><td>0</td><td>卡/步骤/FAQ 标题、品牌名</td></tr><tr><td>body-lg</td><td>同上</td><td>24px</td><td>400</td><td>32px</td><td>0</td><td>hero 副文案、区块引言</td></tr><tr><td>body</td><td>同上</td><td>18px</td><td>400</td><td>28px</td><td>0</td><td>卡片正文、描述</td></tr><tr><td>label-lg</td><td>同上</td><td>20px</td><td>500</td><td>28px</td><td>0</td><td>btn-lg</td></tr><tr><td>label</td><td>同上</td><td>16px</td><td>500</td><td>24px</td><td>0</td><td>导航、btn-sm、标签</td></tr><tr><td>body-sm</td><td>同上</td><td>14px</td><td>400</td><td>20px</td><td>0</td><td>列表、页脚、气泡正文</td></tr><tr><td>caption</td><td>同上</td><td>12px</td><td>400</td><td>16px</td><td>0</td><td>深色气泡正文</td></tr><tr><td>display-accent</td><td>BBH Bartle 系</td><td>18px</td><td>400</td><td>22px</td><td>1.4px (uppercase, scaleX 1.18)</td><td>气泡装饰标题 &quot;PROMPT&quot;</td></tr></tbody></table></div>
+<p>分析：</p>
+<ul><li><strong>字号比例</strong>：68→60→24→18 为 4 级主刻度；24 承担双角色（标题与引言文字），属设计简化而非错误；</li><li><strong>标题层级</strong>：H1(68) → H2(60) → H3(24)，层级间距大，信息对比强烈；</li><li><strong>数字样式</strong>：步骤数字用 24/32/500，与 title-lg 同刻度（Observed <code class="ic">.steps-card span</code>）；</li><li><strong>链接样式</strong>：继承色、无下划线，hover 出现 <code class="ic">neutral-100</code> 背景（nav/footer）；</li><li><strong>编辑排版系统</strong>：不存在（Observed，无富文本/文章页）。</li></ul>
+<p>Confidence: High（CSS 实测）</p>
+<hr>
+<h2 id="part-08-spacing-system">Part 08 — Spacing System</h2>
+<ul><li>观察值集合：{4, 8, 12, 16, 20, 24, 32, 40, 48, 80}（Observed）</li><li>判定：<strong>4pt 基础、8pt 主节奏、40px 以上为大留白</strong>（Inferred，全部观察值为 4 的倍数）</li><li>例外：12px（gap/header-actions）与 20px（按钮水平）为半级值，保留为 space-3/space-5。</li></ul>
+<div class="twrap"><table><thead><tr><th>用途</th><th>Token</th><th>值</th></tr></thead><tbody><tr><td>页面 Margin</td><td>容器</td><td>1200px 居中，无左右 margin（Hero 全宽）</td></tr><tr><td>Section Gap</td><td>space-section</td><td>80px 上下（muted 区块切换底色）</td></tr><tr><td>卡片 Padding</td><td>space-8</td><td>32px 四面</td></tr><tr><td>面板 Padding</td><td>space-10</td><td>40px</td></tr><tr><td>组件 Gap（卡网格）</td><td>space-6</td><td>24px</td></tr><tr><td>组件 Gap（按钮组）</td><td>space-4</td><td>16px</td></tr><tr><td>文本 Gap（标题→正文）</td><td>space-4</td><td>16px</td></tr><tr><td>文本 Gap（H1→副文）</td><td>space-8</td><td>32px</td></tr></tbody></table></div>
+<p>Confidence: High</p>
+<hr>
+<h2 id="part-09-radius-border-elevation">Part 09 — Radius / Border / Elevation</h2>
+<h3 id="radius-scale-recommended">Radius Scale（Recommended）</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>值</th><th>用途</th></tr></thead><tbody><tr><td>radius-xs</td><td>8px</td><td>行内小容器、页脚链接</td></tr><tr><td>radius-sm</td><td>16px</td><td>图标盒、图片</td></tr><tr><td>radius-md</td><td>24px</td><td>卡片、插画</td></tr><tr><td>radius-xl</td><td>60px</td><td>大面板、CTA 卡</td></tr><tr><td>radius-full</td><td>9999px</td><td>按钮、导航、标签、步骤圆点</td></tr></tbody></table></div>
+<h3 id="border">Border</h3>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th><th>用途</th></tr></thead><tbody><tr><td>width</td><td>1px（全部）</td><td>无 2px 边框</td></tr><tr><td>border-default</td><td>#e5e5e5</td><td>分隔线、header/footer 边</td></tr><tr><td>border-muted</td><td>#f5f5f5</td><td>FAQ 卡描边</td></tr><tr><td>border-strong</td><td>#a3a3a3</td><td>眉标、步骤圆点</td></tr><tr><td>divider</td><td>1px #e5e5e5（steps-card 列间 <code class="ic">border-left</code>）</td><td>步骤列分隔</td></tr><tr><td>focus-ring</td><td><strong>Not Observed</strong>（无 <code class="ic">:focus-visible</code> 定义）</td><td>QA 缺口</td></tr></tbody></table></div>
+<h3 id="elevation-recommended">Elevation（Recommended）</h3>
+<div class="twrap"><table><thead><tr><th>Token</th><th>值</th></tr></thead><tbody><tr><td>elevation-0</td><td>none（页面/浅灰底）</td></tr><tr><td>elevation-1</td><td><code class="ic">0 1px 1px rgba(0,0,0,.1)</code>（按钮）</td></tr><tr><td>elevation-2</td><td><code class="ic">0 14px 36px rgba(0,0,0,.1)</code>（玻璃标签）</td></tr><tr><td>elevation-3</td><td><code class="ic">0 24px 20px rgba(0,0,0,.1)</code>（卡片）</td></tr><tr><td>elevation-4</td><td><code class="ic">0 24px 20px rgba(100,90,254,.2)</code>（CTA 彩色投影）</td></tr></tbody></table></div>
+<p>Confidence: High（均来自 CSS 实测；focus-ring 为 Unknown）</p>
+<hr>
+<h2 id="part-10-grid-layout-system">Part 10 — Grid &amp; Layout System</h2>
+<div class="twrap"><table><thead><tr><th>项</th><th>Observed 值</th><th>治理建议（Recommended）</th></tr></thead><tbody><tr><td>Canvas</td><td>桌面 1280+；页面无最大高度约束</td><td>1280 设计稿</td></tr><tr><td>Content Max Width</td><td>1200px</td><td><code class="ic">--container: 1200px</code></td></tr><tr><td>Grid 列</td><td>无统一列数；局部：3×384 / 2×588 / 2×562 / 4×282</td><td>建议 12 列，列宽 75px、gutter 24px、容器 1200px（Inferred）</td></tr><tr><td>Gutter</td><td>24px（卡片）、12px（manual-list）</td><td>统一 24px</td></tr><tr><td>Page Margin</td><td>容器居中自动 margin</td><td>1200 内自适应</td></tr><tr><td>Header</td><td>68px sticky</td><td>固定</td></tr><tr><td>Footer</td><td>80px</td><td>固定</td></tr><tr><td>Section</td><td>上下 80px padding</td><td>统一</td></tr><tr><td>区块内容对齐</td><td>hero 双列 flex（560+640+48gap）；intro 双列（448+632+40gap）；其余居中（heading 860px）</td><td>双列 40~48px gap</td></tr></tbody></table></div>
+<p>Confidence: High（布局直接可测）；12 列推导 Confidence: Medium</p>
+<hr>
+<h2 id="part-11-responsive-system">Part 11 — Responsive System</h2>
+<h3 id="关键发现-observed">关键发现（Observed）</h3>
+<p><strong>该站没有任何视口断点。</strong> <code class="ic">styles.css</code> 中仅存在 3 处 <code class="ic">@media (prefers-reduced-motion: reduce)</code>，无 <code class="ic">min-width/max-width</code> 媒体查询；无移动导航、无单列规则、无字号缩放。</p>
+<h3 id="移动端实测-sc-m-01-390-844-headless-chrome">移动端实测（SC-M-01，390×844 headless Chrome）</h3>
+<ul><li>Hero 标题 68px 文字宽度超出 390px 视口（截图 OCR 显示 &quot;看到好图，&quot; 延伸至 x≈775、&quot;一键拆出提示&quot; 延伸至 x≈997，相对 390 视口）；</li><li><code class="ic">html/body { overflow-x: hidden }</code> 将溢出<strong>静默裁切</strong>，页面不出现横向滚动条，但内容不可见；</li><li>头部按钮（btn-sm 48px 高 + 20px 内边距）在 390px 下横向溢出；</li><li>双列布局（hero-grid、intro-panel）在窄视口不换行，被裁切。</li></ul>
+<h3 id="建议响应式规则-recommended-为复刻-扩展新增-非原站现状">建议响应式规则（Recommended，为复刻/扩展新增，非原站现状）</h3>
+<div class="twrap"><table><thead><tr><th>断点</th><th>规则</th></tr></thead><tbody><tr><td>≥1200px</td><td>现状布局（双列 hero/intro、4 列场景、2 列 FAQ）</td></tr><tr><td>1024~1199px</td><td>容器 padding 0 24px；cards-3 改 <code class="ic">repeat(auto-fit,minmax(280px,1fr))</code>；hero-grid 允许 wrap</td></tr><tr><td>768~1023px</td><td>hero 单列（copy 在上、mosaic 在下）；tile 宽度按 100% 重算；intro 纵向堆叠；steps-card 2×2</td></tr><tr><td>480~767px</td><td>卡片全部单列；按钮 full-width；header 折叠（汉堡或按钮收窄）</td></tr><tr><td>&lt;480px</td><td>字号阶梯降级：68→44、60→40、24→20（保持 1.25~1.33 行高比）</td></tr></tbody></table></div>
+<p>Confidence: High（移动溢出为实测）；断点数值为 Recommended</p>
+<hr>
+<h2 id="part-12-icon-system">Part 12 — Icon System</h2>
+<h3 id="图标资源清单-observed-全部为本地-svg-png">图标资源清单（Observed，全部为本地 SVG/PNG）</h3>
+<div class="twrap"><table><thead><tr><th>文件</th><th>viewBox</th><th>尺寸语义</th><th>用途</th></tr></thead><tbody><tr><td>icon-download-dark/white.svg</td><td>0 0 20 20</td><td>20</td><td>下载按钮图标（深浅两版）</td></tr><tr><td>icon-store-dark/white.svg</td><td>0 0 20 20</td><td>20</td><td>Chrome 商店图标</td></tr><tr><td>icon-workbench-white.svg</td><td>0 0 20 20</td><td>20</td><td>工作台按钮图标</td></tr><tr><td>icon-image.svg</td><td>0 0 40 40</td><td>40</td><td>功能卡图标（icon-box 内 40px）</td></tr><tr><td>icon-paintbrush.svg</td><td>0 0 40 40</td><td>40</td><td>功能卡图标</td></tr><tr><td>icon-wrench.svg</td><td>0 0 40 40</td><td>40</td><td>手动安装图标</td></tr><tr><td>icon-pixpix.svg</td><td>0 0 64 64</td><td>64</td><td>品牌</td></tr><tr><td>dot.svg</td><td>0 0 14 14</td><td>14</td><td>玻璃标签圆点（渐变 #635BFF→#7C3AED）</td></tr><tr><td>logo-sm.png</td><td>—</td><td>48×48, radius 14</td><td>品牌 Logo</td></tr></tbody></table></div>
+<h3 id="图标规范-inferred">图标规范（Inferred）</h3>
+<div class="twrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>风格</td><td>线性/描边填充混合，<code class="ic">fill=&quot;none&quot;</code> + path</td></tr><tr><td>尺寸阶梯</td><td>14（标签装饰）/ 20（按钮）/ 40（图标盒）/ 48（logo）/ 64（品牌）</td></tr><tr><td>颜色</td><td>单色跟随文字（<code class="ic">color: inherit</code>），深浅版本按底色切换</td></tr><tr><td>容器</td><td>按钮内 20px；icon-box 64×64 圆角 12 内 40px；标签内 14px</td></tr><tr><td>分类</td><td>Action（download/store/workbench）、Product（paintbrush/image/wrench）、Decorative（dot）</td></tr></tbody></table></div>
+<p>Confidence: High（文件实测）</p>
+<hr>
+<h2 id="part-13-image-illustration-media">Part 13 — Image / Illustration / Media</h2>
+<div class="twrap"><table><thead><tr><th>资源</th><th>规格（Observed）</th><th>说明</th></tr></thead><tbody><tr><td>hero-tile-1~4.webp</td><td>312×354 / 312×187 / 312×228 / 312×394，<code class="ic">object-fit: cover</code></td><td>AI 生成 3D/潮流示例图，拼贴</td></tr><tr><td>teardown-image.webp</td><td>448×520 cover，radius 20</td><td>拆解演示图</td></tr><tr><td>mint-image.webp</td><td>448×520 cover，radius 24</td><td>侧边栏示意插画</td></tr><tr><td>scenario-*.webp ×4</td><td>218×218，radius 16</td><td>场景卡缩略图</td></tr><tr><td>chrome-store.png</td><td>64×64 radius 16</td><td>商店图标</td></tr><tr><td>icon 系列 SVG</td><td>见 Part 12</td><td>—</td></tr></tbody></table></div>
+<p><strong>Image Language</strong>：全部使用 AI 生成的高饱和潮流 3D/摄影示例图；方形缩略图统一 218×218；主视觉统一 448×520 竖版；hero 用&quot;无边框拼贴&quot;（tile 绝对定位 + 无 gap 错落）而非网格。无真人摄影、无矢量插画体系、无 3D 场景（除示例内容本身）。</p>
+<p>Confidence: High</p>
+<hr>
+<h2 id="part-14-component-inventory-组件清单">Part 14 — Component Inventory（组件清单）</h2>
+<h3 id="14-1-组件总表-observed-按-part-15-编码">14.1 组件总表（Observed，按 Part 15 编码）</h3>
+<div class="twrap"><table><thead><tr><th>Component ID</th><th>Name</th><th>Category</th><th>Subcategory</th><th>Source</th><th>Frequency</th><th>Page Coverage</th></tr></thead><tbody><tr><td>NAV-001</td><td>Site Header</td><td>Navigation</td><td>Top Bar</td><td>PAGE-001</td><td>1</td><td>100%</td></tr><tr><td>NAV-002</td><td>Nav Link (pill)</td><td>Navigation</td><td>Link</td><td>PAGE-001</td><td>3</td><td>100%</td></tr><tr><td>BTN-001</td><td>Button / Dark / SM</td><td>Action</td><td>Button</td><td>PAGE-001</td><td>5</td><td>80%</td></tr><tr><td>BTN-002</td><td>Button / Gradient / LG</td><td>Action</td><td>Button</td><td>PAGE-001</td><td>2</td><td>40%</td></tr><tr><td>BTN-003</td><td>Button / Light / LG</td><td>Action</td><td>Button</td><td>PAGE-001</td><td>2</td><td>30%</td></tr><tr><td>TAG-001</td><td>Eyebrow</td><td>Content</td><td>Label</td><td>PAGE-001</td><td>3</td><td>30%</td></tr><tr><td>TAG-002</td><td>Glass Tag</td><td>Data Display</td><td>Tag</td><td>PAGE-001</td><td>7</td><td>30%</td></tr><tr><td>BUB-001</td><td>Hero Prompt Bubble</td><td>Feedback</td><td>Overlay</td><td>PAGE-001</td><td>4</td><td>hero</td></tr><tr><td>BUB-002</td><td>Teardown Prompt Bubble</td><td>Feedback</td><td>Overlay</td><td>PAGE-001</td><td>1</td><td>intro</td></tr><tr><td>CARD-001</td><td>Feature Card (icon)</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>3</td><td>30%</td></tr><tr><td>CARD-002</td><td>Install Card</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>2</td><td>10%</td></tr><tr><td>CARD-003</td><td>Manual Card</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>1</td><td>10%</td></tr><tr><td>CARD-004</td><td>Steps Card</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>1</td><td>10%</td></tr><tr><td>CARD-005</td><td>Scenario Card</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>4</td><td>10%</td></tr><tr><td>CARD-006</td><td>FAQ Card</td><td>Data Display</td><td>Card</td><td>PAGE-001</td><td>4</td><td>10%</td></tr><tr><td>CARD-007</td><td>CTA Card</td><td>Content</td><td>Banner</td><td>PAGE-001</td><td>1</td><td>10%</td></tr><tr><td>IMG-001</td><td>Hero Mosaic Tile</td><td>Media</td><td>Image</td><td>PAGE-001</td><td>4</td><td>hero</td></tr><tr><td>IMG-002</td><td>Teardown Image</td><td>Media</td><td>Image</td><td>PAGE-001</td><td>1</td><td>intro</td></tr><tr><td>IMG-003</td><td>Mint Visual</td><td>Media</td><td>Image</td><td>PAGE-001</td><td>1</td><td>section5</td></tr><tr><td>IMG-004</td><td>Scenario Image</td><td>Media</td><td>Image</td><td>PAGE-001</td><td>4</td><td>scenarios</td></tr><tr><td>NAV-003</td><td>Footer Nav Link</td><td>Navigation</td><td>Link</td><td>PAGE-001</td><td>4</td><td>100%</td></tr></tbody></table></div>
+<h3 id="14-2-核心组件解剖-part-16-示例">14.2 核心组件解剖（Part 16，示例）</h3>
+<p><strong>Button（BTN-001~003）</strong></p>
+<pre class="code"><code>Button
+└─ Container (a.btn, inline-flex, pill)
+   ├─ Leading Slot
+   │  └─ Icon (img 20×20, alt=&quot;&quot;)
+   └─ Content
+      └─ Label (span, 16/20px, 500)</code></pre>
+<div class="twrap"><table><thead><tr><th>Node</th><th>Type</th><th>Required</th><th>Repeatable</th><th>Size</th><th>Alignment</th></tr></thead><tbody><tr><td>Container</td><td>Box</td><td>✔</td><td>—</td><td>h48(btn-sm)/h64(btn-lg)</td><td>center</td></tr><tr><td>Leading Icon</td><td>Slot</td><td>✘</td><td>否</td><td>20×20</td><td>center</td></tr><tr><td>Label</td><td>Text</td><td>✔</td><td>否</td><td>—</td><td>center</td></tr></tbody></table></div>
+<p><strong>Glass Tag（TAG-002）</strong></p>
+<pre class="code"><code>GlassTag
+└─ Container (div.glass-tag, pill, absolute on hero)
+   ├─ Leading Slot └─ Icon (dot.svg 14×14)
+   └─ Content └─ Text (18/28, 500)
+   （::before 高光光斑 / ::after 辉光 = 装饰层）</code></pre>
+<p><strong>Prompt Bubble（BUB-001/002）</strong></p>
+<pre class="code"><code>PromptBubble
+└─ Container (div, absolute, blur(22px))
+   ├─ Decorative ::before/::after（光斑/辉光）
+   ├─ Display Title（strong, display-accent, uppercase）
+   └─ Body（p, clamp 4~5 行）</code></pre>
+<p><strong>Steps Card（CARD-004）</strong></p>
+<pre class="code"><code>StepsCard
+└─ Container (grid 4col, 1200px, radius 24, padding 32)
+   ├─ Article ×4（column, center, gap16）
+   │  ├─ Step Number（span 56×56, circle, border-strong）
+   │  ├─ Title（h3 title-lg）
+   │  └─ Desc（p body）
+   └─ 列间 border-left #e5e5e5</code></pre>
+<p><strong>FAQ Card（CARD-006）</strong></p>
+<pre class="code"><code>FAQCard
+└─ Container (article.card.faq-card, 588px, radius 24, border-muted, no shadow)
+   ├─ Question（h3 title-lg）
+   └─ Answer（p 20/28 400）</code></pre>
+<p>Confidence: High</p>
+<hr>
+<h1 id="阶段-3-治理-design-system">阶段 3 — 治理 + Design System</h1>
+<h2 id="part-18-variant-size-state-property">Part 18 — Variant / Size / State / Property</h2>
+<h3 id="button-btn">Button（BTN）</h3>
+<p><strong>Variant</strong>（Observed）</p>
+<div class="twrap"><table><thead><tr><th>Variant</th><th>Fill</th><th>Text</th><th>Shadow</th><th>用途</th></tr></thead><tbody><tr><td>Dark（Primary）</td><td>brand-ink #171717</td><td>#fafafa</td><td><code class="ic">0 1px 1px rgba(0,0,0,.1)</code></td><td>主 CTA（下载）</td></tr><tr><td>Gradient（Accent）</td><td>brand-grad</td><td>#fafafa</td><td>同上</td><td>次 CTA（商店安装）</td></tr><tr><td>Light（Ghost）</td><td>neutral-100 #f5f5f5</td><td>#0a0a0a</td><td>none</td><td>反色底上的 CTA（CTA 卡内）</td></tr></tbody></table></div>
+<p><strong>Size</strong>（Observed）</p>
+<div class="twrap"><table><thead><tr><th>Size</th><th>Height</th><th>Padding-X</th><th>Font</th></tr></thead><tbody><tr><td>SM</td><td>48px</td><td>20px</td><td>16/24/500</td></tr><tr><td>LG</td><td>64px</td><td>24px</td><td>20/28/500</td></tr></tbody></table></div>
+<p><strong>State</strong>：Default / Hover / Focus 中——<strong>Hover 未定义</strong>（Observed，CSS 无 <code class="ic">.btn:hover</code>），Focus 未定义。 <strong>Property</strong>（Observed）：</p>
+<ul><li>LeadingIcon = Boolean（img 20×20，alt=&quot;&quot;，有 icon 则显示）</li><li>Label = String</li><li>FullWidth = 无（按钮均为 hug，Observed）</li></ul>
+<h3 id="glass-tag-tag-002">Glass Tag（TAG-002）</h3>
+<p><strong>Variant</strong>：Glass（hero/teardown 共用）；teardown 变体带 <code class="ic">--reveal-delay</code> 依次浮现。 <strong>Size</strong>：min-height 44px（hero）/ 40px（teardown），padding <code class="ic">8px 20px 8px 12px</code>。 <strong>Property</strong>：LeadingIcon(Boolean, dot 14px)、Text(String)、FloatAnim(hero 专属)。</p>
+<h3 id="prompt-bubble-bub">Prompt Bubble（BUB）</h3>
+<p><strong>Variant</strong>：Light（hero，白玻璃）/ Dark（teardown，黑玻璃白字）。 <strong>Size</strong>：308×160（hero）/ 416×122（teardown）。 <strong>Property</strong>：Title(String, display-accent)、Body(String, clamp 4~5 行)、CycleDelay(hero 0/4/8/12s)。</p>
+<h3 id="card-card">Card（CARD）</h3>
+<p><strong>Variant</strong>：Shadow（feature/install/manual/steps/scenario，<code class="ic">--shadow-card</code> 无边框）/ Border（FAQ，border-muted 无阴影）。 <strong>Size</strong>：由网格列宽决定（384/588/282/562px 等）。 <strong>Property</strong>：IconBox(Boolean)、Image(Boolean)、Height(Fixed)。</p>
+<hr>
+<h2 id="part-19-state-matrix">Part 19 — State Matrix</h2>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Default</th><th>Hover</th><th>Pressed</th><th>Focus</th><th>Selected</th><th>Disabled</th><th>Loading</th><th>Error</th></tr></thead><tbody><tr><td>Button</td><td>✔ 有</td><td><strong>Not Observed</strong></td><td>Not Observed</td><td>Not Observed</td><td>—</td><td>Not Observed</td><td>Not Observed</td><td>Not Observed</td></tr><tr><td>Nav Link</td><td>✔ 有</td><td>✔ <code class="ic">bg neutral-100</code></td><td>Not Observed</td><td>Not Observed</td><td>无（非 tab 页）</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Footer Link</td><td>✔ 有</td><td>✔ <code class="ic">bg neutral-100</code></td><td>Not Observed</td><td>Not Observed</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>FAQ Card</td><td>✔ 有</td><td>Not Observed</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Card</td><td>✔ 有</td><td>Not Observed</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Glass Tag</td><td>✔ 有</td><td>—（纯装饰）</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Prompt Bubble</td><td>✔（动画态）</td><td>—（纯装饰）</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<blockquote><p>未观察到即标注 Not Observed，不补全。全站无表单输入、无禁用态、无错误态（Observed）。</p></blockquote>
+<hr>
+<h2 id="part-20-state-transition">Part 20 — State Transition</h2>
+<pre class="code"><code>Nav Link
+Default → Pointer Enter → Hover（bg: transparent → neutral-100）
+（无 pressed/focus 定义）
+
+[data-reveal] 滚动显现（IntersectionObserver, threshold .16, rootMargin -12%）
+Hidden(opacity 0, translate 24px) → 进入视口 → Visible(opacity 1, translate 0)
+delay 由 data-reveal-delay 控制（0/80/160/240ms 阶梯，Observed）
+
+Teardown 动画（IntersectionObserver, threshold .45）
+Idle → 进入视口 → ScanBeam 1.35s → ScanWash 1.35s → Tag×4 依次浮现(0.52s, delay 1.35~2.46s) → DarkBubble(0.72s @3.08s)</code></pre>
+<hr>
+<h2 id="part-21-layout-constraint-核心组件">Part 21 — Layout Constraint（核心组件）</h2>
+<div class="twrap"><table><thead><tr><th>Component</th><th>Width</th><th>Height</th><th>Min-W</th><th>Max-W</th><th>Resize</th><th>Wrap</th><th>Overflow</th><th>Alignment</th></tr></thead><tbody><tr><td>Button SM</td><td>Hug</td><td>Fixed 48</td><td>—</td><td>—</td><td>H: fixed / V: fixed</td><td>No</td><td>visible</td><td>center</td></tr><tr><td>Button LG</td><td>Hug</td><td>Fixed 64</td><td>—</td><td>—</td><td>同上</td><td>No</td><td>visible</td><td>center</td></tr><tr><td>Card (3-col)</td><td>Fixed 384</td><td>Fixed 276</td><td>—</td><td>—</td><td>Fixed</td><td>No</td><td>hidden</td><td>top</td></tr><tr><td>Scenario Card</td><td>Fixed 282</td><td>Fixed 402</td><td>—</td><td>—</td><td>Fixed</td><td>No</td><td>hidden</td><td>top</td></tr><tr><td>FAQ Card</td><td>Fixed 588</td><td>Fixed 168</td><td>—</td><td>—</td><td>Fixed</td><td>No</td><td>visible</td><td>top</td></tr><tr><td>Glass Tag</td><td>Hug</td><td>Min 44/40</td><td>—</td><td>—</td><td>Hug</td><td>No</td><td>hidden</td><td>center</td></tr><tr><td>Prompt Bubble</td><td>Fixed 308/416</td><td>Fixed 160/122</td><td>—</td><td>—</td><td>Fixed</td><td>No</td><td>hidden</td><td>left</td></tr><tr><td>Steps Card</td><td>Fixed 1200</td><td>Fixed 256</td><td>—</td><td>—</td><td>Fixed</td><td>No</td><td>visible</td><td>top</td></tr><tr><td>Header</td><td>Fill 100%</td><td>Fixed 68</td><td>—</td><td>—</td><td>H: fill / V: fixed</td><td>No</td><td>visible</td><td>space-between</td></tr><tr><td>Hero</td><td>Fill 100%</td><td>Fixed 722</td><td>—</td><td>—</td><td>H: fill / V: fixed</td><td>No</td><td>hidden</td><td>center</td></tr></tbody></table></div>
+<blockquote><p>全站组件均为 Fixed 尺寸，无 fluid 组件（Observed）。这是响应式缺失的直接原因。</p></blockquote>
+<hr>
+<h2 id="part-22-content-constraint">Part 22 — Content Constraint</h2>
+<div class="twrap"><table><thead><tr><th>约束</th><th>观察/推断</th></tr></thead><tbody><tr><td>标题</td><td>H1 单行 8~10 字（&quot;看到好图，一键拆出提示词&quot;）；H2 ≤12 字；H3 ≤10 字（Observed）</td></tr><tr><td>正文</td><td>卡片描述 20~40 字；段落 ≤60 字（Observed）</td></tr><tr><td>按钮文案</td><td>2~6 字（下载安装包/商店安装/进入工作台/去 Chrome 商店安装）（Observed）</td></tr><tr><td>气泡正文</td><td>hero 5 行 clamp、深色 4 行 clamp（<code class="ic">-webkit-line-clamp: 5/4</code>，Observed）</td></tr><tr><td>换行</td><td>按钮/导航/标签 <code class="ic">white-space: nowrap</code>（Observed）</td></tr><tr><td>截断</td><td>仅气泡使用 line-clamp；其余无 truncate</td></tr><tr><td>空内容/极长内容</td><td>无对应处理（Unknown，未观察）</td></tr></tbody></table></div>
+<p>格式规范：无日期/金额/数字格式化场景；数字仅出现步骤序号 1-4 与年份 ©2026（Observed）。</p>
+<hr>
+<h2 id="part-23-localization">Part 23 — Localization</h2>
+<ul><li><code class="ic">lang=&quot;zh-CN&quot;</code>；页面为纯中文（Observed）；无 i18n 框架、无语言切换。</li><li>长文本风险：中文→英文/德文扩展后，Fixed 宽度的卡片（384/588/282px）与 <code class="ic">nowrap</code> 按钮将溢出（Inferred）。</li><li>RTL：无 RTL 样式、无 <code class="ic">dir</code> 处理（Observed）。</li><li><strong>Localization Risk</strong>：高。所有组件为固定宽度+nowrap，未做文本扩展预留。建议新页面使用 min-content 校验与 <code class="ic">overflow-wrap</code>。</li></ul>
+<hr>
+<h2 id="part-24-component-frequency-coverage">Part 24 — Component Frequency &amp; Coverage</h2>
+<div class="twrap"><table><thead><tr><th>分类</th><th>组件</th><th>依据</th></tr></thead><tbody><tr><td>Foundation</td><td>Button、Card、Typography、Spacing</td><td>跨 5+ 区块</td></tr><tr><td>Product Common</td><td>Glass Tag、Prompt Bubble、Eyebrow、Icon Box、Steps</td><td>跨 2+ 区块</td></tr><tr><td>Business</td><td>FAQ Card、Scenario Card、Install Card、Manual Card、CTA</td><td>单区块专属但重复出现（4 个）</td></tr><tr><td>One-off</td><td>Teardown Card（含深色气泡）、Hero Mosaic、Hero Prompt Cycle</td><td>单页单次，且为落地页特例</td></tr></tbody></table></div>
+<p>Evidence: Part 14 频次表（Observed） Confidence: High</p>
+<hr>
+<h2 id="part-25-dependency-graph">Part 25 — Dependency Graph</h2>
+<pre class="code"><code>CTA Card（CARD-007）
+→ Button（BTN-002/003）
+→ Typography（display-2, body-lg）
+
+Steps Card（CARD-004）
+→ Typography（title-lg, body）
+→ Divider（border-left）
+→ Step Number（span 56×56）
+
+Install Card（CARD-002）
+→ Store Icon（IMG）
+→ Typography（title-lg, body）
+→ Button（BTN-001）
+
+Teardown Card
+→ Glass Tag（TAG-002）×4
+→ Prompt Bubble（BUB-002）
+→ Image（IMG-002）
+
+Hero
+→ Eyebrow（TAG-001）
+→ H1（display-1, 渐变文字）
+→ Button ×3（BTN-001/002/003）
+→ Mosaic（IMG-001 ×4）
+→ Glass Tag（TAG-002 ×3）
+→ Prompt Bubble（BUB-001 ×4）</code></pre>
+<hr>
+<h2 id="part-26-parent-child-composition">Part 26 — Parent / Child / Composition</h2>
+<div class="twrap"><table><thead><tr><th>候选组</th><th>判定</th><th>理由</th></tr></thead><tbody><tr><td>3 种 Button</td><td><strong>1 个组件 + Variant(3) + Size(2) + Boolean(LeadingIcon)</strong></td><td>结构 100% 相同，仅配色/尺寸</td></tr><tr><td>2 种气泡</td><td><strong>1 个组件 + Theme Variant（Light/Dark）</strong></td><td>结构一致，仅玻璃明暗与文字色</td></tr><tr><td>Eyebrow / Glass Tag / 步骤数字</td><td><strong>独立组件</strong>（形态相似但语义与尺寸差异大）</td><td>眉标=描边胶囊+✦；标签=玻璃+圆点；数字=圆形序号</td></tr><tr><td>FAQ Card vs 其余 Card</td><td><strong>1 个 Card + Border/Shadow Variant</strong></td><td>结构同为 article.card；仅描边/阴影差异（设计不一致待治理）</td></tr><tr><td>hero/teardown 标签</td><td><strong>同组件不同属性</strong>（FloatAnim、RevealDelay）</td><td>同为 glass-tag class</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-27-28-governance-rules-merge-rules">Part 27/28 — Governance Rules &amp; Merge Rules</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>动作</th><th>原因</th></tr></thead><tbody><tr><td>Button</td><td><strong>Keep + 规范化</strong></td><td>已是良好 Variant 结构；补 Hover/Focus 态</td></tr><tr><td>Glass Tag</td><td><strong>Keep</strong></td><td>品牌核心组件</td></tr><tr><td>Prompt Bubble</td><td><strong>Merge</strong> 为单组件 Theme Variant</td><td>结构一致</td></tr><tr><td>Card 体系</td><td><strong>Normalize</strong>：统一为 Shadow/Border 双 Variant</td><td>FAQ 卡无阴影、其余有阴影，属漂移</td></tr><tr><td>步骤数字/眉标/标签</td><td><strong>Keep</strong> 独立</td><td>语义不同</td></tr><tr><td>Hero Mosaic / Teardown 扫描</td><td><strong>Keep</strong>（One-off）</td><td>落地页特例，不抽公共组件</td></tr><tr><td><code class="ic">#333333</code> / <code class="ic">#a3a3a3</code> 游离色</td><td><strong>Normalize</strong> 进 token</td><td>见 Design Debt</td></tr><tr><td>双渐变端点漂移（#645afe vs #635BFF）</td><td><strong>Normalize</strong> 为单一来源</td><td>见 Design Debt</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-29-design-system-debt">Part 29 — Design System Debt</h2>
+<div class="twrap"><table><thead><tr><th>Component/Issue</th><th>Issue</th><th>Count</th><th>Severity</th><th>Scope</th><th>Action</th></tr></thead><tbody><tr><td>全站</td><td>无响应式断点，390px 下 hero 文本被裁切</td><td>1(整站)</td><td>🔴 Critical</td><td>全站</td><td>Replace：新增断点体系</td></tr><tr><td>Button</td><td>无 Hover/Pressed/Focus 态</td><td>9</td><td>🟠 High</td><td>全部按钮</td><td>Normalize</td></tr><tr><td>Card</td><td>FAQ 卡用描边、其余用阴影，双卡片语言</td><td>4 vs 9</td><td>🟠 High</td><td>CARD-006</td><td>Normalize</td></tr><tr><td>品牌渐变</td><td>CSS #645afe→#7c3bed vs dot.svg #635BFF→#7C3AED</td><td>2 处</td><td>🟡 Medium</td><td>图标/按钮</td><td>Normalize</td></tr><tr><td>颜色</td><td>#333333 导航色游离于 token</td><td>1</td><td>🟡 Medium</td><td>NAV-002</td><td>Normalize</td></tr><tr><td>颜色</td><td>#a3a3a3 眉标/步骤描边游离</td><td>2</td><td>🟡 Medium</td><td>TAG/STEP</td><td>Normalize</td></tr><tr><td>圆角</td><td>12/14/20/22px 与 24px 并存</td><td>5 处</td><td>🟡 Medium</td><td>图标盒/logo/卡</td><td>Normalize→16/24</td></tr><tr><td>Typography</td><td>24px 双角色（标题+引言）</td><td>9</td><td>🟢 Low</td><td>全站</td><td>Investigate</td></tr><tr><td>气泡</td><td>异形圆角 <code class="ic">22px 22px 120px 60px</code></td><td>1</td><td>🟢 Low</td><td>BUB-002</td><td>Keep（特例）</td></tr><tr><td>Focus</td><td>无 focus-visible 样式</td><td>全站</td><td>🟠 High</td><td>可访问性</td><td>Investigate</td></tr><tr><td>移动端</td><td>header 两个按钮 390px 溢出</td><td>1</td><td>🔴 Critical</td><td>NAV</td><td>Replace</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-30-interaction-language">Part 30 — Interaction Language</h2>
+<p>观察到的交互：锚点平滑滚动（JS）、滚动显现（IntersectionObserver + 680ms 淡入位移）、拆解扫描动画（IO 触发 1.35s）、玻璃标签漂浮（CSS loop）、气泡轮播（16s loop）、导航/页脚链接 hover 变灰底。</p>
+<pre class="code"><code>Interaction Principle =
+  Scroll-triggered Reveal（滚动驱动显现，非点击驱动）
++ Color Feedback only on Links（链接用底色反馈，按钮无反馈）
++ Looping Ambient Motion（漂浮/轮播营造氛围，全部 pointer-events:none）
++ Motion Respects Reduced-motion（可访问性降级完整）</code></pre>
+<p>Evidence: main.js 全文 + styles.css 动画声明 Confidence: High</p>
+<hr>
+<h2 id="part-31-motion-system">Part 31 — Motion System</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>时长</th><th>Easing</th><th>用途</th></tr></thead><tbody><tr><td>motion-fast</td><td>0.52s</td><td>cubic-bezier(.2,.8,.2,1)</td><td>拆解标签浮现</td></tr><tr><td>motion-normal</td><td>680ms</td><td>cubic-bezier(.2,.8,.2,1)</td><td>滚动显现</td></tr><tr><td>motion-slow</td><td>1.35s / 0.72s</td><td>ease-out / bezier</td><td>扫描/气泡浮现</td></tr><tr><td>motion-loop</td><td>5.6~6.2s</td><td>ease-in-out</td><td>漂浮</td></tr><tr><td>motion-cycle</td><td>16s</td><td>ease-in-out</td><td>气泡轮播</td></tr></tbody></table></div>
+<p>分类：</p>
+<ul><li><strong>Micro Interaction</strong>：无（按钮无微交互）</li><li><strong>Component Transition</strong>：标签浮现 0.52s、气泡 0.72s</li><li><strong>Overlay Transition</strong>：无</li><li><strong>Page/Scroll Animation</strong>：滚动显现 680ms（up 24px / left-right 28px / scale .98）</li><li><strong>Scroll Loop</strong>：漂浮、轮播、扫描</li></ul>
+<p>距离/位移参考：显现位移 24/28px；漂浮 10px；扫描从 -42% 到 116%。所有动画在 <code class="ic">prefers-reduced-motion: reduce</code> 下关闭并保持内容可见（Observed，处理完善）。</p>
+<p>Confidence: High</p>
+<hr>
+<h2 id="part-32-information-hierarchy">Part 32 — Information Hierarchy</h2>
+<div class="twrap"><table><thead><tr><th>Level</th><th>手段</th><th>示例</th></tr></thead><tbody><tr><td>L1</td><td>68px 字号 + 渐变文字 + 位置（首屏）</td><td>Hero H1</td></tr><tr><td>L2</td><td>60px 字号</td><td>Section H2</td></tr><tr><td>L3</td><td>24px + 500 字重 + 卡片容器</td><td>卡片标题</td></tr><tr><td>L4</td><td>18px + #404040 次级色</td><td>卡片正文</td></tr></tbody></table></div>
+<p>层级工具：字号阶梯（68→60→24→18）、字重（700/600/500/400）、颜色（#0a0a0a vs #404040）、容器（卡片/面板）、留白（32px 标题间距）。<strong>不使用阴影深度区分层级</strong>（同层级卡片投影一致）。</p>
+<hr>
+<h2 id="part-33-content-design">Part 33 — Content Design</h2>
+<div class="twrap"><table><thead><tr><th>元素</th><th>观察</th><th>语气</th></tr></thead><tbody><tr><td>Button Label</td><td>动词开头：下载安装包 / 去 Chrome 商店安装 / 进入工作台</td><td>Command（命令式）</td></tr><tr><td>Headline</td><td>&quot;看到好图，一键拆出提示词&quot;、&quot;偷师学艺，不是照搬&quot;</td><td>Conversational（口语化）</td></tr><tr><td>Body</td><td>功能解释，30~60 字</td><td>Direct（直接）</td></tr><tr><td>FAQ</td><td>用户视角提问 + 简短回答</td><td>Friendly</td></tr><tr><td>CTA</td><td>&quot;现在安装偷师，把网页好图变成你的提示词资产&quot;</td><td>Benefit-led</td></tr><tr><td>Eyebrow</td><td>&quot;✦ AIGC 灵感提取专家&quot;</td><td>Brand-led</td></tr></tbody></table></div>
+<p><strong>Content Guideline</strong>：动词开头按钮；标题 ≤12 字口语化；正文 ≤60 字；FAQ 一问一答 ≤2 句；全站无营销夸张词（&quot;最/第一&quot;未出现）。</p>
+<hr>
+<h2 id="part-34-pattern-library">Part 34 — Pattern Library</h2>
+<div class="twrap"><table><thead><tr><th>Pattern</th><th>组合</th><th>页面实例</th></tr></thead><tbody><tr><td>Hero 转化 Pattern</td><td>Eyebrow + H1(渐变字) + 副文案 + CTA×3 + 视觉拼贴 + 悬浮标签/气泡</td><td>Hero</td></tr><tr><td>拆解演示 Pattern</td><td>图片 + 分析标签(浮现) + 深色气泡</td><td>Teardown</td></tr><tr><td>能力卡片 Pattern</td><td>Section Heading(居中 860px) + 3 列图标卡</td><td>Features</td></tr><tr><td>安装 Pattern</td><td>双安装卡 + 手动步骤列表 + 4 步使用流程</td><td>Install</td></tr><tr><td>场景矩阵 Pattern</td><td>标题 + 4 列图卡</td><td>Scenarios</td></tr><tr><td>FAQ Pattern</td><td>2 列描边问答卡</td><td>FAQ</td></tr><tr><td>CTA 收尾 Pattern</td><td>渐变大圆角卡 + 居中按钮</td><td>CTA</td></tr></tbody></table></div>
+<hr>
+<h2 id="part-35-page-template">Part 35 — Page Template</h2>
+<p><strong>Landing（唯一模板）</strong></p>
+<pre class="code"><code>Page Structure: Header(sticky) → Hero → [Alt 区块 ×4] → Install → Scenarios → FAQ → CTA → Footer
+Grid: 双列(hero/intro) / 3 列(features) / 2 列(install/faq) / 4 列(scenarios)
+Spacing: Section 80px；卡 padding 32px；卡 gap 24px
+Content Width: 1200px 容器；hero 全宽渐变
+Primary Action: 下载安装包（header + hero + CTA 三处）
+Responsive: 无（Critical）</code></pre>
+<hr>
+<h2 id="part-36-design-principles-从真实页面反推">Part 36 — Design Principles（从真实页面反推）</h2>
+<p><strong>01 单一转化动作贯穿全页</strong>：主 CTA「下载安装包」在 header/hero/CTA 三处重复，变体按钮（商店安装/进入工作台）不抢主位。 Evidence: PAGE-001 header/hero/cta；Confidence: High</p>
+<p><strong>02 品牌色只以渐变出现</strong>：紫罗兰渐变用于按钮/CTA 卡/标题文字/圆点，实色品牌仅 #171717。 Evidence: styles.css <code class="ic">:root</code>；Confidence: High</p>
+<p><strong>03 层级靠&quot;毛玻璃 + 大圆角 + 大模糊投影&quot;建立，而非描边</strong>：卡片无边框靠投影悬浮；玻璃标签无实底。 Evidence: <code class="ic">.card</code> / <code class="ic">.glass-tag</code>；Confidence: High</p>
+<p><strong>04 内容密度高但留白大</strong>：卡片内 32px padding 紧凑，区块间 80px 大留白。 Evidence: <code class="ic">.section{padding:80px 0}</code>；Confidence: High</p>
+<p><strong>05 标题字号刻意放大形成对比</strong>：68/60/24 三级，正文 18。 Evidence: Part 07；Confidence: High</p>
+<p><strong>06 装饰动效全部让位于内容</strong>：漂浮/轮播/扫描组件均为 <code class="ic">pointer-events:none</code> 或装饰层，且完整支持 reduced-motion。 Evidence: CSS + main.js；Confidence: High</p>
+<p><strong>07 视觉示例用&quot;拼贴&quot;而非单图</strong>：hero 4 图错落、场景 4 图并列，展示 AI 能力多样性。 Evidence: <code class="ic">.hero-mosaic</code>；Confidence: High</p>
+<p><strong>08 圆形胶囊是唯一按钮/标签语言</strong>：全部交互元素 radius 9999px。 Evidence: Part 09；Confidence: High</p>
+<p><strong>09 一致性优先于组件多样性</strong>：3 个按钮、2 个气泡均为同构变体。 Evidence: Part 26；Confidence: High</p>
+<p><strong>10 无障碍意识已内置</strong>：lang/alt(31 图 0 缺失)/aria-label/对比度/reduced-motion 齐备（焦点态除外）。 Evidence: HTML 审计 + 对比度实测；Confidence: High</p>
+<hr>
+<h2 id="part-37-design-system-architecture-治理后目标架构">Part 37 — Design System Architecture（治理后目标架构）</h2>
+<pre class="code"><code>Design System — 偷师
+
+Foundation
+├ Color（Primitive 9 + Semantic 15 + Component 12）
+├ Typography（10 级）
+├ Spacing（4pt 基，space-1~12 + space-section）
+├ Radius（xs/sm/md/xl/full + 特例）
+├ Border（default/muted/strong + divider）
+├ Elevation（e-0 ~ e-4）
+├ Icon（14/20/40/48/64）
+├ Motion（fast/normal/slow/loop/cycle + easing）
+└ Grid（1200 容器，12 列推荐，gutter 24）
+
+Components
+├ Navigation（Header / NavLink / FooterNav）
+├ Action（Button ×3V ×2S）
+├ Data Display（Card ×2V / GlassTag / Eyebrow / Steps / IconBox）
+├ Feedback（PromptBubble ×2T / 无表单反馈）
+├ Content（CTA Card / FAQ Card / Install Card）
+└ Media（Mosaic Tile / Scenario Image / Visual）
+
+Patterns
+├ Hero Conversion
+├ Teardown Demo
+├ Feature Cards
+├ Install Flow
+├ Scenario Matrix
+└ FAQ / CTA
+
+Templates
+└ Landing（唯一）
+
+Product Components（One-off）
+├ Hero Mosaic
+├ Teardown Scan
+└ Prompt Cycle</code></pre></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/X-037.html">‹ vidIQ</a>
+    <a class="pn-a pn-r" href="sites/X-039.html">妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0 ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"X-038","title":"偷师 · AI 提示词反推工具","palette":["#645afe","#7c3bed","#635bff","#7c3aed","#7971ff"],"fonts":["Inter","Noto Sans","Arial","PingFang"],"radii":["22px","24px","16px","8px","14px","32px","40px","20px"],"spaces":["16px","32px","40px","12px","20px","24px","8px","48px","80px","4px"],"dark":false,"canvas":"#ffffff","ink":"#171717"};
+window.DSA_MD="# 偷师 · AI 提示词反推工具 — 网站设计系统逆向提取报告\n\n> 依据《网站设计系统逆向提取总控指令 V2.0》执行 · 四阶段交付（采样 → 聚类 → 治理 → Figma/Code/Playground）\n>\n> 目标网站：`https://prompts.pixpix.com/ts/?ref=www.faxianai.com`\n> 采样日期：2026-10-02 · 采样设备：Desktop (1280×960) / Mobile (390×844, headless Chrome)\n> 证据来源：页面 DOM + `styles.css`(21,061 B) + `main.js`(1,535 B) + SVG 图标资源 + 桌面/移动实拍截图\n> 说明：全站为**单页营销落地页**（无框架、纯静态 HTML+CSS+JS），以下所有结论基于该页面与资源文件。\n\n---\n\n## 0. 项目信息\n\n| Field | Value |\n|---|---|\n| 网站名称 | 偷师（Toushi）· AI 提示词反推工具（PixPix 旗下） |\n| 网站 URL | https://prompts.pixpix.com/ts/?ref=www.faxianai.com |\n| 页面标题 | AI提示词反推工具 - 偷师 ｜图片转提示词浏览器插件下载 |\n| 研究范围 | 全页（单页落地页，含全部 10 个区块） |\n| 页面语言 | `lang=\"zh-CN\"`（Observed） |\n| 技术栈 | 静态 HTML + 单 CSS + 单 JS；无框架、无构建工具、无外部字体/CDN |\n| 主要目标 | 设计系统提取 / 网站复刻 / Figma 建库 / 前端开发 |\n\n### 证据分类法（贯穿全文）\n\n| 标记 | 含义 | 本文来源 |\n|---|---|---|\n| Observed | 页面/DOM/CSS 中直接读到 | CSS 变量与声明、HTML 属性、截图 |\n| Inferred | 由多处重复规律推导 | 数值聚类、间距节奏推断 |\n| Recommended | 治理后建议采用的规范 | 本文 Part 05 起 |\n| Unknown | 证据不足 | 明确标注，不补造数值 |\n\n每条规范标记置信度：`Confidence: High / Medium / Low`。\n\n---\n\n# 阶段 1 — 采样 + Raw Data\n\n## Part 00 — 页面采样 Page Sampling\n\n### PAGE 清单\n\n| Field | PAGE-001 | PAGE-002 |\n|---|---|---|\n| Page Name | 偷师落地页（Desktop 全页） | 偷师落地页（Mobile 视口） |\n| URL | https://prompts.pixpix.com/ts/?ref=www.faxianai.com | 同左 |\n| Route | `/ts/` | `/ts/` |\n| Page Type | 营销落地页 Landing（单页长滚动） | 同左（无移动适配） |\n| Product Area | 浏览器插件下载/转化 | 同左 |\n| Device | Desktop Chrome (GUI) | Mobile Chrome headless |\n| Viewport | 1280×960 | 390×844 |\n| Theme | Light（唯一主题） | Light |\n| Screenshot ID | SC-01 ~ SC-11（滚动分段截图） | SC-M-01 |\n| Sample Date | 2026-10-02 | 2026-10-02 |\n| Notes | 10 个区块全部取证 | 证实无响应式断点，内容溢出被裁切 |\n\n### 页面区块清单（自上而下，Observed）\n\n| # | 区块 | class | 组件密度 |\n|---|---|---|---|\n| 1 | Sticky Header | `.site-header` | 品牌 + 导航(3) + 按钮×2 |\n| 2 | Hero | `.hero` | 眉标 + H1 + 副文案 + CTA×3 + 拼贴图×4 + 玻璃标签×3 + 提示词气泡×4 |\n| 3 | 名字由来（拆解演示） | `.section-muted` `.intro-panel` | 拆解卡 + 分析标签×4 + 提示词气泡 |\n| 4 | 能力（3 卡片） | `.feature-stack` | 标题区 + 卡片×3 + 插画 |\n| 5 | 侧边栏历史资产 | `.feature-panel.intro-panel` | 眉标 + 标题 + 正文 + 插画 |\n| 6 | 两种安装方式 | `.install-section` | 卡片×2 + 手动安装卡 + 步骤卡(4) |\n| 7 | 创作场景 | `.scenarios-section` | 场景卡×4（图+标题+描述） |\n| 8 | 常见问题 FAQ | `.faq-section` | FAQ 卡×4 |\n| 9 | CTA | `.cta-wrap` `.cta-card` | 渐变卡 + 按钮×2 |\n| 10 | Footer | `.site-footer` | 版权 + 导航×4 |\n\n### 页面骨架（Observed）\n\n```text\nheader.site-header (sticky, 68px)\n  ├ brand (logo 48px + \"偷师\")\n  ├ nav.nav-links → #features #install #faq\n  └ header-actions → btn-dark.btn-sm ×1 + btn-gradient.btn-sm ×1\nmain\n  ├ section.hero (722px, hero-gradient) → hero-grid\n  ├ section.section.section-muted → intro-panel (teardown)\n  ├ section.section → feature-stack (3 cards)\n  ├ section.section.section-muted → feature-panel (mint)\n  ├ section.section.install-section → install-card×2 + manual-card + steps-card\n  ├ section.section.scenarios-section → 4× scenario-card\n  ├ section.section.faq-section → 4× faq-card\n  └ section.section.section-muted.cta-wrap → cta-card\nfooter.site-footer (80px)\n```\n\n---\n\n## Part 01 — Design Language DNA\n\n| 维度 | 结论 | 视觉证据 |\n|---|---|---|\n| Professional / Casual | **Casual-tools（轻松工具感）** | 大量 3D 潮玩插画、贴纸风视觉示例；hero 用拼贴而非企业摄影 |\n| Rational / Emotional | **Emotional-led（情感先导）** | 文案用\"偷师学艺\"\"看到好图，一键拆出提示词\"口语化表达；插图带笑脸、纸飞机、泡泡 |\n| Premium / Accessible | **Accessible（平易近人）** | 大字号（68px H1）、高对比正文、圆角胶囊形组件；无奢华纹理 |\n| Product-led / Brand-led | **Product-led（产品演示驱动）** | 页面核心是产品截图/反推演示/安装路径，非品牌叙事 |\n| Dense / Spacious | **Spacious（疏朗）** | Section 上下留白 80px，卡片内 padding 32px |\n| Serious / Playful | **Playful（俏皮）** | 毛玻璃标签、漂浮动画、扫描光效、Y2K 潮流示例图 |\n| Technical / Human | **Human（人情味）** | \"✦\"符号、口语化问题、FAQ 用第一人称答疑 |\n| Quiet / Expressive | **Expressive（表现力强）** | 品牌紫罗兰渐变贯穿，hero 渐变为薄荷→奶油色 |\n\n```text\nDesign Language =\n  产品演示驱动的轻松工具感（Product-led Casual Tooling）\n+ 俏皮但有秩序（Playful but Structured：渐变/胶囊/毛玻璃高度统一）\n+ 大字号高对比的可读性优先（Accessibility-first Typography）\n```\n\nEvidence: PAGE-001（hero、teardown、scenario 区块）\nConfidence: High（全页 10 个区块一致）\n\n---\n\n## Part 02 — Visual Language 与 Visual Signature\n\n### Visual Signature（去掉 Logo 仍可辨认的特征）\n\n1. **品牌紫罗兰渐变** `linear-gradient(90deg, #645afe 0%, #7c3bed 100%)`：仅用于 CTA 卡、渐变按钮、hero 标题渐变文字、dot 图标，从不做整页铺底；\n2. **薄荷→奶油 Hero 渐变** `linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)`：识别度极高；\n3. **毛玻璃玻璃标签**（`backdrop-filter: blur(18px) saturate(150%)` + 白色半透明多层渐变 + 内描边），带漂浮动画；\n4. **全胶囊圆角体系**：按钮/标签/步骤圆点全部 `border-radius: 9999px`；\n5. **大标题阶梯**：68px H1 → 60px H2 → 24px 卡片标题；\n6. **无边框卡片靠大模糊投影** `0 24px 20px rgba(0,0,0,.1)` 悬浮于浅灰容器之上。\n\n### 视觉语言分项\n\n| 分项 | 观察结论（Observed） |\n|---|---|\n| 色彩 | 近黑白中性色 + 紫罗兰品牌渐变 + 薄荷/奶油 hero 渐变；无彩色辅助色 |\n| Typography | 中文 Noto Sans SC 系；英文装饰用 BBH Bartle 压缩大写（气泡标题） |\n| 图形 | 3D 潮流渲染示例图为主（AI 生成风格），无矢量插画体系 |\n| Icon | 自绘线性 SVG（20/40/64 viewBox），单色跟随上下文 |\n| Photography | 无真实摄影，全部为 AI 生成示例图 |\n| Gradient | 2 个主渐变（品牌/hero）+ 玻璃片内部高光渐变 |\n| Border | 1px `#e5e5e5` 分隔线；玻璃组件用白色半透明描边 |\n| Shadow | 大模糊低透明度投影；玻璃组件叠加内阴影高光 |\n| Radius | 胶囊(9999px) + 24px 卡 + 60px 面板 |\n| Surface | 白 `#fff` / 浅灰 `#fafafa` / 更浅灰 `#f5f5f5` |\n| Blur | 头部 25px、玻璃标签 18px、气泡 22px |\n| Texture | 无纹理；玻璃高光靠径向/线性渐变模拟 |\n| Motion | 漂浮(5.6~6.2s)、扫描(1.35s)、滚动显现(680ms)；尊重 reduced-motion |\n\nEvidence: PAGE-001 全页\nConfidence: High\n\n---\n\n## Part 02A — 背景提取专项 Background Extraction\n\n目标区域：Hero 背景 + 玻璃组件背景（全站最主要的背景效果）。\n\n### 1. 背景结构拆解\n\n| 层级 | 元素 | 职责 |\n|---|---|---|\n| L0 | `body` 白底 `#ffffff` | 全站基底 |\n| L1 | `.hero` `--hero-gradient` | 首屏品牌氛围层（薄荷→奶油） |\n| L2 | `.hero-mosaic` 4 张 tile 拼贴 | 内容/示例层（绝对定位，非背景） |\n| L3 | `.glass-tag` ×3 / `.hero-prompt-bubble` ×4 | 悬浮信息层（毛玻璃，随内容浮动） |\n| L4 | `.site-header` 半透明毛玻璃 | 固定导航层 |\n\n背景随交互变化：玻璃标签与气泡有 `heroTagFloat`（漂浮）与 `heroPromptCycle`（16s 轮播气泡显隐）动画；两者均为 `pointer-events: none`（气泡）或仅装饰。\n\n### 2. 实测参数表（已测量 / Observed，来源：styles.css 声明值）\n\n| 参数 / 规则 | 原始值 | 来源/测量方式 | 视口/状态 | 证据分类 | 置信度 | 复用建议 |\n|---|---|---|---|---|---|---|\n| Hero 渐变 | `linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)` | CSS `.hero` | 全宽 | 已测量 | High | `--hero-gradient` |\n| 品牌渐变 | `linear-gradient(90deg, #645afe 0%, #7c3bed 100%)` | CSS `:root` | 全局 | 已测量 | High | `--brand-gradient` |\n| 玻璃标签底色 | `linear-gradient(135deg, rgba(255,255,255,.54) 0%, rgba(255,255,255,.3) 46%, rgba(255,255,255,.46) 100%), rgba(255,255,255,.48)` | CSS `.glass-tag` | 任意 | 已测量 | High | 多层白渐变叠加半透明白 |\n| 玻璃标签模糊 | `blur(18px) saturate(150%) contrast(104%)` | CSS `.glass-tag` | 任意 | 已测量 | High | 建议统一 `--glass-blur: 18px` |\n| 玻璃标签描边 | `1px solid rgba(255,255,255,.34)` | CSS `.glass-tag` | 任意 | 已测量 | High | `--glass-border` |\n| 玻璃标签内高光 | `inset 0 1px 0 rgba(255,255,255,.52)` + `inset 0 -8px 18px rgba(0,0,0,.07)` + `--shadow-tag` | CSS | 任意 | 已测量 | Medium | 内上高光+内下暗部+外投影 |\n| 玻璃标签高光光斑 | `::before` 径向渐变 `circle at 18% 22%` + 线性 110° 白渐变，opacity .7 | CSS | 任意 | 已测量 | Medium | 左上角光斑 |\n| 玻璃标签右下辉光 | `::after` 70×44 径向白渐变 `blur(6px)` | CSS | 任意 | 已测量 | Low | 装饰性 |\n| 气泡底色 | `linear-gradient(135deg, rgba(255,255,255,.72), rgba(255,255,255,.5) 42%, rgba(255,255,255,.62)), rgba(255,255,255,.68)` | CSS `.hero-prompt-bubble` | 任意 | 已测量 | High | 比标签更实的白色 |\n| 气泡模糊 | `blur(22px) saturate(150%) contrast(104%)` | CSS | 任意 | 已测量 | High | 气泡比标签更糊 |\n| 气泡投影 | `inset 0 1px 0 rgba(255,255,255,.58), inset 0 -16px 30px rgba(0,0,0,.08), 0 18px 38px rgba(0,0,0,.14)` | CSS | 任意 | 已测量 | Medium | 内外双层 |\n| 深色气泡（teardown） | 底色 `rgba(0,0,0,.1)` 系 + `blur(22px) saturate(145%) contrast(106%)`，白字 | CSS `.prompt-bubble` | 任意 | 已测量 | High | 深色玻璃变体 |\n| 头部毛玻璃 | `background: rgba(255,255,255,.86)` + `backdrop-filter: blur(25px)` | CSS `.site-header` | 任意 | 已测量 | High | `--header-blur: 25px` |\n| 标签漂浮动画 | `heroTagFloat 5.6s/5.9s/6.2s ease-in-out infinite`，位移 `translateY(-10px)` | CSS | 桌面 | 已测量 | High | 三标签错相 |\n| 气泡轮播 | `heroPromptCycle 16s`，4 气泡 delay 0/4/8/12s；淡入 12%~23% | CSS | 桌面 | 已测量 | High | 16s 周期 |\n| 无障碍降级 | `prefers-reduced-motion: reduce` → 全部动画关闭，气泡常显 | CSS | 全局 | 已测量 | High | 必须保留 |\n\n### 3. 可复用最小实现（Recommended，非原站现状）\n\n```css\n:root {\n  --hero-gradient: linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%);\n  --glass-bg: linear-gradient(135deg, rgba(255,255,255,.54) 0%, rgba(255,255,255,.3) 46%, rgba(255,255,255,.46) 100%), rgba(255,255,255,.48);\n  --glass-border: 1px solid rgba(255,255,255,.34);\n  --glass-blur: blur(18px) saturate(150%) contrast(104%);\n  --glass-inner-hi: inset 0 1px 0 rgba(255,255,255,.52);\n  --glass-float: 0 14px 36px rgba(0,0,0,.1);\n}\n.glass {\n  position: relative;\n  isolation: isolate;\n  border: var(--glass-border);\n  border-radius: 9999px;\n  background: var(--glass-bg);\n  backdrop-filter: var(--glass-blur);\n  -webkit-backdrop-filter: var(--glass-blur);\n  box-shadow: var(--glass-inner-hi), inset 0 -8px 18px rgba(0,0,0,.07), var(--glass-float);\n}\n/* 装饰层不进入键盘焦点/读屏：父级 aria-hidden=\"true\" 或标签 pointer-events:none */\n```\n\nReact 接入建议：`<GlassTag icon={<Dot/>} float={{duration:'5.6s', delay:'0s'}}>中英双语</GlassTag>`，浮层组件 `pointer-events: none`，动态效果包在 `useReducedMotion()` 守卫内。\n\n### 4. 已验证 / 未验证\n\n- 已验证：渐变方向与色值（CSS 实测）；毛玻璃参数（CSS 实测）；标签/气泡动画（桌面截图可见漂浮与气泡）；reduced-motion 降级（CSS 声明）。\n- 未验证：Safari 下 `backdrop-filter` 表现（依赖 `-webkit-` 前缀已提供）；低端设备上 22px blur 的性能。\n\n---\n\n## Part 03 — Raw Style Database（原始值数据库，只记录不治理）\n\n> 以下全部为 Observed（styles.css 直接读取），禁止在本阶段合并相近数值。治理见阶段 2。\n\n### 03.1 Color（HEX / RGBA / Gradient）\n\n| Value | Count | Source | Category |\n|---|---:|---|---|\n| `#ffffff` | 3 | `:root --surface-background`、卡片底色、白字 | 表面/文字 |\n| `#fafafa` | 4 | `--surface-container`、btn-dark 文字色、CTA 文字 | 表面/文字 |\n| `#f5f5f5` | 4 | `--surface-accent`、`--brand-secondary`、`--border-muted`、CTA 副文字 | 表面/描边/文字 |\n| `#0a0a0a` | 1 | `--text-foreground` | 文字 |\n| `#404040` | 1 | `--text-alt` | 文字次要 |\n| `#333333` | 1 | `.nav-links a` | 文字（游离值） |\n| `#171717` | 1 | `--brand-primary`（按钮/图标盒底色） | 品牌实色 |\n| `#e5e5e5` | 1 | `--border-default` | 描边 |\n| `#a3a3a3` | 2 | `.eyebrow` 边框、`.steps-card span` 边框 | 描边（游离值） |\n| `#645afe` | 1 | `--brand-gradient` 起点 | 品牌色 |\n| `#7c3bed` | 1 | `--brand-gradient` 终点 | 品牌色 |\n| `#ecfffd` | 1 | `--hero-gradient` 起点 | 背景 |\n| `#fff4eb` | 1 | `--hero-gradient` 终点 | 背景 |\n\n| RGBA | Count | 用途 |\n|---|---:|---|\n| `rgba(255,255,255,0)` | 10 | 渐变透明端点 |\n| `rgba(0,0,0,.1)` | 4 | 阴影、按钮投影 |\n| `rgba(255,255,255,.34)` | 3 | 玻璃描边 |\n| `rgba(255,255,255,.46)` | 3 | 玻璃高光渐变 |\n| `rgba(255,255,255,.72)` | 3 | 气泡高光 |\n| `rgba(255,255,255,.86)` | 1 | 头部底色 |\n| `rgba(100,90,254,.2)` | 1 | CTA 彩色投影 |\n| `rgba(100,90,254,.14)` | 1 | 扫描水洗 |\n| `rgba(121,113,255,.18)` | 1 | 扫描光束 |\n| `rgba(0,0,0,.07/.08/.14/.18/.22/.26/.28/.36)` | 各1 | 内阴影/文字阴影 |\n\n| Gradient | 定义 |\n|---|---|\n| `--brand-gradient` | `linear-gradient(90deg, #645afe 0%, #7c3bed 100%)` |\n| `--hero-gradient` | `linear-gradient(90deg, #ecfffd 0%, #fff4eb 100%)` |\n| dot.svg（漂移） | `#635BFF → #7C3AED`（与 CSS 品牌渐变端点不完全一致，见 Design Debt） |\n\n### 03.2 Typography（原始）\n\n| Font-Size | Count | 用途 |\n|---|---:|---|\n| 68px | 1 | hero H1 |\n| 60px | 2 | Section H2、CTA H2 |\n| 24px | 9 | 品牌名、卡片 H3、步骤 H3/数字、hero 副文案、copy-block P、section-heading P |\n| 20px | 2 | btn-lg 文字、FAQ 回答 |\n| 18px | 7 | 眉标、玻璃标签、卡片 P、manual-title P、steps P |\n| 16px | 3 | 导航、btn-sm、拆解标签 |\n| 14px | 4 | manual-list、footer、hero 气泡正文 |\n| 12px | 1 | teardown 深色气泡正文 |\n\n| Line-Height | Count | 用途 |\n|---|---:|---|\n| 90px | 1 | H1 |\n| 72px | 2 | H2 |\n| 32px | 9 | 24px 文字伴生 |\n| 28px | 7 | 18px/20px 文字伴生 |\n| 24px | 3 | 16px 文字伴生 |\n| 22px | 2 | 气泡装饰标题 |\n| 20px | 3 | 14px 文字伴生 |\n| 16px | 1 | 12px 气泡正文 |\n\n| Font-Weight | Count |\n|---|---:|\n| 500 | 11 |\n| 400 | 4 |\n| 600 | 2 |\n| 700 | 1 |\n\n| Font-Family | 定义 |\n|---|---|\n| `--font-sans` | `\"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", Arial, sans-serif` |\n| 气泡装饰标题 | `\"BBH Bartle\", \"Arial Black\", \"Helvetica Neue Condensed Black\", Impact, sans-serif`（uppercase, `letter-spacing:1.4px`, `scaleX(1.18~1.28)`） |\n\n### 03.3 Space（Padding / Margin / Gap 原始）\n\n| Padding | Count | 位置 |\n|---|---:|---|\n| 32px | 6 | 卡片内边距（card/install/manual/steps/faq/scenario） |\n| 40px | 2 | intro-panel / cta-card |\n| `80px 0` | 2 | section 上下 |\n| `8px 20px 8px 12px` | 1 | 玻璃标签 |\n| `10px 16px` | 1 | 眉标 |\n| `12px 16px` | 2 | 导航项 / manual-list 行 |\n| `12px 20px` | 1 | hero 气泡 |\n| `16px 32px 16px 24px` | 1 | teardown 深色气泡 |\n| `0 20px` / `0 24px` | 各1 | btn-sm / btn-lg 水平内边距 |\n\n| Margin | Count |\n|---|---:|\n| 32px | 7 |\n| 16px | 4 |\n| 8px | 2 |\n| 4px / 12px / 0 auto / auto | 各1 |\n\n| Gap | Count |\n|---|---:|\n| 16px | 4 |\n| 8px | 4 |\n| 12px | 3 |\n| 24px | 2 |\n| 40px | 2 |\n| 32px / 48px | 各1 |\n\n### 03.4 Geometry（Width / Height / Radius 原始）\n\n| Width | Count | 用途 |\n|---|---:|---|\n| `var(--container)`=1200px | 1 | 页面内容容器 |\n| 100% | 4 | 卡片网格 |\n| 560px | 2 | hero-copy / hero-actions |\n| 640px | 1 | hero-mosaic |\n| 312px | 4 | 拼贴 tile |\n| 384px | 3 | cards-3 列宽 |\n| 588px | 2 | cards-2 / faq 列宽 |\n| 282px | 4 | scenario 列宽 |\n| 562px | 2 | manual-list 列宽 |\n| 448px | 3 | teardown / mint 图 |\n| 632px | 1 | copy-block |\n| 860px | 1 | section-heading |\n| 1120px | 1 | CTA P |\n| 308/416px | 各1 | 气泡宽 |\n| 218px | 1 | scenario 图 |\n| 64/48/40/32/20/14px | 各1~4 | icon-box/logo/按钮图标/步骤圆点/标签图标 |\n\n| Height | Count | 用途 |\n|---|---:|---|\n| 32px | 11 | 小元素（footer 链接、manual 数字、图标） |\n| 68px | 2 | header |\n| 48px | 5 | 品牌/导航/btn-sm 高 |\n| 64px | 3 | btn-lg / icon-box / store-icon |\n| 80px | 3 | footer |\n| 722px | 2 | hero / hero-grid |\n| 562px | 1 | hero-mosaic |\n| 520px | 3 | teardown/mint 图 |\n| 600px | 1 | intro-panel |\n| 276px | 1 | cards-3 卡 |\n| 328px | 1 | install-card |\n| 272px / 256px | 各1 | manual / steps 卡 |\n| 402px | 1 | scenario 卡 |\n| 168px | 1 | faq 卡 |\n| 392px(min) | 1 | cta-card |\n| 56px | 2 | manual-list 行 / 步骤圆点 |\n| 44px / 40px(min) | 各1 | 玻璃标签 / 拆解标签 |\n| 160px / 122px | 各1 | 气泡 |\n| 14~394px | 多 | tile 及内部元素 |\n\n| Radius | Count | 用途 |\n|---|---:|---|\n| 9999px | 5 | 按钮/导航/玻璃标签/步骤圆点/徽标 |\n| 999px | 3 | 玻璃辉光装饰 |\n| 24px | 5 | 卡片/插画/手动/步骤/faq 卡 |\n| 60px | 2 | feature-panel / cta-card |\n| 22px | 2 | 气泡（`22px 22px 120px 60px` 深色气泡为异形） |\n| 20px | 1 | teardown-card |\n| 16px | 2 | store-icon / scenario 图 |\n| 14px | 1 | 品牌 logo |\n| 12px | 1 | icon-box |\n| 8px | 2 | manual-list 行 / footer 链接 |\n| `22px 22px 120px 60px` | 1 | 深色气泡（One-off） |\n\n### 03.5 Effects（Shadow / Blur）\n\n| Shadow | 定义 |\n|---|---|\n| `--shadow-card` | `0 24px 20px rgba(0,0,0,.1)` |\n| `--shadow-tag` | `0 14px 36px rgba(0,0,0,.1)` |\n| 按钮 | `0 1px 1px rgba(0,0,0,.1)` |\n| CTA 卡 | `0 24px 20px rgba(100,90,254,.2)` |\n| 玻璃标签 | inset 高光/暗部 + `--shadow-tag` |\n| 浅气泡 | inset 高光/暗部 + `0 18px 38px rgba(0,0,0,.14)` |\n| 深气泡 | 多层 inset（含 `inset 28px 0 46px rgba(255,255,255,.08)`）+ `0 18px 38px rgba(0,0,0,.22)` |\n\n| Blur | 位置 |\n|---|---|\n| 25px | 头部 `backdrop-filter` |\n| 22px | 气泡 `backdrop-filter` |\n| 18px | 玻璃标签 `backdrop-filter` |\n| 8px / 6px | 气泡/标签辉光 `filter` |\n\n### 03.6 Layout（Grid / Container）\n\n| 项 | 值 |\n|---|---|\n| 内容容器 | 1200px 居中（`width: var(--container); margin: 0 auto`） |\n| 栅格 | **无列栅格系统**；用固定列宽的 CSS Grid（`repeat(3,384px)`、`repeat(2,588px)`、`repeat(2,562px)`、`repeat(4,282px)`）与 Flexbox |\n| 卡片间距 gap | 24px（cards/faq）、12px（manual-list） |\n| Header | 68px sticky，内部 flex 两端对齐 |\n| Footer | 80px，flex 两端对齐 |\n| 断点 | **无**（仅 `prefers-reduced-motion`） |\n\n### 03.7 Motion（原始）\n\n| 动画 | 时长/曲线 | 说明 |\n|---|---|---|\n| `heroTagFloat` | 5.6s / 5.9s / 6.2s `ease-in-out infinite` | 玻璃标签 `translateY(-10px)` 漂浮 |\n| `heroPromptCycle` | 16s `ease-in-out infinite`（4 气泡 delay 0/4/8/12s） | 气泡淡入淡出轮播 |\n| `teardownScanBeam` | 1.35s `ease-out` | 扫描光束 `skewX(-12deg)` 横穿 |\n| `teardownScanWash` | 1.35s | 扫描水洗渐变 |\n| `teardownTagReveal` | 0.52s `cubic-bezier(.2,.8,.2,1)`（delay 1.35~2.46s） | 拆解标签依次浮现 |\n| `teardownPromptReveal` | 0.72s（delay 3.08s） | 深色气泡浮现 |\n| `[data-reveal]` | 680ms `cubic-bezier(.2,.8,.2,1)` | 滚动显现（up 24px / left,right 28px / scale .98） |\n| scenario 图 | 760ms | 显现后图片 `scale(.985→1)` |\n| 页面滚动 | `scroll-behavior: smooth` | 锚点平滑滚动 |\n\nEvidence: styles.css 全文（Observed，脚本统计）\nConfidence: High\n\n---\n\n# 阶段 2 — 组件与 Token 聚类\n\n## Part 04 — Frequency Analysis（频次分析）\n\n基于 Part 03 原始计数归类（Observed → Inferred 判定）：\n\n| 判定 | 数值/组件 | 依据 |\n|---|---|---|\n| **Common（高频基线）** | 字号 24/18px；行高 32/28px；字重 500；圆角 24px 与 9999px；间距 32/16/8px；高 48/64px；宽 312/448/588px | Count 最高且跨组件复用 |\n| **Occasional** | 字号 16/20px；圆角 16/60px；gap 12/40px；投影 card/tag | 中等频次 |\n| **Rare** | 字号 14/12/68/60px；圆角 8/12/14/20/22px；宽 282/562/632/860/1120px | 低频专项 |\n| **Outlier（异常值）** | `#333333`（导航）、`#a3a3a3`（描边）、气泡异形圆角 `22px 22px 120px 60px`、`scaleX(1.18/1.28)` 装饰字、`--reveal-delay` 1.72~2.46s | 游离于 token 体系之外 |\n\n---\n\n## Part 05 — Token Candidate Clustering（Token 候选聚类）\n\n> 每个 Token 记录：Raw Values → Frequency → Cluster Reason → Recommended Value → Confidence。\n\n### Color Tokens\n\n| Token 候选 | Raw Values | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| `color.neutral.0` | #ffffff ×3 | 主表面 | `#ffffff` | High |\n| `color.neutral.50` | #fafafa ×4 | 次表面/反色文字 | `#fafafa` | High |\n| `color.neutral.100` | #f5f5f5 ×4 | 强调表面/弱描边 | `#f5f5f5` | High |\n| `color.neutral.900` | #0a0a0a ×1 | 主文字 | `#0a0a0a` | High |\n| `color.neutral.600` | #404040 ×1 | 次文字 | `#404040` | High |\n| `color.neutral.800` | #333333 ×1 | 与 404040 语义重叠 | 合并入 `neutral.600` | Medium |\n| `color.brand.ink` | #171717 ×1 | 品牌实色（按钮/图标盒） | `#171717` | High |\n| `color.brand.start` | #645afe ×1 | 品牌渐变起点 | `#645afe` | High |\n| `color.brand.end` | #7c3bed ×1 | 品牌渐变终点 | `#7c3bed` | High |\n| `color.brand.start.alt` | #635BFF（dot.svg） | 与 #645afe 漂移 | 归一为 `#645afe` | Medium |\n| `color.brand.end.alt` | #7C3AED（dot.svg） | 与 #7c3bed 漂移 | 归一为 `#7c3bed` | Medium |\n| `color.border.default` | #e5e5e5 ×1 | 分隔线 | `#e5e5e5` | High |\n| `color.border.weak` | #f5f5f5 ×1 | FAQ 卡描边 | `#f5f5f5` | High |\n| `color.border.strong` | #a3a3a3 ×2 | 眉标/步骤圆点描边 | `#a3a3a3` | High |\n| `color.gradient.brand` | 90deg #645afe→#7c3bed | 唯一品牌渐变 | 保留 | High |\n| `color.gradient.hero` | 90deg #ecfffd→#fff4eb | 唯一 hero 渐变 | 保留 | High |\n\n### Typography Tokens（聚类：6 个 24px 用途、7 个 18px 用途为主干）\n\n| 层级候选 | Raw | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| display-1 | 68/90/700 | 唯一 H1 | 68/90/700 | High |\n| display-2 | 60/72/600 ×2 | Section/CTA H2 | 60/72/600 | High |\n| title-lg | 24/32/500 ×9 | 卡片/步骤标题+品牌 | 24/32/500 | High |\n| body-lg | 24/32/400 | hero 副文案/区块引言 | 24/32/400 | High |\n| body | 18/28/400（+7 处） | 卡片正文 | 18/28/400 | High |\n| label-lg | 20/28/500 ×2 | 大按钮文字 | 20/28/500 | High |\n| label | 16/24/500 ×3 | 导航/小按钮/标签 | 16/24/500 | High |\n| body-sm | 14/20/400 ×4 | 列表/页脚/气泡正文 | 14/20/400 | High |\n| caption | 12/16/400 ×1 | 深色气泡正文 | 12/16/400 | High |\n| display-accent | 18/22/400 uppercase ls 1.4px | 气泡装饰标题 | 18/22/400 | High |\n\n### Spacing Tokens（原始 4/8/12/16/20/24/32/40/48/80 → 4pt 体系）\n\n| Token | Raw | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| space-1 | 4px | 最小间距 | 4px | High |\n| space-2 | 8px ×4 gap / 图标-文字 | 8px | 8px | High |\n| space-3 | 12px ×3 gap / header-actions | 12px | 12px | High |\n| space-4 | 16px ×4 gap / 卡片标题距 | 16px | 16px | High |\n| space-5 | 20px（按钮水平 20/24 聚类） | 20px | 20px | Medium |\n| space-6 | 24px ×2 gap / 卡片网格距 | 24px | 24px | High |\n| space-8 | 32px ×7 margin / 卡片内边距 | 32px | 32px | High |\n| space-10 | 40px ×2 gap / 面板内边距 | 40px | 40px | High |\n| space-12 | 48px（hero-grid gap） | 48px | 48px | High |\n| space-section | 80px 上下 | Section 留白 | 80px | High |\n\n### Radius Tokens\n\n| Token | Raw | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| radius-xs | 8px ×2 | manual-list/footer 链接 | 8px | High |\n| radius-sm | 12/14/16px | icon-box/logo/图 | 16px | Medium（12/14 为 Outlier） |\n| radius-md | 20/22/24px | 卡/气泡 | 24px | High |\n| radius-xl | 60px ×2 | 面板/CTA | 60px | High |\n| radius-full | 9999px ×5 | 胶囊 | 9999px | High |\n| radius-odd | `22px 22px 120px 60px` | 深色气泡独有 | 保留为产品特例 | High |\n\n### Elevation Tokens\n\n| Token | Raw | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| elevation-card | `0 24px 20px rgba(0,0,0,.1)` | 卡片/面板 | 保留 | High |\n| elevation-float | `0 14px 36px rgba(0,0,0,.1)` | 玻璃标签 | 保留 | High |\n| elevation-cta | `0 24px 20px rgba(100,90,254,.2)` | CTA 卡品牌色投影 | 保留 | High |\n| elevation-btn | `0 1px 1px rgba(0,0,0,.1)` | 按钮 | 保留 | High |\n\n### Motion Tokens\n\n| Token | Raw | 聚类理由 | Recommended | Confidence |\n|---|---|---|---|---|\n| motion-fast | 0.52s | 标签浮现 | 0.52s | High |\n| motion-normal | 680ms | 滚动显现 | 680ms | High |\n| motion-slow | 0.72s / 1.35s | 气泡浮现/扫描 | 1.35s | High |\n| motion-loop | 5.6~6.2s / 16s | 漂浮/轮播 | 5.6s / 16s | High |\n| easing-standard | `cubic-bezier(.2,.8,.2,1)` | 全部显现动画 | 保留 | High |\n| easing-loop | `ease-in-out` | 循环动画 | 保留 | High |\n\n---\n\n## Part 06 — Color System（三层 Token 架构）\n\n### Primitive（已治理，Recommended）\n\n```text\nneutral-0    #ffffff\nneutral-50   #fafafa\nneutral-100  #f5f5f5\nneutral-600  #404040   （吸收 #333333）\nneutral-900  #0a0a0a\nbrand-ink    #171717\nbrand-500    #645afe\nbrand-600    #7c3bed\nbrand-grad   linear-gradient(90deg,#645afe,#7c3bed)\nhero-grad    linear-gradient(90deg,#ecfffd,#fff4eb)\nborder-300   #e5e5e5\nborder-200   #f5f5f5\nborder-500   #a3a3a3\n```\n\n### Semantic（Recommended）\n\n```text\ncolor.bg.page          → neutral-0\ncolor.bg.section-alt   → neutral-50\ncolor.bg.accent        → neutral-100\ncolor.surface.default  → neutral-0\ncolor.surface.elevated → neutral-0 + elevation-card\ncolor.text.primary     → neutral-900\ncolor.text.secondary   → neutral-600\ncolor.text.inverse     → neutral-50   (深底白字)\ncolor.text.on-grad     → neutral-50   (渐变按钮文字)\ncolor.border.default   → border-300\ncolor.border.muted     → border-200\ncolor.border.strong    → border-500\ncolor.action.primary   → brand-ink\ncolor.action.accent    → brand-grad\ncolor.action.ghost     → neutral-100\ncolor.overlay.glass    → rgba(255,255,255,.48) 系\ncolor.brand.ink        → brand-ink\ncolor.focus            → brand-500 (建议，见 QA)\n```\n\n### Component Token（示例，Recommended）\n\n```text\nbutton.primary.bg    → brand-ink\nbutton.primary.text  → neutral-50\nbutton.accent.bg     → brand-grad\nbutton.accent.text   → neutral-50\nbutton.ghost.bg      → neutral-100\nbutton.ghost.text    → neutral-900\ncard.bg              → neutral-0\ncard.shadow          → elevation-card\nheader.bg            → rgba(255,255,255,.86)\nglass.border         → rgba(255,255,255,.34)\nglass.blur           → blur(18px) saturate(150%) contrast(104%)\n```\n\nNote: 站内无 success/warning/error/info 语义色（Observed）——单页落地页无表单反馈场景；新页面如引入请新建，勿挪用品牌紫。\n\n---\n\n## Part 07 — Typography System\n\n| Token | Font | Size | Weight | Line-Height | Letter-Spacing | Usage |\n|---|---|---|---|---|---|---|\n| display-1 | Noto Sans SC 系 | 68px | 700 | 90px | 0 | Hero H1 |\n| display-2 | 同上 | 60px | 600 | 72px | 0 | Section/CTA H2 |\n| title-lg | 同上 | 24px | 500 | 32px | 0 | 卡/步骤/FAQ 标题、品牌名 |\n| body-lg | 同上 | 24px | 400 | 32px | 0 | hero 副文案、区块引言 |\n| body | 同上 | 18px | 400 | 28px | 0 | 卡片正文、描述 |\n| label-lg | 同上 | 20px | 500 | 28px | 0 | btn-lg |\n| label | 同上 | 16px | 500 | 24px | 0 | 导航、btn-sm、标签 |\n| body-sm | 同上 | 14px | 400 | 20px | 0 | 列表、页脚、气泡正文 |\n| caption | 同上 | 12px | 400 | 16px | 0 | 深色气泡正文 |\n| display-accent | BBH Bartle 系 | 18px | 400 | 22px | 1.4px (uppercase, scaleX 1.18) | 气泡装饰标题 \"PROMPT\" |\n\n分析：\n- **字号比例**：68→60→24→18 为 4 级主刻度；24 承担双角色（标题与引言文字），属设计简化而非错误；\n- **标题层级**：H1(68) → H2(60) → H3(24)，层级间距大，信息对比强烈；\n- **数字样式**：步骤数字用 24/32/500，与 title-lg 同刻度（Observed `.steps-card span`）；\n- **链接样式**：继承色、无下划线，hover 出现 `neutral-100` 背景（nav/footer）；\n- **编辑排版系统**：不存在（Observed，无富文本/文章页）。\n\nConfidence: High（CSS 实测）\n\n---\n\n## Part 08 — Spacing System\n\n- 观察值集合：{4, 8, 12, 16, 20, 24, 32, 40, 48, 80}（Observed）\n- 判定：**4pt 基础、8pt 主节奏、40px 以上为大留白**（Inferred，全部观察值为 4 的倍数）\n- 例外：12px（gap/header-actions）与 20px（按钮水平）为半级值，保留为 space-3/space-5。\n\n| 用途 | Token | 值 |\n|---|---|---|\n| 页面 Margin | 容器 | 1200px 居中，无左右 margin（Hero 全宽） |\n| Section Gap | space-section | 80px 上下（muted 区块切换底色） |\n| 卡片 Padding | space-8 | 32px 四面 |\n| 面板 Padding | space-10 | 40px |\n| 组件 Gap（卡网格） | space-6 | 24px |\n| 组件 Gap（按钮组） | space-4 | 16px |\n| 文本 Gap（标题→正文） | space-4 | 16px |\n| 文本 Gap（H1→副文） | space-8 | 32px |\n\nConfidence: High\n\n---\n\n## Part 09 — Radius / Border / Elevation\n\n### Radius Scale（Recommended）\n\n| Token | 值 | 用途 |\n|---|---|---|\n| radius-xs | 8px | 行内小容器、页脚链接 |\n| radius-sm | 16px | 图标盒、图片 |\n| radius-md | 24px | 卡片、插画 |\n| radius-xl | 60px | 大面板、CTA 卡 |\n| radius-full | 9999px | 按钮、导航、标签、步骤圆点 |\n\n### Border\n\n| 项 | 值 | 用途 |\n|---|---|---|\n| width | 1px（全部） | 无 2px 边框 |\n| border-default | #e5e5e5 | 分隔线、header/footer 边 |\n| border-muted | #f5f5f5 | FAQ 卡描边 |\n| border-strong | #a3a3a3 | 眉标、步骤圆点 |\n| divider | 1px #e5e5e5（steps-card 列间 `border-left`） | 步骤列分隔 |\n| focus-ring | **Not Observed**（无 `:focus-visible` 定义） | QA 缺口 |\n\n### Elevation（Recommended）\n\n| Token | 值 |\n|---|---|\n| elevation-0 | none（页面/浅灰底） |\n| elevation-1 | `0 1px 1px rgba(0,0,0,.1)`（按钮） |\n| elevation-2 | `0 14px 36px rgba(0,0,0,.1)`（玻璃标签） |\n| elevation-3 | `0 24px 20px rgba(0,0,0,.1)`（卡片） |\n| elevation-4 | `0 24px 20px rgba(100,90,254,.2)`（CTA 彩色投影） |\n\nConfidence: High（均来自 CSS 实测；focus-ring 为 Unknown）\n\n---\n\n## Part 10 — Grid & Layout System\n\n| 项 | Observed 值 | 治理建议（Recommended） |\n|---|---|---|\n| Canvas | 桌面 1280+；页面无最大高度约束 | 1280 设计稿 |\n| Content Max Width | 1200px | `--container: 1200px` |\n| Grid 列 | 无统一列数；局部：3×384 / 2×588 / 2×562 / 4×282 | 建议 12 列，列宽 75px、gutter 24px、容器 1200px（Inferred） |\n| Gutter | 24px（卡片）、12px（manual-list） | 统一 24px |\n| Page Margin | 容器居中自动 margin | 1200 内自适应 |\n| Header | 68px sticky | 固定 |\n| Footer | 80px | 固定 |\n| Section | 上下 80px padding | 统一 |\n| 区块内容对齐 | hero 双列 flex（560+640+48gap）；intro 双列（448+632+40gap）；其余居中（heading 860px） | 双列 40~48px gap |\n\nConfidence: High（布局直接可测）；12 列推导 Confidence: Medium\n\n---\n\n## Part 11 — Responsive System\n\n### 关键发现（Observed）\n\n**该站没有任何视口断点。** `styles.css` 中仅存在 3 处 `@media (prefers-reduced-motion: reduce)`，无 `min-width/max-width` 媒体查询；无移动导航、无单列规则、无字号缩放。\n\n### 移动端实测（SC-M-01，390×844 headless Chrome）\n\n- Hero 标题 68px 文字宽度超出 390px 视口（截图 OCR 显示 \"看到好图，\" 延伸至 x≈775、\"一键拆出提示\" 延伸至 x≈997，相对 390 视口）；\n- `html/body { overflow-x: hidden }` 将溢出**静默裁切**，页面不出现横向滚动条，但内容不可见；\n- 头部按钮（btn-sm 48px 高 + 20px 内边距）在 390px 下横向溢出；\n- 双列布局（hero-grid、intro-panel）在窄视口不换行，被裁切。\n\n### 建议响应式规则（Recommended，为复刻/扩展新增，非原站现状）\n\n| 断点 | 规则 |\n|---|---|\n| ≥1200px | 现状布局（双列 hero/intro、4 列场景、2 列 FAQ） |\n| 1024~1199px | 容器 padding 0 24px；cards-3 改 `repeat(auto-fit,minmax(280px,1fr))`；hero-grid 允许 wrap |\n| 768~1023px | hero 单列（copy 在上、mosaic 在下）；tile 宽度按 100% 重算；intro 纵向堆叠；steps-card 2×2 |\n| 480~767px | 卡片全部单列；按钮 full-width；header 折叠（汉堡或按钮收窄） |\n| <480px | 字号阶梯降级：68→44、60→40、24→20（保持 1.25~1.33 行高比） |\n\nConfidence: High（移动溢出为实测）；断点数值为 Recommended\n\n---\n\n## Part 12 — Icon System\n\n### 图标资源清单（Observed，全部为本地 SVG/PNG）\n\n| 文件 | viewBox | 尺寸语义 | 用途 |\n|---|---|---|---|\n| icon-download-dark/white.svg | 0 0 20 20 | 20 | 下载按钮图标（深浅两版） |\n| icon-store-dark/white.svg | 0 0 20 20 | 20 | Chrome 商店图标 |\n| icon-workbench-white.svg | 0 0 20 20 | 20 | 工作台按钮图标 |\n| icon-image.svg | 0 0 40 40 | 40 | 功能卡图标（icon-box 内 40px） |\n| icon-paintbrush.svg | 0 0 40 40 | 40 | 功能卡图标 |\n| icon-wrench.svg | 0 0 40 40 | 40 | 手动安装图标 |\n| icon-pixpix.svg | 0 0 64 64 | 64 | 品牌 |\n| dot.svg | 0 0 14 14 | 14 | 玻璃标签圆点（渐变 #635BFF→#7C3AED） |\n| logo-sm.png | — | 48×48, radius 14 | 品牌 Logo |\n\n### 图标规范（Inferred）\n\n| 项 | 值 |\n|---|---|\n| 风格 | 线性/描边填充混合，`fill=\"none\"` + path |\n| 尺寸阶梯 | 14（标签装饰）/ 20（按钮）/ 40（图标盒）/ 48（logo）/ 64（品牌） |\n| 颜色 | 单色跟随文字（`color: inherit`），深浅版本按底色切换 |\n| 容器 | 按钮内 20px；icon-box 64×64 圆角 12 内 40px；标签内 14px |\n| 分类 | Action（download/store/workbench）、Product（paintbrush/image/wrench）、Decorative（dot） |\n\nConfidence: High（文件实测）\n\n---\n\n## Part 13 — Image / Illustration / Media\n\n| 资源 | 规格（Observed） | 说明 |\n|---|---|---|\n| hero-tile-1~4.webp | 312×354 / 312×187 / 312×228 / 312×394，`object-fit: cover` | AI 生成 3D/潮流示例图，拼贴 |\n| teardown-image.webp | 448×520 cover，radius 20 | 拆解演示图 |\n| mint-image.webp | 448×520 cover，radius 24 | 侧边栏示意插画 |\n| scenario-*.webp ×4 | 218×218，radius 16 | 场景卡缩略图 |\n| chrome-store.png | 64×64 radius 16 | 商店图标 |\n| icon 系列 SVG | 见 Part 12 | — |\n\n**Image Language**：全部使用 AI 生成的高饱和潮流 3D/摄影示例图；方形缩略图统一 218×218；主视觉统一 448×520 竖版；hero 用\"无边框拼贴\"（tile 绝对定位 + 无 gap 错落）而非网格。无真人摄影、无矢量插画体系、无 3D 场景（除示例内容本身）。\n\nConfidence: High\n\n---\n\n## Part 14 — Component Inventory（组件清单）\n\n### 14.1 组件总表（Observed，按 Part 15 编码）\n\n| Component ID | Name | Category | Subcategory | Source | Frequency | Page Coverage |\n|---|---|---|---|---|---|---|\n| NAV-001 | Site Header | Navigation | Top Bar | PAGE-001 | 1 | 100% |\n| NAV-002 | Nav Link (pill) | Navigation | Link | PAGE-001 | 3 | 100% |\n| BTN-001 | Button / Dark / SM | Action | Button | PAGE-001 | 5 | 80% |\n| BTN-002 | Button / Gradient / LG | Action | Button | PAGE-001 | 2 | 40% |\n| BTN-003 | Button / Light / LG | Action | Button | PAGE-001 | 2 | 30% |\n| TAG-001 | Eyebrow | Content | Label | PAGE-001 | 3 | 30% |\n| TAG-002 | Glass Tag | Data Display | Tag | PAGE-001 | 7 | 30% |\n| BUB-001 | Hero Prompt Bubble | Feedback | Overlay | PAGE-001 | 4 | hero |\n| BUB-002 | Teardown Prompt Bubble | Feedback | Overlay | PAGE-001 | 1 | intro |\n| CARD-001 | Feature Card (icon) | Data Display | Card | PAGE-001 | 3 | 30% |\n| CARD-002 | Install Card | Data Display | Card | PAGE-001 | 2 | 10% |\n| CARD-003 | Manual Card | Data Display | Card | PAGE-001 | 1 | 10% |\n| CARD-004 | Steps Card | Data Display | Card | PAGE-001 | 1 | 10% |\n| CARD-005 | Scenario Card | Data Display | Card | PAGE-001 | 4 | 10% |\n| CARD-006 | FAQ Card | Data Display | Card | PAGE-001 | 4 | 10% |\n| CARD-007 | CTA Card | Content | Banner | PAGE-001 | 1 | 10% |\n| IMG-001 | Hero Mosaic Tile | Media | Image | PAGE-001 | 4 | hero |\n| IMG-002 | Teardown Image | Media | Image | PAGE-001 | 1 | intro |\n| IMG-003 | Mint Visual | Media | Image | PAGE-001 | 1 | section5 |\n| IMG-004 | Scenario Image | Media | Image | PAGE-001 | 4 | scenarios |\n| NAV-003 | Footer Nav Link | Navigation | Link | PAGE-001 | 4 | 100% |\n\n### 14.2 核心组件解剖（Part 16，示例）\n\n**Button（BTN-001~003）**\n\n```text\nButton\n└─ Container (a.btn, inline-flex, pill)\n   ├─ Leading Slot\n   │  └─ Icon (img 20×20, alt=\"\")\n   └─ Content\n      └─ Label (span, 16/20px, 500)\n```\n\n| Node | Type | Required | Repeatable | Size | Alignment |\n|---|---|---|---|---|---|\n| Container | Box | ✔ | — | h48(btn-sm)/h64(btn-lg) | center |\n| Leading Icon | Slot | ✘ | 否 | 20×20 | center |\n| Label | Text | ✔ | 否 | — | center |\n\n**Glass Tag（TAG-002）**\n\n```text\nGlassTag\n└─ Container (div.glass-tag, pill, absolute on hero)\n   ├─ Leading Slot └─ Icon (dot.svg 14×14)\n   └─ Content └─ Text (18/28, 500)\n   （::before 高光光斑 / ::after 辉光 = 装饰层）\n```\n\n**Prompt Bubble（BUB-001/002）**\n\n```text\nPromptBubble\n└─ Container (div, absolute, blur(22px))\n   ├─ Decorative ::before/::after（光斑/辉光）\n   ├─ Display Title（strong, display-accent, uppercase）\n   └─ Body（p, clamp 4~5 行）\n```\n\n**Steps Card（CARD-004）**\n\n```text\nStepsCard\n└─ Container (grid 4col, 1200px, radius 24, padding 32)\n   ├─ Article ×4（column, center, gap16）\n   │  ├─ Step Number（span 56×56, circle, border-strong）\n   │  ├─ Title（h3 title-lg）\n   │  └─ Desc（p body）\n   └─ 列间 border-left #e5e5e5\n```\n\n**FAQ Card（CARD-006）**\n\n```text\nFAQCard\n└─ Container (article.card.faq-card, 588px, radius 24, border-muted, no shadow)\n   ├─ Question（h3 title-lg）\n   └─ Answer（p 20/28 400）\n```\n\nConfidence: High\n\n---\n\n# 阶段 3 — 治理 + Design System\n\n## Part 18 — Variant / Size / State / Property\n\n### Button（BTN）\n\n**Variant**（Observed）\n| Variant | Fill | Text | Shadow | 用途 |\n|---|---|---|---|---|\n| Dark（Primary） | brand-ink #171717 | #fafafa | `0 1px 1px rgba(0,0,0,.1)` | 主 CTA（下载） |\n| Gradient（Accent） | brand-grad | #fafafa | 同上 | 次 CTA（商店安装） |\n| Light（Ghost） | neutral-100 #f5f5f5 | #0a0a0a | none | 反色底上的 CTA（CTA 卡内） |\n\n**Size**（Observed）\n| Size | Height | Padding-X | Font |\n|---|---|---|---|\n| SM | 48px | 20px | 16/24/500 |\n| LG | 64px | 24px | 20/28/500 |\n\n**State**：Default / Hover / Focus 中——**Hover 未定义**（Observed，CSS 无 `.btn:hover`），Focus 未定义。\n**Property**（Observed）：\n- LeadingIcon = Boolean（img 20×20，alt=\"\"，有 icon 则显示）\n- Label = String\n- FullWidth = 无（按钮均为 hug，Observed）\n\n### Glass Tag（TAG-002）\n**Variant**：Glass（hero/teardown 共用）；teardown 变体带 `--reveal-delay` 依次浮现。\n**Size**：min-height 44px（hero）/ 40px（teardown），padding `8px 20px 8px 12px`。\n**Property**：LeadingIcon(Boolean, dot 14px)、Text(String)、FloatAnim(hero 专属)。\n\n### Prompt Bubble（BUB）\n**Variant**：Light（hero，白玻璃）/ Dark（teardown，黑玻璃白字）。\n**Size**：308×160（hero）/ 416×122（teardown）。\n**Property**：Title(String, display-accent)、Body(String, clamp 4~5 行)、CycleDelay(hero 0/4/8/12s)。\n\n### Card（CARD）\n**Variant**：Shadow（feature/install/manual/steps/scenario，`--shadow-card` 无边框）/ Border（FAQ，border-muted 无阴影）。\n**Size**：由网格列宽决定（384/588/282/562px 等）。\n**Property**：IconBox(Boolean)、Image(Boolean)、Height(Fixed)。\n\n---\n\n## Part 19 — State Matrix\n\n| Component | Default | Hover | Pressed | Focus | Selected | Disabled | Loading | Error |\n|---|---|---|---|---|---|---|---|---|\n| Button | ✔ 有 | **Not Observed** | Not Observed | Not Observed | — | Not Observed | Not Observed | Not Observed |\n| Nav Link | ✔ 有 | ✔ `bg neutral-100` | Not Observed | Not Observed | 无（非 tab 页） | — | — | — |\n| Footer Link | ✔ 有 | ✔ `bg neutral-100` | Not Observed | Not Observed | — | — | — | — |\n| FAQ Card | ✔ 有 | Not Observed | — | — | — | — | — | — |\n| Card | ✔ 有 | Not Observed | — | — | — | — | — | — |\n| Glass Tag | ✔ 有 | —（纯装饰） | — | — | — | — | — | — |\n| Prompt Bubble | ✔（动画态） | —（纯装饰） | — | — | — | — | — | — |\n\n> 未观察到即标注 Not Observed，不补全。全站无表单输入、无禁用态、无错误态（Observed）。\n\n---\n\n## Part 20 — State Transition\n\n```text\nNav Link\nDefault → Pointer Enter → Hover（bg: transparent → neutral-100）\n（无 pressed/focus 定义）\n\n[data-reveal] 滚动显现（IntersectionObserver, threshold .16, rootMargin -12%）\nHidden(opacity 0, translate 24px) → 进入视口 → Visible(opacity 1, translate 0)\ndelay 由 data-reveal-delay 控制（0/80/160/240ms 阶梯，Observed）\n\nTeardown 动画（IntersectionObserver, threshold .45）\nIdle → 进入视口 → ScanBeam 1.35s → ScanWash 1.35s → Tag×4 依次浮现(0.52s, delay 1.35~2.46s) → DarkBubble(0.72s @3.08s)\n```\n\n---\n\n## Part 21 — Layout Constraint（核心组件）\n\n| Component | Width | Height | Min-W | Max-W | Resize | Wrap | Overflow | Alignment |\n|---|---|---|---|---|---|---|---|---|\n| Button SM | Hug | Fixed 48 | — | — | H: fixed / V: fixed | No | visible | center |\n| Button LG | Hug | Fixed 64 | — | — | 同上 | No | visible | center |\n| Card (3-col) | Fixed 384 | Fixed 276 | — | — | Fixed | No | hidden | top |\n| Scenario Card | Fixed 282 | Fixed 402 | — | — | Fixed | No | hidden | top |\n| FAQ Card | Fixed 588 | Fixed 168 | — | — | Fixed | No | visible | top |\n| Glass Tag | Hug | Min 44/40 | — | — | Hug | No | hidden | center |\n| Prompt Bubble | Fixed 308/416 | Fixed 160/122 | — | — | Fixed | No | hidden | left |\n| Steps Card | Fixed 1200 | Fixed 256 | — | — | Fixed | No | visible | top |\n| Header | Fill 100% | Fixed 68 | — | — | H: fill / V: fixed | No | visible | space-between |\n| Hero | Fill 100% | Fixed 722 | — | — | H: fill / V: fixed | No | hidden | center |\n\n> 全站组件均为 Fixed 尺寸，无 fluid 组件（Observed）。这是响应式缺失的直接原因。\n\n---\n\n## Part 22 — Content Constraint\n\n| 约束 | 观察/推断 |\n|---|---|\n| 标题 | H1 单行 8~10 字（\"看到好图，一键拆出提示词\"）；H2 ≤12 字；H3 ≤10 字（Observed） |\n| 正文 | 卡片描述 20~40 字；段落 ≤60 字（Observed） |\n| 按钮文案 | 2~6 字（下载安装包/商店安装/进入工作台/去 Chrome 商店安装）（Observed） |\n| 气泡正文 | hero 5 行 clamp、深色 4 行 clamp（`-webkit-line-clamp: 5/4`，Observed） |\n| 换行 | 按钮/导航/标签 `white-space: nowrap`（Observed） |\n| 截断 | 仅气泡使用 line-clamp；其余无 truncate |\n| 空内容/极长内容 | 无对应处理（Unknown，未观察） |\n\n格式规范：无日期/金额/数字格式化场景；数字仅出现步骤序号 1-4 与年份 ©2026（Observed）。\n\n---\n\n## Part 23 — Localization\n\n- `lang=\"zh-CN\"`；页面为纯中文（Observed）；无 i18n 框架、无语言切换。\n- 长文本风险：中文→英文/德文扩展后，Fixed 宽度的卡片（384/588/282px）与 `nowrap` 按钮将溢出（Inferred）。\n- RTL：无 RTL 样式、无 `dir` 处理（Observed）。\n- **Localization Risk**：高。所有组件为固定宽度+nowrap，未做文本扩展预留。建议新页面使用 min-content 校验与 `overflow-wrap`。\n\n---\n\n## Part 24 — Component Frequency & Coverage\n\n| 分类 | 组件 | 依据 |\n|---|---|---|\n| Foundation | Button、Card、Typography、Spacing | 跨 5+ 区块 |\n| Product Common | Glass Tag、Prompt Bubble、Eyebrow、Icon Box、Steps | 跨 2+ 区块 |\n| Business | FAQ Card、Scenario Card、Install Card、Manual Card、CTA | 单区块专属但重复出现（4 个） |\n| One-off | Teardown Card（含深色气泡）、Hero Mosaic、Hero Prompt Cycle | 单页单次，且为落地页特例 |\n\nEvidence: Part 14 频次表（Observed）\nConfidence: High\n\n---\n\n## Part 25 — Dependency Graph\n\n```text\nCTA Card（CARD-007）\n→ Button（BTN-002/003）\n→ Typography（display-2, body-lg）\n\nSteps Card（CARD-004）\n→ Typography（title-lg, body）\n→ Divider（border-left）\n→ Step Number（span 56×56）\n\nInstall Card（CARD-002）\n→ Store Icon（IMG）\n→ Typography（title-lg, body）\n→ Button（BTN-001）\n\nTeardown Card\n→ Glass Tag（TAG-002）×4\n→ Prompt Bubble（BUB-002）\n→ Image（IMG-002）\n\nHero\n→ Eyebrow（TAG-001）\n→ H1（display-1, 渐变文字）\n→ Button ×3（BTN-001/002/003）\n→ Mosaic（IMG-001 ×4）\n→ Glass Tag（TAG-002 ×3）\n→ Prompt Bubble（BUB-001 ×4）\n```\n\n---\n\n## Part 26 — Parent / Child / Composition\n\n| 候选组 | 判定 | 理由 |\n|---|---|---|\n| 3 种 Button | **1 个组件 + Variant(3) + Size(2) + Boolean(LeadingIcon)** | 结构 100% 相同，仅配色/尺寸 |\n| 2 种气泡 | **1 个组件 + Theme Variant（Light/Dark）** | 结构一致，仅玻璃明暗与文字色 |\n| Eyebrow / Glass Tag / 步骤数字 | **独立组件**（形态相似但语义与尺寸差异大） | 眉标=描边胶囊+✦；标签=玻璃+圆点；数字=圆形序号 |\n| FAQ Card vs 其余 Card | **1 个 Card + Border/Shadow Variant** | 结构同为 article.card；仅描边/阴影差异（设计不一致待治理） |\n| hero/teardown 标签 | **同组件不同属性**（FloatAnim、RevealDelay） | 同为 glass-tag class |\n\n---\n\n## Part 27/28 — Governance Rules & Merge Rules\n\n| 组件 | 动作 | 原因 |\n|---|---|---|\n| Button | **Keep + 规范化** | 已是良好 Variant 结构；补 Hover/Focus 态 |\n| Glass Tag | **Keep** | 品牌核心组件 |\n| Prompt Bubble | **Merge** 为单组件 Theme Variant | 结构一致 |\n| Card 体系 | **Normalize**：统一为 Shadow/Border 双 Variant | FAQ 卡无阴影、其余有阴影，属漂移 |\n| 步骤数字/眉标/标签 | **Keep** 独立 | 语义不同 |\n| Hero Mosaic / Teardown 扫描 | **Keep**（One-off） | 落地页特例，不抽公共组件 |\n| `#333333` / `#a3a3a3` 游离色 | **Normalize** 进 token | 见 Design Debt |\n| 双渐变端点漂移（#645afe vs #635BFF） | **Normalize** 为单一来源 | 见 Design Debt |\n\n---\n\n## Part 29 — Design System Debt\n\n| Component/Issue | Issue | Count | Severity | Scope | Action |\n|---|---|---|---|---|---|\n| 全站 | 无响应式断点，390px 下 hero 文本被裁切 | 1(整站) | 🔴 Critical | 全站 | Replace：新增断点体系 |\n| Button | 无 Hover/Pressed/Focus 态 | 9 | 🟠 High | 全部按钮 | Normalize |\n| Card | FAQ 卡用描边、其余用阴影，双卡片语言 | 4 vs 9 | 🟠 High | CARD-006 | Normalize |\n| 品牌渐变 | CSS #645afe→#7c3bed vs dot.svg #635BFF→#7C3AED | 2 处 | 🟡 Medium | 图标/按钮 | Normalize |\n| 颜色 | #333333 导航色游离于 token | 1 | 🟡 Medium | NAV-002 | Normalize |\n| 颜色 | #a3a3a3 眉标/步骤描边游离 | 2 | 🟡 Medium | TAG/STEP | Normalize |\n| 圆角 | 12/14/20/22px 与 24px 并存 | 5 处 | 🟡 Medium | 图标盒/logo/卡 | Normalize→16/24 |\n| Typography | 24px 双角色（标题+引言） | 9 | 🟢 Low | 全站 | Investigate |\n| 气泡 | 异形圆角 `22px 22px 120px 60px` | 1 | 🟢 Low | BUB-002 | Keep（特例） |\n| Focus | 无 focus-visible 样式 | 全站 | 🟠 High | 可访问性 | Investigate |\n| 移动端 | header 两个按钮 390px 溢出 | 1 | 🔴 Critical | NAV | Replace |\n\n---\n\n## Part 30 — Interaction Language\n\n观察到的交互：锚点平滑滚动（JS）、滚动显现（IntersectionObserver + 680ms 淡入位移）、拆解扫描动画（IO 触发 1.35s）、玻璃标签漂浮（CSS loop）、气泡轮播（16s loop）、导航/页脚链接 hover 变灰底。\n\n```text\nInteraction Principle =\n  Scroll-triggered Reveal（滚动驱动显现，非点击驱动）\n+ Color Feedback only on Links（链接用底色反馈，按钮无反馈）\n+ Looping Ambient Motion（漂浮/轮播营造氛围，全部 pointer-events:none）\n+ Motion Respects Reduced-motion（可访问性降级完整）\n```\n\nEvidence: main.js 全文 + styles.css 动画声明\nConfidence: High\n\n---\n\n## Part 31 — Motion System\n\n| Token | 时长 | Easing | 用途 |\n|---|---|---|---|\n| motion-fast | 0.52s | cubic-bezier(.2,.8,.2,1) | 拆解标签浮现 |\n| motion-normal | 680ms | cubic-bezier(.2,.8,.2,1) | 滚动显现 |\n| motion-slow | 1.35s / 0.72s | ease-out / bezier | 扫描/气泡浮现 |\n| motion-loop | 5.6~6.2s | ease-in-out | 漂浮 |\n| motion-cycle | 16s | ease-in-out | 气泡轮播 |\n\n分类：\n- **Micro Interaction**：无（按钮无微交互）\n- **Component Transition**：标签浮现 0.52s、气泡 0.72s\n- **Overlay Transition**：无\n- **Page/Scroll Animation**：滚动显现 680ms（up 24px / left-right 28px / scale .98）\n- **Scroll Loop**：漂浮、轮播、扫描\n\n距离/位移参考：显现位移 24/28px；漂浮 10px；扫描从 -42% 到 116%。所有动画在 `prefers-reduced-motion: reduce` 下关闭并保持内容可见（Observed，处理完善）。\n\nConfidence: High\n\n---\n\n## Part 32 — Information Hierarchy\n\n| Level | 手段 | 示例 |\n|---|---|---|\n| L1 | 68px 字号 + 渐变文字 + 位置（首屏） | Hero H1 |\n| L2 | 60px 字号 | Section H2 |\n| L3 | 24px + 500 字重 + 卡片容器 | 卡片标题 |\n| L4 | 18px + #404040 次级色 | 卡片正文 |\n\n层级工具：字号阶梯（68→60→24→18）、字重（700/600/500/400）、颜色（#0a0a0a vs #404040）、容器（卡片/面板）、留白（32px 标题间距）。**不使用阴影深度区分层级**（同层级卡片投影一致）。\n\n---\n\n## Part 33 — Content Design\n\n| 元素 | 观察 | 语气 |\n|---|---|---|\n| Button Label | 动词开头：下载安装包 / 去 Chrome 商店安装 / 进入工作台 | Command（命令式） |\n| Headline | \"看到好图，一键拆出提示词\"、\"偷师学艺，不是照搬\" | Conversational（口语化） |\n| Body | 功能解释，30~60 字 | Direct（直接） |\n| FAQ | 用户视角提问 + 简短回答 | Friendly |\n| CTA | \"现在安装偷师，把网页好图变成你的提示词资产\" | Benefit-led |\n| Eyebrow | \"✦ AIGC 灵感提取专家\" | Brand-led |\n\n**Content Guideline**：动词开头按钮；标题 ≤12 字口语化；正文 ≤60 字；FAQ 一问一答 ≤2 句；全站无营销夸张词（\"最/第一\"未出现）。\n\n---\n\n## Part 34 — Pattern Library\n\n| Pattern | 组合 | 页面实例 |\n|---|---|---|\n| Hero 转化 Pattern | Eyebrow + H1(渐变字) + 副文案 + CTA×3 + 视觉拼贴 + 悬浮标签/气泡 | Hero |\n| 拆解演示 Pattern | 图片 + 分析标签(浮现) + 深色气泡 | Teardown |\n| 能力卡片 Pattern | Section Heading(居中 860px) + 3 列图标卡 | Features |\n| 安装 Pattern | 双安装卡 + 手动步骤列表 + 4 步使用流程 | Install |\n| 场景矩阵 Pattern | 标题 + 4 列图卡 | Scenarios |\n| FAQ Pattern | 2 列描边问答卡 | FAQ |\n| CTA 收尾 Pattern | 渐变大圆角卡 + 居中按钮 | CTA |\n\n---\n\n## Part 35 — Page Template\n\n**Landing（唯一模板）**\n\n```text\nPage Structure: Header(sticky) → Hero → [Alt 区块 ×4] → Install → Scenarios → FAQ → CTA → Footer\nGrid: 双列(hero/intro) / 3 列(features) / 2 列(install/faq) / 4 列(scenarios)\nSpacing: Section 80px；卡 padding 32px；卡 gap 24px\nContent Width: 1200px 容器；hero 全宽渐变\nPrimary Action: 下载安装包（header + hero + CTA 三处）\nResponsive: 无（Critical）\n```\n\n---\n\n## Part 36 — Design Principles（从真实页面反推）\n\n**01 单一转化动作贯穿全页**：主 CTA「下载安装包」在 header/hero/CTA 三处重复，变体按钮（商店安装/进入工作台）不抢主位。\nEvidence: PAGE-001 header/hero/cta；Confidence: High\n\n**02 品牌色只以渐变出现**：紫罗兰渐变用于按钮/CTA 卡/标题文字/圆点，实色品牌仅 #171717。\nEvidence: styles.css `:root`；Confidence: High\n\n**03 层级靠\"毛玻璃 + 大圆角 + 大模糊投影\"建立，而非描边**：卡片无边框靠投影悬浮；玻璃标签无实底。\nEvidence: `.card` / `.glass-tag`；Confidence: High\n\n**04 内容密度高但留白大**：卡片内 32px padding 紧凑，区块间 80px 大留白。\nEvidence: `.section{padding:80px 0}`；Confidence: High\n\n**05 标题字号刻意放大形成对比**：68/60/24 三级，正文 18。\nEvidence: Part 07；Confidence: High\n\n**06 装饰动效全部让位于内容**：漂浮/轮播/扫描组件均为 `pointer-events:none` 或装饰层，且完整支持 reduced-motion。\nEvidence: CSS + main.js；Confidence: High\n\n**07 视觉示例用\"拼贴\"而非单图**：hero 4 图错落、场景 4 图并列，展示 AI 能力多样性。\nEvidence: `.hero-mosaic`；Confidence: High\n\n**08 圆形胶囊是唯一按钮/标签语言**：全部交互元素 radius 9999px。\nEvidence: Part 09；Confidence: High\n\n**09 一致性优先于组件多样性**：3 个按钮、2 个气泡均为同构变体。\nEvidence: Part 26；Confidence: High\n\n**10 无障碍意识已内置**：lang/alt(31 图 0 缺失)/aria-label/对比度/reduced-motion 齐备（焦点态除外）。\nEvidence: HTML 审计 + 对比度实测；Confidence: High\n\n---\n\n## Part 37 — Design System Architecture（治理后目标架构）\n\n```text\nDesign System — 偷师\n\nFoundation\n├ Color（Primitive 9 + Semantic 15 + Component 12）\n├ Typography（10 级）\n├ Spacing（4pt 基，space-1~12 + space-section）\n├ Radius（xs/sm/md/xl/full + 特例）\n├ Border（default/muted/strong + divider）\n├ Elevation（e-0 ~ e-4）\n├ Icon（14/20/40/48/64）\n├ Motion（fast/normal/slow/loop/cycle + easing）\n└ Grid（1200 容器，12 列推荐，gutter 24）\n\nComponents\n├ Navigation（Header / NavLink / FooterNav）\n├ Action（Button ×3V ×2S）\n├ Data Display（Card ×2V / GlassTag / Eyebrow / Steps / IconBox）\n├ Feedback（PromptBubble ×2T / 无表单反馈）\n├ Content（CTA Card / FAQ Card / Install Card）\n└ Media（Mosaic Tile / Scenario Image / Visual）\n\nPatterns\n├ Hero Conversion\n├ Teardown Demo\n├ Feature Cards\n├ Install Flow\n├ Scenario Matrix\n└ FAQ / CTA\n\nTemplates\n└ Landing（唯一）\n\nProduct Components（One-off）\n├ Hero Mosaic\n├ Teardown Scan\n└ Prompt Cycle\n```\n\n";
+window.DSA_NEIGH={"prev":{"id":"X-037","title":"vidIQ"},"next":{"id":"X-039","title":"妙呀（MiaoyaAI）网站设计系统逆向提取 V1.0"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

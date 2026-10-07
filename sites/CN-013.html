@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baidu amis · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Baidu amis</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:25;background:#2468f2"></span><span style="flex:25;background:#528eff"></span><span style="flex:25;background:#0969da"></span><span style="flex:25;background:#3388ff"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#2468f2;color:#fff">Ba</span>
+      <div class="dhead-t">
+        <h1>Baidu amis</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 92</span>
+          <span class="org">百度</span>
+          <span class="chip">搜索/AI/地图/汽车/企业软件</span>
+          <span class="kv">正文 <b>14.8k 字</b></span>
+        </div>
+        <p class="dhead-sum">Gradients：无装饰性渐变（仅 2 处 logo 位图 URL + 1 处 404 gif）。…</p>
+        <div class="topics"><span class="chip chip-t">Baidu amis<i>92</i></span><span class="chip chip-t">百度智能小程序<i>90.6</i></span><span class="chip chip-t">百度智能小程序组件<i>89.9</i></span><span class="chip chip-t">百度地图开放平台UI参考<i>88.5</i></span><span class="chip chip-t">百度AI开放平台交互案例<i>87.8</i></span><span class="chip chip-t">百度智能云控制台体验参考<i>87.1</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://aisuda.bce.baidu.com/amis/zh-CN/docs/index" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-013-百度·Baidu amis-design-system.md</code> · 总目录编号 CN-013</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#2468f2" title="点击复制 #2468f2"><span style="background:#2468f2"></span><i>#2468f2</i></button><button class="swatch" data-hex="#528eff" title="点击复制 #528eff"><span style="background:#528eff"></span><i>#528eff</i></button><button class="swatch" data-hex="#0969da" title="点击复制 #0969da"><span style="background:#0969da"></span><i>#0969da</i></button><button class="swatch" data-hex="#3388ff" title="点击复制 #3388ff"><span style="background:#3388ff"></span><i>#3388ff</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#e8e9eb" title="点击复制 #e8e9eb"><span style="background:#e8e9eb;border:1px solid rgba(0,0,0,.08)"></span><i>#e8e9eb</i></button><button class="swatch sw-sm" data-hex="#151b26" title="点击复制 #151b26"><span style="background:#151b26;border:1px solid rgba(0,0,0,.08)"></span><i>#151b26</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#5c5f66" title="点击复制 #5c5f66"><span style="background:#5c5f66;border:1px solid rgba(0,0,0,.08)"></span><i>#5c5f66</i></button><button class="swatch sw-sm" data-hex="#b8babf" title="点击复制 #b8babf"><span style="background:#b8babf;border:1px solid rgba(0,0,0,.08)"></span><i>#b8babf</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ffffff"></i>#ffffff</b></span><span class="kv">文字 <b><i class="cdot" style="background:#151b26"></i>#151b26</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:26px">36px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:21px">21px</span><span class="typechip" style="font-size:26px">30px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">PingFang</span><span class="chip">Inter</span><span class="chip">Menlo</span><span class="chip">Consolas</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:6px"></b><i>6px</i></span><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:16px"></b><i>10px</i></span><span class="spacechip"><b style="width:17.6px"></b><i>11px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:56px"></b><i>35px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span><span class="spacechip"><b style="width:8px"></b><i>5px</i></span><span class="spacechip"><b style="width:153.60000000000002px"></b><i>100px</i></span><span class="spacechip"><b style="width:4.800000000000001px"></b><i>3px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈61</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-013-百度-baidu-amis-设计系统逆向提取" class="lv1">CN-013 百度·Baidu amis · 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-14-共-14-聚类-1344-采样" class="lv2">01 Raw Color（Top 14，共 14 聚类 / 1344 采样）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录-总量-4934-16-个组件级分组" class="lv2">05 站方 Token（:root 变量摘录，总量 4934，16 个组件级分组）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system-三层映射" class="lv2">07 Color System（三层映射）</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory" class="lv2">10 Component Inventory</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-button" class="lv2">17 Component Schema（Button）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知-与已测量分开" class="lv2">5.2 有依据推断 / 假设 / 未知（与已测量分开）</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-013-百度-baidu-amis-设计系统逆向提取">CN-013 百度·Baidu amis · 设计系统逆向提取</h1>
+<blockquote><p>目标：https://aisuda.baidu.com/amis/zh-CN/docs/index · <a href="https://smartprogram.baidu.com/docs/develop/framework/" target="_blank" rel="noopener">https://smartprogram.baidu.com/docs/develop/framework/</a> · 百度 · 搜索/AI/地图/汽车/企业软件 · 中国 · 学习分值 92 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（desktop-hero / mobile-hero）· 证据档案 dsx400工作区/sites/CN-013/raw/ 体系识别：<strong>amis 自研 Token 体系</strong>（amis 官方主题）。证据：CSS 变量命名 <code class="ic">--colors-brand-5</code>/<code class="ic">--colors-neutral-text-2</code>/<code class="ic">--borders-radius-3</code>/<code class="ic">--fonts-size-6</code> 为 amis 独有的&quot;色板阶号&quot;命名法（Ant Design 式阶号 + 语义别名双层结构）；同时残留 Bootstrap 基因（<code class="ic">--body-bg</code>/<code class="ic">--light</code>/<code class="ic">--danger</code>/rem 制 shadow/Font Awesome 变量）。Confidence: High</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://aisuda.bce.baidu.com/amis/zh-CN/docs/index" target="_blank" rel="noopener">https://aisuda.bce.baidu.com/amis/zh-CN/docs/index</a></td><td>200</td><td>amis 文档首页（介绍）</td></tr><tr><td>primary</td><td>mobile 390</td><td>同上</td><td>200</td><td>单列文档流 + 卡片 demo</td></tr><tr><td>secondary</td><td>desktop</td><td><a href="https://smartprogram.baidu.com/docs/develop/framework/" target="_blank" rel="noopener">https://smartprogram.baidu.com/docs/develop/framework/</a></td><td>200</td><td>百度智能小程序文档</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-14-共-14-聚类-1344-采样">01 Raw Color（Top 14，共 14 聚类 / 1344 采样）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Count</th><th>Share%</th><th>Role guess</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#151b26</td><td>820</td><td>61</td><td>ink / 主文本色</td><td>17.26/1.22</td></tr><tr><td>#1f2328</td><td>190</td><td>14.1</td><td>ink / 深色面</td><td>15.8/1.33</td></tr><tr><td>#868787</td><td>79</td><td>5.9</td><td>中性灰（辅助文本候选）</td><td>3.6/5.83</td></tr><tr><td>#333333</td><td>62</td><td>4.6</td><td>ink / 正文</td><td>12.63/1.66</td></tr><tr><td>#5c5f66</td><td>43</td><td>3.2</td><td>ink / 次级文本</td><td>6.4/3.28</td></tr><tr><td>#ffffff</td><td>35</td><td>2.6</td><td>surface-light / 页面底</td><td>1/21</td></tr><tr><td>#0969da</td><td>24</td><td>1.8</td><td>link/interactive</td><td>5.19/4.04</td></tr><tr><td>#666666</td><td>22</td><td>1.6</td><td>次级文本</td><td>5.74/3.66</td></tr><tr><td>#b8babf</td><td>22</td><td>1.6</td><td>禁用/占位灰</td><td>1.94/10.81</td></tr><tr><td>#2468f2</td><td>18</td><td>1.3</td><td><strong>品牌主色</strong>（按钮/链接）</td><td>4.84/4.34</td></tr><tr><td>#303540</td><td>11</td><td>0.8</td><td>ink / 深色面</td><td>12.29/1.71</td></tr><tr><td>#cccccc</td><td>6</td><td>0.4</td><td>tint / 边框</td><td>1.61/13.08</td></tr><tr><td>#000000</td><td>6</td><td>0.4</td><td>ink</td><td>21/1</td></tr><tr><td>#a0a0a0</td><td>6</td><td>0.4</td><td>禁用灰</td><td>2.61/8.03</td></tr></tbody></table></div>
+<p>Gradients：无装饰性渐变（仅 2 处 logo 位图 URL + 1 处 404 gif）。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>字族频次：<code class="ic">-apple-system</code>×1290（系统栈，绝对主导）· <code class="ic">ui-monospace</code>×30 · <code class="ic">Font Awesome 6 Free</code>×7 · <code class="ic">Helvetica Neue</code>×5 · <code class="ic">PingFangSC-Regular</code>×4 · <code class="ic">iconfont</code>×3</li><li>字重频次：400×1201 · 700×68 · 600×48 · 500×20 · 900×7 → <strong>400 为主的克制字重体系</strong></li><li>字号频次：14px×551 · 12px×539 · 16px×232 · 24px×16 · 22px×4 · 36px×2</li><li>行高频次：18px×505 · 21px×347 · 24px×215 · 14px×151 · 32px×35 · 20px×31 · 30px×16 · 64px×14</li><li>标题实例（Observed）：h1「介绍」36px/w700/lh40/#151b26；h2「什么是 amis」24px/w600/lh30/#151b26（8 个 h2 中 7 个为 24px/600/30）</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th><th></th><th>聚类(±2px)</th><th>n</th></tr></thead><tbody><tr><td>0</td><td>916</td><td></td><td>5px</td><td>393</td></tr><tr><td>11px 10px</td><td>88</td><td></td><td>100px</td><td>16</td></tr><tr><td>4px 10px</td><td>48</td><td></td><td>35px</td><td>14</td></tr><tr><td>3px 5px</td><td>30</td><td></td><td>20px</td><td>3</td></tr><tr><td>3px 0px</td><td>28</td><td></td><td>25px</td><td>2</td></tr><tr><td>2px 10px</td><td>28</td><td></td><td>Gap 聚类：4px (n=28)</td><td></td></tr><tr><td>11px 10px 11px 16px</td><td>22</td><td></td><td></td><td></td></tr><tr><td>0px 8px</td><td>20</td><td></td><td></td><td></td></tr><tr><td>35px 0px 0px</td><td>14</td><td></td><td></td><td></td></tr><tr><td>0px 0px 0px 32px</td><td>12</td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>判读：组件内边距以 <strong>10/11/16px 紧凑档</strong>为主（表单/表格密集场景），非标准 4/8 网格，属&quot;紧凑混合制&quot;。</p>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<p>Radius：0×1172（表格/文档流直角）· 4px×107 · 6px×30 · 2px×22 · 50%×2；聚类 4px(n=170) · 50px(n=2) → <strong>4px 为主导圆角</strong>。</p>
+<p>Border（Top）：<code class="ic">1px solid #e8e9eb</code>×94（标准描边）· <code class="ic">1px solid #e0e7ec</code>×14 · <code class="ic">1px solid #e8ebee</code>×4 · <code class="ic">1px solid #2468f2</code>×3（聚焦态）· <code class="ic">1px solid #3388ff</code>×1 · <code class="ic">2px solid #e0e8ef</code>×2</p>
+<p>Shadow（Top）：</p>
+<ul><li><code class="ic">rgba(0,0,0,.1) 0 1px 3px 0, rgba(0,0,0,.06) 0 1px 2px 0</code> ×28（双层微阴影，elevation-1）</li><li><code class="ic">rgba(0,0,0,.12) 0 3px 6px -4px, rgba(0,0,0,.08) 0 6px 16px 0, rgba(0,0,0,.05) 0 9px 28px 8px</code> ×2（弹层三层阴影）</li><li><code class="ic">rgb(232,235,238) 0 3px 8px 0</code> ×2</li></ul>
+<h2 id="05-站方-token-root-变量摘录-总量-4934-16-个组件级分组">05 站方 Token（:root 变量摘录，总量 4934，16 个组件级分组）</h2>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value</th></tr></thead><tbody><tr><td>--primary</td><td>var(--colors-brand-5)</td></tr><tr><td>--primary-onHover</td><td>var(--colors-brand-6)</td></tr><tr><td>--primary-onActive</td><td>var(--colors-brand-4)</td></tr><tr><td>--text-color</td><td>var(--colors-neutral-text-2)</td></tr><tr><td>--text--muted-color</td><td>var(--colors-neutral-text-6)</td></tr><tr><td>--borderColor</td><td>var(--colors-neutral-line-8)</td></tr><tr><td>--borderColorLight</td><td>var(--colors-neutral-line-10)</td></tr><tr><td>--borderRadius</td><td>var(--borders-radius-3)</td></tr><tr><td>--borderRadiusMd / Lg</td><td>var(--borders-radius-4) / var(--borders-radius-5)</td></tr><tr><td>--fontSizeBase</td><td>var(--fontSizeLg) → var(--fonts-size-6)</td></tr><tr><td>--fontSizeMd / Sm / Xs</td><td>var(--fonts-size-7) / var(--fonts-size-8) / var(--fonts-size-8)</td></tr><tr><td>--fontWeightNormal / Md / Bold</td><td>400 / 500 / 700</td></tr><tr><td>--body-bg / --body-color</td><td>var(--light) / var(--text-color)</td></tr><tr><td>--code-color</td><td>var(--danger)</td></tr><tr><td>--label--primary-bg</td><td>var(--colors-brand-5)</td></tr><tr><td>--icon-onHover-color</td><td>var(--colors-brand-5)</td></tr><tr><td>--Breadcrumb-item-hover-color</td><td>var(--colors-brand-5)</td></tr><tr><td>--Card-borderRadius</td><td>var(--borderRadius)</td></tr><tr><td>--Card-onChecked-borderColor</td><td>var(--colors-brand-5)</td></tr><tr><td>--boxShadow</td><td>0 .5rem 1rem rgba(0,0,0,.15)</td></tr><tr><td>--boxShadowSm</td><td>0 .125rem .25rem rgba(0,0,0,.075)</td></tr><tr><td>--fontFamilyMonospace</td><td>SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace</td></tr><tr><td>--Avatar-size-large / small</td><td>3rem / 2rem</td></tr><tr><td>--Button--sm-fontSize</td><td>var(--fontSizeSm)</td></tr><tr><td>--Toast- / Tabs- / checkbox-default 等</td><td>16 组组件级变量（362/169/109/98/95/90/89/79/76/72…）</td></tr></tbody></table></div>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-primary</td><td>#2468f2</td><td>--colors-brand-5</td><td>High</td></tr><tr><td>color-primary-hover</td><td>rgb(82,142,255)=#528eff</td><td>--colors-brand-6（Inferred 阶号映射）</td><td>Medium</td></tr><tr><td>color-link-alt</td><td>#0969da</td><td>次级链接/信息蓝</td><td>Medium</td></tr><tr><td>text-1</td><td>#151b26</td><td>--colors-neutral-text-2</td><td>High</td></tr><tr><td>text-2</td><td>#5c5f66 / #666666</td><td>muted 文本</td><td>High</td></tr><tr><td>border-color</td><td>#e8e9eb</td><td>--colors-neutral-line-8</td><td>High</td></tr><tr><td>radius-sm/md</td><td>2px / 4px / 6px</td><td>--borders-radius-2/3/4</td><td>High</td></tr><tr><td>space-xs</td><td>4px 10px（按钮 padding）</td><td>组件级紧凑档</td><td>High</td></tr><tr><td>font-base</td><td>14px / lh 18-21px</td><td>--fonts-size-6 系</td><td>High</td></tr><tr><td>font-doc-h2</td><td>24px / w600 / lh30</td><td>文档标题档</td><td>High</td></tr></tbody></table></div>
+<h2 id="07-color-system-三层映射">07 Color System（三层映射）</h2>
+<ul><li><strong>Primitive 色板</strong>：brand 阶（4→5→6 由深至浅，Observed 值 #2468f2 主、hover #528eff Inferred）；neutral 阶：text-2 #151b26 → text-5 #5c5f66 → text-6 #666 → text-8 #868787 → text-10 #b8babf → fill-11 #fff；line-8 #e8e9eb → line-10 更浅（Inferred #f7f8fa）</li><li><strong>Semantic</strong>：bg=#ffffff、surface=#fff + 边框 #e8e9eb、text=#151b26/#5c5f66、action=#2468f2、success/warning/info/danger 引用 var(--success)/var(--warning)/var(--info)/var(--danger)（具体值 Not Observed，仅结构可见）</li><li><strong>Component</strong>：--label--primary-bg=brand-5、--Card-onChecked=brand-5、--icon-onHover=brand-5、--Breadcrumb-hover=brand-5、--ButtonGroup-active=brand-5 → 全站交互态统一回指 brand-5，单一品牌色纪律 High</li></ul>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>档位</th><th>Size</th><th>Weight</th><th>LH</th><th>用途（证据）</th></tr></thead><tbody><tr><td>Display/H1</td><td>36px</td><td>700</td><td>40px</td><td>文档页 h1「介绍」</td></tr><tr><td>H2</td><td>24px</td><td>600</td><td>30px</td><td>文档章节标题（7/8 实例一致）</td></tr><tr><td>H3/强调</td><td>16px</td><td>400</td><td>24px</td><td>小节标题/正文强调</td></tr><tr><td>Body</td><td>14px</td><td>400</td><td>18-21px</td><td>正文主体（n=551）</td></tr><tr><td>Small/Caption</td><td>12px</td><td>400</td><td>14-18px</td><td>辅助说明/表格内文字（n=539）</td></tr><tr><td>Mono</td><td>ui-monospace</td><td>400</td><td>1em</td><td>代码/JSON</td></tr></tbody></table></div>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<p>判断：<strong>4pt 基准 + 组件级紧凑定制</strong>（非纯 8pt）。观测档：4 / 5 / 8 / 10 / 11 / 12 / 16 / 20 / 32 / 35 / 100px。组件 padding 常量对：<code class="ic">4px 10px</code>（小按钮）、<code class="ic">11px 10px</code>（表单行）、<code class="ic">4px 12px</code>（中按钮）；文档纵向节奏 24/32/35px。Confidence: High（n&gt;900 直接值）。</p>
+<h2 id="10-component-inventory">10 Component Inventory</h2>
+<div class="twrap"><table><thead><tr><th>组件</th><th>Observed 形态（desktop+mobile 截图 + DATA.md）</th></tr></thead><tbody><tr><td>顶部导航</td><td>白底固定条：logo「amis」+ 5 个文本 tab（文档/组件/样式/示例/编辑器，激活蓝色下划线）+ 3 个下拉选择器 + 搜索 + GitHub 图标</td></tr><tr><td>左侧栏</td><td>分组锚点导航（开始/概念/类型/高级），当前项蓝色高亮，顶部「输入组件名称」搜索框</td></tr><tr><td>右侧 TOC</td><td>「什么是 amis…让我们马上开始吧」锚点列表</td></tr><tr><td>按钮</td><td>9 种实例：默认白底描边 h28-32/r4、主色 #2468f2 h30（搜索）、链接按钮 #3388ff h36（返回首页）、禁用置灰（批量删除/批量修改）、透明工具按钮（分页/编辑代码）</td></tr><tr><td>输入框</td><td>text h21-32，白底，边框 1px #e8e9eb 或 0px；组合输入（输入 id + 选择浏览器 + 蓝色动作链接「设置查询字段」）</td></tr><tr><td>表格</td><td>斑马数据表：复选列 + ID/Browser/平台/操作，排序箭头，批量操作按钮行 +「一共有 1710 行数据」计数</td></tr><tr><td>卡片面板</td><td>「浏览器内核对 CSS 的支持情况？」标题栏 + 内嵌表单区，1px 边框圆角</td></tr><tr><td>内联代码 chip</td><td><code class="ic">npm</code>/<code class="ic">webpack</code>/<code class="ic">Hooks</code> 灰底圆角片段</td></tr><tr><td>代码编辑入口</td><td>「编辑代码 &lt;/&gt;」蓝色链接按钮</td></tr><tr><td>浮动操作</td><td>移动端右下圆形返回顶部按钮（火箭图标）；右侧滑出小工具条</td></tr><tr><td>Tag/Label</td><td>--label--default-bg=fill-3 等 6 色 label 变量存在（页面截图未见实例，Not Observed）</td></tr><tr><td>反馈类</td><td>Toast- 组 76 条变量存在，页面未触发（Not Observed）</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>证据</th><th>结果</th></tr></thead><tbody><tr><td>链接 hover</td><td>hover 探针：color rgb(36,104,242) → rgb(82,142,255)，无 bg/shadow/transform 变化</td><td>变亮一档（brand-4→brand-6 方向），Inferred 对应 --primary-onHover</td></tr><tr><td>按钮 hover/active</td><td>变量结构可见（--primary-onHover/-onActive），页面未直接探针</td><td>Not Observed（结构 Inferred）</td></tr><tr><td>输入聚焦</td><td>--ColorPicker-onFocused-borderColor=brand 系；边框 <code class="ic">1px solid #2468f2</code>×3</td><td>Inferred：聚焦变品牌蓝描边</td></tr><tr><td>禁用</td><td>截图：批量删除/批量修改按钮灰字 #b8babf；--icon-onDisabled=neutral-text-10</td><td>Observed</td></tr><tr><td>选中</td><td>--Card-onChecked-borderColor=brand-5；复选列勾选</td><td>Observed（结构+截图）</td></tr></tbody></table></div>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：语义别名双层 Token（--primary → --colors-brand-5）全站回指一致，4934 条变量分层清晰，是最佳治理样本；4px 圆角单一档纪律好（聚类 n=170 集中）。</li><li><strong>Merge</strong>：#666666 / #5c5f66 / #868787 三个近邻灰并存（62/43/79 次），建议并档到 text-5/6 两档；#0969da 与 #2468f2 双蓝并存（页面混用 GitHub 风格链接蓝与品牌蓝），建议归一。</li><li><strong>Normalize</strong>：padding 直接值 3/4/5/10/11px 与 var(--sizes-size-*) 并存，组件内直写值占多数（916 个 0 + 紧凑杂档），建议收敛到 space token；<code class="ic">--boxShadow</code> 用 rem 而观测阴影全为 px，单位制式混用。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>双蓝并存</td><td>#0969da×24 vs #2468f2×18 同页</td><td>Medium</td><td>链接蓝并入 brand 阶</td></tr><tr><td>近邻灰漂移</td><td>#666/#5c5f66/#868787/#a0a0a0</td><td>Low</td><td>并入 neutral text 阶</td></tr><tr><td>按钮高度 5 档</td><td>28/30/32/31/36px 并存</td><td>Low</td><td>收敛 28/32/36 三档</td></tr><tr><td>半透明黑按钮</td><td><code class="ic">#000000 @ 0</code> 透明按钮实例 11 个</td><td>Low</td><td>显式 token 化</td></tr><tr><td>边框灰 5 种</td><td>#e8e9eb/#e0e7ec/#e8ebee/#dddddd/#d4d6d9</td><td>Low</td><td>并入 line 阶</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>JSON 驱动一切，Token 驱动样式</strong>——4934 条 CSS 变量、16 组组件级变量，样式与结构完全解耦（Evidence: §05；Confidence High）。</li><li><strong>单一品牌蓝纪律</strong>——所有交互态（hover/active/checked/聚焦）统一回指 brand-5（Evidence: §07；High）。</li><li><strong>信息密度优先</strong>——12/14px 双主档占 1090 次、28-32px 紧凑控件、1px 细描边（Evidence: §02/§07；High）。</li><li><strong>克制的视觉层</strong>——无渐变、双层 1-3px 微阴影、4px 小圆角（Evidence: §04；High）。</li><li><strong>文档即产品</strong>——三栏文档布局（侧栏导航/正文/TOC）+ 可编辑 live demo 卡片（Evidence: desktop 截图；High）。</li><li><strong>系统字体栈</strong>——-apple-system 占 1290 次，中文回退 PingFangSC（Evidence: §02；High）。</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:     主色 #2468f2 (brand-5) / hover #528eff / 链接蓝 #0969da / 文本 #151b26→#5c5f66→#868787 / 边框 #e8e9eb / 底 #fff
+Typography: 系统栈 -apple-system + PingFangSC；36/700/40 → 24/600/30 → 16/400 → 14/400/18-21 → 12/400；mono=SFMono
+Spacing:   4pt 基准紧凑制：4/5/8/10/11/12/16/20/32；按钮 padding 4px 10px；文档纵距 24/32/35
+Radius:    4px 主导（n=170）；2px 小件 / 6px 大件 / 0 表格；圆形 50% 仅头像点
+Layout:    desktop 1440 三栏：左侧栏~230 + 流式正文 + 右 TOC；移动 390 单列汉堡导航；断点主轴 768px（117+108 处），辅 992/1080/1200
+Component: 白底描边按钮 h28-32 r4；主按钮实心品牌蓝；表单行 11px 10px；斑马表格 + 批量操作条；卡片=标题栏+内嵌表单
+Interaction: hover 变亮一档不变形（无 shadow/transform）；聚焦描边转品牌蓝；禁用 #b8babf 灰字
+Motion:    Unknown（采样未捕获 transition 时长；探针仅终态）
+Content:   中文优先、术语卡片化（内联 code chip）、&quot;编辑代码&quot;live demo 文化、计数文案「一共有 N 行数据」
+Brand:     amis 立方体蓝 logo；蓝=可交互的唯一信号色；GitHub 图标承载开源身份</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<ul><li>Collection <code class="ic">amis/Color</code>：brand.4-8（#2468f2 基准±阶）、neutral.text.2/5/6/8/10/11、neutral.line.8/10、semantic.success/warning/info/danger（值待补采）</li><li>Collection <code class="ic">amis/Number</code>：radius.sm=2 / radius.md=4 / radius.lg=6；space.1=4 / space.2=8 / space.3=10 / space.4=11 / space.5=12 / space.6=16 / space.7=20 / space.8=32；size.button.sm=28 / md=32 / lg=36</li><li>Collection <code class="ic">amis/String</code>：font.family.base=&quot;-apple-system, PingFangSC-Regular, sans-serif&quot;、font.family.mono=&quot;SFMono-Regular, Menlo, Consolas, monospace&quot;</li></ul>
+<h2 id="17-component-schema-button">17 Component Schema（Button）</h2>
+<ul><li>Component Set <code class="ic">Button</code>，Properties：<code class="ic">variant</code> = default | primary | link | ghost；<code class="ic">size</code> = sm(28) | md(32) | lg(36)；<code class="ic">state</code> = default | hover | active | disabled</li><li>Variant 矩阵 4×3×4；default=白底+1px #e8e9eb+#151b26 文本；primary=#2468f2 实心白字；link=透明底蓝字；disabled=文字 #b8babf。radius=4px 恒定；padding sm=4/10、md=4/12；字号 sm=12px、md=14px</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --amis-primary:#2468f2; --amis-primary-hover:#528eff;
+  --amis-text-1:#151b26; --amis-text-2:#5c5f66; --amis-text-3:#868787;
+  --amis-border:#e8e9eb; --amis-bg:#ffffff;
+  --amis-radius:4px; --amis-shadow-1:0 1px 3px rgba(0,0,0,.1),0 1px 2px rgba(0,0,0,.06);
+}</code></pre>
+<p>Tailwind 要点：<code class="ic">colors:{primary:'#2468f2','primary-hover':'#528eff',ink:'#151b26',muted:'#5c5f66',line:'#e8e9eb'}</code>；<code class="ic">borderRadius:{DEFAULT:'4px'}</code>；<code class="ic">fontSize:{base:'14px'}</code>；字体走系统栈不加 Google Fonts。</p>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390</td></tr><tr><td>MaxWidth</td><td>内容流式 + 左右栏固定（左栏~230px Inferred from 截图比例）；文档正文区约 1080px 内</td></tr><tr><td>栅格</td><td>无 12 栅格证据；三栏 flex 布局</td></tr><tr><td>色彩</td><td>bg #ffffff / 文本 #151b26 / muted #5c5f66 / 边框 #e8e9eb / 主色 #2468f2 / hover #528eff / 禁用 #b8babf</td></tr><tr><td>字体</td><td>-apple-system 系统栈；H1 36/700/40，H2 24/600/30，Body 14/400/18，Caption 12/400</td></tr><tr><td>间距</td><td>组件 4/8/10/11/12/16；区块 24/32/35</td></tr><tr><td>圆角</td><td>4px（控件）/ 2px（小件）/ 0（表格）</td></tr><tr><td>阴影</td><td>elevation-1 <code class="ic">0 1px 3px rgba(0,0,0,.1),0 1px 2px rgba(0,0,0,.06)</code>；弹层三层 <code class="ic">0 3px 6px -4px rgba(0,0,0,.12),0 6px 16px rgba(0,0,0,.08),0 9px 28px 8px rgba(0,0,0,.05)</code></td></tr><tr><td>按钮</td><td>default 白底 1px 描边 h32 r4 f14；primary #2468f2 h30 f12 p4/10；link 蓝 h36；sm f12 h28</td></tr><tr><td>Input</td><td>h32 白底 r4 边框 1px #e8e9eb；聚焦边框 #2468f2；placeholder #b8babf</td></tr><tr><td>导航</td><td>顶栏 60px 级白底固定 + 蓝色激活下划线 tab；侧栏分组锚点；移动端汉堡</td></tr><tr><td>动效</td><td>Unknown（建议复刻 hover 颜色过渡 0.15-0.2s，标注 Inferred）</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：High 可行（变量原表 4934 条可再抽全量 brand/neutral 阶实际值）。</li><li>组件层：High（按钮 9 实例、输入 4 实例、表格/卡片截图清晰）。</li><li>断点层：High（768 主轴明确，992/1080/1200 辅助）。</li><li>风险：success/warning/info/danger 具体色值未在样本中展开；语义色阶 brand-4/6/7/8 的精确 HEX 为 Inferred；移动端 390px 仅一屏证据。</li><li>补采建议：抓取 amis demo 页（/amis/zh-CN/docs/components）获取表单/弹窗/Toast 全套组件实态；抓取主题变量表 <code class="ic">--colors-brand-*</code> 全阶值。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-013/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-013-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底</td><td>body <code class="ic">rgb(255, 255, 255)</code>，html 透明由 body 供色；无任何渐变/纹理</td><td><code class="ic">initial.body.backgroundColor</code></td></tr><tr><td>线性渐变</td><td>不存在</td><td><code class="ic">initial.layers[*].backgroundImage</code> 全部为空串</td></tr><tr><td>径向渐变</td><td>不存在</td><td>同上</td></tr><tr><td>网格线 / 点阵 / 锥形渐变</td><td>不存在</td><td>无 backgroundImage、无 maskImage</td></tr><tr><td>光晕 glow</td><td>不存在</td><td>各层 filter/mixBlendMode 全空、boxShadow 全空</td></tr><tr><td>玻璃拟态 backdrop-filter</td><td>不存在</td><td>各层 <code class="ic">backdropFilter: &quot;&quot;</code></td></tr><tr><td>噪点纹理</td><td>不存在</td><td>无图片底、无 mask</td></tr><tr><td>图片底</td><td>不存在</td><td><code class="ic">initial.layers[*].backgroundImage</code> 全空</td></tr><tr><td>视频底</td><td>不存在</td><td><code class="ic">initial.videos</code> 不存在（0 条）</td></tr><tr><td>Canvas 动画</td><td>不存在</td><td><code class="ic">initial.canvases</code> 0 条</td></tr><tr><td>伪元素背景</td><td>仅 1 个非特效衬层：<code class="ic">div.cxd-Layout.DocLayout::before</code>，纯白 <code class="ic">rgb(255, 255, 255)</code>、absolute、z-index -1（白底衬层，保证内容列底色）</td><td><code class="ic">initial.pseudo[0]</code></td></tr><tr><td>背景动效</td><td>不存在</td><td><code class="ic">keyframes</code> 0 条；各层 animationName 全空</td></tr><tr><td>鼠标跟随 / 滚动视差</td><td>不存在</td><td><code class="ic">reactivity.mouseLayers=[]</code>、<code class="ic">scrollLayers=[]</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知-与已测量分开">5.2 有依据推断 / 假设 / 未知（与已测量分开）</h2>
+<ul><li>无关键帧，插值方式无从谈起（不存在）。</li><li>Unknown：文档正文内 amis 组件渲染区（代码预览 demo 容器）的内部背景未逐层枚举——探针只枚举大尺寸背景图层；对页面整体背景无影响。</li><li>无其他推断项。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<p>自底向上：<code class="ic">body</code>（纯白 rgb(255,255,255)）→ <code class="ic">div#root.app-wrapper</code>（透明，relative）→ <code class="ic">.cxd-Layout.DocLayout::before</code>（白色衬层，absolute，z-index -1）→ 文档内容层。背景即纯白一层，无独立特效层；内容直接置于白底上。</p>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（<code class="ic">mouseLayers=[]</code>；<code class="ic">mouseSpringback: &quot;returned&quot;</code> 亦无内容可复位）。</li><li>滚动响应：无（<code class="ic">scrollLayers=[]</code>）。</li><li>Canvas：无（<code class="ic">canvasMouseChanged/canvasScrollChanged = false</code>，且无 canvas 元素）。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<p>采样视口 1440×900（dpr 1.5）；背景为纯白，移动端无需降密度处理。demo 已实现：≤768px 收紧内容内边距；<code class="ic">prefers-reduced-motion</code> 下禁用全部动画（本站本就无动画）。</p>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td><code class="ic">--bg-base</code></td><td><code class="ic">rgb(255, 255, 255)</code></td><td>页面底色（纯白，唯一背景参数）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照——demo 纯白底与原站 hero 底色一致（本站无可提取背景特效，底色一致性已验证）；移动 390×844 demo 截图——纯白一致。</li><li>未验证：非 Chrome 内核浏览器色彩差异（本站为纯白，风险极低）。</li><li>demo 截图档案：<code class="ic">~/.zcode/workspace/default/dsx400/demos/CN-013-demo-*.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-012.html">‹ QMUI Web</a>
+    <a class="pn-a pn-r" href="sites/CN-014.html">Zan Design System ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-013","title":"Baidu amis","palette":["#2468f2","#528eff","#0969da","#3388ff"],"fonts":["PingFang","Inter","Menlo","Consolas"],"radii":["4px","6px","2px","3px","8px","16px","9px","28px"],"spaces":["10px","11px","4px","35px","2px","5px","100px","3px","16px","20px"],"dark":false,"canvas":"#ffffff","ink":"#151b26"};
+window.DSA_MD="# CN-013 百度·Baidu amis · 设计系统逆向提取\n\n> 目标：https://aisuda.baidu.com/amis/zh-CN/docs/index · https://smartprogram.baidu.com/docs/develop/framework/ · 百度 · 搜索/AI/地图/汽车/企业软件 · 中国 · 学习分值 92\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 2 张（desktop-hero / mobile-hero）· 证据档案 dsx400工作区/sites/CN-013/raw/\n> 体系识别：**amis 自研 Token 体系**（amis 官方主题）。证据：CSS 变量命名 `--colors-brand-5`/`--colors-neutral-text-2`/`--borders-radius-3`/`--fonts-size-6` 为 amis 独有的\"色板阶号\"命名法（Ant Design 式阶号 + 语义别名双层结构）；同时残留 Bootstrap 基因（`--body-bg`/`--light`/`--danger`/rem 制 shadow/Font Awesome 变量）。Confidence: High\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://aisuda.bce.baidu.com/amis/zh-CN/docs/index | 200 | amis 文档首页（介绍） |\n| primary | mobile 390 | 同上 | 200 | 单列文档流 + 卡片 demo |\n| secondary | desktop | https://smartprogram.baidu.com/docs/develop/framework/ | 200 | 百度智能小程序文档 |\n\n## 01 Raw Color（Top 14，共 14 聚类 / 1344 采样）\n\n| HEX | Count | Share% | Role guess | 对比度 vs W/B |\n|---|---|---|---|---|\n| #151b26 | 820 | 61 | ink / 主文本色 | 17.26/1.22 |\n| #1f2328 | 190 | 14.1 | ink / 深色面 | 15.8/1.33 |\n| #868787 | 79 | 5.9 | 中性灰（辅助文本候选） | 3.6/5.83 |\n| #333333 | 62 | 4.6 | ink / 正文 | 12.63/1.66 |\n| #5c5f66 | 43 | 3.2 | ink / 次级文本 | 6.4/3.28 |\n| #ffffff | 35 | 2.6 | surface-light / 页面底 | 1/21 |\n| #0969da | 24 | 1.8 | link/interactive | 5.19/4.04 |\n| #666666 | 22 | 1.6 | 次级文本 | 5.74/3.66 |\n| #b8babf | 22 | 1.6 | 禁用/占位灰 | 1.94/10.81 |\n| #2468f2 | 18 | 1.3 | **品牌主色**（按钮/链接） | 4.84/4.34 |\n| #303540 | 11 | 0.8 | ink / 深色面 | 12.29/1.71 |\n| #cccccc | 6 | 0.4 | tint / 边框 | 1.61/13.08 |\n| #000000 | 6 | 0.4 | ink | 21/1 |\n| #a0a0a0 | 6 | 0.4 | 禁用灰 | 2.61/8.03 |\n\nGradients：无装饰性渐变（仅 2 处 logo 位图 URL + 1 处 404 gif）。\n\n## 02 Raw Typography\n\n- 字族频次：`-apple-system`×1290（系统栈，绝对主导）· `ui-monospace`×30 · `Font Awesome 6 Free`×7 · `Helvetica Neue`×5 · `PingFangSC-Regular`×4 · `iconfont`×3\n- 字重频次：400×1201 · 700×68 · 600×48 · 500×20 · 900×7 → **400 为主的克制字重体系**\n- 字号频次：14px×551 · 12px×539 · 16px×232 · 24px×16 · 22px×4 · 36px×2\n- 行高频次：18px×505 · 21px×347 · 24px×215 · 14px×151 · 32px×35 · 20px×31 · 30px×16 · 64px×14\n- 标题实例（Observed）：h1「介绍」36px/w700/lh40/#151b26；h2「什么是 amis」24px/w600/lh30/#151b26（8 个 h2 中 7 个为 24px/600/30）\n\n## 03 Raw Spacing\n\n| Padding raw | Count | | 聚类(±2px) | n |\n|---|---|---|---|---|\n| 0 | 916 | | 5px | 393 |\n| 11px 10px | 88 | | 100px | 16 |\n| 4px 10px | 48 | | 35px | 14 |\n| 3px 5px | 30 | | 20px | 3 |\n| 3px 0px | 28 | | 25px | 2 |\n| 2px 10px | 28 | | Gap 聚类：4px (n=28) | |\n| 11px 10px 11px 16px | 22 | | | |\n| 0px 8px | 20 | | | |\n| 35px 0px 0px | 14 | | | |\n| 0px 0px 0px 32px | 12 | | | |\n\n判读：组件内边距以 **10/11/16px 紧凑档**为主（表单/表格密集场景），非标准 4/8 网格，属\"紧凑混合制\"。\n\n## 04 Raw Radius / Border / Shadow\n\nRadius：0×1172（表格/文档流直角）· 4px×107 · 6px×30 · 2px×22 · 50%×2；聚类 4px(n=170) · 50px(n=2) → **4px 为主导圆角**。\n\nBorder（Top）：`1px solid #e8e9eb`×94（标准描边）· `1px solid #e0e7ec`×14 · `1px solid #e8ebee`×4 · `1px solid #2468f2`×3（聚焦态）· `1px solid #3388ff`×1 · `2px solid #e0e8ef`×2\n\nShadow（Top）：\n- `rgba(0,0,0,.1) 0 1px 3px 0, rgba(0,0,0,.06) 0 1px 2px 0` ×28（双层微阴影，elevation-1）\n- `rgba(0,0,0,.12) 0 3px 6px -4px, rgba(0,0,0,.08) 0 6px 16px 0, rgba(0,0,0,.05) 0 9px 28px 8px` ×2（弹层三层阴影）\n- `rgb(232,235,238) 0 3px 8px 0` ×2\n\n## 05 站方 Token（:root 变量摘录，总量 4934，16 个组件级分组）\n\n| Variable | Value |\n|---|---|\n| --primary | var(--colors-brand-5) |\n| --primary-onHover | var(--colors-brand-6) |\n| --primary-onActive | var(--colors-brand-4) |\n| --text-color | var(--colors-neutral-text-2) |\n| --text--muted-color | var(--colors-neutral-text-6) |\n| --borderColor | var(--colors-neutral-line-8) |\n| --borderColorLight | var(--colors-neutral-line-10) |\n| --borderRadius | var(--borders-radius-3) |\n| --borderRadiusMd / Lg | var(--borders-radius-4) / var(--borders-radius-5) |\n| --fontSizeBase | var(--fontSizeLg) → var(--fonts-size-6) |\n| --fontSizeMd / Sm / Xs | var(--fonts-size-7) / var(--fonts-size-8) / var(--fonts-size-8) |\n| --fontWeightNormal / Md / Bold | 400 / 500 / 700 |\n| --body-bg / --body-color | var(--light) / var(--text-color) |\n| --code-color | var(--danger) |\n| --label--primary-bg | var(--colors-brand-5) |\n| --icon-onHover-color | var(--colors-brand-5) |\n| --Breadcrumb-item-hover-color | var(--colors-brand-5) |\n| --Card-borderRadius | var(--borderRadius) |\n| --Card-onChecked-borderColor | var(--colors-brand-5) |\n| --boxShadow | 0 .5rem 1rem rgba(0,0,0,.15) |\n| --boxShadowSm | 0 .125rem .25rem rgba(0,0,0,.075) |\n| --fontFamilyMonospace | SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace |\n| --Avatar-size-large / small | 3rem / 2rem |\n| --Button--sm-fontSize | var(--fontSizeSm) |\n| --Toast- / Tabs- / checkbox-default 等 | 16 组组件级变量（362/169/109/98/95/90/89/79/76/72…） |\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-primary | #2468f2 | --colors-brand-5 | High |\n| color-primary-hover | rgb(82,142,255)=#528eff | --colors-brand-6（Inferred 阶号映射） | Medium |\n| color-link-alt | #0969da | 次级链接/信息蓝 | Medium |\n| text-1 | #151b26 | --colors-neutral-text-2 | High |\n| text-2 | #5c5f66 / #666666 | muted 文本 | High |\n| border-color | #e8e9eb | --colors-neutral-line-8 | High |\n| radius-sm/md | 2px / 4px / 6px | --borders-radius-2/3/4 | High |\n| space-xs | 4px 10px（按钮 padding） | 组件级紧凑档 | High |\n| font-base | 14px / lh 18-21px | --fonts-size-6 系 | High |\n| font-doc-h2 | 24px / w600 / lh30 | 文档标题档 | High |\n\n## 07 Color System（三层映射）\n\n- **Primitive 色板**：brand 阶（4→5→6 由深至浅，Observed 值 #2468f2 主、hover #528eff Inferred）；neutral 阶：text-2 #151b26 → text-5 #5c5f66 → text-6 #666 → text-8 #868787 → text-10 #b8babf → fill-11 #fff；line-8 #e8e9eb → line-10 更浅（Inferred #f7f8fa）\n- **Semantic**：bg=#ffffff、surface=#fff + 边框 #e8e9eb、text=#151b26/#5c5f66、action=#2468f2、success/warning/info/danger 引用 var(--success)/var(--warning)/var(--info)/var(--danger)（具体值 Not Observed，仅结构可见）\n- **Component**：--label--primary-bg=brand-5、--Card-onChecked=brand-5、--icon-onHover=brand-5、--Breadcrumb-hover=brand-5、--ButtonGroup-active=brand-5 → 全站交互态统一回指 brand-5，单一品牌色纪律 High\n\n## 08 Typography Scale\n\n| 档位 | Size | Weight | LH | 用途（证据） |\n|---|---|---|---|---|\n| Display/H1 | 36px | 700 | 40px | 文档页 h1「介绍」 |\n| H2 | 24px | 600 | 30px | 文档章节标题（7/8 实例一致） |\n| H3/强调 | 16px | 400 | 24px | 小节标题/正文强调 |\n| Body | 14px | 400 | 18-21px | 正文主体（n=551） |\n| Small/Caption | 12px | 400 | 14-18px | 辅助说明/表格内文字（n=539） |\n| Mono | ui-monospace | 400 | 1em | 代码/JSON |\n\n## 09 Spacing System\n\n判断：**4pt 基准 + 组件级紧凑定制**（非纯 8pt）。观测档：4 / 5 / 8 / 10 / 11 / 12 / 16 / 20 / 32 / 35 / 100px。组件 padding 常量对：`4px 10px`（小按钮）、`11px 10px`（表单行）、`4px 12px`（中按钮）；文档纵向节奏 24/32/35px。Confidence: High（n>900 直接值）。\n\n## 10 Component Inventory\n\n| 组件 | Observed 形态（desktop+mobile 截图 + DATA.md） |\n|---|---|\n| 顶部导航 | 白底固定条：logo「amis」+ 5 个文本 tab（文档/组件/样式/示例/编辑器，激活蓝色下划线）+ 3 个下拉选择器 + 搜索 + GitHub 图标 |\n| 左侧栏 | 分组锚点导航（开始/概念/类型/高级），当前项蓝色高亮，顶部「输入组件名称」搜索框 |\n| 右侧 TOC | 「什么是 amis…让我们马上开始吧」锚点列表 |\n| 按钮 | 9 种实例：默认白底描边 h28-32/r4、主色 #2468f2 h30（搜索）、链接按钮 #3388ff h36（返回首页）、禁用置灰（批量删除/批量修改）、透明工具按钮（分页/编辑代码） |\n| 输入框 | text h21-32，白底，边框 1px #e8e9eb 或 0px；组合输入（输入 id + 选择浏览器 + 蓝色动作链接「设置查询字段」） |\n| 表格 | 斑马数据表：复选列 + ID/Browser/平台/操作，排序箭头，批量操作按钮行 +「一共有 1710 行数据」计数 |\n| 卡片面板 | 「浏览器内核对 CSS 的支持情况？」标题栏 + 内嵌表单区，1px 边框圆角 |\n| 内联代码 chip | `npm`/`webpack`/`Hooks` 灰底圆角片段 |\n| 代码编辑入口 | 「编辑代码 </>」蓝色链接按钮 |\n| 浮动操作 | 移动端右下圆形返回顶部按钮（火箭图标）；右侧滑出小工具条 |\n| Tag/Label | --label--default-bg=fill-3 等 6 色 label 变量存在（页面截图未见实例，Not Observed） |\n| 反馈类 | Toast- 组 76 条变量存在，页面未触发（Not Observed） |\n\n## 11 状态矩阵\n\n| 状态 | 证据 | 结果 |\n|---|---|---|\n| 链接 hover | hover 探针：color rgb(36,104,242) → rgb(82,142,255)，无 bg/shadow/transform 变化 | 变亮一档（brand-4→brand-6 方向），Inferred 对应 --primary-onHover |\n| 按钮 hover/active | 变量结构可见（--primary-onHover/-onActive），页面未直接探针 | Not Observed（结构 Inferred） |\n| 输入聚焦 | --ColorPicker-onFocused-borderColor=brand 系；边框 `1px solid #2468f2`×3 | Inferred：聚焦变品牌蓝描边 |\n| 禁用 | 截图：批量删除/批量修改按钮灰字 #b8babf；--icon-onDisabled=neutral-text-10 | Observed |\n| 选中 | --Card-onChecked-borderColor=brand-5；复选列勾选 | Observed（结构+截图） |\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：语义别名双层 Token（--primary → --colors-brand-5）全站回指一致，4934 条变量分层清晰，是最佳治理样本；4px 圆角单一档纪律好（聚类 n=170 集中）。\n- **Merge**：#666666 / #5c5f66 / #868787 三个近邻灰并存（62/43/79 次），建议并档到 text-5/6 两档；#0969da 与 #2468f2 双蓝并存（页面混用 GitHub 风格链接蓝与品牌蓝），建议归一。\n- **Normalize**：padding 直接值 3/4/5/10/11px 与 var(--sizes-size-*) 并存，组件内直写值占多数（916 个 0 + 紧凑杂档），建议收敛到 space token；`--boxShadow` 用 rem 而观测阴影全为 px，单位制式混用。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 双蓝并存 | #0969da×24 vs #2468f2×18 同页 | Medium | 链接蓝并入 brand 阶 |\n| 近邻灰漂移 | #666/#5c5f66/#868787/#a0a0a0 | Low | 并入 neutral text 阶 |\n| 按钮高度 5 档 | 28/30/32/31/36px 并存 | Low | 收敛 28/32/36 三档 |\n| 半透明黑按钮 | `#000000 @ 0` 透明按钮实例 11 个 | Low | 显式 token 化 |\n| 边框灰 5 种 | #e8e9eb/#e0e7ec/#e8ebee/#dddddd/#d4d6d9 | Low | 并入 line 阶 |\n\n## 14 Design Principles\n\n1. **JSON 驱动一切，Token 驱动样式**——4934 条 CSS 变量、16 组组件级变量，样式与结构完全解耦（Evidence: §05；Confidence High）。\n2. **单一品牌蓝纪律**——所有交互态（hover/active/checked/聚焦）统一回指 brand-5（Evidence: §07；High）。\n3. **信息密度优先**——12/14px 双主档占 1090 次、28-32px 紧凑控件、1px 细描边（Evidence: §02/§07；High）。\n4. **克制的视觉层**——无渐变、双层 1-3px 微阴影、4px 小圆角（Evidence: §04；High）。\n5. **文档即产品**——三栏文档布局（侧栏导航/正文/TOC）+ 可编辑 live demo 卡片（Evidence: desktop 截图；High）。\n6. **系统字体栈**——-apple-system 占 1290 次，中文回退 PingFangSC（Evidence: §02；High）。\n\n## 15 Design DNA\n\n```\nColor:     主色 #2468f2 (brand-5) / hover #528eff / 链接蓝 #0969da / 文本 #151b26→#5c5f66→#868787 / 边框 #e8e9eb / 底 #fff\nTypography: 系统栈 -apple-system + PingFangSC；36/700/40 → 24/600/30 → 16/400 → 14/400/18-21 → 12/400；mono=SFMono\nSpacing:   4pt 基准紧凑制：4/5/8/10/11/12/16/20/32；按钮 padding 4px 10px；文档纵距 24/32/35\nRadius:    4px 主导（n=170）；2px 小件 / 6px 大件 / 0 表格；圆形 50% 仅头像点\nLayout:    desktop 1440 三栏：左侧栏~230 + 流式正文 + 右 TOC；移动 390 单列汉堡导航；断点主轴 768px（117+108 处），辅 992/1080/1200\nComponent: 白底描边按钮 h28-32 r4；主按钮实心品牌蓝；表单行 11px 10px；斑马表格 + 批量操作条；卡片=标题栏+内嵌表单\nInteraction: hover 变亮一档不变形（无 shadow/transform）；聚焦描边转品牌蓝；禁用 #b8babf 灰字\nMotion:    Unknown（采样未捕获 transition 时长；探针仅终态）\nContent:   中文优先、术语卡片化（内联 code chip）、\"编辑代码\"live demo 文化、计数文案「一共有 N 行数据」\nBrand:     amis 立方体蓝 logo；蓝=可交互的唯一信号色；GitHub 图标承载开源身份\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n- Collection `amis/Color`：brand.4-8（#2468f2 基准±阶）、neutral.text.2/5/6/8/10/11、neutral.line.8/10、semantic.success/warning/info/danger（值待补采）\n- Collection `amis/Number`：radius.sm=2 / radius.md=4 / radius.lg=6；space.1=4 / space.2=8 / space.3=10 / space.4=11 / space.5=12 / space.6=16 / space.7=20 / space.8=32；size.button.sm=28 / md=32 / lg=36\n- Collection `amis/String`：font.family.base=\"-apple-system, PingFangSC-Regular, sans-serif\"、font.family.mono=\"SFMono-Regular, Menlo, Consolas, monospace\"\n\n## 17 Component Schema（Button）\n\n- Component Set `Button`，Properties：`variant` = default | primary | link | ghost；`size` = sm(28) | md(32) | lg(36)；`state` = default | hover | active | disabled\n- Variant 矩阵 4×3×4；default=白底+1px #e8e9eb+#151b26 文本；primary=#2468f2 实心白字；link=透明底蓝字；disabled=文字 #b8babf。radius=4px 恒定；padding sm=4/10、md=4/12；字号 sm=12px、md=14px\n\n## 18 Code Mapping\n\n```css\n:root{\n  --amis-primary:#2468f2; --amis-primary-hover:#528eff;\n  --amis-text-1:#151b26; --amis-text-2:#5c5f66; --amis-text-3:#868787;\n  --amis-border:#e8e9eb; --amis-bg:#ffffff;\n  --amis-radius:4px; --amis-shadow-1:0 1px 3px rgba(0,0,0,.1),0 1px 2px rgba(0,0,0,.06);\n}\n```\nTailwind 要点：`colors:{primary:'#2468f2','primary-hover':'#528eff',ink:'#151b26',muted:'#5c5f66',line:'#e8e9eb'}`；`borderRadius:{DEFAULT:'4px'}`；`fontSize:{base:'14px'}`；字体走系统栈不加 Google Fonts。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390 |\n| MaxWidth | 内容流式 + 左右栏固定（左栏~230px Inferred from 截图比例）；文档正文区约 1080px 内 |\n| 栅格 | 无 12 栅格证据；三栏 flex 布局 |\n| 色彩 | bg #ffffff / 文本 #151b26 / muted #5c5f66 / 边框 #e8e9eb / 主色 #2468f2 / hover #528eff / 禁用 #b8babf |\n| 字体 | -apple-system 系统栈；H1 36/700/40，H2 24/600/30，Body 14/400/18，Caption 12/400 |\n| 间距 | 组件 4/8/10/11/12/16；区块 24/32/35 |\n| 圆角 | 4px（控件）/ 2px（小件）/ 0（表格） |\n| 阴影 | elevation-1 `0 1px 3px rgba(0,0,0,.1),0 1px 2px rgba(0,0,0,.06)`；弹层三层 `0 3px 6px -4px rgba(0,0,0,.12),0 6px 16px rgba(0,0,0,.08),0 9px 28px 8px rgba(0,0,0,.05)` |\n| 按钮 | default 白底 1px 描边 h32 r4 f14；primary #2468f2 h30 f12 p4/10；link 蓝 h36；sm f12 h28 |\n| Input | h32 白底 r4 边框 1px #e8e9eb；聚焦边框 #2468f2；placeholder #b8babf |\n| 导航 | 顶栏 60px 级白底固定 + 蓝色激活下划线 tab；侧栏分组锚点；移动端汉堡 |\n| 动效 | Unknown（建议复刻 hover 颜色过渡 0.15-0.2s，标注 Inferred） |\n\n## 20 QA / 复刻可行性\n\n- Token 层：High 可行（变量原表 4934 条可再抽全量 brand/neutral 阶实际值）。\n- 组件层：High（按钮 9 实例、输入 4 实例、表格/卡片截图清晰）。\n- 断点层：High（768 主轴明确，992/1080/1200 辅助）。\n- 风险：success/warning/info/danger 具体色值未在样本中展开；语义色阶 brand-4/6/7/8 的精确 HEX 为 Inferred；移动端 390px 仅一屏证据。\n- 补采建议：抓取 amis demo 页（/amis/zh-CN/docs/components）获取表单/弹窗/Toast 全套组件实态；抓取主题变量表 `--colors-brand-*` 全阶值。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-013/raw/bg.json` · 演示代码：`背景代码/CN-013-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色底 | body `rgb(255, 255, 255)`，html 透明由 body 供色；无任何渐变/纹理 | `initial.body.backgroundColor` |\n| 线性渐变 | 不存在 | `initial.layers[*].backgroundImage` 全部为空串 |\n| 径向渐变 | 不存在 | 同上 |\n| 网格线 / 点阵 / 锥形渐变 | 不存在 | 无 backgroundImage、无 maskImage |\n| 光晕 glow | 不存在 | 各层 filter/mixBlendMode 全空、boxShadow 全空 |\n| 玻璃拟态 backdrop-filter | 不存在 | 各层 `backdropFilter: \"\"` |\n| 噪点纹理 | 不存在 | 无图片底、无 mask |\n| 图片底 | 不存在 | `initial.layers[*].backgroundImage` 全空 |\n| 视频底 | 不存在 | `initial.videos` 不存在（0 条） |\n| Canvas 动画 | 不存在 | `initial.canvases` 0 条 |\n| 伪元素背景 | 仅 1 个非特效衬层：`div.cxd-Layout.DocLayout::before`，纯白 `rgb(255, 255, 255)`、absolute、z-index -1（白底衬层，保证内容列底色） | `initial.pseudo[0]` |\n| 背景动效 | 不存在 | `keyframes` 0 条；各层 animationName 全空 |\n| 鼠标跟随 / 滚动视差 | 不存在 | `reactivity.mouseLayers=[]`、`scrollLayers=[]` |\n\n## 5.2 有依据推断 / 假设 / 未知（与已测量分开）\n\n- 无关键帧，插值方式无从谈起（不存在）。\n- Unknown：文档正文内 amis 组件渲染区（代码预览 demo 容器）的内部背景未逐层枚举——探针只枚举大尺寸背景图层；对页面整体背景无影响。\n- 无其他推断项。\n\n## 5.3 图层结构\n\n自底向上：`body`（纯白 rgb(255,255,255)）→ `div#root.app-wrapper`（透明，relative）→ `.cxd-Layout.DocLayout::before`（白色衬层，absolute，z-index -1）→ 文档内容层。背景即纯白一层，无独立特效层；内容直接置于白底上。\n\n## 5.4 交互与动效规则\n\n- 鼠标响应：无（`mouseLayers=[]`；`mouseSpringback: \"returned\"` 亦无内容可复位）。\n- 滚动响应：无（`scrollLayers=[]`）。\n- Canvas：无（`canvasMouseChanged/canvasScrollChanged = false`，且无 canvas 元素）。\n\n## 5.5 响应式行为\n\n采样视口 1440×900（dpr 1.5）；背景为纯白，移动端无需降密度处理。demo 已实现：≤768px 收紧内容内边距；`prefers-reduced-motion` 下禁用全部动画（本站本就无动画）。\n\n## 5.6 可复用代码参数表\n\n| CSS 变量 | 默认值（实测） | 说明 |\n| --- | --- | --- |\n| `--bg-base` | `rgb(255, 255, 255)` | 页面底色（纯白，唯一背景参数） |\n\n## 5.7 验证记录\n\n- 已验证：桌面 1440×900 对照——demo 纯白底与原站 hero 底色一致（本站无可提取背景特效，底色一致性已验证）；移动 390×844 demo 截图——纯白一致。\n- 未验证：非 Chrome 内核浏览器色彩差异（本站为纯白，风险极低）。\n- demo 截图档案：`~/.zcode/workspace/default/dsx400/demos/CN-013-demo-*.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-012","title":"QMUI Web"},"next":{"id":"CN-014","title":"Zan Design System"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

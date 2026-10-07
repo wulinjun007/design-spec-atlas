@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tizen CircularUI · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>Tizen CircularUI</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#28a745"></span><span style="flex:16.666666666666668;background:#dc3545"></span><span style="flex:16.666666666666668;background:#ffc107"></span><span style="flex:16.666666666666668;background:#17a2b8"></span><span style="flex:16.666666666666668;background:#007bff"></span><span style="flex:16.666666666666668;background:#00b3e3"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#28a745;color:#fff">Ti</span>
+      <div class="dhead-t">
+        <h1>Tizen CircularUI</h1>
+        <div class="dhead-sub">
+          <span class="badge b-gl">全球</span> <span class="badge b-css">CSS级</span>
+          <span class="score">★ 73.2</span>
+          <span class="org">Samsung</span>
+          <span class="chip">互联网/软件/设计系统</span>
+          <span class="kv">正文 <b>8.6k 字</b></span>
+        </div>
+        <p class="dhead-sum">- 字族：Samsung SS Body×215 · Samsung SS Head×113 · Space Mono×6 · -apple-system×4 · inherit×4 · SamsungOne700×4 …</p>
+        <div class="topics"><span class="chip chip-t">Tizen CircularUI<i>73.2</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://developer.samsung.com/one-ui-watch" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>全球/GL-222-Tizen CircularUI-design-system.md</code> · 总目录编号 GL-222</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#28a745" title="点击复制 #28a745"><span style="background:#28a745"></span><i>#28a745</i></button><button class="swatch" data-hex="#dc3545" title="点击复制 #dc3545"><span style="background:#dc3545"></span><i>#dc3545</i></button><button class="swatch" data-hex="#ffc107" title="点击复制 #ffc107"><span style="background:#ffc107"></span><i>#ffc107</i></button><button class="swatch" data-hex="#17a2b8" title="点击复制 #17a2b8"><span style="background:#17a2b8"></span><i>#17a2b8</i></button><button class="swatch" data-hex="#007bff" title="点击复制 #007bff"><span style="background:#007bff"></span><i>#007bff</i></button><button class="swatch" data-hex="#00b3e3" title="点击复制 #00b3e3"><span style="background:#00b3e3"></span><i>#00b3e3</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#bbbbbb" title="点击复制 #bbbbbb"><span style="background:#bbbbbb;border:1px solid rgba(0,0,0,.08)"></span><i>#bbbbbb</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#6c757d" title="点击复制 #6c757d"><span style="background:#6c757d;border:1px solid rgba(0,0,0,.08)"></span><i>#6c757d</i></button><button class="swatch sw-sm" data-hex="#343a40" title="点击复制 #343a40"><span style="background:#343a40;border:1px solid rgba(0,0,0,.08)"></span><i>#343a40</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#bbbbbb"></i>#bbbbbb</b></span><span class="kv">文字 <b><i class="cdot" style="background:#e83e8c"></i>#e83e8c</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:20px">20px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:18px">18px</span><span class="typechip" style="font-size:26px">40px</span><span class="typechip" style="font-size:26px">32px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Roboto</span><span class="chip">Segoe UI</span><span class="chip">Noto Sans</span><span class="chip">Menlo</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:4px"></b><i>4px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span><span class="radchip"><b style="border-radius:12px"></b><i>12px</i></span><span class="radchip"><b style="border-radius:16px"></b><i>16px</i></span><span class="radchip"><b style="border-radius:24px"></b><i>24px</i></span><span class="radchip"><b style="border-radius:18px"></b><i>18px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:12.8px"></b><i>8px</i></span><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:38.400000000000006px"></b><i>24px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:19.200000000000003px"></b><i>12px</i></span><span class="spacechip"><b style="width:16px"></b><i>10px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>1124px / 768px / 1200px / 576px / 767px</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#gl-222-tizen-circularui-设计规范提取-css-级受限报告" class="lv1">GL-222 Tizen CircularUI · 设计规范提取（CSS 级受限报告）</a><a href="#阶段-1-css-实证-raw-data" class="lv1">阶段 1 · CSS 实证 Raw Data</a><a href="#01-站方-design-tokens-root-变量实证-共-30-个-下列为-top-30" class="lv2">01 站方 Design Tokens（:root 变量实证，共 30 个，下列为 Top 30）</a><a href="#02-色彩频次-top-20" class="lv2">02 色彩频次（Top 20）</a><a href="#03-字体" class="lv2">03 字体</a><a href="#04-字号频次" class="lv2">04 字号频次</a><a href="#05-字重-行高" class="lv2">05 字重 / 行高</a><a href="#06-圆角频次" class="lv2">06 圆角频次</a><a href="#07-间距频次-padding-margin-gap-首值" class="lv2">07 间距频次（padding/margin/gap 首值）</a><a href="#08-阴影-边框" class="lv2">08 阴影 / 边框</a><a href="#09-断点与媒体查询-top-10" class="lv2">09 断点与媒体查询（Top 10）</a><a href="#10-动效时长" class="lv2">10 动效时长</a><a href="#10b-背景效果证据-bg-protocol-css-级" class="lv2">10b 背景效果证据（BG Protocol · CSS 级）</a><a href="#阶段-2-token-candidates-仅-css-可证部分" class="lv1">阶段 2 · Token Candidates（仅 CSS 可证部分）</a><a href="#11-色彩聚类-容差-10" class="lv2">11 色彩聚类（容差 10）</a><a href="#12-圆角聚类" class="lv2">12 圆角聚类</a><a href="#13-component-inventory" class="lv2">13 Component Inventory</a><a href="#阶段-3-治理与-design-system-受限" class="lv1">阶段 3 · 治理与 Design System（受限）</a><a href="#14-governance-漂移证据" class="lv2">14 Governance（漂移证据）</a><a href="#15-design-principles-仅-css-可证" class="lv2">15 Design Principles（仅 CSS 可证）</a><a href="#16-design-dna-受限版" class="lv2">16 Design DNA（受限版）</a><a href="#阶段-4-figma-code-受限" class="lv1">阶段 4 · Figma / Code（受限）</a><a href="#17-figma-variables-可建部分" class="lv2">17 Figma Variables（可建部分）</a><a href="#18-code-mapping-root-变量整表可复制" class="lv2">18 Code Mapping（:root 变量整表可复制）</a><a href="#19-qa-复刻可行性" class="lv2">19 QA / 复刻可行性</a></nav></aside>
+    <article class="mdoc"><h1 id="gl-222-tizen-circularui-设计规范提取-css-级受限报告">GL-222 Tizen CircularUI · 设计规范提取（CSS 级受限报告）</h1>
+<blockquote><p>目标：<code class="ic">https://developer.samsung.com/one-ui-watch</code> · Samsung · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 73.2 ⚠️ <strong>采样等级：CSS 静态抓取（无渲染）</strong>——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 <strong>Unknown</strong>，按 V2.0 §3 纪律不作推断。 采样：2026-10-02 · HTTP 200 · CSS 1687KB（4 个文件 + 0 个内联块）· :root 变量 30 个</p></blockquote>
+<h1 id="阶段-1-css-实证-raw-data">阶段 1 · CSS 实证 Raw Data</h1>
+<h2 id="01-站方-design-tokens-root-变量实证-共-30-个-下列为-top-30">01 站方 Design Tokens（:root 变量实证，共 30 个，下列为 Top 30）</h2>
+<div class="twrap"><table><thead><tr><th>变量</th><th>值</th></tr></thead><tbody><tr><td><code class="ic">--blue</code></td><td><code class="ic">#00B3E3</code></td></tr><tr><td><code class="ic">--indigo</code></td><td><code class="ic">#6610f2</code></td></tr><tr><td><code class="ic">--purple</code></td><td><code class="ic">#6f42c1</code></td></tr><tr><td><code class="ic">--pink</code></td><td><code class="ic">#e83e8c</code></td></tr><tr><td><code class="ic">--red</code></td><td><code class="ic">#dc3545</code></td></tr><tr><td><code class="ic">--orange</code></td><td><code class="ic">#fd7e14</code></td></tr><tr><td><code class="ic">--yellow</code></td><td><code class="ic">#ffc107</code></td></tr><tr><td><code class="ic">--green</code></td><td><code class="ic">#28a745</code></td></tr><tr><td><code class="ic">--teal</code></td><td><code class="ic">#20c997</code></td></tr><tr><td><code class="ic">--cyan</code></td><td><code class="ic">#17a2b8</code></td></tr><tr><td><code class="ic">--white</code></td><td><code class="ic">#fff</code></td></tr><tr><td><code class="ic">--gray</code></td><td><code class="ic">#6c757d</code></td></tr><tr><td><code class="ic">--gray-dark</code></td><td><code class="ic">#343a40</code></td></tr><tr><td><code class="ic">--primary</code></td><td><code class="ic">#007bff</code></td></tr><tr><td><code class="ic">--secondary</code></td><td><code class="ic">#6c757d</code></td></tr><tr><td><code class="ic">--success</code></td><td><code class="ic">#28a745</code></td></tr><tr><td><code class="ic">--info</code></td><td><code class="ic">#17a2b8</code></td></tr><tr><td><code class="ic">--warning</code></td><td><code class="ic">#ffc107</code></td></tr><tr><td><code class="ic">--danger</code></td><td><code class="ic">#dc3545</code></td></tr><tr><td><code class="ic">--light</code></td><td><code class="ic">#f8f9fa</code></td></tr><tr><td><code class="ic">--dark</code></td><td><code class="ic">#343a40</code></td></tr><tr><td><code class="ic">--breakpoint-xs</code></td><td><code class="ic">0</code></td></tr><tr><td><code class="ic">--breakpoint-sm</code></td><td><code class="ic">576px</code></td></tr><tr><td><code class="ic">--breakpoint-md</code></td><td><code class="ic">768px</code></td></tr><tr><td><code class="ic">--breakpoint-lg</code></td><td><code class="ic">992px</code></td></tr><tr><td><code class="ic">--breakpoint-xl</code></td><td><code class="ic">1200px</code></td></tr><tr><td><code class="ic">--font-family-sans-serif</code></td><td><code class="ic">-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Em</code></td></tr><tr><td><code class="ic">--font-family-monospace</code></td><td><code class="ic">&quot;Space Mono&quot;, SFMono-Regular, Menlo, Monaco, Consolas, &quot;Liberation Mono&quot;, &quot;Courier New&quot;, monospace</code></td></tr><tr><td><code class="ic">--swiper-theme-color</code></td><td><code class="ic">#007aff</code></td></tr><tr><td><code class="ic">--swiper-navigation-size</code></td><td><code class="ic">44px</code></td></tr></tbody></table></div>
+<h2 id="02-色彩频次-top-20">02 色彩频次（Top 20）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th style="text-align:right">次数</th><th>明暗属性</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td style="text-align:right">464</td><td>浅底·高饱和</td></tr><tr><td><code class="ic">363636</code></td><td style="text-align:right">190</td><td>深底·高饱和</td></tr><tr><td><code class="ic">9E9E9E</code></td><td style="text-align:right">181</td><td>中性·高饱和</td></tr><tr><td><code class="ic">000000</code></td><td style="text-align:right">177</td><td>深底</td></tr><tr><td><code class="ic">0F42CF</code></td><td style="text-align:right">114</td><td>深底·高饱和</td></tr><tr><td><code class="ic">1528B3</code></td><td style="text-align:right">110</td><td>深底·高饱和</td></tr><tr><td><code class="ic">D6D6D6</code></td><td style="text-align:right">96</td><td>深底·高饱和</td></tr><tr><td><code class="ic">2088FD</code></td><td style="text-align:right">78</td><td>深底·高饱和</td></tr><tr><td><code class="ic">1E1E1E</code></td><td style="text-align:right">76</td><td>中性·高饱和</td></tr><tr><td><code class="ic">6E6E6E</code></td><td style="text-align:right">67</td><td>中性·高饱和</td></tr><tr><td><code class="ic">535353</code></td><td style="text-align:right">64</td><td>深底·高饱和</td></tr><tr><td><code class="ic">212529</code></td><td style="text-align:right">48</td><td>深底·高饱和</td></tr><tr><td><code class="ic">6C757D</code></td><td style="text-align:right">39</td><td>深底·高饱和</td></tr><tr><td><code class="ic">F8F9FA</code></td><td style="text-align:right">38</td><td>中性·高饱和</td></tr><tr><td><code class="ic">F5F7FB</code></td><td style="text-align:right">37</td><td>深底·高饱和</td></tr><tr><td><code class="ic">007BFF</code></td><td style="text-align:right">34</td><td>中性·高饱和</td></tr><tr><td><code class="ic">DCDEEE</code></td><td style="text-align:right">34</td><td>中性·高饱和</td></tr><tr><td><code class="ic">343A40</code></td><td style="text-align:right">31</td><td>中性·高饱和</td></tr><tr><td><code class="ic">EBEBED</code></td><td style="text-align:right">30</td><td>中性·高饱和</td></tr><tr><td><code class="ic">28A745</code></td><td style="text-align:right">29</td><td>深底·高饱和</td></tr></tbody></table></div>
+<h2 id="03-字体">03 字体</h2>
+<ul><li>字族：Samsung SS Body×215 · Samsung SS Head×113 · Space Mono×6 · -apple-system×4 · inherit×4 · SamsungOne700×4 · swiper-icons×2 · sans-serif×1</li><li>@font-face：swiper-icons | w:400 · &quot;Space Mono&quot; | w:400 · &quot;Space Mono&quot; | w:700 · &quot;Samsung SS Body&quot; | w:300 · &quot;Samsung SS Body&quot; | w:400 · &quot;Samsung SS Body&quot; | w:700 · &quot;Samsung SS Head&quot; | w:300 · &quot;Samsung SS Head&quot; | w:400</li></ul>
+<h2 id="04-字号频次">04 字号频次</h2>
+<p>14px×218 · 16px×195 · 20px×92 · 12px×88 · 24px×81 · 18px×61 · 40px×25 · 32px×23 · 13px×23 · 48px×15 · 28px×10 · 42px×8 · 36px×6 · 15px×6</p>
+<h2 id="05-字重-行高">05 字重 / 行高</h2>
+<ul><li>字重：100×1 · 300×11 · 400×81 · 500×32 · 600×9 · 700×318 · 800×1 · bold×5</li><li>行高：0×9 · 1×27 · 24px×75 · 20px×72 · 16px×35 · 1.5×28 · 28px×28 · 32px×21 · 42px×14 · 1.6×13</li></ul>
+<h2 id="06-圆角频次">06 圆角频次</h2>
+<p>0×38 · 4px×50 · 8px×45 · 12px×32 · 50%×26 · 16px×25 · 0.25rem×20 · 24px×17 · 1rem×7 · 0.3rem×6 · 18px×5 · 0.2rem×4 · 0 0×4 · 6px×4</p>
+<h2 id="07-间距频次-padding-margin-gap-首值">07 间距频次（padding/margin/gap 首值）</h2>
+<ul><li>padding：24px×66 · 8px×62 · 16px×58 · 40px×43 · 12px×34 · 20px×31 · 4px×27 · 10px×24 · 32px×23 · 6px×18 · 80px×17 · 60px×13</li><li>margin：8px×16 · 24px×13 · 20px×12 · 16px×11 · -8px×9 · -4px×8 · 40px×8 · -16px×6 · 4px×6 · 48px×6</li><li>gap：24px×61 · 16px×59 · 8px×47 · 4px×35 · 40px×16 · 20px×14 · 12px×13 · 32px×8 · 10px×7 · 6px×4</li></ul>
+<h2 id="08-阴影-边框">08 阴影 / 边框</h2>
+<ul><li>边框：1px solid×298 · 2px solid×39 · 7px solid×13 · 6px solid×12 · 4px solid×9 · 1px dashed×3</li><li>阴影 Top3：<code class="ic">0 0 0 0.2rem rgba(0, 123, 255, 0.25)</code>×6 · <code class="ic">0 10px 30px 0 rgba(0,0,0,.06)</code>×5 · <code class="ic">0 0 0 0.2rem rgba(40, 167, 69, 0.25)</code>×4</li></ul>
+<h2 id="09-断点与媒体查询-top-10">09 断点与媒体查询（Top 10）</h2>
+<p><code class="ic">(min-width:1124px)</code>×365</p>
+<ul><li><code class="ic">(max-width:767.98px)</code>×116</li><li><code class="ic">(min-width:768px)</code>×114</li><li><code class="ic">(max-width:1123.98px)</code>×40</li><li><code class="ic">(min-width:1200px)</code>×39</li><li><code class="ic">(prefers-reduced-motion:reduce)</code>×24</li><li><code class="ic">(prefers-reduced-motion: reduce)</code>×17</li><li><code class="ic">(min-width: 576px)</code>×16</li><li><code class="ic">only screen and (-webkit-min-device-pixel-ratio:1.5),only screen and (min-resolu</code>×14</li><li><code class="ic">screen and (max-width:767px)</code>×13</li></ul>
+<h2 id="10-动效时长">10 动效时长</h2>
+<p>8s×114 · 15s×44 · 4s×27 · 2s×18 · 5s×18 · 3s×17 · 0.15s×12 · 0.6s×5 · 1s×5 · 0.3s×3</p>
+<h2 id="10b-背景效果证据-bg-protocol-css-级">10b 背景效果证据（BG Protocol · CSS 级）</h2>
+<p><strong>背景载体分类计数</strong>（声明次数）：url×364 · linear×8</p>
+<ul><li>渐变原始值 Top 8：</li></ul>
+<pre class="code"><code>/* ×1 */ background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+/* ×1 */ background-image: linear-gradient(to left,rgba(0,0,0,.5),rgba(0,0,0,0));
+/* ×1 */ background-image: linear-gradient(to right,rgba(0,0,0,.5),rgba(0,0,0,0));
+/* ×1 */ background-image: linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,0));
+/* ×1 */ background-image: linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0));
+/* ×1 */ background-image: linear-gradient(rgba(32,136,253,.08),rgba(32,136,253,.08));
+/* ×1 */ background-image: linear-gradient(0deg,rgba(0,0,0,0) 4.57%,rgba(0,0,0,.35) 98.51%);
+/* ×1 */ background-image: linear-gradient(45deg,#bbb 25%,transparent 25%,transparent 75%,#bbb 75%,#bbb),linear-gradient(45deg,#bbb 25%,#eee 25%,#eee 75%,#bbb 75%,#bbb);</code></pre>
+<ul><li>backdrop-filter：blur(10px)×2</li><li>@keyframes（触及背景/变换/滤镜）：progress-bar-stripes(background) · spinner-border(transform) · spinner-grow(transform+opacity) · swiper-preloader-spin(transform) · fpFadeInDown(transform+opacity) · backdrop-fadein(opacity) · backdrop-fadeout(opacity) · fadein(opacity) · fadeout(opacity) · h-fadein(opacity) · p-fadein(opacity) · btn-fadein(opacity) 等 36 个</li><li>⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 <strong>Unknown</strong>（需渲染采样，见 Playbook）。</li></ul>
+<h1 id="阶段-2-token-candidates-仅-css-可证部分">阶段 2 · Token Candidates（仅 CSS 可证部分）</h1>
+<h2 id="11-色彩聚类-容差-10">11 色彩聚类（容差 10）</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>聚合原始值</th><th style="text-align:right">总次数</th></tr></thead><tbody><tr><td><code class="ic">FFFFFF</code></td><td>FFFFFF / EFEFEF</td><td style="text-align:right">481</td></tr><tr><td><code class="ic">363636</code></td><td>363636 / D6D6D6</td><td style="text-align:right">286</td></tr><tr><td><code class="ic">9E9E9E</code></td><td>9E9E9E / 1E1E1E / 6E6E6E / EEEEEE</td><td style="text-align:right">337</td></tr><tr><td><code class="ic">000000</code></td><td>000000</td><td style="text-align:right">177</td></tr><tr><td><code class="ic">0F42CF</code></td><td>0F42CF / DEE2E6 / FF4337</td><td style="text-align:right">159</td></tr><tr><td><code class="ic">1528B3</code></td><td>1528B3 / 052832</td><td style="text-align:right">138</td></tr><tr><td><code class="ic">2088FD</code></td><td>2088FD</td><td style="text-align:right">78</td></tr><tr><td><code class="ic">535353</code></td><td>535353 / 737373</td><td style="text-align:right">77</td></tr><tr><td><code class="ic">212529</code></td><td>212529</td><td style="text-align:right">48</td></tr><tr><td><code class="ic">6C757D</code></td><td>6C757D / DC3545</td><td style="text-align:right">67</td></tr><tr><td><code class="ic">F8F9FA</code></td><td>F8F9FA / 999999</td><td style="text-align:right">44</td></tr><tr><td><code class="ic">F5F7FB</code></td><td>F5F7FB</td><td style="text-align:right">37</td></tr></tbody></table></div>
+<h2 id="12-圆角聚类">12 圆角聚类</h2>
+<div class="twrap"><table><thead><tr><th>Recommended</th><th>原始值</th><th style="text-align:right">次数</th></tr></thead><tbody><tr><td>2px</td><td>0/0 0/0.2rem/0.25rem/0.3rem/0.5rem/1rem/1.25rem/1.5rem/2px/3px/4px/4px!important/4px 0/5px/5px!important/6px</td><td style="text-align:right">156</td></tr><tr><td>8px</td><td>8px/8px 0</td><td style="text-align:right">47</td></tr><tr><td>12px</td><td>11px/12px</td><td style="text-align:right">34</td></tr><tr><td>16px</td><td>16px</td><td style="text-align:right">25</td></tr><tr><td>18px</td><td>18px</td><td style="text-align:right">5</td></tr><tr><td>24px</td><td>24px</td><td style="text-align:right">17</td></tr><tr><td>50px</td><td>50%/50rem!important/50rem</td><td style="text-align:right">30</td></tr><tr><td>100px</td><td>100%/100px</td><td style="text-align:right">5</td></tr></tbody></table></div>
+<h2 id="13-component-inventory">13 Component Inventory</h2>
+<p><strong>Unknown</strong> —— CSS 级采样无法判定组件形态。</p>
+<h1 id="阶段-3-治理与-design-system-受限">阶段 3 · 治理与 Design System（受限）</h1>
+<h2 id="14-governance-漂移证据">14 Governance（漂移证据）</h2>
+<ul><li>色彩近邻档并存 8 组（如 FFFFFF/EFEFEF）→ Normalize 到单一 Token + alpha</li><li>圆角近邻值并存 → 归一到半径档位</li><li>站方 :root 变量体系已建立（30 个），复刻应直接采用其变量名</li><li>检出主题块（dark）→ 存在多主题机制</li></ul>
+<h2 id="15-design-principles-仅-css-可证">15 Design Principles（仅 CSS 可证）</h2>
+<ol><li>多主题一等公民：CSS 内建主题块切换。Confidence: High</li><li>响应式成体系：20 类视口条件查询。Confidence: High</li></ol>
+<h2 id="16-design-dna-受限版">16 Design DNA（受限版）</h2>
+<pre class="code"><code>01 Color 主底 FFFFFF（浅底·高饱和，频次 481）
+02 Type 主字族 Samsung SS Body
+03 Scale 主字号 14px（其余 26 档）
+04 Radius 主档 2px
+05 Theme dark 多主题
+06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）</code></pre>
+<h1 id="阶段-4-figma-code-受限">阶段 4 · Figma / Code（受限）</h1>
+<h2 id="17-figma-variables-可建部分">17 Figma Variables（可建部分）</h2>
+<pre class="code"><code>Collection: GL-222/css-evidence
+  color/ffffff=FFFFFF
+  color/363636=363636
+  color/9e9e9e=9E9E9E
+  color/000000=000000
+  color/0f42cf=0F42CF
+  color/1528b3=1528B3
+  color/2088fd=2088FD
+  color/535353=535353
+  radius/1=2px
+  radius/2=8px
+  radius/3=12px
+  radius/4=50px
+  radius/5=16px
+  font=Samsung SS Body, Samsung SS Head, Space Mono</code></pre>
+<h2 id="18-code-mapping-root-变量整表可复制">18 Code Mapping（:root 变量整表可复制）</h2>
+<pre class="code"><code>:root{
+  --blue: #00B3E3;
+  --indigo: #6610f2;
+  --purple: #6f42c1;
+  --pink: #e83e8c;
+  --red: #dc3545;
+  --orange: #fd7e14;
+  --yellow: #ffc107;
+  --green: #28a745;
+  --teal: #20c997;
+  --cyan: #17a2b8;
+  --white: #fff;
+  --gray: #6c757d;
+  --gray-dark: #343a40;
+  --primary: #007bff;
+  --secondary: #6c757d;
+  --success: #28a745;
+  --info: #17a2b8;
+  --warning: #ffc107;
+  --danger: #dc3545;
+  --light: #f8f9fa;
+  --dark: #343a40;
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --font-family-sans-serif: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Em;
+  --font-family-monospace: &quot;Space Mono&quot;, SFMono-Regular, Menlo, Monaco, Consolas, &quot;Liberation Mono&quot;, &quot;Courier New&quot;, monospace;
+  --swiper-theme-color: #007aff;
+  --swiper-navigation-size: 44px;
+}</code></pre>
+<h2 id="19-qa-复刻可行性">19 QA / 复刻可行性</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>状态</th></tr></thead><tbody><tr><td>Token 层（CSS 实证）</td><td>✅ 可用</td></tr><tr><td>组件/状态/交互层</td><td>❌ Unknown（需渲染采样）</td></tr><tr><td>升级路径</td><td>按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-222 → 按模板补写</td></tr></tbody></table></div>
+<hr>
+<p><em>证据档案：<code class="ic">~/.zcode/workspace/default/dsx400/raw-b/GL-222.json</code> · 采样时间 2026-10-02T11:54 · 目录专题：Tizen CircularUI</em></p></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/GL-221.html">‹ Luna</a>
+    <a class="pn-a pn-r" href="sites/GL-223.html">Fiori Fundamentals ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"GL-222","title":"Tizen CircularUI","palette":["#28a745","#dc3545","#ffc107","#17a2b8","#007bff","#00b3e3"],"fonts":["Roboto","Segoe UI","Noto Sans","Menlo"],"radii":["4px","8px","12px","16px","24px","18px","6px","2px"],"spaces":["8px","16px","4px","24px","40px","20px","12px","10px","32px","6px"],"dark":false,"canvas":"#bbbbbb","ink":"#e83e8c"};
+window.DSA_MD="# GL-222 Tizen CircularUI · 设计规范提取（CSS 级受限报告）\n\n> 目标：`https://developer.samsung.com/one-ui-watch` · Samsung · 互联网/软件/设计系统 · 互联网/软件/设计系统 · 学习分值 73.2\n> ⚠️ **采样等级：CSS 静态抓取（无渲染）**——以下全部数值来自该站线上 CSS/HTML 实证；组件形态、状态、交互、布局层 **Unknown**，按 V2.0 §3 纪律不作推断。\n> 采样：2026-10-02 · HTTP 200 · CSS 1687KB（4 个文件 + 0 个内联块）· :root 变量 30 个\n\n# 阶段 1 · CSS 实证 Raw Data\n\n## 01 站方 Design Tokens（:root 变量实证，共 30 个，下列为 Top 30）\n\n| 变量 | 值 |\n|---|---|\n| `--blue` | `#00B3E3` |\n| `--indigo` | `#6610f2` |\n| `--purple` | `#6f42c1` |\n| `--pink` | `#e83e8c` |\n| `--red` | `#dc3545` |\n| `--orange` | `#fd7e14` |\n| `--yellow` | `#ffc107` |\n| `--green` | `#28a745` |\n| `--teal` | `#20c997` |\n| `--cyan` | `#17a2b8` |\n| `--white` | `#fff` |\n| `--gray` | `#6c757d` |\n| `--gray-dark` | `#343a40` |\n| `--primary` | `#007bff` |\n| `--secondary` | `#6c757d` |\n| `--success` | `#28a745` |\n| `--info` | `#17a2b8` |\n| `--warning` | `#ffc107` |\n| `--danger` | `#dc3545` |\n| `--light` | `#f8f9fa` |\n| `--dark` | `#343a40` |\n| `--breakpoint-xs` | `0` |\n| `--breakpoint-sm` | `576px` |\n| `--breakpoint-md` | `768px` |\n| `--breakpoint-lg` | `992px` |\n| `--breakpoint-xl` | `1200px` |\n| `--font-family-sans-serif` | `-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Em` |\n| `--font-family-monospace` | `\"Space Mono\", SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace` |\n| `--swiper-theme-color` | `#007aff` |\n| `--swiper-navigation-size` | `44px` |\n\n## 02 色彩频次（Top 20）\n\n| HEX | 次数 | 明暗属性 |\n|---|---:|---|\n| `FFFFFF` | 464 | 浅底·高饱和 |\n| `363636` | 190 | 深底·高饱和 |\n| `9E9E9E` | 181 | 中性·高饱和 |\n| `000000` | 177 | 深底 |\n| `0F42CF` | 114 | 深底·高饱和 |\n| `1528B3` | 110 | 深底·高饱和 |\n| `D6D6D6` | 96 | 深底·高饱和 |\n| `2088FD` | 78 | 深底·高饱和 |\n| `1E1E1E` | 76 | 中性·高饱和 |\n| `6E6E6E` | 67 | 中性·高饱和 |\n| `535353` | 64 | 深底·高饱和 |\n| `212529` | 48 | 深底·高饱和 |\n| `6C757D` | 39 | 深底·高饱和 |\n| `F8F9FA` | 38 | 中性·高饱和 |\n| `F5F7FB` | 37 | 深底·高饱和 |\n| `007BFF` | 34 | 中性·高饱和 |\n| `DCDEEE` | 34 | 中性·高饱和 |\n| `343A40` | 31 | 中性·高饱和 |\n| `EBEBED` | 30 | 中性·高饱和 |\n| `28A745` | 29 | 深底·高饱和 |\n\n## 03 字体\n\n- 字族：Samsung SS Body×215 · Samsung SS Head×113 · Space Mono×6 · -apple-system×4 · inherit×4 · SamsungOne700×4 · swiper-icons×2 · sans-serif×1\n- @font-face：swiper-icons | w:400 · \"Space Mono\" | w:400 · \"Space Mono\" | w:700 · \"Samsung SS Body\" | w:300 · \"Samsung SS Body\" | w:400 · \"Samsung SS Body\" | w:700 · \"Samsung SS Head\" | w:300 · \"Samsung SS Head\" | w:400\n\n## 04 字号频次\n\n14px×218 · 16px×195 · 20px×92 · 12px×88 · 24px×81 · 18px×61 · 40px×25 · 32px×23 · 13px×23 · 48px×15 · 28px×10 · 42px×8 · 36px×6 · 15px×6\n\n## 05 字重 / 行高\n\n- 字重：100×1 · 300×11 · 400×81 · 500×32 · 600×9 · 700×318 · 800×1 · bold×5\n- 行高：0×9 · 1×27 · 24px×75 · 20px×72 · 16px×35 · 1.5×28 · 28px×28 · 32px×21 · 42px×14 · 1.6×13\n\n## 06 圆角频次\n\n0×38 · 4px×50 · 8px×45 · 12px×32 · 50%×26 · 16px×25 · 0.25rem×20 · 24px×17 · 1rem×7 · 0.3rem×6 · 18px×5 · 0.2rem×4 · 0 0×4 · 6px×4\n\n## 07 间距频次（padding/margin/gap 首值）\n\n- padding：24px×66 · 8px×62 · 16px×58 · 40px×43 · 12px×34 · 20px×31 · 4px×27 · 10px×24 · 32px×23 · 6px×18 · 80px×17 · 60px×13\n- margin：8px×16 · 24px×13 · 20px×12 · 16px×11 · -8px×9 · -4px×8 · 40px×8 · -16px×6 · 4px×6 · 48px×6\n- gap：24px×61 · 16px×59 · 8px×47 · 4px×35 · 40px×16 · 20px×14 · 12px×13 · 32px×8 · 10px×7 · 6px×4\n\n## 08 阴影 / 边框\n\n- 边框：1px solid×298 · 2px solid×39 · 7px solid×13 · 6px solid×12 · 4px solid×9 · 1px dashed×3\n- 阴影 Top3：`0 0 0 0.2rem rgba(0, 123, 255, 0.25)`×6 · `0 10px 30px 0 rgba(0,0,0,.06)`×5 · `0 0 0 0.2rem rgba(40, 167, 69, 0.25)`×4\n\n## 09 断点与媒体查询（Top 10）\n\n`(min-width:1124px)`×365\n- `(max-width:767.98px)`×116\n- `(min-width:768px)`×114\n- `(max-width:1123.98px)`×40\n- `(min-width:1200px)`×39\n- `(prefers-reduced-motion:reduce)`×24\n- `(prefers-reduced-motion: reduce)`×17\n- `(min-width: 576px)`×16\n- `only screen and (-webkit-min-device-pixel-ratio:1.5),only screen and (min-resolu`×14\n- `screen and (max-width:767px)`×13\n\n## 10 动效时长\n\n8s×114 · 15s×44 · 4s×27 · 2s×18 · 5s×18 · 3s×17 · 0.15s×12 · 0.6s×5 · 1s×5 · 0.3s×3\n\n## 10b 背景效果证据（BG Protocol · CSS 级）\n\n**背景载体分类计数**（声明次数）：url×364 · linear×8\n- 渐变原始值 Top 8：\n\n```css\n/* ×1 */ background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);\n/* ×1 */ background-image: linear-gradient(to left,rgba(0,0,0,.5),rgba(0,0,0,0));\n/* ×1 */ background-image: linear-gradient(to right,rgba(0,0,0,.5),rgba(0,0,0,0));\n/* ×1 */ background-image: linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,0));\n/* ×1 */ background-image: linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0));\n/* ×1 */ background-image: linear-gradient(rgba(32,136,253,.08),rgba(32,136,253,.08));\n/* ×1 */ background-image: linear-gradient(0deg,rgba(0,0,0,0) 4.57%,rgba(0,0,0,.35) 98.51%);\n/* ×1 */ background-image: linear-gradient(45deg,#bbb 25%,transparent 25%,transparent 75%,#bbb 75%,#bbb),linear-gradient(45deg,#bbb 25%,#eee 25%,#eee 75%,#bbb 75%,#bbb);\n```\n- backdrop-filter：blur(10px)×2\n- @keyframes（触及背景/变换/滤镜）：progress-bar-stripes(background) · spinner-border(transform) · spinner-grow(transform+opacity) · swiper-preloader-spin(transform) · fpFadeInDown(transform+opacity) · backdrop-fadein(opacity) · backdrop-fadeout(opacity) · fadein(opacity) · fadeout(opacity) · h-fadein(opacity) · p-fadein(opacity) · btn-fadein(opacity) 等 36 个\n- ⚠️ 以上为 CSS 静态实证；图层叠加关系、鼠标/滚动响应、实际渲染效果 **Unknown**（需渲染采样，见 Playbook）。\n\n# 阶段 2 · Token Candidates（仅 CSS 可证部分）\n\n## 11 色彩聚类（容差 10）\n\n| Recommended | 聚合原始值 | 总次数 |\n|---|---|---:|\n| `FFFFFF` | FFFFFF / EFEFEF | 481 |\n| `363636` | 363636 / D6D6D6 | 286 |\n| `9E9E9E` | 9E9E9E / 1E1E1E / 6E6E6E / EEEEEE | 337 |\n| `000000` | 000000 | 177 |\n| `0F42CF` | 0F42CF / DEE2E6 / FF4337 | 159 |\n| `1528B3` | 1528B3 / 052832 | 138 |\n| `2088FD` | 2088FD | 78 |\n| `535353` | 535353 / 737373 | 77 |\n| `212529` | 212529 | 48 |\n| `6C757D` | 6C757D / DC3545 | 67 |\n| `F8F9FA` | F8F9FA / 999999 | 44 |\n| `F5F7FB` | F5F7FB | 37 |\n\n## 12 圆角聚类\n\n| Recommended | 原始值 | 次数 |\n|---|---|---:|\n| 2px | 0/0 0/0.2rem/0.25rem/0.3rem/0.5rem/1rem/1.25rem/1.5rem/2px/3px/4px/4px!important/4px 0/5px/5px!important/6px | 156 |\n| 8px | 8px/8px 0 | 47 |\n| 12px | 11px/12px | 34 |\n| 16px | 16px | 25 |\n| 18px | 18px | 5 |\n| 24px | 24px | 17 |\n| 50px | 50%/50rem!important/50rem | 30 |\n| 100px | 100%/100px | 5 |\n\n## 13 Component Inventory\n\n**Unknown** —— CSS 级采样无法判定组件形态。\n\n# 阶段 3 · 治理与 Design System（受限）\n\n## 14 Governance（漂移证据）\n\n- 色彩近邻档并存 8 组（如 FFFFFF/EFEFEF）→ Normalize 到单一 Token + alpha\n- 圆角近邻值并存 → 归一到半径档位\n- 站方 :root 变量体系已建立（30 个），复刻应直接采用其变量名\n- 检出主题块（dark）→ 存在多主题机制\n\n## 15 Design Principles（仅 CSS 可证）\n\n2. 多主题一等公民：CSS 内建主题块切换。Confidence: High\n3. 响应式成体系：20 类视口条件查询。Confidence: High\n\n## 16 Design DNA（受限版）\n\n```\n01 Color 主底 FFFFFF（浅底·高饱和，频次 481）\n02 Type 主字族 Samsung SS Body\n03 Scale 主字号 14px（其余 26 档）\n04 Radius 主档 2px\n05 Theme dark 多主题\n06-10 组件/交互/动效/密度/布局 —— Unknown（CSS 级不可判定）\n```\n\n# 阶段 4 · Figma / Code（受限）\n\n## 17 Figma Variables（可建部分）\n\n```\nCollection: GL-222/css-evidence\n  color/ffffff=FFFFFF\n  color/363636=363636\n  color/9e9e9e=9E9E9E\n  color/000000=000000\n  color/0f42cf=0F42CF\n  color/1528b3=1528B3\n  color/2088fd=2088FD\n  color/535353=535353\n  radius/1=2px\n  radius/2=8px\n  radius/3=12px\n  radius/4=50px\n  radius/5=16px\n  font=Samsung SS Body, Samsung SS Head, Space Mono\n```\n\n## 18 Code Mapping（:root 变量整表可复制）\n\n```css\n:root{\n  --blue: #00B3E3;\n  --indigo: #6610f2;\n  --purple: #6f42c1;\n  --pink: #e83e8c;\n  --red: #dc3545;\n  --orange: #fd7e14;\n  --yellow: #ffc107;\n  --green: #28a745;\n  --teal: #20c997;\n  --cyan: #17a2b8;\n  --white: #fff;\n  --gray: #6c757d;\n  --gray-dark: #343a40;\n  --primary: #007bff;\n  --secondary: #6c757d;\n  --success: #28a745;\n  --info: #17a2b8;\n  --warning: #ffc107;\n  --danger: #dc3545;\n  --light: #f8f9fa;\n  --dark: #343a40;\n  --breakpoint-xs: 0;\n  --breakpoint-sm: 576px;\n  --breakpoint-md: 768px;\n  --breakpoint-lg: 992px;\n  --breakpoint-xl: 1200px;\n  --font-family-sans-serif: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Em;\n  --font-family-monospace: \"Space Mono\", SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace;\n  --swiper-theme-color: #007aff;\n  --swiper-navigation-size: 44px;\n}\n```\n\n## 19 QA / 复刻可行性\n\n| 层 | 状态 |\n|---|---|\n| Token 层（CSS 实证） | ✅ 可用 |\n| 组件/状态/交互层 | ❌ Unknown（需渲染采样） |\n| 升级路径 | 按《00-总控/提取Playbook.md》登记 pages → ./run-one.sh GL-222 → 按模板补写 |\n\n---\n*证据档案：`~/.zcode/workspace/default/dsx400/raw-b/GL-222.json` · 采样时间 2026-10-02T11:54 · 目录专题：Tizen CircularUI*";
+window.DSA_NEIGH={"prev":{"id":"GL-221","title":"Luna"},"next":{"id":"GL-223","title":"Fiori Fundamentals"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>

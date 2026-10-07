@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeUI 基础样式库 · 设计规范可视化工作台</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+</head>
+<body data-page="detail" data-root="../">
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">规范图谱<small>网站设计规范可视化工作台</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
+  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
+</div></header>
+<main class="wrap detail">
+  <div class="crumbs"><a href="index.html">图库</a> › <span>WeUI 基础样式库</span></div>
+  <section class="dhead">
+    <div class="pstrip" style="height:84px"><span style="flex:16.666666666666668;background:#07c160"></span><span style="flex:16.666666666666668;background:#576b95"></span><span style="flex:16.666666666666668;background:#fa5151"></span><span style="flex:16.666666666666668;background:#06ae56"></span><span style="flex:16.666666666666668;background:#fa9d3b"></span><span style="flex:16.666666666666668;background:#0000ee"></span></div>
+    <div class="dhead-main">
+      <span class="mono" style="background:#07c160;color:#fff">We</span>
+      <div class="dhead-t">
+        <h1>WeUI 基础样式库</h1>
+        <div class="dhead-sub">
+          <span class="badge b-cn">中国</span> <span class="badge b-deep">深度</span>
+          <span class="score">★ 98.5</span>
+          <span class="org">腾讯/微信</span>
+          <span class="chip">社交/小程序/游戏</span>
+          <span class="kv">正文 <b>14.1k 字</b></span>
+        </div>
+        <p class="dhead-sum">补充（来自 Token 表，非聚类）：品牌绿 #07c160（--weui-BRAND）、页面底 #ededed（--weui-BG-0）、卡片白 #fff、链接蓝 #576b95（--weui-LINK）。…</p>
+        <div class="topics"><span class="chip chip-t">WeUI 基础样式库<i>98.5</i></span></div>
+        <div class="dhead-acts">
+          <a class="btn btn-s" href="https://weui.io/" target="_blank" rel="noopener">打开原站 ↗</a>
+          <button class="btn btn-s" id="copyMd">复制 Markdown 原文</button>
+          <button class="btn btn-s" id="copyCss">复制 CSS 变量</button>
+          <button class="btn btn-s" id="addCompare">＋ 加入对比</button>
+        </div>
+        <div class="srcline">源文件：<code>中国/CN-005-腾讯·基础样式库-design-system.md</code> · 总目录编号 CN-005</div>
+      </div>
+    </div>
+  </section>
+  <section class="tokenboard">
+    <div class="tsec"><div class="tsec-t">品牌色板 <span>解析自原文 · 点击复制</span></div><div class="swrow"><button class="swatch" data-hex="#07c160" title="点击复制 #07c160"><span style="background:#07c160"></span><i>#07c160</i></button><button class="swatch" data-hex="#576b95" title="点击复制 #576b95"><span style="background:#576b95"></span><i>#576b95</i></button><button class="swatch" data-hex="#fa5151" title="点击复制 #fa5151"><span style="background:#fa5151"></span><i>#fa5151</i></button><button class="swatch" data-hex="#06ae56" title="点击复制 #06ae56"><span style="background:#06ae56"></span><i>#06ae56</i></button><button class="swatch" data-hex="#fa9d3b" title="点击复制 #fa9d3b"><span style="background:#fa9d3b"></span><i>#fa9d3b</i></button><button class="swatch" data-hex="#0000ee" title="点击复制 #0000ee"><span style="background:#0000ee"></span><i>#0000ee</i></button></div>
+      <div class="swrow swrow-n"><button class="swatch sw-sm" data-hex="#000000" title="点击复制 #000000"><span style="background:#000000;border:1px solid rgba(0,0,0,.08)"></span><i>#000000</i></button><button class="swatch sw-sm" data-hex="#ededed" title="点击复制 #ededed"><span style="background:#ededed;border:1px solid rgba(0,0,0,.08)"></span><i>#ededed</i></button><button class="swatch sw-sm" data-hex="#ffffff" title="点击复制 #ffffff"><span style="background:#ffffff;border:1px solid rgba(0,0,0,.08)"></span><i>#ffffff</i></button><button class="swatch sw-sm" data-hex="#ececec" title="点击复制 #ececec"><span style="background:#ececec;border:1px solid rgba(0,0,0,.08)"></span><i>#ececec</i></button><button class="swatch sw-sm" data-hex="#e6e6e6" title="点击复制 #e6e6e6"><span style="background:#e6e6e6;border:1px solid rgba(0,0,0,.08)"></span><i>#e6e6e6</i></button></div>
+      <div class="canvasline"><span class="kv">画布 <b><i class="cdot" style="background:#ededed"></i>#ededed</b></span><span class="kv">文字 <b><i class="cdot" style="background:#576b95"></i>#576b95</b></span><span class="kv">明暗 <b>浅色</b></span></div>
+    </div>
+    <div class="tsec"><div class="tsec-t">字号阶梯</div><div class="typerow"><span class="typechip" style="font-size:17px">17px</span><span class="typechip" style="font-size:16px">16px</span><span class="typechip" style="font-size:12px">12px</span><span class="typechip" style="font-size:14px">14px</span><span class="typechip" style="font-size:24px">24px</span><span class="typechip" style="font-size:26px">26px</span><span class="typechip" style="font-size:22px">22px</span><span class="typechip" style="font-size:20px">20px</span></div></div>
+    <div class="tsec"><div class="tsec-t">字体</div><div class="chiprow"><span class="chip">Inter</span></div></div>
+    <div class="tsec"><div class="tsec-t">圆角</div><div class="radrow"><span class="radchip"><b style="border-radius:2px"></b><i>2px</i></span><span class="radchip"><b style="border-radius:3px"></b><i>3px</i></span><span class="radchip"><b style="border-radius:8px"></b><i>8px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">间距</div><div class="spacerow"><span class="spacechip"><b style="width:25.6px"></b><i>16px</i></span><span class="spacechip"><b style="width:64px"></b><i>40px</i></span><span class="spacechip"><b style="width:32px"></b><i>20px</i></span><span class="spacechip"><b style="width:76.80000000000001px"></b><i>48px</i></span><span class="spacechip"><b style="width:51.2px"></b><i>32px</i></span><span class="spacechip"><b style="width:6.4px"></b><i>4px</i></span><span class="spacechip"><b style="width:3.2px"></b><i>2px</i></span></div></div>
+    <div class="tsec"><div class="tsec-t">其他参数</div><div class="chiprow"><span class="kv">断点 <b>768px</b></span><span class="kv">组件条目 <b>≈42</b></span></div></div>
+  </section>
+  <div class="dbody">
+    
+  <aside class="toc"><div class="toc-t">本页目录</div><nav><a href="#cn-005-腾讯-基础样式库-weui-设计系统逆向提取" class="lv1">CN-005 腾讯·基础样式库（WeUI）· 设计系统逆向提取</a><a href="#阶段-1-采样与-raw-data" class="lv1">阶段 1 · 采样与 Raw Data</a><a href="#page-清单" class="lv2">PAGE 清单</a><a href="#01-raw-color-top-5-聚类容差-8-页面文本-遮罩大量使用黑色透明度-故聚类少" class="lv2">01 Raw Color（Top 5，聚类容差 8；页面文本/遮罩大量使用黑色透明度，故聚类少）</a><a href="#02-raw-typography" class="lv2">02 Raw Typography</a><a href="#03-raw-spacing" class="lv2">03 Raw Spacing</a><a href="#04-raw-radius-border-shadow" class="lv2">04 Raw Radius / Border / Shadow</a><a href="#05-站方-token-root-变量摘录-总-180-个-weui-单一命名空间" class="lv2">05 站方 Token（:root 变量摘录，总 180 个，`--weui-*` 单一命名空间）</a><a href="#阶段-2-组件与-token-聚类" class="lv1">阶段 2 · 组件与 Token 聚类</a><a href="#06-token-candidates" class="lv2">06 Token Candidates</a><a href="#07-color-system-三层映射" class="lv2">07 Color System（三层映射）</a><a href="#08-typography-scale" class="lv2">08 Typography Scale</a><a href="#09-spacing-system" class="lv2">09 Spacing System</a><a href="#10-component-inventory-截图-data-md" class="lv2">10 Component Inventory（截图 + DATA.md）</a><a href="#11-状态矩阵" class="lv2">11 状态矩阵</a><a href="#阶段-3-治理与-design-system" class="lv1">阶段 3 · 治理与 Design System</a><a href="#12-governance" class="lv2">12 Governance</a><a href="#13-design-debt" class="lv2">13 Design Debt</a><a href="#14-design-principles" class="lv2">14 Design Principles</a><a href="#15-design-dna" class="lv2">15 Design DNA</a><a href="#阶段-4-figma-code-playground" class="lv1">阶段 4 · Figma / Code / Playground</a><a href="#16-figma-variables" class="lv2">16 Figma Variables</a><a href="#17-component-schema-cell-核心组件" class="lv2">17 Component Schema（Cell · 核心组件）</a><a href="#18-code-mapping" class="lv2">18 Code Mapping</a><a href="#19-reconstruction-sheet" class="lv2">19 Reconstruction Sheet</a><a href="#20-qa-复刻可行性" class="lv2">20 QA / 复刻可行性</a><a href="#阶段-5-背景效果提取-bg-protocol" class="lv1">阶段 5 · 背景效果提取（BG Protocol）</a><a href="#5-1-效果清单与实测参数-已测量" class="lv2">5.1 效果清单与实测参数（已测量）</a><a href="#5-2-有依据推断-假设-未知" class="lv2">5.2 有依据推断 / 假设 / 未知</a><a href="#5-3-图层结构" class="lv2">5.3 图层结构</a><a href="#5-4-交互与动效规则" class="lv2">5.4 交互与动效规则</a><a href="#5-5-响应式行为" class="lv2">5.5 响应式行为</a><a href="#5-6-可复用代码参数表" class="lv2">5.6 可复用代码参数表</a><a href="#5-7-验证记录" class="lv2">5.7 验证记录</a></nav></aside>
+    <article class="mdoc"><h1 id="cn-005-腾讯-基础样式库-weui-设计系统逆向提取">CN-005 腾讯·基础样式库（WeUI）· 设计系统逆向提取</h1>
+<blockquote><p>目标：https://weui.io/ · 腾讯/微信 · 社交/小程序/游戏 · 中国 · 学习分值 98.5 采样：无头渲染（desktop 1440 + mobile 390）· 截图 4 张 · 证据档案 dsx400工作区/sites/CN-005/raw/ 体系识别：<strong>WeUI（微信官方自研基础样式库，BEM 前缀 <code class="ic">weui-*</code> + <code class="ic">--weui-*</code> CSS 变量体系）</strong>。证据：180 个 <code class="ic">--weui-*</code> 根变量、<code class="ic">weui-BRAND/FG/BG</code> 命名法、页面即组件 demo 列表（表单/基础组件/操作反馈等 WeUI 章节）。Confidence: High</p></blockquote>
+<h1 id="阶段-1-采样与-raw-data">阶段 1 · 采样与 Raw Data</h1>
+<h2 id="page-清单">PAGE 清单</h2>
+<div class="twrap"><table><thead><tr><th>Page</th><th>Viewport</th><th>Final URL</th><th>HTTP</th><th>备注</th></tr></thead><tbody><tr><td>primary</td><td>desktop 1440</td><td><a href="https://weui.io/" target="_blank" rel="noopener">https://weui.io/</a></td><td>200</td><td>样式库导航首页（6 个分类 cell）</td></tr><tr><td>primary</td><td>mobile 390</td><td><a href="https://weui.io/" target="_blank" rel="noopener">https://weui.io/</a></td><td>200</td><td>同构移动视图，差异仅换行</td></tr></tbody></table></div>
+<h2 id="01-raw-color-top-5-聚类容差-8-页面文本-遮罩大量使用黑色透明度-故聚类少">01 Raw Color（Top 5，聚类容差 8；页面文本/遮罩大量使用黑色透明度，故聚类少）</h2>
+<div class="twrap"><table><thead><tr><th>HEX</th><th>Alpha</th><th>Count</th><th>Share%</th><th>Role</th><th>对比度 vs W/B</th></tr></thead><tbody><tr><td>#000000</td><td>0.9</td><td>244</td><td>92.1</td><td>ink（主文本 rgba(0,0,0,.9) = --weui-FG-0）</td><td>21/1</td></tr><tr><td>#000000</td><td>0.2</td><td>9</td><td>3.4</td><td>active mask（--weui-BTN-ACTIVE-MASK）</td><td>21/1</td></tr><tr><td>#000000</td><td>1</td><td>6</td><td>2.3</td><td>ink/solid</td><td>21/1</td></tr><tr><td>#0000ee</td><td>1</td><td>4</td><td>1.5</td><td>浏览器默认链接残留</td><td>9.4/2.23</td></tr><tr><td>#000000</td><td>0.55</td><td>2</td><td>0.8</td><td>次级文本（--weui-FG-1）</td><td>21/1</td></tr></tbody></table></div>
+<p>补充（来自 Token 表，非聚类）：品牌绿 <code class="ic">#07c160</code>（--weui-BRAND）、页面底 <code class="ic">#ededed</code>（--weui-BG-0）、卡片白 <code class="ic">#fff</code>、链接蓝 <code class="ic">#576b95</code>（--weui-LINK）。</p>
+<h2 id="02-raw-typography">02 Raw Typography</h2>
+<ul><li>Families: system-ui×263 · Times×2 —— 全站 <code class="ic">system-ui</code> 单字族（微信网页标准 <code class="ic">-apple-system,BlinkMacSystemFont,...</code> 栈）。Observed</li><li>Weights: 400×265 —— 采样页仅 Regular，无粗体实例。Observed（demo 页局限）</li><li>字号频次：17px×168（Common）· 16px×82（Common）· 12px×8 · 0px×4 · 14px×3</li><li>行高频次：24px×168（随 17px）· 26px×80（随 16px）· 17px×8 · normal×2 · 22px×2 · 20px×1</li><li>推导比例：17/24 ≈ 1.41；16/26 ≈ 1.63；--weui-STEPS-LINEHEIGHT=1.4。Inferred</li><li>无 analysis.json typoScale samples 字段，示例文案档位未知 → Unknown</li></ul>
+<h2 id="03-raw-spacing">03 Raw Spacing</h2>
+<div class="twrap"><table><thead><tr><th>Padding raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>188</td></tr><tr><td>16px 20px</td><td>56（cell 垂直 16 / 水平 20 → 即 --weui-cellPaddingLR=16px 的列表 cell 体系）</td></tr><tr><td>20px</td><td>12</td></tr><tr><td>0px 16px</td><td>4</td></tr><tr><td>40px</td><td>2</td></tr><tr><td>40px 0px 48px / 16px 0px 0px / 40px 0px 32px</td><td>各 1（页脚区）</td></tr></tbody></table></div>
+<ul><li>Padding clusters(±2px)：16px(n=57) · 20px(n=12) · 0px(n=4) · 40px(n=4)</li><li>Gap clusters：无记录（Not Observed）</li><li>Token 实证：--weui-cellMarginLR=16px · --weui-cellPaddingLR=16px · --weui-STEPS-HORIZONAL-DOT-GAP=4px</li></ul>
+<h2 id="04-raw-radius-border-shadow">04 Raw Radius / Border / Shadow</h2>
+<div class="twrap"><table><thead><tr><th>Radius raw</th><th>Count</th></tr></thead><tbody><tr><td>0</td><td>253</td></tr><tr><td>2px</td><td>12</td></tr></tbody></table></div>
+<ul><li>Radius clusters(±3px)：2px(n=12)。WeUI 组件规范中按钮/卡片常用 4/8px，但本采样页未出现 → 组件级圆角 Unknown（需补采 weui.io 二级页）</li><li>Borders / Shadows：无（页面用 1px hairline 分隔，采样未捕获 border 值 → Not Observed）</li></ul>
+<h2 id="05-站方-token-root-变量摘录-总-180-个-weui-单一命名空间">05 站方 Token（:root 变量摘录，总 180 个，<code class="ic">--weui-*</code> 单一命名空间）</h2>
+<div class="twrap"><table><thead><tr><th>分组</th><th>数量</th></tr></thead><tbody><tr><td>weui-informationBar</td><td>14 · weui-BLUE/BRAND/GREEN/INDIGO/LIGHTGREEN/ORANGE/PURPLE/RED/YELLOW</td></tr><tr><td>weui-TAG</td><td>10 · weui-FG</td></tr></tbody></table></div>
+<p>语义层（Observed 原值）：</p>
+<div class="twrap"><table><thead><tr><th>Variable</th><th>Value</th><th>语义</th></tr></thead><tbody><tr><td>--weui-FG-0 / FG-0_5</td><td>rgba(0,0,0,.9)</td><td>主文本</td></tr><tr><td>--weui-FG-1</td><td>rgba(0,0,0,.55)</td><td>次文本</td></tr><tr><td>--weui-FG-2</td><td>rgba(0,0,0,.3)</td><td>辅助/占位</td></tr><tr><td>--weui-FG-3</td><td>rgba(0,0,0,.1)</td><td>分隔线</td></tr><tr><td>--weui-FG-4</td><td>rgba(0,0,0,.15)</td><td>禁用/边框</td></tr><tr><td>--weui-BG-0</td><td>#ededed</td><td>页面底</td></tr><tr><td>--weui-BG-1 / BG-3</td><td>#f7f7f7</td><td>浅卡片</td></tr><tr><td>--weui-BG-2 / BG-5</td><td>#fff</td><td>卡片</td></tr><tr><td>--weui-BG-4</td><td>#4c4c4c</td><td>深色块</td></tr><tr><td>--weui-BRAND</td><td>#07c160</td><td>品牌绿（BRAND-80/90/120/170 = #059a4c/#06ae56/#38cd7f/#b4ecce）</td></tr><tr><td>--weui-LINK</td><td>#576b95</td><td>链接蓝（LINK-80…170 五档）</td></tr><tr><td>--weui-BTN-HEIGHT / -MEDIUM / -SMALL</td><td>48 / 40 / 32</td><td>按钮三档高度</td></tr><tr><td>--weui-BTN-ACTIVE-MASK</td><td>rgba(0,0,0,.2)</td><td>按压态遮罩（移动端交互核心）</td></tr><tr><td>--weui-BTN-DEFAULT-ACTIVE-BG</td><td>#e6e6e6</td><td>default 按钮按压底</td></tr><tr><td>--weui-BG-COLOR-ACTIVE</td><td>#ececec</td><td>cell 按压底</td></tr><tr><td>--weui-SECONDARY-BG</td><td>rgba(0,0,0,.05)</td><td>次级底</td></tr><tr><td>--weui-TAG-TEXT-RED/GREEN/BLUE/ORANGE</td><td>rgba(250,81,81,.6) / #06ae56 / #10aeff / #fa9d3b</td><td>标签文字色</td></tr><tr><td>--weui-informationBar-BG / -tipsStrong-BG</td><td>#fa5151 / #fa9d3b</td><td>信息条强提示</td></tr><tr><td>--weui-RED-BG-100 / YELLOW-BG-100 / BLUE-BG-100</td><td>#cf5148 / #efb600 / #48a6e2</td><td>功能色实底档</td></tr></tbody></table></div>
+<h1 id="阶段-2-组件与-token-聚类">阶段 2 · 组件与 Token 聚类</h1>
+<h2 id="06-token-candidates">06 Token Candidates</h2>
+<div class="twrap"><table><thead><tr><th>Token 名</th><th>Raw 值</th><th>Recommended</th><th>Confidence</th></tr></thead><tbody><tr><td>color-brand</td><td>#07c160</td><td>--color-brand</td><td>High（Observed，WeUI 官方绿）</td></tr><tr><td>color-ink</td><td>rgba(0,0,0,.9)</td><td>--color-text-primary</td><td>High</td></tr><tr><td>color-ink-2</td><td>rgba(0,0,0,.55)</td><td>--color-text-secondary</td><td>High</td></tr><tr><td>color-ink-3</td><td>rgba(0,0,0,.3)</td><td>--color-text-tertiary</td><td>High</td></tr><tr><td>color-line</td><td>rgba(0,0,0,.1)</td><td>--color-divider</td><td>High</td></tr><tr><td>color-page</td><td>#ededed</td><td>--color-bg-page</td><td>High</td></tr><tr><td>color-surface</td><td>#fff</td><td>--color-bg-card</td><td>High</td></tr><tr><td>color-link</td><td>#576b95</td><td>--color-link</td><td>High</td></tr><tr><td>radius-xs</td><td>2px</td><td>--radius-xs</td><td>High</td></tr><tr><td>btn-height</td><td>48/40/32</td><td>--btn-height{,-m,-s}</td><td>High</td></tr><tr><td>space-cell-x</td><td>16px</td><td>--space-4</td><td>High</td></tr><tr><td>space-cell-y</td><td>16px</td><td>--space-4</td><td>High</td></tr><tr><td>font-body</td><td>17px/24px</td><td>--font-body</td><td>High</td></tr><tr><td>font-secondary</td><td>16px/26px</td><td>--font-body-2</td><td>Medium（出现频次 82，用途次级）</td></tr></tbody></table></div>
+<h2 id="07-color-system-三层映射">07 Color System（三层映射）</h2>
+<div class="twrap"><table><thead><tr><th>层</th><th>档位</th><th>Observed 值</th></tr></thead><tbody><tr><td>Primitive</td><td>绿阶 BRAND-80/90/100/120/170</td><td>#059a4c / #06ae56 / #07c160 / #38cd7f / #b4ecce</td></tr><tr><td>Primitive</td><td>蓝/红/黄/橙 BG-90…130 各 4 档</td><td>#4095cb…#7fc0ea 等（见 §05）</td></tr><tr><td>Semantic</td><td>text-primary/secondary/tertiary</td><td>rgba(0,0,0,.9)/.55/.3</td></tr><tr><td>Semantic</td><td>bg-page/bg-card/bg-active</td><td>#ededed / #fff / #ececec</td></tr><tr><td>Semantic</td><td>divider/hover-mask</td><td>rgba(0,0,0,.1) / rgba(0,0,0,.2)</td></tr><tr><td>Semantic</td><td>action-confirm=brand 绿 #07c160；link=#576b95；error=#fa5151（informationBar）；warning=#fa9d3b；success=TEXTGREEN #06ae56</td><td>Observed</td></tr><tr><td>Component</td><td>cell 按压 #ececec、btn 按压 #e6e6e6、tag 文字 4 色、steps 高亮=BRAND</td><td>Observed</td></tr><tr><td>Component</td><td>badge/dot/dialog 线色 rgba(0,0,0,.1)</td><td>Observed</td></tr></tbody></table></div>
+<h2 id="08-typography-scale">08 Typography Scale</h2>
+<div class="twrap"><table><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>LH</th><th>用途</th><th>Confidence</th></tr></thead><tbody><tr><td>body</td><td>17px</td><td>400</td><td>24px</td><td>列表 cell 主文本、正文（n=168）</td><td>High</td></tr><tr><td>body-2</td><td>16px</td><td>400</td><td>26px</td><td>说明/次级段落（n=82）</td><td>High</td></tr><tr><td>caption</td><td>12px</td><td>400</td><td>17px</td><td>辅助说明（n=8）</td><td>Medium</td></tr><tr><td>footnote</td><td>14px</td><td>400</td><td>Unknown</td><td>少量（n=3）</td><td>Low</td></tr><tr><td>Display/H1/H2/H3</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td>采样页 h1 空文本 0px（隐藏元素），无标题档位实例</td><td>Unknown</td></tr></tbody></table></div>
+<p>字重体系 Unknown（采样页仅 400；WeUI 规范另有 500/600/700，未在本页实证）。</p>
+<h2 id="09-spacing-system">09 Spacing System</h2>
+<ul><li>判断：<strong>4pt 基准混合制</strong>。Observed 档位：4px（steps-dot-gap）、16px（cell 内边距）、20px、40px、48px、32px。Inferred：以 4/8 的倍数为主（16/20/40/48），无 12/24 实证。</li><li>space-N 建议：space-1=4 · space-4=16 · space-5=20 · space-8=32 · space-10=40 · space-12=48（全部 Observed 值直接归档）</li><li>Gap 系统未采样到（列表 cell 间用 margin 16px + 分隔线，见 --weui-cellMarginLR）。</li></ul>
+<h2 id="10-component-inventory-截图-data-md">10 Component Inventory（截图 + DATA.md）</h2>
+<div class="twrap"><table><thead><tr><th>组件类</th><th>Observed</th><th>形态</th></tr></thead><tbody><tr><td>列表 cell（导航入口）</td><td>6（desktop）/6（mobile）</td><td>白底通栏 cell、左 17px 标题、右 30×30 线性图标，0 圆角、无阴影，按压 #ececec</td></tr><tr><td>页头</td><td>1</td><td>26px 级 &quot;WeUI&quot; 标题 + 16px 灰描述（rgba(0,0,0,.55)）</td></tr><tr><td>页脚</td><td>1</td><td>备案文案 12px 级灰字 + WEDESIGN logo 居中</td></tr><tr><td>按钮</td><td>12</td><td>仅图标按钮（30×30、透明底、16px 图标字号）；实体按钮未渲染 → 实体按钮形态 Unknown（Token 层已知 48/40/32 三档）</td></tr><tr><td>输入框</td><td>0</td><td>Not Observed</td></tr><tr><td>卡片</td><td>6</td><td>即上述 cell 区块，<code class="ic">16px 20px</code> padding</td></tr><tr><td>表格/标签/反馈</td><td>0</td><td>Not Observed（Token 层存在 steps/dialog/informationBar/tag 变量，Inferred 组件库含这些组件）</td></tr></tbody></table></div>
+<h2 id="11-状态矩阵">11 状态矩阵</h2>
+<div class="twrap"><table><thead><tr><th>状态</th><th>Observed 结果</th><th>证据</th></tr></thead><tbody><tr><td>hover</td><td><strong>无变化</strong>（before/after 全等，changed:false）</td><td>analysis.json hover 探针</td></tr><tr><td>active/按压</td><td>bg→#ececec（cell）/ #e6e6e6（default btn）/ 叠加 rgba(0,0,0,.2) mask（主按钮）</td><td>--weui-BG-COLOR-ACTIVE、--weui-BTN-DEFAULT-ACTIVE-BG、--weui-BTN-ACTIVE-MASK</td></tr><tr><td>disabled</td><td>--weui-FG-4 rgba(0,0,0,.15)（Inferred 用途）</td><td>Token 表</td></tr><tr><td>focus</td><td>Not Observed</td><td>无探针数据</td></tr><tr><td>transition</td><td>0s ease（无过渡，即时态切换）</td><td>buttons[].transition=&quot;0s ease&quot;</td></tr></tbody></table></div>
+<p>结论：<strong>移动优先的按压态范式（active mask），桌面 hover 未定义</strong>。Confidence: High</p>
+<h1 id="阶段-3-治理与-design-system">阶段 3 · 治理与 Design System</h1>
+<h2 id="12-governance">12 Governance</h2>
+<ul><li><strong>Keep</strong>：<code class="ic">--weui-*</code> 单一命名空间 + 语义三层（FG/GLYPH/BG）透明度黑体系；数值阶梯（80/90/100/110/120/130/170）全库一致，应整体保留。</li><li><strong>Merge</strong>：--weui-FG-0 与 --weui-FG-0_5 同值 rgba(0,0,0,.9)；--weui-BG-1 与 BG-3 同值 #f7f7f7；--weui-BG-2 与 BG-5 同值 #fff —— 三对同值异名变量建议并档。Confidence: High（CSS vars 原文）</li><li><strong>Normalize</strong>：#0000ee（浏览器默认链接色，n=4）未走 --weui-LINK，属未治理残留；TAG-TEXT-RED 用 rgba(250,81,81,.6) 而 informationBar 用 #fa5151 实底，红色族两源（#fa5151 与 RED-BG-100 #cf5148）建议归一。</li></ul>
+<h2 id="13-design-debt">13 Design Debt</h2>
+<div class="twrap"><table><thead><tr><th>问题</th><th>证据</th><th>Severity</th><th>Action</th></tr></thead><tbody><tr><td>同值异名 Token（FG-0=FG-0_5、BG-1=BG-3、BG-2=BG-5）</td><td>§05 CSS 变量表</td><td>Low</td><td>别名保留、主名收敛</td></tr><tr><td>默认链接色 #0000ee 泄漏</td><td>色彩表第 4 行（n=4）</td><td>Low</td><td>统一 a 标签用 --weui-LINK</td></tr><tr><td>按钮无 transition（0s）</td><td>buttons[0].transition</td><td>Info</td><td>移动端刻意设计；Web 版可补 120ms</td></tr><tr><td>字重全 400、无标题档</td><td>Typography 表</td><td>Info</td><td>demo 页局限，补采二级组件页</td></tr></tbody></table></div>
+<h2 id="14-design-principles">14 Design Principles</h2>
+<ol><li><strong>透明度黑字取代灰字</strong>：全部文本色是黑色的 alpha 档（.9/.55/.3），保证任意底色下成色一致。Evidence: §05 FG 系。Confidence: High</li><li><strong>灰底白卡、无阴影分层</strong>：#ededed 页底 + #fff 通栏 cell，零阴影零圆角（采样内），层次靠留白与 hairline。Evidence: 截图 + §04。Confidence: High</li><li><strong>品牌绿唯一强调色</strong>：绿色 #07c160 仅用于行动/高亮（steps highlight、tag green、TEXTGREEN）。Evidence: Token 表。Confidence: High</li><li><strong>按压反馈而非悬停反馈</strong>：active mask rgba(0,0,0,.2)，0s 即时切换。Evidence: §11。Confidence: High</li><li><strong>17px 正文基准</strong>（iOS 原生对齐）：17/24 主档覆盖 92% 文本实例。Evidence: §02。Confidence: High</li><li><strong>全色相 10 色阶梯制</strong>：9 个色相 × 4-5 档明度阶梯（80-170），服务小程序富媒体场景。Evidence: 180 变量分组。Confidence: High</li></ol>
+<h2 id="15-design-dna">15 Design DNA</h2>
+<pre class="code"><code>Color:      页底 #ededed · 卡面 #fff · 文字 rgba(0,0,0,.9/.55/.3) · 线 rgba(0,0,0,.1)
+            品牌 #07c160 · 链接 #576b95 · 错误 #fa5151 · 警告 #fa9d3b · 成功 #06ae56
+Typography: system-ui 栈 · 正文 17px/24px · 次级 16px/26px · caption 12px/17px · 字重 400 为主
+Spacing:    4pt 制 · cell padding 16/20 · cell 间距 16 · 区块 40 · 页脚 40/32/48
+Radius:     cell/按钮 0-2px（规范值 4/8px 见组件规范，采样仅证 2px）
+Layout:     移动单列通栏列表 · 390 端 cell 全宽 · desktop 同构不加栏（最大内容宽约 1280 内留白）
+Component:  Cell 列表 + 图标按钮 + 信息条 + Steps · 按钮高 48/40/32 · 图标 30×30 线性
+Interaction:按压遮罩 rgba(0,0,0,.2) · active 即时态 · 无 hover/无阴影悬浮
+Motion:     0s ease（无动效采样，动效体系 Unknown）
+Content:    中文 4 字标题（表单/基础组件/操作反馈）· 一句话灰字说明 · 页脚备案信息</code></pre>
+<h1 id="阶段-4-figma-code-playground">阶段 4 · Figma / Code / Playground</h1>
+<h2 id="16-figma-variables">16 Figma Variables</h2>
+<ul><li>Collection <code class="ic">WeUI/Color</code>：brand(#07c160, plus 80/90/120/170)、link(#576b95 + 4 档)、semantic: text/primary .9、text/secondary .55、text/tertiary .3、divider .1、bg/page #ededed、bg/card #fff、bg/active #ececec、state/error #fa5151、state/warning #fa9d3b、state/success #06ae56、tag/blue #10aeff、tag/orange #fa9d3b（浮点 hex 直接抄 §05）</li><li>Collection <code class="ic">WeUI/Number</code>：btn-height 48/40/32、cell-padding-x 16、cell-padding-y 16、space-section 40、radius-xs 2、font-size/body 17、line-height/body 24、icon-size 30</li><li>Collection <code class="ic">WeUI/Mode</code>：Light / Dark（暗色变量本采样未捕获 → Dark 档 Unknown，建 Collection 留空位）</li></ul>
+<h2 id="17-component-schema-cell-核心组件">17 Component Schema（Cell · 核心组件）</h2>
+<ul><li>Component Set：<code class="ic">Cell</code>（Properties: <code class="ic">type</code>=base|arrow|icon-right, <code class="ic">state</code>=default|pressed|disabled）</li><li>Variants/States 结构：<ul><li>base：bg #fff / padding 16 20 / text 17px rgba(0,0,0,.9) / 高度自适应（min 56px，Inferred 自截图 cell 比例）/ 分隔线 1px rgba(0,0,0,.1)</li><li>pressed：bg #ececec（--weui-BG-COLOR-ACTIVE）</li><li>icon-right：30×30 slot，图标色 rgba(0,0,0,.9)</li></ol></li><li>按钮组件可仿此：<code class="ic">Button</code>（size=lg 48|md 40|sm 32；type=primary|default；state=normal|pressed{mask .2|#e6e6e6}）</li></ul>
+<h2 id="18-code-mapping">18 Code Mapping</h2>
+<pre class="code"><code>:root{
+  --color-brand:#07c160; --color-link:#576b95;
+  --text-1:rgba(0,0,0,.9); --text-2:rgba(0,0,0,.55); --text-3:rgba(0,0,0,.3);
+  --divider:rgba(0,0,0,.1); --bg-page:#ededed; --bg-card:#fff; --bg-active:#ececec;
+  --btn-h:48px; --btn-h-md:40px; --btn-h-sm:32px;
+  --space-1:4px; --space-4:16px; --space-5:20px; --space-8:32px; --space-10:40px; --space-12:48px;
+  --radius-xs:2px; --font-body:17px/24px system-ui;
+}</code></pre>
+<ul><li>Tailwind 映射：colors:{brand:'#07c160',link:'#576b95',ink:'rgba(0,0,0,.9)'…}; fontSize:{body:['17px',{lineHeight:'24px'}]}; borderRadius:{xs:'2px'}; spacing 直接用 4pt 默认档（4/16/20/40/48 全在默认 scale 内）。</li></ul>
+<h2 id="19-reconstruction-sheet">19 Reconstruction Sheet</h2>
+<div class="twrap"><table><thead><tr><th>参数</th><th>值</th></tr></thead><tbody><tr><td>Canvas</td><td>desktop 1440 / mobile 390</td></tr><tr><td>页面底色</td><td>#ededed</td></tr><tr><td>内容最大宽</td><td>Unknown（未设 max-width 实证；desktop 截图通栏约 94% 宽）</td></tr><tr><td>导航</td><td>无顶栏；页头标题 &quot;WeUI&quot; 26px + 描述 16px，左对齐，上 padding 约 56px</td></tr><tr><td>主结构</td><td>6 个白色通栏 cell，每 cell padding 16px 20px、标题 17px、右图标 30×30、间距 16px、圆角 0、无阴影</td></tr><tr><td>按钮</td><td>高 48/40/32，primary 底 #07c160 白字 17px，default 底 #fff 字 rgba(0,0,0,.9)，按压 #e6e6e6/黑色 .2 mask</td></tr><tr><td>输入框</td><td>Unknown（未采样）</td></tr><tr><td>圆角</td><td>0-2px</td></tr><tr><td>阴影</td><td>无</td></tr><tr><td>字体</td><td>system-ui 全栈</td></tr><tr><td>动效</td><td>无过渡（0s）</td></tr><tr><td>页脚</td><td>12px 灰字 rgba(0,0,0,.3) 级，居中，含备案/电话</td></tr></tbody></table></div>
+<h2 id="20-qa-复刻可行性">20 QA / 复刻可行性</h2>
+<ul><li>Token 层：180 变量全量可复刻，可行性 <strong>High</strong>。</li><li>组件层：本站仅为导航 demo 页，Button/Input/Dialog 等实体组件未渲染 → 复刻页面可行，复刻全组件需补采。</li><li>断点：320px max-width 适配（n=10）与 352/375/414 最小档，移动优先明确；desktop/mobile 视图同构。</li><li>风险：字重体系、标题档位、暗色模式值均为 Unknown；hover 无变化是特性非缺陷，勿补 hover。</li><li>补采建议：weui.io 各分类二级页（表单/操作反馈）以获取按钮、输入框、Dialog 实体样式与 focus 态。</li></ul>
+<hr>
+<h1 id="阶段-5-背景效果提取-bg-protocol">阶段 5 · 背景效果提取（BG Protocol）</h1>
+<blockquote><p>采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02 证据：<code class="ic">dsx400工作区/sites/CN-005/raw/bg.json</code> · 演示代码：<code class="ic">背景代码/CN-005-background-demo.html</code></p></blockquote>
+<h2 id="5-1-效果清单与实测参数-已测量">5.1 效果清单与实测参数（已测量）</h2>
+<div class="twrap"><table><thead><tr><th>效果</th><th>实测参数</th><th>证据（bg.json 字段）</th></tr></thead><tbody><tr><td>纯色底</td><td>body.background-color = <code class="ic">rgb(237, 237, 237)</code>（#EDEDED），无 backgroundImage</td><td><code class="ic">initial.body.backgroundColor</code> / <code class="ic">backgroundImage: &quot;&quot;</code></td></tr><tr><td>白色分组卡片</td><td>div.weui-cells.background-color = <code class="ic">rgb(255, 255, 255)</code>（#FFFFFF）</td><td><code class="ic">initial.layers[2]</code></td></tr><tr><td>线性/径向/锥形渐变</td><td>不存在</td><td>所有 layers/pseudo 的 <code class="ic">backgroundImage</code> 均为空字符串</td></tr><tr><td>网格线 / 点阵</td><td>不存在</td><td>无任何含 background-image 图层</td></tr><tr><td>光晕 glow / 玻璃拟态 backdrop-filter</td><td>不存在</td><td>全部图层 <code class="ic">backdropFilter: &quot;&quot;</code>、<code class="ic">filter: &quot;&quot;</code></td></tr><tr><td>噪点纹理</td><td>不存在</td><td>无纹理图层</td></tr><tr><td>图片底 / 视频底</td><td>不存在</td><td><code class="ic">initial.videos: []</code>，无 url() 背景图层</td></tr><tr><td>Canvas 动画</td><td>不存在</td><td><code class="ic">initial.canvases: []</code></td></tr><tr><td>滚动视差 / 鼠标跟随 / 悬停浮起</td><td>不存在</td><td><code class="ic">reactivity.mouseLayers: []</code>、<code class="ic">scrollLayers: []</code></td></tr><tr><td>固定底 attachment:fixed</td><td>不存在</td><td>全部图层 <code class="ic">backgroundAttachment: &quot;scroll&quot;</code></td></tr><tr><td>伪元素背景层</td><td>不存在</td><td><code class="ic">initial.pseudo: []</code></td></tr></tbody></table></div>
+<h2 id="5-2-有依据推断-假设-未知">5.2 有依据推断 / 假设 / 未知</h2>
+<ul><li>无（背景相关字段全部实测到确定值，无 Unknown 项）。</li></ul>
+<h2 id="5-3-图层结构">5.3 图层结构</h2>
+<ul><li>底 → 顶：<code class="ic">html</code>（透明）→ <code class="ic">body</code>（#EDEDED 纯色，唯一视觉底色）→ <code class="ic">div#container</code>（透明、overflow:hidden、铺满视口）→ <code class="ic">div.page.home</code>（#EDEDED、position:absolute、z-index:1、overflow:auto，滚动容器）→ <code class="ic">div.weui-cells</code>（#FFFFFF 内容卡片）。</li><li>背景效果与内容层合一：本站没有独立&quot;背景特效层&quot;，底色即 body/页面层本身；内容（卡片、文字）直接叠在纯色底上。</li></ul>
+<h2 id="5-4-交互与动效规则">5.4 交互与动效规则</h2>
+<ul><li>鼠标响应：无（<code class="ic">reactivity.mouseLayers: []</code>；<code class="ic">mouseSpringback: &quot;returned&quot;</code> 但无任何层发生变化）。</li><li>滚动响应：无（<code class="ic">scrollLayers: []</code>，背景不随滚动变化，无视差）。</li><li>Canvas 动态绘制：无（<code class="ic">canvasMouseChanged: false</code>、<code class="ic">canvasScrollChanged: false</code>、<code class="ic">canvases: []</code>）。</li><li>触及背景/变换/滤镜的 @keyframes：<code class="ic">keyframes: []</code>，无。</li><li>hero（15:43）与 bgmove（19:51）截图字节一致，交叉印证鼠标移动前后视觉无变化。</li></ul>
+<h2 id="5-5-响应式行为">5.5 响应式行为</h2>
+<ul><li>bg.json 仅记录 1440×900 视口；底色为单值纯色，天然随视口平铺，无需断点处理（原站移动端截图同为浅灰底+白卡）。</li><li>demo 已实现：≤768px 缩小标题与内边距（内容层布局降级，背景不变）。</li></ul>
+<h2 id="5-6-可复用代码参数表">5.6 可复用代码参数表</h2>
+<div class="twrap"><table><thead><tr><th>CSS 变量</th><th>默认值（实测）</th><th>说明</th></tr></thead><tbody><tr><td>--bg-base</td><td>#EDEDED</td><td>页面底色（body 实测 rgb(237,237,237)）</td></tr><tr><td>--card-base</td><td>#FFFFFF</td><td>白色分组卡片底色（weui-cells 实测）</td></tr></tbody></table></div>
+<h2 id="5-7-验证记录">5.7 验证记录</h2>
+<ul><li>已验证：桌面 1440×900 对照 —— demo 底色 #EDEDED、白卡分组结构与原站 hero 一致，无多余纹理/渐变；移动 390×844 demo 截图 —— 底色/卡片布局正常，与原站移动端观感一致（底色一致性已验证）。</li><li>未验证：暗色模式下的背景值（weui.io 未提供切换入口，采样未覆盖）。</li><li>demo 截图档案：<code class="ic">dsx400工作区/demos/CN-005-demo-desktop.png</code>、<code class="ic">dsx400工作区/demos/CN-005-demo-mobile.png</code></li></ul></article>
+  </div>
+  <nav class="pn">
+    <a class="pn-a" href="sites/CN-004.html">‹ 微信小程序设计指南</a>
+    <a class="pn-a pn-r" href="sites/CN-006.html">Semi Design ›</a>
+  </nav>
+</main>
+<footer class="foot">预览为规范原文渲染 · 数据正本：桌面「05_网站设计规范md库」</footer>
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-panel">
+    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
+      <kbd>ESC</kbd></div>
+    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="../assets/catalog.js"></script>
+<script>
+window.DSA_PAGE={"id":"CN-005","title":"WeUI 基础样式库","palette":["#07c160","#576b95","#fa5151","#06ae56","#fa9d3b","#0000ee"],"fonts":["Inter"],"radii":["2px","3px","8px"],"spaces":["16px","40px","20px","48px","32px","4px","2px"],"dark":false,"canvas":"#ededed","ink":"#576b95"};
+window.DSA_MD="# CN-005 腾讯·基础样式库（WeUI）· 设计系统逆向提取\n\n> 目标：https://weui.io/ · 腾讯/微信 · 社交/小程序/游戏 · 中国 · 学习分值 98.5\n> 采样：无头渲染（desktop 1440 + mobile 390）· 截图 4 张 · 证据档案 dsx400工作区/sites/CN-005/raw/\n> 体系识别：**WeUI（微信官方自研基础样式库，BEM 前缀 `weui-*` + `--weui-*` CSS 变量体系）**。证据：180 个 `--weui-*` 根变量、`weui-BRAND/FG/BG` 命名法、页面即组件 demo 列表（表单/基础组件/操作反馈等 WeUI 章节）。Confidence: High\n\n# 阶段 1 · 采样与 Raw Data\n\n## PAGE 清单\n\n| Page | Viewport | Final URL | HTTP | 备注 |\n|---|---|---|---|---|\n| primary | desktop 1440 | https://weui.io/ | 200 | 样式库导航首页（6 个分类 cell） |\n| primary | mobile 390 | https://weui.io/ | 200 | 同构移动视图，差异仅换行 |\n\n## 01 Raw Color（Top 5，聚类容差 8；页面文本/遮罩大量使用黑色透明度，故聚类少）\n\n| HEX | Alpha | Count | Share% | Role | 对比度 vs W/B |\n|---|---|---|---|---|---|\n| #000000 | 0.9 | 244 | 92.1 | ink（主文本 rgba(0,0,0,.9) = --weui-FG-0） | 21/1 |\n| #000000 | 0.2 | 9 | 3.4 | active mask（--weui-BTN-ACTIVE-MASK） | 21/1 |\n| #000000 | 1 | 6 | 2.3 | ink/solid | 21/1 |\n| #0000ee | 1 | 4 | 1.5 | 浏览器默认链接残留 | 9.4/2.23 |\n| #000000 | 0.55 | 2 | 0.8 | 次级文本（--weui-FG-1） | 21/1 |\n\n补充（来自 Token 表，非聚类）：品牌绿 `#07c160`（--weui-BRAND）、页面底 `#ededed`（--weui-BG-0）、卡片白 `#fff`、链接蓝 `#576b95`（--weui-LINK）。\n\n## 02 Raw Typography\n\n- Families: system-ui×263 · Times×2 —— 全站 `system-ui` 单字族（微信网页标准 `-apple-system,BlinkMacSystemFont,...` 栈）。Observed\n- Weights: 400×265 —— 采样页仅 Regular，无粗体实例。Observed（demo 页局限）\n- 字号频次：17px×168（Common）· 16px×82（Common）· 12px×8 · 0px×4 · 14px×3\n- 行高频次：24px×168（随 17px）· 26px×80（随 16px）· 17px×8 · normal×2 · 22px×2 · 20px×1\n- 推导比例：17/24 ≈ 1.41；16/26 ≈ 1.63；--weui-STEPS-LINEHEIGHT=1.4。Inferred\n- 无 analysis.json typoScale samples 字段，示例文案档位未知 → Unknown\n\n## 03 Raw Spacing\n\n| Padding raw | Count |\n|---|---|\n| 0 | 188 |\n| 16px 20px | 56（cell 垂直 16 / 水平 20 → 即 --weui-cellPaddingLR=16px 的列表 cell 体系） |\n| 20px | 12 |\n| 0px 16px | 4 |\n| 40px | 2 |\n| 40px 0px 48px / 16px 0px 0px / 40px 0px 32px | 各 1（页脚区） |\n\n- Padding clusters(±2px)：16px(n=57) · 20px(n=12) · 0px(n=4) · 40px(n=4)\n- Gap clusters：无记录（Not Observed）\n- Token 实证：--weui-cellMarginLR=16px · --weui-cellPaddingLR=16px · --weui-STEPS-HORIZONAL-DOT-GAP=4px\n\n## 04 Raw Radius / Border / Shadow\n\n| Radius raw | Count |\n|---|---|\n| 0 | 253 |\n| 2px | 12 |\n\n- Radius clusters(±3px)：2px(n=12)。WeUI 组件规范中按钮/卡片常用 4/8px，但本采样页未出现 → 组件级圆角 Unknown（需补采 weui.io 二级页）\n- Borders / Shadows：无（页面用 1px hairline 分隔，采样未捕获 border 值 → Not Observed）\n\n## 05 站方 Token（:root 变量摘录，总 180 个，`--weui-*` 单一命名空间）\n\n| 分组 | 数量 |\n|---|---|\n| weui-informationBar | 14 · weui-BLUE/BRAND/GREEN/INDIGO/LIGHTGREEN/ORANGE/PURPLE/RED/YELLOW | 各 10 |\n| weui-TAG | 10 · weui-FG | 9 · weui-STEPS | 8 · weui-BG | 8 · weui-GLYPH | 7 · weui-LINK | 6 |\n\n语义层（Observed 原值）：\n\n| Variable | Value | 语义 |\n|---|---|---|\n| --weui-FG-0 / FG-0_5 | rgba(0,0,0,.9) | 主文本 |\n| --weui-FG-1 | rgba(0,0,0,.55) | 次文本 |\n| --weui-FG-2 | rgba(0,0,0,.3) | 辅助/占位 |\n| --weui-FG-3 | rgba(0,0,0,.1) | 分隔线 |\n| --weui-FG-4 | rgba(0,0,0,.15) | 禁用/边框 |\n| --weui-BG-0 | #ededed | 页面底 |\n| --weui-BG-1 / BG-3 | #f7f7f7 | 浅卡片 |\n| --weui-BG-2 / BG-5 | #fff | 卡片 |\n| --weui-BG-4 | #4c4c4c | 深色块 |\n| --weui-BRAND | #07c160 | 品牌绿（BRAND-80/90/120/170 = #059a4c/#06ae56/#38cd7f/#b4ecce） |\n| --weui-LINK | #576b95 | 链接蓝（LINK-80…170 五档） |\n| --weui-BTN-HEIGHT / -MEDIUM / -SMALL | 48 / 40 / 32 | 按钮三档高度 |\n| --weui-BTN-ACTIVE-MASK | rgba(0,0,0,.2) | 按压态遮罩（移动端交互核心） |\n| --weui-BTN-DEFAULT-ACTIVE-BG | #e6e6e6 | default 按钮按压底 |\n| --weui-BG-COLOR-ACTIVE | #ececec | cell 按压底 |\n| --weui-SECONDARY-BG | rgba(0,0,0,.05) | 次级底 |\n| --weui-TAG-TEXT-RED/GREEN/BLUE/ORANGE | rgba(250,81,81,.6) / #06ae56 / #10aeff / #fa9d3b | 标签文字色 |\n| --weui-informationBar-BG / -tipsStrong-BG | #fa5151 / #fa9d3b | 信息条强提示 |\n| --weui-RED-BG-100 / YELLOW-BG-100 / BLUE-BG-100 | #cf5148 / #efb600 / #48a6e2 | 功能色实底档 |\n\n# 阶段 2 · 组件与 Token 聚类\n\n## 06 Token Candidates\n\n| Token 名 | Raw 值 | Recommended | Confidence |\n|---|---|---|---|\n| color-brand | #07c160 | --color-brand | High（Observed，WeUI 官方绿） |\n| color-ink | rgba(0,0,0,.9) | --color-text-primary | High |\n| color-ink-2 | rgba(0,0,0,.55) | --color-text-secondary | High |\n| color-ink-3 | rgba(0,0,0,.3) | --color-text-tertiary | High |\n| color-line | rgba(0,0,0,.1) | --color-divider | High |\n| color-page | #ededed | --color-bg-page | High |\n| color-surface | #fff | --color-bg-card | High |\n| color-link | #576b95 | --color-link | High |\n| radius-xs | 2px | --radius-xs | High |\n| btn-height | 48/40/32 | --btn-height{,-m,-s} | High |\n| space-cell-x | 16px | --space-4 | High |\n| space-cell-y | 16px | --space-4 | High |\n| font-body | 17px/24px | --font-body | High |\n| font-secondary | 16px/26px | --font-body-2 | Medium（出现频次 82，用途次级） |\n\n## 07 Color System（三层映射）\n\n| 层 | 档位 | Observed 值 |\n|---|---|---|\n| Primitive | 绿阶 BRAND-80/90/100/120/170 | #059a4c / #06ae56 / #07c160 / #38cd7f / #b4ecce |\n| Primitive | 蓝/红/黄/橙 BG-90…130 各 4 档 | #4095cb…#7fc0ea 等（见 §05） |\n| Semantic | text-primary/secondary/tertiary | rgba(0,0,0,.9)/.55/.3 |\n| Semantic | bg-page/bg-card/bg-active | #ededed / #fff / #ececec |\n| Semantic | divider/hover-mask | rgba(0,0,0,.1) / rgba(0,0,0,.2) |\n| Semantic | action-confirm=brand 绿 #07c160；link=#576b95；error=#fa5151（informationBar）；warning=#fa9d3b；success=TEXTGREEN #06ae56 | Observed |\n| Component | cell 按压 #ececec、btn 按压 #e6e6e6、tag 文字 4 色、steps 高亮=BRAND | Observed |\n| Component | badge/dot/dialog 线色 rgba(0,0,0,.1) | Observed |\n\n## 08 Typography Scale\n\n| Token | Size | Weight | LH | 用途 | Confidence |\n|---|---|---|---|---|---|\n| body | 17px | 400 | 24px | 列表 cell 主文本、正文（n=168） | High |\n| body-2 | 16px | 400 | 26px | 说明/次级段落（n=82） | High |\n| caption | 12px | 400 | 17px | 辅助说明（n=8） | Medium |\n| footnote | 14px | 400 | Unknown | 少量（n=3） | Low |\n| Display/H1/H2/H3 | Unknown | Unknown | Unknown | 采样页 h1 空文本 0px（隐藏元素），无标题档位实例 | Unknown |\n\n字重体系 Unknown（采样页仅 400；WeUI 规范另有 500/600/700，未在本页实证）。\n\n## 09 Spacing System\n\n- 判断：**4pt 基准混合制**。Observed 档位：4px（steps-dot-gap）、16px（cell 内边距）、20px、40px、48px、32px。Inferred：以 4/8 的倍数为主（16/20/40/48），无 12/24 实证。\n- space-N 建议：space-1=4 · space-4=16 · space-5=20 · space-8=32 · space-10=40 · space-12=48（全部 Observed 值直接归档）\n- Gap 系统未采样到（列表 cell 间用 margin 16px + 分隔线，见 --weui-cellMarginLR）。\n\n## 10 Component Inventory（截图 + DATA.md）\n\n| 组件类 | Observed | 形态 |\n|---|---|---|\n| 列表 cell（导航入口） | 6（desktop）/6（mobile） | 白底通栏 cell、左 17px 标题、右 30×30 线性图标，0 圆角、无阴影，按压 #ececec |\n| 页头 | 1 | 26px 级 \"WeUI\" 标题 + 16px 灰描述（rgba(0,0,0,.55)） |\n| 页脚 | 1 | 备案文案 12px 级灰字 + WEDESIGN logo 居中 |\n| 按钮 | 12 | 仅图标按钮（30×30、透明底、16px 图标字号）；实体按钮未渲染 → 实体按钮形态 Unknown（Token 层已知 48/40/32 三档） |\n| 输入框 | 0 | Not Observed |\n| 卡片 | 6 | 即上述 cell 区块，`16px 20px` padding |\n| 表格/标签/反馈 | 0 | Not Observed（Token 层存在 steps/dialog/informationBar/tag 变量，Inferred 组件库含这些组件） |\n\n## 11 状态矩阵\n\n| 状态 | Observed 结果 | 证据 |\n|---|---|---|\n| hover | **无变化**（before/after 全等，changed:false） | analysis.json hover 探针 |\n| active/按压 | bg→#ececec（cell）/ #e6e6e6（default btn）/ 叠加 rgba(0,0,0,.2) mask（主按钮） | --weui-BG-COLOR-ACTIVE、--weui-BTN-DEFAULT-ACTIVE-BG、--weui-BTN-ACTIVE-MASK |\n| disabled | --weui-FG-4 rgba(0,0,0,.15)（Inferred 用途） | Token 表 |\n| focus | Not Observed | 无探针数据 |\n| transition | 0s ease（无过渡，即时态切换） | buttons[].transition=\"0s ease\" |\n\n结论：**移动优先的按压态范式（active mask），桌面 hover 未定义**。Confidence: High\n\n# 阶段 3 · 治理与 Design System\n\n## 12 Governance\n\n- **Keep**：`--weui-*` 单一命名空间 + 语义三层（FG/GLYPH/BG）透明度黑体系；数值阶梯（80/90/100/110/120/130/170）全库一致，应整体保留。\n- **Merge**：--weui-FG-0 与 --weui-FG-0_5 同值 rgba(0,0,0,.9)；--weui-BG-1 与 BG-3 同值 #f7f7f7；--weui-BG-2 与 BG-5 同值 #fff —— 三对同值异名变量建议并档。Confidence: High（CSS vars 原文）\n- **Normalize**：#0000ee（浏览器默认链接色，n=4）未走 --weui-LINK，属未治理残留；TAG-TEXT-RED 用 rgba(250,81,81,.6) 而 informationBar 用 #fa5151 实底，红色族两源（#fa5151 与 RED-BG-100 #cf5148）建议归一。\n\n## 13 Design Debt\n\n| 问题 | 证据 | Severity | Action |\n|---|---|---|---|\n| 同值异名 Token（FG-0=FG-0_5、BG-1=BG-3、BG-2=BG-5） | §05 CSS 变量表 | Low | 别名保留、主名收敛 |\n| 默认链接色 #0000ee 泄漏 | 色彩表第 4 行（n=4） | Low | 统一 a 标签用 --weui-LINK |\n| 按钮无 transition（0s） | buttons[0].transition | Info | 移动端刻意设计；Web 版可补 120ms |\n| 字重全 400、无标题档 | Typography 表 | Info | demo 页局限，补采二级组件页 |\n\n## 14 Design Principles\n\n1. **透明度黑字取代灰字**：全部文本色是黑色的 alpha 档（.9/.55/.3），保证任意底色下成色一致。Evidence: §05 FG 系。Confidence: High\n2. **灰底白卡、无阴影分层**：#ededed 页底 + #fff 通栏 cell，零阴影零圆角（采样内），层次靠留白与 hairline。Evidence: 截图 + §04。Confidence: High\n3. **品牌绿唯一强调色**：绿色 #07c160 仅用于行动/高亮（steps highlight、tag green、TEXTGREEN）。Evidence: Token 表。Confidence: High\n4. **按压反馈而非悬停反馈**：active mask rgba(0,0,0,.2)，0s 即时切换。Evidence: §11。Confidence: High\n5. **17px 正文基准**（iOS 原生对齐）：17/24 主档覆盖 92% 文本实例。Evidence: §02。Confidence: High\n6. **全色相 10 色阶梯制**：9 个色相 × 4-5 档明度阶梯（80-170），服务小程序富媒体场景。Evidence: 180 变量分组。Confidence: High\n\n## 15 Design DNA\n\n```\nColor:      页底 #ededed · 卡面 #fff · 文字 rgba(0,0,0,.9/.55/.3) · 线 rgba(0,0,0,.1)\n            品牌 #07c160 · 链接 #576b95 · 错误 #fa5151 · 警告 #fa9d3b · 成功 #06ae56\nTypography: system-ui 栈 · 正文 17px/24px · 次级 16px/26px · caption 12px/17px · 字重 400 为主\nSpacing:    4pt 制 · cell padding 16/20 · cell 间距 16 · 区块 40 · 页脚 40/32/48\nRadius:     cell/按钮 0-2px（规范值 4/8px 见组件规范，采样仅证 2px）\nLayout:     移动单列通栏列表 · 390 端 cell 全宽 · desktop 同构不加栏（最大内容宽约 1280 内留白）\nComponent:  Cell 列表 + 图标按钮 + 信息条 + Steps · 按钮高 48/40/32 · 图标 30×30 线性\nInteraction:按压遮罩 rgba(0,0,0,.2) · active 即时态 · 无 hover/无阴影悬浮\nMotion:     0s ease（无动效采样，动效体系 Unknown）\nContent:    中文 4 字标题（表单/基础组件/操作反馈）· 一句话灰字说明 · 页脚备案信息\n```\n\n# 阶段 4 · Figma / Code / Playground\n\n## 16 Figma Variables\n\n- Collection `WeUI/Color`：brand(#07c160, plus 80/90/120/170)、link(#576b95 + 4 档)、semantic: text/primary .9、text/secondary .55、text/tertiary .3、divider .1、bg/page #ededed、bg/card #fff、bg/active #ececec、state/error #fa5151、state/warning #fa9d3b、state/success #06ae56、tag/blue #10aeff、tag/orange #fa9d3b（浮点 hex 直接抄 §05）\n- Collection `WeUI/Number`：btn-height 48/40/32、cell-padding-x 16、cell-padding-y 16、space-section 40、radius-xs 2、font-size/body 17、line-height/body 24、icon-size 30\n- Collection `WeUI/Mode`：Light / Dark（暗色变量本采样未捕获 → Dark 档 Unknown，建 Collection 留空位）\n\n## 17 Component Schema（Cell · 核心组件）\n\n- Component Set：`Cell`（Properties: `type`=base|arrow|icon-right, `state`=default|pressed|disabled）\n- Variants/States 结构：\n  - base：bg #fff / padding 16 20 / text 17px rgba(0,0,0,.9) / 高度自适应（min 56px，Inferred 自截图 cell 比例）/ 分隔线 1px rgba(0,0,0,.1)\n  - pressed：bg #ececec（--weui-BG-COLOR-ACTIVE）\n  - icon-right：30×30 slot，图标色 rgba(0,0,0,.9)\n- 按钮组件可仿此：`Button`（size=lg 48|md 40|sm 32；type=primary|default；state=normal|pressed{mask .2|#e6e6e6}）\n\n## 18 Code Mapping\n\n```css\n:root{\n  --color-brand:#07c160; --color-link:#576b95;\n  --text-1:rgba(0,0,0,.9); --text-2:rgba(0,0,0,.55); --text-3:rgba(0,0,0,.3);\n  --divider:rgba(0,0,0,.1); --bg-page:#ededed; --bg-card:#fff; --bg-active:#ececec;\n  --btn-h:48px; --btn-h-md:40px; --btn-h-sm:32px;\n  --space-1:4px; --space-4:16px; --space-5:20px; --space-8:32px; --space-10:40px; --space-12:48px;\n  --radius-xs:2px; --font-body:17px/24px system-ui;\n}\n```\n- Tailwind 映射：colors:{brand:'#07c160',link:'#576b95',ink:'rgba(0,0,0,.9)'…}; fontSize:{body:['17px',{lineHeight:'24px'}]}; borderRadius:{xs:'2px'}; spacing 直接用 4pt 默认档（4/16/20/40/48 全在默认 scale 内）。\n\n## 19 Reconstruction Sheet\n\n| 参数 | 值 |\n|---|---|\n| Canvas | desktop 1440 / mobile 390 |\n| 页面底色 | #ededed |\n| 内容最大宽 | Unknown（未设 max-width 实证；desktop 截图通栏约 94% 宽） |\n| 导航 | 无顶栏；页头标题 \"WeUI\" 26px + 描述 16px，左对齐，上 padding 约 56px |\n| 主结构 | 6 个白色通栏 cell，每 cell padding 16px 20px、标题 17px、右图标 30×30、间距 16px、圆角 0、无阴影 |\n| 按钮 | 高 48/40/32，primary 底 #07c160 白字 17px，default 底 #fff 字 rgba(0,0,0,.9)，按压 #e6e6e6/黑色 .2 mask |\n| 输入框 | Unknown（未采样） |\n| 圆角 | 0-2px |\n| 阴影 | 无 |\n| 字体 | system-ui 全栈 |\n| 动效 | 无过渡（0s） |\n| 页脚 | 12px 灰字 rgba(0,0,0,.3) 级，居中，含备案/电话 |\n\n## 20 QA / 复刻可行性\n\n- Token 层：180 变量全量可复刻，可行性 **High**。\n- 组件层：本站仅为导航 demo 页，Button/Input/Dialog 等实体组件未渲染 → 复刻页面可行，复刻全组件需补采。\n- 断点：320px max-width 适配（n=10）与 352/375/414 最小档，移动优先明确；desktop/mobile 视图同构。\n- 风险：字重体系、标题档位、暗色模式值均为 Unknown；hover 无变化是特性非缺陷，勿补 hover。\n- 补采建议：weui.io 各分类二级页（表单/操作反馈）以获取按钮、输入框、Dialog 实体样式与 focus 态。\n\n---\n\n# 阶段 5 · 背景效果提取（BG Protocol）\n\n> 采样：背景专用探针（图层枚举 + 伪元素 + Canvas pixelHash + 鼠标/滚动响应差分）· 2026-10-02\n> 证据：`dsx400工作区/sites/CN-005/raw/bg.json` · 演示代码：`背景代码/CN-005-background-demo.html`\n\n## 5.1 效果清单与实测参数（已测量）\n| 效果 | 实测参数 | 证据（bg.json 字段） |\n| --- | --- | --- |\n| 纯色底 | body.background-color = `rgb(237, 237, 237)`（#EDEDED），无 backgroundImage | `initial.body.backgroundColor` / `backgroundImage: \"\"` |\n| 白色分组卡片 | div.weui-cells.background-color = `rgb(255, 255, 255)`（#FFFFFF） | `initial.layers[2]` |\n| 线性/径向/锥形渐变 | 不存在 | 所有 layers/pseudo 的 `backgroundImage` 均为空字符串 |\n| 网格线 / 点阵 | 不存在 | 无任何含 background-image 图层 |\n| 光晕 glow / 玻璃拟态 backdrop-filter | 不存在 | 全部图层 `backdropFilter: \"\"`、`filter: \"\"` |\n| 噪点纹理 | 不存在 | 无纹理图层 |\n| 图片底 / 视频底 | 不存在 | `initial.videos: []`，无 url() 背景图层 |\n| Canvas 动画 | 不存在 | `initial.canvases: []` |\n| 滚动视差 / 鼠标跟随 / 悬停浮起 | 不存在 | `reactivity.mouseLayers: []`、`scrollLayers: []` |\n| 固定底 attachment:fixed | 不存在 | 全部图层 `backgroundAttachment: \"scroll\"` |\n| 伪元素背景层 | 不存在 | `initial.pseudo: []` |\n\n## 5.2 有依据推断 / 假设 / 未知\n- 无（背景相关字段全部实测到确定值，无 Unknown 项）。\n\n## 5.3 图层结构\n- 底 → 顶：`html`（透明）→ `body`（#EDEDED 纯色，唯一视觉底色）→ `div#container`（透明、overflow:hidden、铺满视口）→ `div.page.home`（#EDEDED、position:absolute、z-index:1、overflow:auto，滚动容器）→ `div.weui-cells`（#FFFFFF 内容卡片）。\n- 背景效果与内容层合一：本站没有独立\"背景特效层\"，底色即 body/页面层本身；内容（卡片、文字）直接叠在纯色底上。\n\n## 5.4 交互与动效规则\n- 鼠标响应：无（`reactivity.mouseLayers: []`；`mouseSpringback: \"returned\"` 但无任何层发生变化）。\n- 滚动响应：无（`scrollLayers: []`，背景不随滚动变化，无视差）。\n- Canvas 动态绘制：无（`canvasMouseChanged: false`、`canvasScrollChanged: false`、`canvases: []`）。\n- 触及背景/变换/滤镜的 @keyframes：`keyframes: []`，无。\n- hero（15:43）与 bgmove（19:51）截图字节一致，交叉印证鼠标移动前后视觉无变化。\n\n## 5.5 响应式行为\n- bg.json 仅记录 1440×900 视口；底色为单值纯色，天然随视口平铺，无需断点处理（原站移动端截图同为浅灰底+白卡）。\n- demo 已实现：≤768px 缩小标题与内边距（内容层布局降级，背景不变）。\n\n## 5.6 可复用代码参数表\n| CSS 变量 | 默认值（实测） | 说明 |\n| --- | --- | --- |\n| --bg-base | #EDEDED | 页面底色（body 实测 rgb(237,237,237)） |\n| --card-base | #FFFFFF | 白色分组卡片底色（weui-cells 实测） |\n\n## 5.7 验证记录\n- 已验证：桌面 1440×900 对照 —— demo 底色 #EDEDED、白卡分组结构与原站 hero 一致，无多余纹理/渐变；移动 390×844 demo 截图 —— 底色/卡片布局正常，与原站移动端观感一致（底色一致性已验证）。\n- 未验证：暗色模式下的背景值（weui.io 未提供切换入口，采样未覆盖）。\n- demo 截图档案：`dsx400工作区/demos/CN-005-demo-desktop.png`、`dsx400工作区/demos/CN-005-demo-mobile.png`\n";
+window.DSA_NEIGH={"prev":{"id":"CN-004","title":"微信小程序设计指南"},"next":{"id":"CN-006","title":"Semi Design"}};
+</script>
+<script>/* 规范图谱 · 前端行为 */
+(function () {
+  'use strict';
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const page = document.body.dataset.page;
+  const root = document.body.dataset.root || '';
+  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
+
+  // ---------- shared helpers ----------
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove('on'), 1600);
+  }
+  function copyText(s, msg) {
+    const done = () => toast(msg || '已复制');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
+  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
+  function cmpAdd(id, title) {
+    const a = getCmp();
+    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
+    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
+    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
+  }
+  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
+
+  function lum(hex) {
+    const h = hex.replace('#', '');
+    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  function monogram(e, small) {
+    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
+    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
+    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
+    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
+  }
+  function stripHTML(e, h) {
+    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
+    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
+  }
+  function tierCls(t) {
+    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
+  }
+  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
+  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
+
+  // highlight helper (plain text -> escaped with <mark>)
+  function hl(text, q) {
+    const e = esc(text);
+    if (!q) return e;
+    const idx = text.toLowerCase().indexOf(q.toLowerCase());
+    if (idx < 0) return e;
+    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
+  }
+
+  // ---------- search overlay ----------
+  let fulltextLoading = false;
+  function loadFulltext() {
+    if (window.DSA_FULLTEXT || fulltextLoading) return;
+    fulltextLoading = true;
+    const s = document.createElement('script');
+    s.src = root + 'assets/fulltext.js';
+    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
+    s.onerror = () => { fulltextLoading = false; };
+    document.head.appendChild(s);
+  }
+  let pendingSearch = null;
+  let results = [], sel = 0;
+
+  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
+  function openSearch() {
+    ov.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = ''; lastQ = '';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    setTimeout(() => input.focus(), 30);
+    loadFulltext();
+  }
+  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
+  $('#searchTrigger').addEventListener('click', openSearch);
+  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
+  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
+    if (e.key === 'Escape' && !ov.hidden) closeSearch();
+    if (!ov.hidden) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
+    }
+  });
+  function moveSel(d) {
+    if (!results.length) return;
+    sel = (sel + d + results.length) % results.length;
+    paintSel();
+  }
+  function paintSel() {
+    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
+    const cur = $$('.sr-item', resBox)[sel];
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  let lastQ = '';
+  input.addEventListener('input', () => {
+    const q = input.value.trim();
+    if (q === lastQ) return;
+    lastQ = q;
+    doSearch(q);
+  });
+  function matchEntry(e, toks) {
+    const hay = {
+      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
+      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
+    };
+    for (const t of toks) {
+      const tl = t.toLowerCase();
+      let w = 0;
+      if (hay.title.toLowerCase().includes(tl)) w += 100;
+      if (hay.org.toLowerCase().includes(tl)) w += 40;
+      if (hay.industry.toLowerCase().includes(tl)) w += 30;
+      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
+      if (hay.topic.toLowerCase().includes(tl)) w += 15;
+      if (hay.sum.toLowerCase().includes(tl)) w += 10;
+      if (!w) {
+        if (window.DSA_FULLTEXT) {
+          const ft = window.DSA_FULLTEXT[e.id];
+          if (ft && ft.toLowerCase().includes(tl)) w += 6;
+          else return 0;
+        } else return 0;
+      }
+      e._w = (e._w || 0) + w;
+    }
+    return e._w;
+  }
+  function doSearch(q) {
+    if (q.length < 2) {
+      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
+      results = []; return;
+    }
+    const toks = q.split(/\s+/).filter(Boolean);
+    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
+    const scored = [];
+    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
+    if (!window.DSA_FULLTEXT) {
+      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
+      pendingSearch = q;
+    } else {
+      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    results = scored.slice(0, 30).map(([w, e]) => ({
+      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
+      e, w,
+    }));
+    sel = 0;
+    if (!results.length) {
+      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
+      return;
+    }
+    resBox.innerHTML = results.map((r, i) => {
+      const e = r.e;
+      let snippet = '';
+      if (window.DSA_FULLTEXT) {
+        const ft = window.DSA_FULLTEXT[e.id] || '';
+        const tl = toks[0].toLowerCase();
+        const idx = ft.toLowerCase().indexOf(tl);
+        if (idx >= 0) {
+          const s = Math.max(0, idx - 28);
+          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
+        }
+      }
+      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
+      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
+        ${monogram(e)}
+        <div class="sr-main">
+          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
+          <div class="sr-s">${snippet || meta}</div>
+        </div>
+        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
+      </div>`;
+    }).join('');
+    $$('.sr-item', resBox).forEach((el) => {
+      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
+      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
+    });
+  }
+
+  // ---------- index page ----------
+  if (page === 'index') {
+    const C = window.DSA_CATALOG;
+    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
+    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
+    // industry options
+    const fInd = $('#fIndustry');
+    C.industries.forEach((ind) => {
+      const o = document.createElement('option');
+      o.value = ind; o.textContent = ind; fInd.appendChild(o);
+    });
+    // recent
+    try {
+      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+      if (rec.length) {
+        $('#recentBar').hidden = false;
+        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
+          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
+      }
+    } catch (e) {}
+    function tierMatch(e, t) {
+      if (t === '全部') return true;
+      if (t === '深度') return e.tier === '深度';
+      if (t === 'CSS级') return e.tier === 'CSS级';
+      return e.tier !== '深度' && e.tier !== 'CSS级';
+    }
+    function filtered() {
+      let list = C.entries.filter((e) =>
+        (state.region === '全部' || e.region === state.region) &&
+        tierMatch(e, state.tier) &&
+        (!state.industry || e.industry === state.industry));
+      if (state.q) {
+        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        list = list.filter((e) => {
+          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
+          return qs.every((q) => hay.includes(q));
+        });
+      }
+      const by = state.sort;
+      list = list.slice().sort((a, b) => {
+        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
+        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
+        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
+        return a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    function paint() {
+      const list = filtered();
+      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
+      empty.hidden = list.length > 0;
+      const cmpIds = getCmp().map((x) => x.id);
+      grid.innerHTML = list.map((e) => `
+        <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
+          ${stripHTML(e)}
+          <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
+          <div class="card-body">
+            ${monogram(e)}
+            <div class="card-t">
+              <h3>${esc(e.title)}</h3>
+              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-meta">
+                ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
+                <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
+              </div>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    grid.addEventListener('click', (ev) => {
+      const add = ev.target.closest('.card-add');
+      if (add) {
+        ev.stopPropagation();
+        const id = add.dataset.id;
+        const e = C.entries.find((x) => x.id === id);
+        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
+        return;
+      }
+      const card = ev.target.closest('.card');
+      if (card) location.href = 'sites/' + card.dataset.id + '.html';
+    });
+    grid.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        const card = ev.target.closest('.card');
+        if (card) location.href = 'sites/' + card.dataset.id + '.html';
+      }
+    });
+    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.region = b.dataset.v; paint();
+    }));
+    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
+      $$('#segTier button').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on'); state.tier = b.dataset.v; paint();
+    }));
+    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
+    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
+    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
+    paint();
+  }
+
+  // ---------- detail & doc pages ----------
+  if (page === 'detail' || page === 'doc') {
+    const md = window.DSA_MD || '';
+    const btnCopy = $('#copyMd');
+    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
+    const btnCss = $('#copyCss');
+    if (btnCss) btnCss.addEventListener('click', () => {
+      const p = window.DSA_PAGE;
+      const lines = [':root {'];
+      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
+      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
+      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
+      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
+      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
+      lines.push('}');
+      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
+    });
+    const btnCmp = $('#addCompare');
+    if (btnCmp) {
+      const p = window.DSA_PAGE;
+      const sync = () => {
+        const on = getCmp().find((x) => x.id === p.id);
+        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
+        btnCmp.classList.toggle('is-on', !!on);
+      };
+      btnCmp.addEventListener('click', () => {
+        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
+        else cmpAdd(p.id, p.title);
+        sync();
+      });
+      sync();
+    }
+    // swatch copy
+    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
+      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
+      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
+    }));
+    // TOC scrollspy
+    const tocLinks = $$('.toc a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const map = new Map();
+      tocLinks.forEach((a) => {
+        const id = a.getAttribute('href').slice(1);
+        const h = document.getElementById(id);
+        if (h) map.set(h, a);
+      });
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (en.isIntersecting) {
+            tocLinks.forEach((a) => a.classList.remove('cur'));
+            const a = map.get(en.target);
+            if (a) { a.classList.add('cur'); }
+          }
+        });
+      }, { rootMargin: '-70px 0px -70% 0px' });
+      map.forEach((_, h) => io.observe(h));
+    }
+    // recent
+    if (page === 'detail' && window.DSA_PAGE) {
+      try {
+        const p = window.DSA_PAGE;
+        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
+        rec = rec.filter((r) => r.id !== p.id);
+        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
+        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
+      } catch (e) {}
+    }
+  }
+
+  // ---------- compare page ----------
+  if (page === 'compare') {
+    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
+    const C = window.DSA_CATALOG;
+    function render() {
+      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
+      emptyEl.hidden = list.length >= 1;
+      if (!list.length) { board.innerHTML = ''; return; }
+      const n = list.length;
+      const rows = [];
+      const row = (label, cells) => rows.push(
+        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
+         </div>`);
+      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
+      // header
+      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
+        <div class="cmp-cell head"></div>
+        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
+          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
+          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
+          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
+      </div>`);
+      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
+        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
+        : '<span class="dim">未解析到</span>')));
+      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
+      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
+      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
+      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
+      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
+      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
+      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
+      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
+      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
+    }
+    render();
+  }
+})();
+</script>
+</body>
+</html>
