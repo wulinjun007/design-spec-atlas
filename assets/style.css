@@ -446,3 +446,14 @@ a.shot:hover .shot-hint { opacity: 1; }
 }
 .dhead-shot:hover { border-color: var(--acc); color: var(--acc-2); box-shadow: var(--shadow-pop); }
 @media (max-width: 1100px) { .dhead-shot { display: none; } }
+
+/* quick filters */
+.quickbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: -4px 0 14px; }
+.quick-t { font-size: 12px; color: var(--mut); flex: none; }
+.quick-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.quickbar button {
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+  border-radius: 999px; padding: 3px 11px; font-size: 12px; font-weight: 500;
+}
+.quickbar button:hover { border-color: #c9cbd8; color: var(--ink); }
+.quickbar button.on { background: var(--acc-weak); border-color: var(--acc); color: var(--acc-2); }

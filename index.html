@@ -16,7 +16,7 @@
 <main class="wrap">
   <section class="hero">
     <div class="hero-l">
-      <h1>把 293 份网站设计规范，变成一张可检索的图谱</h1>
+      <h1>把 398 份网站设计规范，变成一张可检索的图谱</h1>
       <p>源自「网站设计规范md库」四阶段逆向提取。每份规范保留原始观测数据：色彩、字阶、圆角、间距、组件与证据边界。</p>
       <div class="hero-acts">
         <button class="btn btn-p" id="heroSearch">⌘K 全文检索</button>
@@ -25,9 +25,9 @@
       </div>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b>293</b><span>规范文档</span></div>
-      <div class="stat"><b>68</b><span>中国站点</span></div>
-      <div class="stat"><b>186</b><span>全球站点</span></div>
+      <div class="stat"><b>398</b><span>规范文档</span></div>
+      <div class="stat"><b>85</b><span>中国站点</span></div>
+      <div class="stat"><b>274</b><span>全球站点</span></div>
       <div class="stat"><b>59</b><span>深度提取</span></div>
       <div class="stat"><b>195</b><span>CSS级</span></div>
       <div class="stat"><b>39</b><span>补充提取</span></div>
@@ -53,6 +53,7 @@
     <input id="gridSearch" placeholder="在图库中筛选…">
     <span class="fcount" id="fCount"></span>
   </div>
+  <div class="quickbar" id="quickBar" hidden><span class="quick-t">AI 产品</span><span class="quick-chips" id="quickChips"></span></div>
   <section class="grid" id="grid"></section>
   <div class="empty" id="empty" hidden>没有匹配的规范，换个筛选条件试试。</div>
 </main>
@@ -68,6 +69,29 @@
 </div>
 <script src="assets/catalog.js"></script>
 <script src="assets/shots.js"></script>
+<script>/* AI 产品快捷筛选 */
+(function () {
+  var C = window.DSA_CATALOG; if (!C) return;
+  var inds = C.industries.filter(function (x) { return x.indexOf('AI/') === 0; });
+  if (!inds.length) return;
+  var bar = document.getElementById('quickBar'), box = document.getElementById('quickChips');
+  var sel = document.getElementById('fIndustry');
+  function count(i) { return C.entries.filter(function (e) { return e.industry === i; }).length; }
+  var all = C.entries.filter(function (e) { return (e.industry || '').indexOf('AI/') === 0; }).length;
+  var html = '<button data-ind="" class="on">全部 ' + all + '</button>';
+  inds.forEach(function (i) { html += '<button data-ind="' + i.replace(/"/g, '&quot;') + '">' + i.replace('AI/', '') + ' ' + count(i) + '</button>'; });
+  box.innerHTML = html;
+  bar.hidden = false;
+  box.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button'); if (!b) return;
+    Array.prototype.forEach.call(box.querySelectorAll('button'), function (x) { x.classList.toggle('on', x === b); });
+    sel.value = b.getAttribute('data-ind'); sel.dispatchEvent(new Event('change'));
+  });
+  sel.addEventListener('change', function () {
+    Array.prototype.forEach.call(box.querySelectorAll('button'), function (x) { x.classList.toggle('on', x.getAttribute('data-ind') === sel.value); });
+  });
+})();
+</script>
 
 <script>/* 规范图谱 · 前端行为 */
 (function () {
@@ -160,7 +184,7 @@
     ov.hidden = false;
     document.body.style.overflow = 'hidden';
     input.value = ''; lastQ = '';
-    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 277 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
+    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 398 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
     setTimeout(() => input.focus(), 30);
     loadFulltext();
   }
