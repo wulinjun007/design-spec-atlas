@@ -403,3 +403,46 @@ kbd {
   .filterbar input { width: 130px; }
   .mdoc { padding: 20px 18px 30px; }
 }
+/* ---------- homepage screenshots (gallery cards) ---------- */
+.shot {
+  display: block; position: relative; width: 100%; aspect-ratio: 16 / 10;
+  background: var(--surface-2); overflow: hidden;
+}
+.shot img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center;
+  transition: transform 0.25s ease;
+}
+a.shot:hover img { transform: scale(1.02); }
+.shot-hint {
+  position: absolute; right: 8px; bottom: 8px; padding: 2px 9px; border-radius: 999px;
+  background: rgba(25, 27, 34, 0.78); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 0.2px;
+  opacity: 0; transition: opacity 0.15s; pointer-events: none;
+}
+a.shot:hover .shot-hint { opacity: 1; }
+.shot-na {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px;
+  background: linear-gradient(180deg, var(--surface-2), var(--line-2));
+  color: var(--mut); font-size: 12px;
+}
+.shot-na .mono { width: 54px; height: 54px; margin: 0; font-size: 20px; border-radius: 15px; border: 0; }
+.shot-na small { font-size: 12px; }
+.card-site {
+  display: inline-block; max-width: 100%; margin-top: 7px;
+  font: 11.5px var(--mono); color: var(--mut);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.card-site:hover { color: var(--acc-2); text-decoration: underline; }
+
+/* ---------- detail: homepage screenshot ---------- */
+.dhead-shot {
+  flex: none; display: block; width: 320px; margin-top: 28px; align-self: flex-start;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  box-shadow: var(--shadow-2); transition: border-color 0.15s, box-shadow 0.15s;
+}
+.dhead-shot img { display: block; width: 100%; height: auto; }
+.dhead-shot span {
+  display: block; padding: 5px 10px; font-size: 11.5px; color: var(--mut);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.dhead-shot:hover { border-color: var(--acc); color: var(--acc-2); box-shadow: var(--shadow-pop); }
+@media (max-width: 1100px) { .dhead-shot { display: none; } }

@@ -56,7 +56,7 @@
   <section class="grid" id="grid"></section>
   <div class="empty" id="empty" hidden>没有匹配的规范，换个筛选条件试试。</div>
 </main>
-<footer class="foot">数据正本：桌面「05_网站设计规范md库」· 生成于 2026-10-07 · 深度=无头渲染四阶段提取 / CSS级=静态实证受限报告 · 预览为真实规范原文渲染</footer>
+<footer class="foot">数据正本：桌面「05_网站设计规范md库」· 生成于 2026-10-07 · 深度=无头渲染四阶段提取 / CSS级=静态实证受限报告 · 预览为真实规范原文渲染 · 首页截图为 2026-12-13 未登录态实拍（1440×900），点击可打开原站</footer>
 <div class="search-ov" id="searchOv" hidden>
   <div class="search-panel">
     <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -67,6 +67,7 @@
   </div>
 </div>
 <script src="assets/catalog.js"></script>
+<script src="assets/shots.js"></script>
 
 <script>/* 规范图谱 · 前端行为 */
 (function () {
@@ -318,6 +319,16 @@
       });
       return list;
     }
+    // homepage screenshots (assets/shots.js) + source-site link for every card
+    const SHOTS = (window.DSA_SHOTS && window.DSA_SHOTS.items) || {};
+    const hostOf = (e) => { try { return new URL(e.url).hostname.replace(/^www\./, ''); } catch (err) { return ''; } };
+    function media(e) {
+      const host = esc(hostOf(e));
+      if (!SHOTS[e.id]) return `<div class="shot shot-na">${monogram(e)}<small>${e.url ? '暂无首页截图' : '未记录站点地址'}</small></div>`;
+      return `<a class="shot" href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="在新标签页打开原站 ${host}">
+          <img src="${esc(SHOTS[e.id])}" alt="${esc(e.title)} 首页截图" loading="lazy" decoding="async" width="800" height="500">
+          <span class="shot-hint">↗ 打开原站</span></a>`;
+    }
     function paint() {
       const list = filtered();
       fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
@@ -325,17 +336,18 @@
       const cmpIds = getCmp().map((x) => x.id);
       grid.innerHTML = list.map((e) => `
         <div class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
-          ${stripHTML(e)}
+          ${media(e)}
+          ${stripHTML(e, 10)}
           <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
           <div class="card-body">
-            ${monogram(e)}
             <div class="card-t">
               <h3>${esc(e.title)}</h3>
-              <div class="card-org">${esc(e.org || e.domain || (e.url || '').replace(/^https?:\/\//, '').split('/')[0] || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
+              <div class="card-org">${esc(e.org || e.domain || hostOf(e) || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
               <div class="card-meta">
                 ${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}
                 <span class="card-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
               </div>
+              ${e.url ? `<a class="card-site" href="${esc(e.url)}" target="_blank" rel="noopener" title="${esc(e.url)}">↗ ${esc(hostOf(e))}</a>` : ''}
             </div>
           </div>
         </div>`).join('');
@@ -349,11 +361,12 @@
         if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
         return;
       }
+      if (ev.target.closest('a')) return; // source-site links open in their own tab
       const card = ev.target.closest('.card');
       if (card) location.href = 'sites/' + card.dataset.id + '.html';
     });
     grid.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Enter') {
+      if (ev.key === 'Enter' && !ev.target.closest('a')) {
         const card = ev.target.closest('.card');
         if (card) location.href = 'sites/' + card.dataset.id + '.html';
       }
